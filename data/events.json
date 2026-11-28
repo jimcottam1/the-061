@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:30:38.855Z",
+  "updatedAt": "2026-11-28T20:51:53.979Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -54,14 +54,14 @@
       "place": "Kilfinane"
     },
     {
+      "checkedAt": "2026-11-28T17:30:38.855Z",
       "id": "111916",
       "title": "Santa's Magical Cabin",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/santas-magical-cabin",
       "start": "2026-11-14T12:00:00.000Z",
       "end": "2026-12-23T13:00:00.000Z",
       "place": "Jetland Shopping Centre, Limerick City",
-      "price": "Adult €7",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "price": "Adult €7"
     },
     {
       "checkedAt": "2026-11-27T21:55:06.442Z",
@@ -155,7 +155,7 @@
       "start": "2026-11-27T09:00:00.000Z",
       "end": "2026-12-23T18:00:00.000Z",
       "place": "Limerick City",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "106674",
@@ -164,7 +164,7 @@
       "start": "2026-11-27T11:00:00.000Z",
       "end": "2026-11-29T15:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "112374",
@@ -175,16 +175,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-11-28T17:30:38.855Z"
-    },
-    {
-      "id": "107063",
-      "title": "Greyhound Racing",
-      "url": "https://www.limerick.ie/discover/whats-on/sport/greyhound-racing-69",
-      "start": "2026-11-27T18:30:00.000Z",
-      "end": "2026-11-28T20:30:00.000Z",
-      "place": "Limerick Greyhound Stadium, Limerick City",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "112283",
@@ -193,7 +184,7 @@
       "start": "2026-11-28T08:00:00.000Z",
       "end": "2026-12-24T14:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "112250",
@@ -203,7 +194,7 @@
       "end": "2026-12-31T23:55:00.000Z",
       "place": "Barnagh Greenway Hub, Newcastle West",
       "price": "Prices range from €10 to €55",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "107326",
@@ -212,7 +203,7 @@
       "start": "2026-11-28T10:30:00.000Z",
       "end": "2026-11-29T12:30:00.000Z",
       "place": "Weekend Popup Gallery, Limerick City",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "111928",
@@ -222,7 +213,7 @@
       "end": "2026-11-29T13:00:00.000Z",
       "place": "Absolute Hotel Limerick, Limerick City",
       "price": "€55",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "110410",
@@ -232,7 +223,7 @@
       "end": "2026-11-28T22:30:00.000Z",
       "place": "Limerick City",
       "price": "€39.20",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "109673",
@@ -242,7 +233,7 @@
       "end": "2026-11-28T22:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
       "price": "€30",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "110312",
@@ -252,7 +243,7 @@
       "end": "2026-11-28T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€23",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "110988",
@@ -262,7 +253,7 @@
       "end": "2026-11-28T22:30:00.000Z",
       "place": "Longcourt House Hotel, Newcastle West",
       "price": "€30",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "110936",
@@ -272,7 +263,7 @@
       "end": "2026-11-28T23:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
       "price": "€14",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "111473",
@@ -282,7 +273,7 @@
       "end": "2026-11-29T20:00:00.000Z",
       "place": "Great National South Court Hotel, Limerick City",
       "price": "€10",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "111255",
@@ -291,7 +282,7 @@
       "start": "2026-11-29T11:00:00.000Z",
       "end": "2026-11-29T16:00:00.000Z",
       "place": "Newcastle West",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "112264",
@@ -300,7 +291,7 @@
       "start": "2026-11-29T11:00:00.000Z",
       "end": "2026-11-29T15:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "112307",
@@ -310,7 +301,7 @@
       "end": "2026-12-23T18:50:00.000Z",
       "place": "Crescent Shopping Centre, Limerick City",
       "price": "Adult FREE",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "109215",
@@ -320,7 +311,7 @@
       "end": "2026-11-29T22:30:00.000Z",
       "place": "Limerick City",
       "price": "€43.40",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "109623",
@@ -330,7 +321,7 @@
       "end": "2026-11-29T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€33",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "109858",
@@ -340,17 +331,17 @@
       "end": "2026-11-29T22:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
       "price": "€20",
-      "checkedAt": "2026-11-28T17:30:38.855Z"
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
-      "checkedAt": "2026-11-27T15:01:16.211Z",
       "id": "111111",
       "title": "Film Screening: Breakfast at Tiffany’s",
       "url": "https://www.limerick.ie/discover/whats-on/theatre-film-dance/film-screening-breakfast-at-tiffanys",
       "start": "2026-11-30T19:30:00.000Z",
       "end": "2026-11-30T21:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
-      "price": "€7.50"
+      "price": "€7.50",
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "checkedAt": "2026-11-27T15:01:16.211Z",
@@ -373,24 +364,24 @@
       "place": "The Hunt Museum, Limerick City"
     },
     {
-      "checkedAt": "2026-11-25T19:09:14.331Z",
       "id": "112180",
       "title": "Festive Paint & Sip",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/festive-paint-sip",
       "start": "2026-12-01T19:00:00.000Z",
       "end": "2026-12-01T20:30:00.000Z",
       "place": "Newcastle West",
-      "price": "€37"
+      "price": "€37",
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
-      "checkedAt": "2026-11-25T19:09:14.331Z",
       "id": "109130",
       "title": "London Symphonic Rock Orchestra",
       "url": "https://www.limerick.ie/discover/whats-on/music/london-symphonic-rock-orchestra",
       "start": "2026-12-01T19:30:00.000Z",
       "end": "2026-12-01T21:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
-      "price": "VIP €79.50"
+      "price": "VIP €79.50",
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "checkedAt": "2026-11-27T15:01:16.211Z",
@@ -748,6 +739,11 @@
       "id": "112531",
       "title": "Limerick and Germany 1709-2026 Exhibition",
       "checkedAt": "2026-11-27T21:55:06.442Z"
+    },
+    {
+      "id": "107063",
+      "title": "Greyhound Racing",
+      "checkedAt": "2026-11-28T20:51:53.979Z"
     },
     {
       "id": "112463",

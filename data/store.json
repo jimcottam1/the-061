@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-11-28T17:28:42.562Z",
-    "totalArticles": 26
+    "lastScrape": "2026-11-28T20:51:18.949Z",
+    "totalArticles": 27
   },
   "articles": {
     "8353171": {
@@ -254,18 +254,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-04T17:02:06.173Z"
     },
-    "9318340": {
-      "id": "9318340",
-      "title": "PICTURES: Limerick village welcomes spooky new arrivals this Halloween",
-      "link": "https://www.limerickleader.ie/whats-on/arts-and-entertainment/pictures-limerick-village-welcomes-spooky-new-arrivals-this-halloween-9318340",
-      "description": "The village of Ballyorgan, Limerick, has been transformed into a Halloween haven, with over 50 handmade scarecrow creations decorating streets and houses",
-      "pubDate": "Thu, 29 Oct 2026 16:00:21 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/11/14/WhatsApp-Image-2026-10-29-at-11-14-213.jpeg?width=1200&auto=webp&trim=443%2C0%2C757%2C0",
-      "imageCredit": "3rd Party Image",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-29T18:55:30.935Z"
-    },
     "9318362": {
       "id": "9318362",
       "title": "This luxury weekend bag looks a million dollars – and it’s £112 cheaper for Black Friday ",
@@ -313,28 +301,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-10-30T11:20:30.346Z"
     },
-    "9318972": {
-      "id": "9318972",
-      "title": "‘Dead wedding’ Halloween theme transforms Dublin home",
-      "link": "https://www.limerickleader.ie/national/dead-wedding-halloween-theme-transforms-dublin-home-9318972",
-      "description": "The display draws scores of people to the area including schoolchildren and this year is in aid of Breast Cancer Ireland.",
-      "pubDate": "Thu, 29 Oct 2026 16:14:09 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/16/cs-5462080b-90d9-48c9-b497-cd2511363aa5.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-29T18:55:30.935Z"
-    },
-    "9319032": {
-      "id": "9319032",
-      "title": "Gardaí say reported drug-related intimidation just ‘tip of the iceberg’",
-      "link": "https://www.limerickleader.ie/national/gardai-say-reported-drug-related-intimidation-just-tip-of-the-iceberg-9319032",
-      "description": "Commissioner Justin Kelly said drug-related intimidation has ‘been around for a long time’ and has led to death.",
-      "pubDate": "Thu, 29 Oct 2026 16:57:51 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/17/cs-801d095c-c1de-4188-8ae8-7676970e6fe0.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-29T18:55:30.935Z"
-    },
     "9319091": {
       "id": "9319091",
       "title": "Man jailed for Limerick hit-and-run that is linked to 'very violent ongoing feud'",
@@ -345,17 +311,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/30/19/iconic-upload-GN4_DAT_9617235.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-11-02T22:16:31.857Z"
-    },
-    "9319206": {
-      "id": "9319206",
-      "title": "Sinn Féin TDs interviewed by police over Garvaghy Road protest",
-      "link": "https://www.limerickleader.ie/national/sinn-fein-tds-interviewed-by-police-over-garvaghy-road-protest-9319206",
-      "description": "Pearse Doherty and Matt Carthy attended a police station in Belfast for interview on Thursday afternoon.",
-      "pubDate": "Thu, 29 Oct 2026 17:06:21 GMT",
-      "author": "David Young and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/17/cs-31e967b7-fa6c-4b9a-a5d8-40d285ed58cd.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-29T18:55:30.935Z"
     },
     "9319218": {
       "id": "9319218",
@@ -5773,6 +5728,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-24T15:44:53.385Z"
     },
+    "9371432": {
+      "id": "9371432",
+      "title": "Man convicted and fined for spitting at Limerick hotel employee",
+      "link": "https://www.limerickleader.ie/news/crime-courts/man-convicted-and-fined-for-spitting-at-limerick-hotel-employee-9371432",
+      "description": "A man who spat in the face of a Limerick hotel employee while drunk has been convicted and fined at Newcastle West District Court",
+      "pubDate": "Sat, 28 Nov 2026 20:00:35 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/21/14/31/15601120-library.jpeg?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-28T20:51:03.112Z"
+    },
     "9371485": {
       "id": "9371485",
       "title": "Limerick native propels Ireland U17s to World Cup win over Costa Rica",
@@ -6422,35 +6389,41 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-28T17:28:32.822Z"
     },
-    "https://www.limerickpost.ie/?p=362620": {
-      "id": "https://www.limerickpost.ie/?p=362620",
-      "title": "Update on plans for Sheehy site in Abbeyfeale",
-      "link": "https://www.limerickpost.ie/2026/10/29/update-on-plans-for-sheehy-site-in-abbeyfeale/",
-      "description": "FINE Gael councillor Liam Galvin has been informed by the Council that a number of assessments are currently being finalised in relation to the Sheehy site in Abbeyfeale. According to Senior Council Planner Maria Woods, these assessments include a review of the previous An Coimisiún Pleanála refusal, the relevant retail strategy context and the Department&#8217;s [&#8230;]\nThe post Update on plans for Sheehy site in Abbeyfeale appeared first on Limerick Post.",
-      "pubDate": "Thu, 29 Oct 2026 18:00:10 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-29T18:55:30.494Z"
+    "9380384": {
+      "id": "9380384",
+      "title": "Old Crescent edge Limerick All-Ireland League derby against Bruff",
+      "link": "https://www.limerickleader.ie/sport/club-rugby/old-crescent-edge-limerick-all-ireland-league-derby-against-bruff-9380384",
+      "description": "Old Crescent moved to third in the table after a two-point win over Bruff in Division 2B South of the All-Ireland League",
+      "pubDate": "Sat, 28 Nov 2026 20:10:29 GMT",
+      "author": "John Keogh",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/20/23/Old-Crescent-v-Bruff-AIL-2026-11-28-10.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Dermot Lynch",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-28T20:51:03.112Z"
     },
-    "https://www.limerickpost.ie/?p=362618": {
-      "id": "https://www.limerickpost.ie/?p=362618",
-      "title": "Thousands of prospective students visit Limerick for open days",
-      "link": "https://www.limerickpost.ie/2026/10/29/thousands-of-prospective-students-visit-limerick-for-open-days/",
-      "description": "MORE than 4,000 students from the Mid West and beyond visited the Technological University of the Shannon (TUS) for the annual open days. The two-day event from Friday, October 15 and Saturday, October 16 gave prospective students an opportunity to explore the wide range of programmes at TUS, meet lecturers and current students, and learn [&#8230;]\nThe post Thousands of prospective students visit Limerick for open days appeared first on Limerick Post.",
-      "pubDate": "Thu, 29 Oct 2026 16:30:44 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-29T18:55:30.495Z"
+    "9380389": {
+      "id": "9380389",
+      "title": "‘We just weren’t clued in’: Caherline rue slow start in Munster final",
+      "link": "https://www.limerickleader.ie/sport/hurling/we-just-werent-clued-in-caherline-rue-slow-start-in-munster-final-9380389",
+      "description": "Losing the county final to Doon means that Caherline will once again play in the Premier Junior ‘A’ Championship locally in 2027",
+      "pubDate": "Sat, 28 Nov 2026 17:52:11 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/17/25/Caherline-v-Dr-Crokes-2-(1).jpeg?width=1200&auto=webp&trim=112%2C3%2C90%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-28T20:51:03.112Z"
     },
-    "https://www.limerickpost.ie/?p=362645": {
-      "id": "https://www.limerickpost.ie/?p=362645",
-      "title": "Frightfully good Halloween awaits for Limerick",
-      "link": "https://www.limerickpost.ie/2026/10/29/frightfully-good-halloween-awaits-for-limerick/",
-      "description": "THERE is plenty happening for a frightfully good Halloween in Limerick this weekend. With the countdown officially on, there will be family adventures and ancient folklore to atmospheric storytelling, community celebrations and after-dark thrills, there are plenty of reasons to get into the Halloween spirit during the midterm break. Running until 1 November, Halloween in Limerick [&#8230;]\nThe post Frightfully good Halloween awaits for Limerick appeared first on Limerick Post.",
-      "pubDate": "Thu, 29 Oct 2026 16:10:25 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-29T18:55:30.495Z"
+    "9380550": {
+      "id": "9380550",
+      "title": "Four wins for Limerick sides after busy day of All-Ireland League",
+      "link": "https://www.limerickleader.ie/sport/club-rugby/four-wins-for-limerick-sides-after-busy-day-of-all-ireland-league-9380550",
+      "description": "There were wins for Garryowen, Old Crescent, Thomond and UL Bohemians’ women’s team from Saturday’s action",
+      "pubDate": "Sat, 28 Nov 2026 20:30:51 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/20/51/Old-Crescent-v-Bruff-AIL-2026-11-28-8.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Dermot Lynch",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-28T20:51:03.112Z"
     },
     "https://www.limerickpost.ie/?p=362633": {
       "id": "https://www.limerickpost.ie/?p=362633",
@@ -10903,6 +10876,16 @@
       "author": "Stephen Kelly",
       "source": "limerickvoice",
       "scrapedAt": "2026-11-28T17:28:33.453Z"
+    },
+    "https://www.limerickpost.ie/?p=364384": {
+      "id": "https://www.limerickpost.ie/?p=364384",
+      "title": "Cannabis worth €14,000 seized at Shannon airport",
+      "link": "https://www.limerickpost.ie/2026/11/28/cannabis-worth-e14000-seized-at-shannon-airport/",
+      "description": "A HAUL of herbal cannabis has been seized at Shannon airport. As a result of routine operations yesterday (Friday), Revenue officers at Shannon Airport, with the assistance of Revenue colleagues based in Galway, seized 10 kg of herbal cannabis. The illicit drugs, with an estimated value of €140,000, were discovered in a shipment originating from [&#8230;]\nThe post Cannabis worth €14,000 seized at Shannon airport appeared first on Limerick Post.",
+      "pubDate": "Sat, 28 Nov 2026 18:18:11 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-28T20:51:02.843Z"
     }
   },
   "rewritten": {
@@ -17742,6 +17725,23 @@
       "imageCredit": "LL",
       "rewrittenAt": "2026-11-24T15:47:36.563Z"
     },
+    "9371432": {
+      "headline": "Court Fines Man Who Spat at Limerick Hotel Staff Member",
+      "summary": "A drunk man who spat in a Limerick hotel employee's face has received a court conviction and fine.",
+      "story": "Newcastle West District Court convicted and fined a man who spat in the face of a Limerick hotel employee while he was drunk. Read the full story on Limerick Leader.",
+      "localAngle": "The incident took place at a Limerick hotel and was processed through the local district court.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Man convicted and fined for spitting at Limerick hotel employee",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/man-convicted-and-fined-for-spitting-at-limerick-hotel-employee-9371432",
+      "publishedAt": "Sat, 28 Nov 2026 20:00:35 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/21/14/31/15601120-library.jpeg?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-11-28T20:51:52.039Z"
+    },
     "9371485": {
       "headline": "Limerick Player Helps Ireland U17s Beat Costa Rica in Doha",
       "summary": "Ireland secured a 2-0 victory over Costa Rica in Doha to keep their group stage hopes alive.",
@@ -18476,42 +18476,32 @@
       "imageCredit": "LOUISE COONEY INSTAGRAM",
       "rewrittenAt": "2026-11-28T17:29:56.425Z"
     },
-    "https://www.limerickpost.ie/?p=362645": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362563",
-      "rewrittenAt": "2026-10-29T18:56:09.619Z"
-    },
-    "https://www.limerickpost.ie/?p=362620": {
-      "headline": "Council reviews planning history and retail guidelines for Abbeyfeale's Sheehy site",
-      "summary": "Limerick City and County Council is finalising a series of assessments regarding the Sheehy site in Abbeyfeale. The review includes examining a previous An Coimisiún Pleanála refusal and national retail planning guidelines.",
-      "story": "Plans for the Sheehy site in Abbeyfeale have moved forward as Limerick City and County Council works to finalise a series of key assessments. Fine Gael councillor Liam Galvin was informed of the ongoing review following inquiries into the potential future of the West Limerick location.\n\nAccording to Senior Council Planner Maria Woods, the local authority's current work involves reviewing the grounds behind a previous planning refusal from An Coimisiún Pleanála. Officials are also examining the relevant retail strategy context alongside the Department’s Retail Planning Guidelines as part of the process.\n\nMs Woods noted that any future proposal to rezone the Abbeyfeale property would require a substantial case to be made. “Should the Sheehy site be considered for rezoning, a robust planning argument and justification will be required to support any proposed change,” she stated.",
-      "localAngle": "The updates directly impact future development and planning strategy in the West Limerick town of Abbeyfeale.",
-      "section": "Council",
+    "9380384": {
+      "headline": "Old Crescent Claim Narrow Derby Victory Against Bruff",
+      "summary": "Old Crescent secured a two-point win against Bruff to climb to third in Division 2B South of the All-Ireland League.",
+      "story": "Old Crescent moved up to third place in the table following their narrow victory over Bruff in the All-Ireland League derby.",
+      "localAngle": "This match took place between two Limerick rugby clubs competing in the All-Ireland League.",
+      "section": "Sport",
       "importance": 3,
-      "positivity": 3,
-      "originalTitle": "Update on plans for Sheehy site in Abbeyfeale",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/29/update-on-plans-for-sheehy-site-in-abbeyfeale/",
-      "publishedAt": "Thu, 29 Oct 2026 18:00:10 +0000",
-      "rewrittenAt": "2026-10-29T18:56:16.841Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/10/School-safety-liam-galvin.jpg",
-      "imageCheckedAt": "2026-10-29T18:57:01.637Z"
-    },
-    "https://www.limerickpost.ie/?p=362618": {
-      "headline": "Over 4,000 Prospective Students Attend TUS Moylish Campus Open Days",
-      "summary": "More than 4,000 students from across the Mid West and beyond visited the Technological University of the Shannon in Limerick for the annual two-day open event.",
-      "story": "More than 4,000 prospective students descended on the Technological University of the Shannon (TUS) Moylish campus for the university's annual two-day open event.\n\nHeld across Friday, October 15, and Saturday, October 16, the event welcomed visitors from the Mid West and further afield. Attendees were given the opportunity to explore the wide range of academic programmes available at the university and learn more about student life.\n\nDuring the two-day event, prospective students had the chance to meet with current students and lecturers, as well as attend a packed schedule of course talks covering numerous disciplines. Visitors also engaged directly with representatives from Student Support, Access, Erasmus, and the Sports Office to gather information on campus resources and opportunities.",
-      "localAngle": "The event drew thousands of visitors to Limerick's TUS Moylish campus to explore higher education opportunities in the region.",
-      "section": "News",
-      "importance": 2,
       "positivity": 4,
-      "originalTitle": "Thousands of prospective students visit Limerick for open days",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/29/thousands-of-prospective-students-visit-limerick-for-open-days/",
-      "publishedAt": "Thu, 29 Oct 2026 16:30:44 +0000",
-      "rewrittenAt": "2026-10-29T18:56:44.171Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/10/TUS-Moylish-campus-scaled.jpg",
-      "imageCheckedAt": "2026-10-29T18:57:02.136Z"
+      "brief": true,
+      "originalTitle": "Old Crescent edge Limerick All-Ireland League derby against Bruff",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/club-rugby/old-crescent-edge-limerick-all-ireland-league-derby-against-bruff-9380384",
+      "publishedAt": "Sat, 28 Nov 2026 20:10:29 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/20/23/Old-Crescent-v-Bruff-AIL-2026-11-28-10.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Dermot Lynch",
+      "rewrittenAt": "2026-11-28T20:51:43.233Z"
+    },
+    "9380389": {
+      "skipped": true,
+      "duplicateOf": "9376785",
+      "rewrittenAt": "2026-11-28T20:51:37.541Z"
+    },
+    "9380550": {
+      "skipped": true,
+      "duplicateOf": "9370267",
+      "rewrittenAt": "2026-11-28T20:51:37.540Z"
     },
     "https://www.limerickpost.ie/?p=362625": {
       "skipped": true,
@@ -24574,6 +24564,11 @@
       "rewrittenAt": "2026-11-28T17:30:34.651Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/27112026_Uisce_Eireann_0080.jpg",
       "imageCheckedAt": "2026-11-28T17:30:36.672Z"
+    },
+    "https://www.limerickpost.ie/?p=364384": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=364330",
+      "rewrittenAt": "2026-11-28T20:51:37.541Z"
     }
   }
 }
