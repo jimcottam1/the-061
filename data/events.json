@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:39:52.210Z",
+  "updatedAt": "2026-11-29T21:16:23.342Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -30,17 +30,6 @@
       "start": "2026-08-20T16:30:00.000Z",
       "end": "2026-12-31T17:00:00.000Z",
       "place": "Limerick Museum, Limerick City",
-      "price": "FREE",
-      "free": true
-    },
-    {
-      "checkedAt": "2026-11-27T21:55:06.442Z",
-      "id": "111642",
-      "title": "Shoulder to Shoulder Art Exhibition",
-      "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/shoulder-to-shoulder-art-exhibition",
-      "start": "2026-10-29T18:00:00.000Z",
-      "end": "2026-11-29T18:00:00.000Z",
-      "place": "Dooradoyle Library",
       "price": "FREE",
       "free": true
     },
@@ -121,13 +110,13 @@
       "price": "Adult (13+) - €20"
     },
     {
-      "checkedAt": "2026-11-26T18:58:15.337Z",
       "id": "112464",
       "title": "Georgian Christmas Fayre",
       "url": "https://www.limerick.ie/discover/whats-on/community/georgian-christmas-fayre",
       "start": "2026-11-21T18:00:00.000Z",
       "end": "2026-12-23T22:00:00.000Z",
-      "place": "Limerick City"
+      "place": "Limerick City",
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "checkedAt": "2026-11-29T14:11:19.090Z",
@@ -138,15 +127,6 @@
       "end": "2026-12-23T19:00:00.000Z",
       "place": "Lumen Street Theatre, Limerick City",
       "price": "Child - €20"
-    },
-    {
-      "checkedAt": "2026-11-28T14:09:58.845Z",
-      "id": "106840",
-      "title": "Wickham Way",
-      "url": "https://www.limerick.ie/discover/whats-on/food-drink/wickham-way-231",
-      "start": "2026-11-26T16:00:00.000Z",
-      "end": "2026-11-29T18:00:00.000Z",
-      "place": "Wickham Way, Limerick City"
     },
     {
       "checkedAt": "2026-11-28T20:51:53.979Z",
@@ -175,7 +155,7 @@
       "start": "2026-11-28T08:00:00.000Z",
       "end": "2026-12-24T14:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "112250",
@@ -185,17 +165,7 @@
       "end": "2026-12-31T23:55:00.000Z",
       "place": "Barnagh Greenway Hub, Newcastle West",
       "price": "Prices range from €10 to €55",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
-    },
-    {
-      "id": "111473",
-      "title": "TCGG Miniature Painting Open Competition",
-      "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/tcgg-miniature-painting-open-competition",
-      "start": "2026-11-29T09:00:00.000Z",
-      "end": "2026-11-29T20:00:00.000Z",
-      "place": "Great National South Court Hotel, Limerick City",
-      "price": "€10",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "112307",
@@ -205,7 +175,7 @@
       "end": "2026-12-23T18:50:00.000Z",
       "place": "Crescent Shopping Centre, Limerick City",
       "price": "Adult FREE",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "109215",
@@ -215,7 +185,7 @@
       "end": "2026-11-29T22:30:00.000Z",
       "place": "Limerick City",
       "price": "€43.40",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "109623",
@@ -225,7 +195,7 @@
       "end": "2026-11-29T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€33",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "109858",
@@ -235,7 +205,7 @@
       "end": "2026-11-29T22:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
       "price": "€20",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "111111",
@@ -245,7 +215,7 @@
       "end": "2026-11-30T21:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
       "price": "€7.50",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "112197",
@@ -256,7 +226,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "112395",
@@ -265,27 +235,27 @@
       "start": "2026-12-01T09:00:00.000Z",
       "end": "2026-12-30T20:00:00.000Z",
       "place": "The Hunt Museum, Limerick City",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
-      "checkedAt": "2026-11-28T20:51:53.979Z",
       "id": "112180",
       "title": "Festive Paint & Sip",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/festive-paint-sip",
       "start": "2026-12-01T19:00:00.000Z",
       "end": "2026-12-01T20:30:00.000Z",
       "place": "Newcastle West",
-      "price": "€37"
+      "price": "€37",
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
-      "checkedAt": "2026-11-28T20:51:53.979Z",
       "id": "109130",
       "title": "London Symphonic Rock Orchestra",
       "url": "https://www.limerick.ie/discover/whats-on/music/london-symphonic-rock-orchestra",
       "start": "2026-12-01T19:30:00.000Z",
       "end": "2026-12-01T21:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
-      "price": "VIP €79.50"
+      "price": "VIP €79.50",
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "checkedAt": "2026-11-27T15:01:16.211Z",
@@ -748,17 +718,27 @@
       "price": "Child €10"
     },
     {
+      "checkedAt": "2026-11-29T17:39:52.210Z",
       "id": "112415",
       "title": "Winter Wonders in the Storytelling Yurt",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/winter-wonders-in-the-storytelling-yurt",
       "start": "2026-12-06T12:00:00.000Z",
       "end": "2026-12-06T17:00:00.000Z",
       "place": "Limerick City",
-      "price": "FREE - Drop-in, no booking required",
-      "checkedAt": "2026-11-29T17:39:52.210Z"
+      "price": "FREE - Drop-in, no booking required"
     }
   ],
   "past": [
+    {
+      "id": "111642",
+      "title": "Shoulder to Shoulder Art Exhibition",
+      "checkedAt": "2026-11-27T21:55:06.442Z"
+    },
+    {
+      "id": "106840",
+      "title": "Wickham Way",
+      "checkedAt": "2026-11-28T14:09:58.845Z"
+    },
     {
       "id": "106674",
       "title": "Limerick Milk Market",
@@ -773,6 +753,11 @@
       "id": "111928",
       "title": "Stretch, Sip & Sparkle",
       "checkedAt": "2026-11-29T14:11:19.090Z"
+    },
+    {
+      "id": "111473",
+      "title": "TCGG Miniature Painting Open Competition",
+      "checkedAt": "2026-11-29T21:16:23.342Z"
     },
     {
       "id": "111255",

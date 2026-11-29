@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-11-29T17:39:19.683Z",
-    "totalArticles": 29
+    "lastScrape": "2026-11-29T21:15:28.592Z",
+    "totalArticles": 26
   },
   "articles": {
     "8353171": {
@@ -123,18 +123,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-01T11:47:43.773Z"
     },
-    "9312577": {
-      "id": "9312577",
-      "title": " ‘Come on KP!’: Supporters rally behind Kildimo-Pallaskenry ahead of Limerick Senior Football Championship",
-      "link": "https://www.limerickleader.ie/sport/come-on-kp-supporters-rally-behind-kildimo-pallaskenry-ahead-of-limerick-senior-football-championship-9312577",
-      "description": "Excitement is reaching fever pitch among school children across Kildimo and Pallaskenry as the community counts down to one of the biggest days in the club’s history",
-      "pubDate": "Fri, 30 Oct 2026 16:00:53 GMT",
-      "author": "Claire Noonan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/27/16/25/download-(6).png?width=1200&auto=webp&trim=3%2C0%2C4%2C0",
-      "imageCredit": "PICTURE: EVAN ARTHUR",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T18:32:44.956Z"
-    },
     "9312585": {
       "id": "9312585",
       "title": "End of an era for Limerick town as postman retires after four decades",
@@ -146,18 +134,6 @@
       "imageCredit": "PICTURE: ADRIAN BUTLER",
       "source": "limerickleader",
       "scrapedAt": "2026-11-02T19:25:37.090Z"
-    },
-    "9314861": {
-      "id": "9314861",
-      "title": "PICTURES: Students show support for Fr Casey's ahead of Limerick football final",
-      "link": "https://www.limerickleader.ie/sport/gaelic-football/pictures-students-show-support-for-fr-caseys-ahead-of-limerick-football-final-9314861",
-      "description": "Students at St Mary’s Boys’ National School in Abbeyfeale are hoping Fr Casey’s can land their first title since 2006",
-      "pubDate": "Fri, 30 Oct 2026 18:00:58 GMT",
-      "author": "Limerick Live Reporters",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/11/12/WhatsApp-Image-2026-10-23-at-14-09-50.jpeg?width=1200&auto=webp&trim=0%2C221%2C0%2C0",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T18:32:44.956Z"
     },
     "9315010": {
       "id": "9315010",
@@ -311,28 +287,6 @@
       "imageCredit": "PICTURE: BRIAN ARTHUR",
       "source": "limerickleader",
       "scrapedAt": "2026-10-31T10:52:23.979Z"
-    },
-    "9321327": {
-      "id": "9321327",
-      "title": "‘Very significant’ increase in CUH workforce has to be ‘tempered’",
-      "link": "https://www.limerickleader.ie/national/very-significant-increase-in-cuh-workforce-has-to-be-tempered-9321327",
-      "description": "Clinical directors at Cork University Hospital urged Micheál Martin to order an independent assessment of its staffing needs.",
-      "pubDate": "Fri, 30 Oct 2026 16:37:22 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/16/cs-8ee7163d-5c7b-43a9-aadb-e25488243d6a.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T18:32:44.956Z"
-    },
-    "9321394": {
-      "id": "9321394",
-      "title": "Not ‘going to be easy’ for Ireland to return to Eurovision, RTÉ boss says",
-      "link": "https://www.limerickleader.ie/national/not-going-to-be-easy-for-ireland-to-return-to-eurovision-rte-boss-says-9321394",
-      "description": "RTÉ boss Kevin Bakhurst also said he does not believe it will be possible for organisers to remove Israel from the competition.",
-      "pubDate": "Fri, 30 Oct 2026 17:21:18 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/17/cs-352d26f6-e1b3-47df-b60f-44a2df7721ac.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T18:32:44.956Z"
     },
     "9321991": {
       "id": "9321991",
@@ -5402,6 +5356,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-23T21:10:44.671Z"
     },
+    "9369298": {
+      "id": "9369298",
+      "title": "PICTURES: Former Limerick abbot launches new book",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-former-limerick-abbot-launches-new-book-9369298",
+      "description": "Former president of Ireland Michael D Higgins launched former abbot Mark Patrick Hederman’s 15th book, My God, my God An Alphabet of internal archery at Glenstal Abbey",
+      "pubDate": "Sun, 29 Nov 2026 18:00:12 GMT",
+      "author": "Photographer Brendan Gleeson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/58/MixCollage-23-Nov-2026-11-22-AM-1882.jpeg?width=1200&auto=webp&trim=0%2C1%2C121%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T21:15:15.496Z"
+    },
     "9369501": {
       "id": "9369501",
       "title": "SPOTLIGHT: Continuation Art Exhibition - artists explore painting’s future",
@@ -6428,15 +6394,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-29T17:39:07.060Z"
     },
-    "https://www.limerickpost.ie/?p=362642": {
-      "id": "https://www.limerickpost.ie/?p=362642",
-      "title": "Over 850 new dwellings completed in Limerick in 2025",
-      "link": "https://www.limerickpost.ie/2026/10/30/over-850-new-dwellings-completed-in-limerick-in-2025/",
-      "description": "A TOTAL of 866 new dwelling completions were recorded in Limerick in 2025, according to the Central Statistics Office (CSO). In response to a question from Fine Gael councillor Peter Doyle, Limerick City and County Council explained that this figure included 283 single houses, 500 scheme houses, and 83 apartments. The breakdown of total new [&#8230;]\nThe post Over 850 new dwellings completed in Limerick in 2025 appeared first on Limerick Post.",
-      "pubDate": "Fri, 30 Oct 2026 18:00:30 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T18:32:44.078Z"
+    "9381180": {
+      "id": "9381180",
+      "title": "Fairview advance in Munster after penalty shootout win over Geraldines",
+      "link": "https://www.limerickleader.ie/sport/soccer/junior-soccer/fairview-advance-in-munster-after-penalty-shootout-win-over-geraldines-9381180",
+      "description": "The marquee Munster Junior Cup game was settled on penalties after the sides finished 1-1 after extra time",
+      "pubDate": "Sun, 29 Nov 2026 20:30:44 GMT",
+      "author": "Pat Sheehan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/19/49/Ballynanty-Rovers-v-Janesboro-5.jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T21:15:15.496Z"
     },
     "https://www.limerickpost.ie/?p=362700": {
       "id": "https://www.limerickpost.ie/?p=362700",
@@ -10859,6 +10827,36 @@
       "author": "Alan Jacques",
       "source": "limerickpost",
       "scrapedAt": "2026-11-29T17:39:06.248Z"
+    },
+    "https://www.limerickpost.ie/?p=364020": {
+      "id": "https://www.limerickpost.ie/?p=364020",
+      "title": "LIMERICK IN PHOTOS: Greyhound graduations at TUS",
+      "link": "https://www.limerickpost.ie/2026/11/29/limerick-in-photos-greyhound-graduations-at-tus/",
+      "description": "STUDENTS on TUS’ Greyhound Welfare and Husbandry programme were presented their certificates at the final of the Irish St Leger in Limerick.\nThe post LIMERICK IN PHOTOS: Greyhound graduations at TUS appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 21:00:48 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T21:15:14.920Z"
+    },
+    "https://www.limerickpost.ie/?p=364415": {
+      "id": "https://www.limerickpost.ie/?p=364415",
+      "title": "Review of AIL Action in Limerick",
+      "link": "https://www.limerickpost.ie/2026/11/29/review-of-ail-action-in-limerick/",
+      "description": "YOUNG Munster came out second best in a ten-try thriller with Clontarf on the resumption of the All-Ireland League (1A) at Tom Clifford Park. It finished 41-37 to the visitors. David Hawkshaw, Darragh Doyle, Noah Sheridan, Jackson Bevin and Daniel Hawkshaw crossed for the visitors, with Conor Kelly converting all five tries and adding two [&#8230;]\nThe post Review of AIL Action in Limerick appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 19:30:51 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T21:15:14.920Z"
+    },
+    "https://www.limerickpost.ie/?p=364263": {
+      "id": "https://www.limerickpost.ie/?p=364263",
+      "title": "Lawlink – Licence to will",
+      "link": "https://www.limerickpost.ie/2026/11/29/lawlink-licence-to-will/",
+      "description": "Q. My grandad passed away recently. He lived above the old family business, which was a bit of a grocers, a bit of a pub, and a bit of a general merchants. The pub was never really a major part of the business, and in the 90s it was converted into a sitting room. Grandad [&#8230;]\nThe post Lawlink &#8211; Licence to will appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 18:00:47 +0000",
+      "author": "Alex O'Neill",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T21:15:14.920Z"
     }
   },
   "rewritten": {
@@ -17437,6 +17435,23 @@
       "imageCredit": "SPORTSFILE",
       "rewrittenAt": "2026-11-23T21:19:59.253Z"
     },
+    "9369298": {
+      "headline": "Former President Higgins launches 15th book by ex-Glenstal abbot",
+      "summary": "Former president Michael D Higgins has launched Mark Patrick Hederman's latest book at Glenstal Abbey.",
+      "story": "Former president of Ireland Michael D Higgins launched former abbot Mark Patrick Hederman’s 15th book, titled My God, my God An Alphabet of internal archery, at Glenstal Abbey.",
+      "localAngle": "The book launch took place at Glenstal Abbey in County Limerick.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Former Limerick abbot launches new book",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-former-limerick-abbot-launches-new-book-9369298",
+      "publishedAt": "Sun, 29 Nov 2026 18:00:12 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/58/MixCollage-23-Nov-2026-11-22-AM-1882.jpeg?width=1200&auto=webp&trim=0%2C1%2C121%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-11-29T21:16:19.881Z"
+    },
     "9369501": {
       "headline": "Studio Saol hosts group art exhibition exploring modern painting",
       "summary": "A new group art exhibition has opened at Studio Saol to explore the place of art in the modern world.",
@@ -18627,21 +18642,22 @@
       "duplicateOf": "9376742",
       "rewrittenAt": "2026-11-29T17:39:34.095Z"
     },
-    "https://www.limerickpost.ie/?p=362642": {
-      "headline": "CSO figures reveal 866 new homes completed across Limerick in 2025",
-      "summary": "Central Statistics Office data shows that 866 new dwellings were finished in Limerick last year, including 500 scheme houses and 283 single houses. City West recorded the highest number of completions among local electoral areas.",
-      "story": "A total of 866 new dwelling completions were recorded across Limerick in 2025, according to figures released by the Central Statistics Office (CSO).\n\nDetails of the housing output were provided to Fine Gael councillor Peter Doyle following a query to Limerick City and County Council. The local authority confirmed that the 2025 total comprised 500 scheme houses, 283 single houses, and 83 apartments.\n\nA breakdown of the figures across Limerick's local electoral areas shows varied delivery rates. City West led the county with 251 completions, followed by City East with 193, and Adare-Rathkeale with 140. Further completions included 128 in Cappamore-Kilmallock, 108 in Newcastle West, and 46 in City North.",
-      "localAngle": "The figures provide a detailed breakdown of residential construction and housing delivery across Limerick's city and county electoral areas.",
-      "section": "Council",
-      "importance": 4,
+    "9381180": {
+      "headline": "Fairview claim Munster Junior Cup win over Geraldines on penalties",
+      "summary": "Fairview advanced in the Munster Junior Cup following a penalty shootout victory against Geraldines after the match finished 1-1 after extra time.",
+      "story": "The marquee Munster Junior Cup fixture was decided from the penalty spot after the teams remained level at 1-1 following extra time.",
+      "localAngle": "This match took place in a prominent local soccer competition involving Limerick sides.",
+      "section": "Sport",
+      "importance": 3,
       "positivity": 4,
-      "originalTitle": "Over 850 new dwellings completed in Limerick in 2025",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/30/over-850-new-dwellings-completed-in-limerick-in-2025/",
-      "publishedAt": "Fri, 30 Oct 2026 18:00:30 +0000",
-      "rewrittenAt": "2026-10-30T18:33:32.253Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/03/rent-housing-jakub-zerdzicki-GQn9GnMkVQg-unsplash.jpg",
-      "imageCheckedAt": "2026-10-30T18:34:01.574Z"
+      "brief": true,
+      "originalTitle": "Fairview advance in Munster after penalty shootout win over Geraldines",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/soccer/junior-soccer/fairview-advance-in-munster-after-penalty-shootout-win-over-geraldines-9381180",
+      "publishedAt": "Sun, 29 Nov 2026 20:30:44 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/19/49/Ballynanty-Rovers-v-Janesboro-5.jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-11-29T21:15:53.047Z"
     },
     "https://www.limerickpost.ie/?p=362700": {
       "skipped": true,
@@ -24667,6 +24683,43 @@
       "rewrittenAt": "2026-11-29T17:39:49.435Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/hallowwarrior-2026.webp",
       "imageCheckedAt": "2026-11-29T17:39:49.968Z"
+    },
+    "https://www.limerickpost.ie/?p=364020": {
+      "skipped": true,
+      "duplicateOf": "9368121",
+      "rewrittenAt": "2026-11-29T21:15:47.417Z"
+    },
+    "https://www.limerickpost.ie/?p=364415": {
+      "headline": "Clontarf edges Young Munster in ten-try thriller as local rugby sides experience mixed AIL weekend",
+      "summary": "Young Munster fell 41-37 to Clontarf at Tom Clifford Park, while Garryowen secured a narrow 13-10 victory away to Naas in the All-Ireland League.",
+      "story": "Young Munster came out on the wrong side of a ten-try thriller against Clontarf on the resumption of the All-Ireland League Division 1A at Tom Clifford Park, losing 41-37 to the visitors. The Limerick side mounted a strong response through a double from Benjamin Whatley alongside tries from Liam McMahon, Rob Carney, and Arron Roulston, but Clontarf held on for the maximum five points despite two late tries from the hosts.\n\nIn Division 1B, Garryowen claimed a hard-fought 13-10 victory over Naas at Forenaughts. Alexander Wood kept the Limerick side in contention with two first-half penalties before Joe Finn crossed the line in the 66th minute, with Wood adding the conversion to seal an important away win.\n\nElsewhere across the divisions, UL Bohemian suffered a 31-14 home defeat to new leaders Wanderers in Division 2A, while Shannon fell 31-23 away to Ballymena. In Division 2BS, Old Crescent edged county rivals Bruff 25-23 at Takumi Park for their second successive victory, and Thomond returned to winning ways with a 29-17 bonus-point win over Monkstown at Liam Fitzgerald Park.\n\nMeanwhile, in the top flight of the Women’s League, UL Bohemian dominated Old Belvedere 53-14 at Annacotty. Nine different players crossed for tries as Bohs secured a comprehensive victory that leaves them sitting just behind Blackrock on score difference at the summit.",
+      "localAngle": "Local Limerick rugby clubs experienced a busy weekend of action across the men's and women's All-Ireland League divisions.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Review of AIL Action in Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/29/review-of-ail-action-in-limerick/",
+      "publishedAt": "Sun, 29 Nov 2026 19:30:51 +0000",
+      "rewrittenAt": "2026-11-29T21:16:03.075Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2023/05/Rugby-ball.jpg",
+      "imageCheckedAt": "2026-11-29T21:16:20.325Z"
+    },
+    "https://www.limerickpost.ie/?p=364263": {
+      "headline": "Limerick families must act fast to protect lapsed pub licences",
+      "summary": "Families inheriting old Limerick premises with historic pub licences must check their legal status immediately to avoid losing valuable rights.",
+      "story": "Families across Limerick who inherit older properties combining family living quarters with former rural pubs or shops are being urged to check the status of their publican's licences immediately.\n\nLegal experts note that publican's licences, which are granted by the District Court and renewed annually through the Revenue Commissioners between September 30 and September 30, will lapse if they are not renewed each year. Where a premises no longer operates commercially—such as old grocery shops and family bars converted into private sitting rooms decades ago—families may still hold valuable licensing rights if the paperwork is kept in order.\n\nIf a licence has lapsed within the last five years, executors of an estate can apply to the Circuit Court to have it renewed, provided they adhere to strict time limits. This process requires notifying local Gardaí, the fire officer, placing a newspaper advertisement, and proving tax compliance. However, if a valid licence has not been in place for five years, renewal may become impossible.\n\nBecause the licence attaches directly to the physical property rather than the individual, executors are advised not to sell the building before exploring all options with a solicitor to secure the asset.",
+      "localAngle": "This legal advice directly impacts Limerick families inheriting older mixed-use properties and former family-run businesses across the city and county.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Lawlink – Licence to will",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/29/lawlink-licence-to-will/",
+      "publishedAt": "Sun, 29 Nov 2026 18:00:47 +0000",
+      "rewrittenAt": "2026-11-29T21:16:11.980Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/03/melinda-gimpel-wkfZyteTMOA-unsplash-scaled.jpg",
+      "imageCheckedAt": "2026-11-29T21:16:21.064Z"
     }
   }
 }
