@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-11-29T14:08:31.752Z",
-    "totalArticles": 28
+    "lastScrape": "2026-11-29T17:39:19.683Z",
+    "totalArticles": 29
   },
   "articles": {
     "8353171": {
@@ -171,18 +171,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-10-31T20:27:10.822Z"
     },
-    "9315666": {
-      "id": "9315666",
-      "title": "PICTURES: Limerick's Halloween festivities bring spooktacular fun for all the family",
-      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limericks-halloween-festivities-bring-spooktacular-fun-for-all-the-family-9315666",
-      "description": "Limerick Home of Halloween and Limerick Harvest Festival provided spooktacular fun for all the family",
-      "pubDate": "Fri, 30 Oct 2026 15:30:19 GMT",
-      "author": "Photographer Kieran Ryan-Benson",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/11/48/KRB-25-10-2026-LCCC-Home-of-Halloween-113-81b769b5.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "PICTURE: KIERAN RYAN-BENSON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T15:48:10.071Z"
-    },
     "9315796": {
       "id": "9315796",
       "title": "Munster must match promise with results as Sharks visit Thomond Park",
@@ -254,18 +242,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-24T15:44:53.385Z"
     },
-    "9318476": {
-      "id": "9318476",
-      "title": "The downside of topping the group in Limerick football championship",
-      "link": "https://www.limerickleader.ie/sport/gaelic-football/the-downside-of-topping-the-group-in-limerick-football-championship-9318476",
-      "description": "Fr Caseys went five-and-a-half weeks between beating Oola in a dead rubber, and their semi-final success against Monaleen",
-      "pubDate": "Fri, 30 Oct 2026 11:28:07 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/14/21/Limerick-SFC-semi-final-Fr-Caseys-v-Monaleen-3.jpeg?width=1200&auto=webp&trim=100%2C0%2C100%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T15:48:10.072Z"
-    },
     "9318583": {
       "id": "9318583",
       "title": "Burglar couldn't fit in Limerick rugby experience window so got woman on street to do it",
@@ -311,28 +287,6 @@
       "imageCredit": "PAT O'LEARY",
       "source": "limerickleader",
       "scrapedAt": "2026-10-31T10:52:23.979Z"
-    },
-    "9320262": {
-      "id": "9320262",
-      "title": "Homeless figures not published because of industrial action – department",
-      "link": "https://www.limerickleader.ie/national/homeless-figures-not-published-because-of-industrial-action-department-9320262",
-      "description": "Public sector workers are engaged in a work-to-rule action and also participated in a nationwide strike earlier this month.",
-      "pubDate": "Fri, 30 Oct 2026 15:07:47 GMT",
-      "author": "Cate McCurry and Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/15/cs-586d476e-1170-49ae-bda6-1b0aa612c878.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T15:48:10.072Z"
-    },
-    "9320554": {
-      "id": "9320554",
-      "title": "Garda work-to-rule highlights ‘increase in chaos’ in justice system – Sinn Féin",
-      "link": "https://www.limerickleader.ie/national/garda-work-to-rule-highlights-increase-in-chaos-in-justice-system-sinn-fein-9320554",
-      "description": "Matt Carthy also cited the criminal legal aid dispute and prison overcrowding ‘on Jim O’Callaghan’s watch’.",
-      "pubDate": "Fri, 30 Oct 2026 14:06:55 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/14/cs-24b2af62-e8e3-4654-9585-e0bc452940a7.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T15:48:10.072Z"
     },
     "9320896": {
       "id": "9320896",
@@ -6268,6 +6222,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-27T14:56:46.132Z"
     },
+    "9378248": {
+      "id": "9378248",
+      "title": "Limerick woman loses major amount of money following phone scam",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-woman-loses-major-amount-of-money-following-phone-scam-9378248",
+      "description": "A bank would never ask a member to transfer money to a so-called safe account in order to protect it",
+      "pubDate": "Sun, 29 Nov 2026 16:00:48 GMT",
+      "author": "Ellie McCarthy",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/09/11/cs-44089747-a8d2-46de-a997-dce79c6c4837.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T17:39:07.060Z"
+    },
     "9378942": {
       "id": "9378942",
       "title": "‘Heartbreaking’ figures reveal record number of homeless",
@@ -6406,6 +6371,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
+    "9380749": {
+      "id": "9380749",
+      "title": "Volvo EX60 review: The 503-mile electric SUV that has more going for it than range",
+      "link": "https://www.limerickleader.ie/lifestyle/cars/volvo-ex60-review-volvo-ex60-range-volvo-ex60-p6-volvo-ex60-p12-volvo-ex60-uk-price-car-review-9380756",
+      "description": "The EX60’s quiet cabin and settled ride won me over, though I’d still trade some of its touchscreen controls for a few proper buttons",
+      "pubDate": "Sun, 29 Nov 2026 16:30:05 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/10/59/MFS07913-Edit.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
+      "imageCredit": "Volvo",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T17:39:07.060Z"
+    },
     "9380797": {
       "id": "9380797",
       "title": "Toy designer hopes to inspire children with Irish mythology dolls",
@@ -6439,35 +6416,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
-    "https://www.limerickpost.ie/?p=362639": {
-      "id": "https://www.limerickpost.ie/?p=362639",
-      "title": "Limerick student honoured for research on Irish hip-hop and poetry",
-      "link": "https://www.limerickpost.ie/2026/10/30/limerick-student-honoured-for-research-on-irish-hip-hop-and-poetry/",
-      "description": "A STUDENT from Mary Immaculate College (MIC) has received international recognition for his research on Irish hip-hop and poetry. Gearoid Mulvihill was recognised at the 2026 Global Undergraduate Awards, receiving a Highly Commended distinction in the Literature category for his research exploring the relationship between Irish hip-hop and traditional poetry. A graduate of MIC’s Bachelor [&#8230;]\nThe post Limerick student honoured for research on Irish hip-hop and poetry appeared first on Limerick Post.",
-      "pubDate": "Fri, 30 Oct 2026 15:00:47 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T15:48:09.535Z"
-    },
-    "https://www.limerickpost.ie/?p=362636": {
-      "id": "https://www.limerickpost.ie/?p=362636",
-      "title": "Fresh appeal for information in 21 year old murder case",
-      "link": "https://www.limerickpost.ie/2026/10/30/fresh-appeal-for-information-in-21-year-old-murder-case/",
-      "description": "GARDAI made a fresh appeal for information about the unsolved murder of a young man who was found shot dead on the outskirts of Limerick, 21 years ago this Wednesday. The body of David Nunan, (25), was found at Fairyhill, near Fairyfield estate, Parteen, Co Clare, on October 28, 2005. It’s understood he was shot [&#8230;]\nThe post Fresh appeal for information in 21 year old murder case appeared first on Limerick Post.",
-      "pubDate": "Fri, 30 Oct 2026 12:00:56 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T15:48:09.535Z"
-    },
-    "https://limerickvoice.com/?p=53280": {
-      "id": "https://limerickvoice.com/?p=53280",
-      "title": "BREAKING: Woman charged over drug seizure in Limerick",
-      "link": "https://limerickvoice.com/news/breaking-woman-arrested-in-connection-with-drug-seizure-has-been-charged/",
-      "description": "A woman has been arrested for a drug seizure made earlier this week. A WOMAN in her 40s, who was arrested in connection with a drug seizure in Limerick, has been charged.  She is due to appear before a special sitting of Limerick District Court at 12.30pm this afternoon, October 30.  Gardaí attached to the [&#8230;]\nThe post BREAKING: Woman charged over drug seizure in Limerick appeared first on .",
-      "pubDate": "Fri, 30 Oct 2026 13:02:27 +0000",
-      "author": "Shauna Hart",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-10-30T15:48:10.720Z"
+    "9380994": {
+      "id": "9380994",
+      "title": "Paul Neenan proud of Dromin-Athlacca side who ‘turned up and hurled’",
+      "link": "https://www.limerickleader.ie/sport/hurling/neenan-proud-of-dromin-athlacca-side-who-turned-up-and-hurled-9380994",
+      "description": "For the third time in their history, Dromin-Athlacca were beaten in the AIB Munster Club Intermediate Hurling Championship final",
+      "pubDate": "Sun, 29 Nov 2026 17:30:30 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/15/15/Dromin-Athlacca-v-Clarecastle-5-(1).jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T17:39:07.060Z"
     },
     "https://www.limerickpost.ie/?p=362642": {
       "id": "https://www.limerickpost.ie/?p=362642",
@@ -10890,6 +10849,16 @@
       "author": "Staff Reporter",
       "source": "limerickpost",
       "scrapedAt": "2026-11-29T14:08:19.493Z"
+    },
+    "https://www.limerickpost.ie/?p=364262": {
+      "id": "https://www.limerickpost.ie/?p=364262",
+      "title": "Film Column – Hallowarrior",
+      "link": "https://www.limerickpost.ie/2026/11/29/film-column-hallowarrior/",
+      "description": "HALLOWARRIOR tells the story of Halloween-obsessed Pumpkin (Milly Shapiro), who has been alone for so long after a humanity-ending plague, that she believes she must be the very last girl on the planet. The days of trick or treating are long over, but when this lonesome lass takes to her old CB radio in a [&#8230;]\nThe post Film Column &#8211; Hallowarrior appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 15:00:46 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T17:39:06.248Z"
     }
   },
   "rewritten": {
@@ -18443,6 +18412,11 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/11/cs-6a8fd064-953c-4d1e-9eb1-e874c00b5620.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-11-27T14:59:47.852Z"
     },
+    "9378248": {
+      "skipped": true,
+      "duplicateOf": "9374459",
+      "rewrittenAt": "2026-11-29T17:39:34.096Z"
+    },
     "9378942": {
       "headline": "Emergency Accommodation Figures Hit Record High of 18,185",
       "summary": "Department of Housing figures show a record 18,185 people were living in emergency accommodation in October.",
@@ -18594,6 +18568,23 @@
       "imageCredit": "Peugeot",
       "rewrittenAt": "2026-11-29T14:09:54.591Z"
     },
+    "9380749": {
+      "headline": "Review of the Volvo EX60 Electric SUV and Its Features",
+      "summary": "A recent review highlights the Volvo EX60's impressive 503-mile range, quiet cabin, and settled ride, alongside a preference for physical buttons over touchscreen controls.",
+      "story": "The review praises the electric SUV's range, quiet cabin, and comfortable ride, while noting a desire to trade some touchscreen controls for proper buttons.",
+      "localAngle": "This motoring review may interest drivers in Limerick looking at new electric vehicle options on the market.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Volvo EX60 review: The 503-mile electric SUV that has more going for it than range",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/lifestyle/cars/volvo-ex60-review-volvo-ex60-range-volvo-ex60-p6-volvo-ex60-p12-volvo-ex60-uk-price-car-review-9380756",
+      "publishedAt": "Sun, 29 Nov 2026 16:30:05 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/10/59/MFS07913-Edit.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
+      "imageCredit": "Volvo",
+      "rewrittenAt": "2026-11-29T17:39:39.972Z"
+    },
     "9380797": {
       "headline": "Irish mythology toy designer creates dolls to inspire children",
       "summary": "A toy designer has created dolls based on Irish mythology with the hope of inspiring children.",
@@ -18631,42 +18622,10 @@
       "duplicateOf": "9375480",
       "rewrittenAt": "2026-11-29T14:09:30.829Z"
     },
-    "https://limerickvoice.com/?p=53280": {
+    "9380994": {
       "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362602",
-      "rewrittenAt": "2026-10-30T15:48:48.688Z"
-    },
-    "https://www.limerickpost.ie/?p=362639": {
-      "headline": "MIC graduate Gearoid Mulvihill wins international award for Irish hip-hop research",
-      "summary": "A Mary Immaculate College graduate has received international recognition at the Global Undergraduate Awards for his research exploring Irish hip-hop and traditional poetry.",
-      "story": "A Mary Immaculate College (MIC) alumnus has earned international recognition for academic research exploring the connections between Irish hip-hop and traditional poetry.\n\nGearoid Mulvihill was awarded a Highly Commended distinction in the Literature category at the 2026 Global Undergraduate Awards ceremony held in Dublin on Thursday, October 8. \n\nMulvihill is a graduate of MIC’s Bachelor of Arts programme, where he focused his undergraduate studies on Media and Communication Studies and English. Following the completion of his BA degree, he has remained at the Limerick college to undertake the Professional Master of Education in Primary Teaching.",
-      "localAngle": "The award-winning researcher is a graduate of Mary Immaculate College in Limerick and is currently studying there for his master's degree.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Limerick student honoured for research on Irish hip-hop and poetry",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/30/limerick-student-honoured-for-research-on-irish-hip-hop-and-poetry/",
-      "publishedAt": "Fri, 30 Oct 2026 15:00:47 +0000",
-      "rewrittenAt": "2026-10-30T15:49:16.821Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/10/Hip-Hop-Gearoid-Mulvihill-Press-Release.jpg",
-      "imageCheckedAt": "2026-10-30T15:49:41.341Z"
-    },
-    "https://www.limerickpost.ie/?p=362636": {
-      "headline": "Gardaí issue fresh appeal over 2005 murder of Limerick man David Nunan",
-      "summary": "Investigators have renewed calls for information on the 21st anniversary of the fatal shooting of 25-year-old David Nunan, whose body was found in Co Clare. Despite 17 arrests over two decades, no one has been charged.",
-      "story": "Gardaí have made a fresh appeal for information regarding the unsolved murder of David Nunan, whose body was found on the outskirts of Limerick 21 years ago this week. The 25-year-old's body was discovered by a passer-by at Fairyhill, near the Fairyfield estate in Parteen, County Clare, on October 28, 2005. He had been shot twice in the back.\n\nInvestigators believe Mr Nunan received a phone call at around 2am in the early hours of the morning at his home in O’Malley Park, Southill. He was then collected by someone travelling in a wine Toyota Carina. According to Gardaí, the vehicle drove him from Southill to Moyross, and subsequently towards Parteen where the killing took place. Authorities are specifically appealing for information regarding the driver and any occupants of that car.\n\nOver the course of the 21-year investigation, Gardaí have arrested 17 people and taken nearly 450 statements, though no charges have been brought. An incident room was originally established at Mayorstone Park Garda Station following the discovery of the body by a farmer tending to cattle.\n\nSpeaking previously about the ongoing pain caused by her son's death, Mr Nunan’s mother, Mary Nunan, appealed for justice, stating that the ordeal had been \"hell\" for her family. Anyone with information is asked to contact Mayorstone Garda Station on 061 456980, Henry Street Garda Station on 061 212400, the Garda Confidential Line on 1800 666 111, or any Garda station.",
-      "localAngle": "The victim was a Limerick native from Southill whose final movements before his murder in Co Clare began in Limerick City.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "originalTitle": "Fresh appeal for information in 21 year old murder case",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/30/fresh-appeal-for-information-in-21-year-old-murder-case/",
-      "publishedAt": "Fri, 30 Oct 2026 12:00:56 +0000",
-      "rewrittenAt": "2026-10-30T15:49:34.529Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/10/Untitled-design-30.avif",
-      "imageCheckedAt": "2026-10-30T15:49:41.861Z"
+      "duplicateOf": "9376742",
+      "rewrittenAt": "2026-11-29T17:39:34.095Z"
     },
     "https://www.limerickpost.ie/?p=362642": {
       "headline": "CSO figures reveal 866 new homes completed across Limerick in 2025",
@@ -24692,6 +24651,22 @@
       "rewrittenAt": "2026-11-29T14:11:16.111Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Aisling-Annacotty-AFC-a-Club-History-1970-1990-1.jpg",
       "imageCheckedAt": "2026-11-29T14:11:17.573Z"
+    },
+    "https://www.limerickpost.ie/?p=364262": {
+      "headline": "Milly Shapiro stars in post-apocalyptic home invasion thriller Hallowarrior",
+      "summary": "Milly Shapiro stars as a Halloween-obsessed survivor facing savage raiders in the post-apocalyptic thriller Hallowarrior, which is now streaming on Shudder.",
+      "story": "Movie fans looking for a seasonal scare can now stream the post-apocalyptic thriller Hallowarrior on Shudder. Directed by Ben Sottak, the film follows Pumpkin, played by Milly Shapiro, a Halloween-obsessed teenager who believes she is the last girl on Earth following a humanity-ending plague.\n\nLiving alone with only the skeletons of her parents for company, Pumpkin uses an old CB radio to search for survivors, only to draw the attention of savage raiders. Outnumbered and outgunned, she must defend her home in a tense night of survival.\n\nDespite praise for its cinematography, strong acting performances, and atmospheric setting, the film has received a mixed three-out-of-five star review for playing it too safe with its horror elements. Critics note that Shapiro's acting talents are somewhat underutilised in a story that leans more toward a gentle seasonal romp than genuine terror.",
+      "localAngle": "The release offers film enthusiasts across Limerick a new streaming option to watch over the holiday period.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 3,
+      "originalTitle": "Film Column – Hallowarrior",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/29/film-column-hallowarrior/",
+      "publishedAt": "Sun, 29 Nov 2026 15:00:46 +0000",
+      "rewrittenAt": "2026-11-29T17:39:49.435Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/hallowwarrior-2026.webp",
+      "imageCheckedAt": "2026-11-29T17:39:49.968Z"
     }
   }
 }
