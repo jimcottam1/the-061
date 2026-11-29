@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-11-28T20:51:18.949Z",
-    "totalArticles": 27
+    "lastScrape": "2026-11-29T14:08:31.752Z",
+    "totalArticles": 28
   },
   "articles": {
     "8353171": {
@@ -147,18 +147,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-02T19:25:37.090Z"
     },
-    "9313135": {
-      "id": "9313135",
-      "title": "IF WALLS COULD TALK: Business, benevolence and the Quaker legacy",
-      "link": "https://www.limerickleader.ie/news/opinion/if-walls-could-talk-paul-obrien/if-walls-could-talk-business-benevolence-and-the-quaker-legacy-in-limerick-9313135",
-      "description": "Columnist Dr Paul O’Brien reflects on a small but significant group that shaped life for generations",
-      "pubDate": "Fri, 30 Oct 2026 07:00:33 GMT",
-      "author": "Dr Paul O'Brien",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/27/23/22/Untitled.png?width=1200&auto=webp&trim=735%2C0%2C139%2C0",
-      "imageCredit": "freelance",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
-    },
     "9314861": {
       "id": "9314861",
       "title": "PICTURES: Students show support for Fr Casey's ahead of Limerick football final",
@@ -289,18 +277,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-05T17:18:07.368Z"
     },
-    "9318843": {
-      "id": "9318843",
-      "title": "Limerick duo looking to guide Cork club to back-to-back promotions",
-      "link": "https://www.limerickleader.ie/sport/gaelic-football/limerick-duo-looking-to-guide-cork-club-to-back-to-back-promotions-9318843",
-      "description": "Former Limerick footballer and current selector Ian Ryan is part of the backroom team in Buttevant put together by his fellow St Senans clubman Jody O’Hanlon",
-      "pubDate": "Fri, 30 Oct 2026 08:30:45 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/15/33/1185584.jpeg?width=1200&auto=webp&trim=57%2C0%2C148%2C0",
-      "imageCredit": "SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
-    },
     "9319091": {
       "id": "9319091",
       "title": "Man jailed for Limerick hit-and-run that is linked to 'very violent ongoing feud'",
@@ -311,62 +287,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/30/19/iconic-upload-GN4_DAT_9617235.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-11-02T22:16:31.857Z"
-    },
-    "9319218": {
-      "id": "9319218",
-      "title": "A Limerick lady to her fingertips:  ‘Kay will be forever in our hearts and minds’",
-      "link": "https://www.limerickleader.ie/deaths/a-limerick-lady-to-her-fingertips-kay-will-be-forever-in-our-hearts-and-minds-9319218",
-      "description": "The late Kay O’Dowd leaves a legacy of community spirit and kindness  in Kildimo-Pallaskenry and across County Limerick",
-      "pubDate": "Fri, 30 Oct 2026 09:00:40 GMT",
-      "author": "Donal O'Regan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/17/02/Untitled-design-(90).jpeg?width=1200&auto=webp&trim=16%2C0%2C145%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
-    },
-    "9319370": {
-      "id": "9319370",
-      "title": "Garda work-to-rule directed for major EU Presidency events",
-      "link": "https://www.limerickleader.ie/national/garda-work-to-rule-directed-for-major-eu-presidency-events-9319370",
-      "description": "Rank-and-file gardaí are to engage in a work-to-rule action during the biggest days of the EU Presidency.",
-      "pubDate": "Thu, 29 Oct 2026 22:05:11 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/22/cs-b6e906aa-af8f-4926-b48b-b7333613cc39.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
-    },
-    "9319379": {
-      "id": "9319379",
-      "title": "Commissioner to meet Horkan family",
-      "link": "https://www.limerickleader.ie/national/commissioner-to-meet-horkan-family-9319379",
-      "description": "Commissioner Justin Kelly has committed to meeting the family of murdered Detective Garda Colm Horkan.",
-      "pubDate": "Thu, 29 Oct 2026 19:13:02 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/19/cs-e4f76a98-bc7c-4b0a-86e2-bb120bb1b675.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
-    },
-    "9319472": {
-      "id": "9319472",
-      "title": "Shoe insole could ease pain for those living with skin condition",
-      "link": "https://www.limerickleader.ie/national/shoe-insole-could-ease-pain-for-those-living-with-skin-condition-9319472",
-      "description": "People with the most common variant of epidermolysis bullosa endure severe blisters on their feet, even after short walks.",
-      "pubDate": "Fri, 30 Oct 2026 00:01:00 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/00/cs-81ea26d5-9cf1-4256-a1f3-27ea70f1d57b.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
-    },
-    "9319781": {
-      "id": "9319781",
-      "title": "Pensioner pleads guilty to causing death of Limerick woman (72)",
-      "link": "https://www.limerickleader.ie/news/crime-courts/pensioner-pleads-guilty-to-causing-death-of-limerick-woman-72-9319781",
-      "description": "A victim impact statement was read into the record on behalf of Mary Fehilly’s family, who said: ‘Our mother was the sun and we were the planets revolving around her’",
-      "pubDate": "Fri, 30 Oct 2026 09:45:35 GMT",
-      "author": "Olivia Kelleher",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/9/47/Pensioner-pleads-guilty-to-causing-death-of-Limerick-woman-(72).jpeg?width=1200&auto=webp&trim=363%2C0%2C441%2C0",
-      "imageCredit": "-",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
     },
     "9319879": {
       "id": "9319879",
@@ -379,17 +299,6 @@
       "imageCredit": "SPORTSFILE",
       "source": "limerickleader",
       "scrapedAt": "2026-10-31T10:52:23.979Z"
-    },
-    "9319940": {
-      "id": "9319940",
-      "title": "'Absolute lady’: Tributes as mother and grandmother of Limerick hurling stars passes away",
-      "link": "https://www.limerickleader.ie/deaths/absolute-lady-tributes-as-mother-and-grandmother-of-limerick-hurling-stars-passes-away-9319940",
-      "description": "Grandmother of Barry Nash and mum of Mike and Declan Nash passes away peacefully at home in Ballysheedy",
-      "pubDate": "Fri, 30 Oct 2026 10:29:34 GMT",
-      "author": "Donal O'Regan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/10/17/Untitled-design-(91).jpeg?width=1200&auto=webp&trim=9%2C0%2C152%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-30T11:20:30.346Z"
     },
     "9320072": {
       "id": "9320072",
@@ -5515,6 +5424,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-25T15:29:37.940Z"
     },
+    "9369238": {
+      "id": "9369238",
+      "title": "PICTURES: Limerick woman celebrates milestone 100th birthday",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-woman-celebrates-milestone-100th-birthday-9369238",
+      "description": "Limerick woman Celine O’Sullivan celebrated her 100th birthday with family and friends at the Absolute Hotel",
+      "pubDate": "Sat, 28 Nov 2026 21:00:40 GMT",
+      "author": "Photographer Brendan Gleeson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/30/MixCollage-23-Nov-2026-11-01-AM-2421.jpeg?width=1200&auto=webp&trim=0%2C1%2C121%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
+    },
     "9369273": {
       "id": "9369273",
       "title": "Limerick to open Munster title defence with massive home fixture",
@@ -5526,6 +5447,18 @@
       "imageCredit": "SPORTSFILE",
       "source": "limerickleader",
       "scrapedAt": "2026-11-23T21:10:44.671Z"
+    },
+    "9369501": {
+      "id": "9369501",
+      "title": "SPOTLIGHT: Continuation Art Exhibition - artists explore painting’s future",
+      "link": "https://www.limerickleader.ie/news/opinion/spotlight-kieran-beville/spotlight-continuation-art-exhibition-artists-explore-paintings-future-9369501",
+      "description": "New a group exhibition opening at Studio Saol explores the themes of art’s place in the modern world",
+      "pubDate": "Sun, 29 Nov 2026 07:00:14 GMT",
+      "author": "Kieran Beville",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/18/12/Untitled.png?width=1200&auto=webp&trim=35%2C2%2C102%2C0",
+      "imageCredit": "PICTURE: Anastasiia Lapko",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
     "9369507": {
       "id": "9369507",
@@ -5740,6 +5673,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-28T20:51:03.112Z"
     },
+    "9371460": {
+      "id": "9371460",
+      "title": "Limerick man convicted for possession of cannabis",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-man-convicted-for-possession-of-cannabis-9371460",
+      "description": "The case was heard at Newcastle West District Court and the Limerick man was convicted and fined for possession of cannabis for personal use",
+      "pubDate": "Sun, 29 Nov 2026 12:00:03 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/05/15/06/iconic-upload-GN4_DAT_8585206_1728755167.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
+    },
     "9371485": {
       "id": "9371485",
       "title": "Limerick native propels Ireland U17s to World Cup win over Costa Rica",
@@ -5774,6 +5719,18 @@
       "imageCredit": "Reolink",
       "source": "limerickleader",
       "scrapedAt": "2026-11-25T15:29:37.940Z"
+    },
+    "9371906": {
+      "id": "9371906",
+      "title": "Limerick university receives five stars across all categories",
+      "link": "https://www.limerickleader.ie/news/school-education/limerick-university-receives-five-stars-across-all-categories-9371906",
+      "description": "QS Stars assesses universities against a detailed, evidence-based framework covering individual areas of institutional performance",
+      "pubDate": "Sun, 29 Nov 2026 10:00:20 GMT",
+      "author": "Abigail Hayden",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/24/17/35/TUS-5-Star-3.jpeg?width=1200&auto=webp&trim=73%2C9%2C100%2C0",
+      "imageCredit": "PICTURE: TUS",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
     "9371968": {
       "id": "9371968",
@@ -6196,6 +6153,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-27T14:56:46.132Z"
     },
+    "9376742": {
+      "id": "9376742",
+      "title": "Inspired by past heroes, Dromin-Athlacca inspire the next generation",
+      "link": "https://www.limerickleader.ie/sport/hurling/inspired-by-past-heroes-dromin-athlacca-inspire-the-next-generation-9376742",
+      "description": "Having reached two AIB Munster Intermediate Club Hurling Championship finals before, Sunday’s trip to Mallow to face St Mary’s (1pm) isn’t new ground for Dromin-Athlacca",
+      "pubDate": "Sun, 29 Nov 2026 08:30:39 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/26/15/31/Dromin-Athlacca-v-Clarecastle-5-(1).jpeg?width=1200&auto=webp&trim=122%2C3%2C80%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
+    },
     "9376785": {
       "id": "9376785",
       "title": "Caherline looking for rare Limerick success in Munster JHC",
@@ -6425,65 +6394,50 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-28T20:51:03.112Z"
     },
-    "https://www.limerickpost.ie/?p=362633": {
-      "id": "https://www.limerickpost.ie/?p=362633",
-      "title": "Former takeaway unit at Limerick Milk Market given new lease of life",
-      "link": "https://www.limerickpost.ie/2026/10/30/former-takeaway-unit-at-limerick-milk-market-given-new-lease-of-life/",
-      "description": "A FORMER takeaway unit at the Limerick Milk Market has been given a new lease of life to provide a training centre offering pathways to employment for adults with intellectual disabilities. The new centre is funded by The Michael Guinee Charitable Foundation (MGCF) and is home to the new team at the Rising Together Training [&#8230;]\nThe post Former takeaway unit at Limerick Milk Market given new lease of life appeared first on Limerick Post.",
-      "pubDate": "Fri, 30 Oct 2026 10:30:57 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T11:20:29.411Z"
+    "9380704": {
+      "id": "9380704",
+      "title": "Peugeot 5008 Hybrid 145 review: Seven seats and smart looks for under £40,000 ",
+      "link": "https://www.limerickleader.ie/lifestyle/cars/peugeot-5008-hybrid-review-peugeot-5008-hybrid-145-peugeot-5008-seven-seater-peugeot-5008-boot-space-peugeot-5008-allure-car-review-9380711",
+      "description": "I managed close to 50mpg on a careful run, but the best thing about this Peugeot is how quickly it goes from school pickup for seven to having room for the dog and the weekly shop",
+      "pubDate": "Sun, 29 Nov 2026 11:34:40 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/9/55/hybrid5008-2024-ext-50.jpeg?width=1200&auto=webp&trim=0%2C11%2C9%2C0",
+      "imageCredit": "Peugeot",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
-    "https://www.limerickpost.ie/?p=362631": {
-      "id": "https://www.limerickpost.ie/?p=362631",
-      "title": "Only one prison nurse for 755 people on night Limerick man died",
-      "link": "https://www.limerickpost.ie/2026/10/30/only-one-prison-nurse-for-755-people-on-night-limerick-man-died/",
-      "description": "A PRISON watchdog has stated that it is unacceptable that only one nurse was on duty at Mountjoy Prison to provide a medical emergency response for 755 prisoners on the night a well known Limerick gangland figure died in his prison cell. A new report by the Office of the Inspector of Prisons (OIP) records [&#8230;]\nThe post Only one prison nurse for 755 people on night Limerick man died appeared first on Limerick Post.",
-      "pubDate": "Fri, 30 Oct 2026 09:00:05 +0000",
-      "author": "Gordon Deegan",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T11:20:29.411Z"
+    "9380797": {
+      "id": "9380797",
+      "title": "Toy designer hopes to inspire children with Irish mythology dolls",
+      "link": "https://www.limerickleader.ie/national/toy-designer-hopes-to-inspire-children-with-irish-mythology-dolls-9380797",
+      "description": "Industry figures estimate just 5-15% of toys sold in Ireland annually are created here, according to social enterprise We Make Good.",
+      "pubDate": "Sun, 29 Nov 2026 11:04:44 GMT",
+      "author": "Mícheál Ó Scannáil and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/11/cs-21310c07-6b5b-46bf-b8a1-6e83db470a4f.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
-    "https://www.limerickpost.ie/?p=362574": {
-      "id": "https://www.limerickpost.ie/?p=362574",
-      "title": "Shirley Callaghan releases haunting new single ‘House of Love’ on the legacy of Ireland’s institutions",
-      "link": "https://www.limerickpost.ie/2026/10/30/shirley-callaghan-releases-haunting-new-single-house-of-love-on-the-legacy-of-irelands-institutions/",
-      "description": "SINGER-songwriter Shirley Callaghan has released a new single, ‘House of Love’, a dark folk song that reflects on the treatment of women and children in Ireland’s institutions and the legacy that outlasted their closure. Known for exploring the darker side of human nature through raw, emotive vocals, haunting melodies and atmospheric dark folk and alternative [&#8230;]\nThe post Shirley Callaghan releases haunting new single ‘House of Love’ on the legacy of Ireland’s institutions appeared first on Limerick Post.",
-      "pubDate": "Fri, 30 Oct 2026 08:50:01 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T11:20:29.411Z"
+    "9380837": {
+      "id": "9380837",
+      "title": "Touching tribute in packed German stadium for ‘lovely Limerick lad’ Lee Reeves",
+      "link": "https://www.limerickleader.ie/news/touching-tribute-in-packed-german-stadium-for-lovely-limerick-lad-lee-reeves-9380837",
+      "description": "The bell tolled 10 times for Lee Reeves at Queensbury’s first event since the boxer’s tragic passing",
+      "pubDate": "Sun, 29 Nov 2026 11:49:49 GMT",
+      "author": "Donal O'Regan and Nick Rabbitts",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/11/01/1d124a3b-343d-40e5-a177-a1b17155b818.jpeg?width=1200&auto=webp&trim=495%2C0%2C346%2C1",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
-    "https://www.limerickpost.ie/?p=362625": {
-      "id": "https://www.limerickpost.ie/?p=362625",
-      "title": "Coughlan nets for Fleetwood in famous win over Arsenal",
-      "link": "https://www.limerickpost.ie/2026/10/29/coughlan-nets-for-fleetwood-in-famous-win-over-arsenal/",
-      "description": "LIMERICK’S Ronan Coughlan struck a huge goal for Division Two side Fleetwood Town in their shock elimination of Premier League Champions Arsenal in the last 16 of the Carabao Cup at Highbury Stadium on Tuesday night. After a lavishly entertaining affair, the teams were tied 1-1 after normal time. In the subsequent penalty shoot-out at [&#8230;]\nThe post Coughlan nets for Fleetwood in famous win over Arsenal appeared first on Limerick Post.",
-      "pubDate": "Thu, 29 Oct 2026 21:00:12 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T11:20:29.411Z"
-    },
-    "https://www.limerickpost.ie/?p=362649": {
-      "id": "https://www.limerickpost.ie/?p=362649",
-      "title": "Pensioner became anxious and nervous when man accused of her murder was mentioned",
-      "link": "https://www.limerickpost.ie/2026/10/29/pensioner-became-anxious-and-nervous-when-man-accused-of-her-murder-was-mentioned/",
-      "description": "&#160; A SOCIAL worker told a court, Thursday, that an 89-year old woman, allegedly murdered by her daughter&#8217;s boyfriend, would appear anxious and nervous when the accused&#8217;s name came up in conversation in the months prior to her death. Josephine &#8220;Josie&#8221; Ray, (89), was found allegedly strangled and smothered and with over 40 bruises to [&#8230;]\nThe post Pensioner became anxious and nervous when man accused of her murder was mentioned appeared first on Limerick Post.",
-      "pubDate": "Thu, 29 Oct 2026 19:48:55 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T11:20:29.411Z"
-    },
-    "https://www.limerickpost.ie/?p=362622": {
-      "id": "https://www.limerickpost.ie/?p=362622",
-      "title": "Council Affairs – 31/10/26",
-      "link": "https://www.limerickpost.ie/2026/10/29/council-affairs-31-10-26/",
-      "description": "BUT in all seriousness, what is the Mayor&#8217;s &#8220;obsession&#8221; with closing The Crescent? John Moran wasn&#8217;t in the door of Merchants Quay and he was lording it up with his very own version of The Last Supper, all while closing off this main artery into the city. Councillors still can&#8217;t make head nor tail what [&#8230;]\nThe post Council Affairs &#8211; 31/10/26 appeared first on Limerick Post.",
-      "pubDate": "Thu, 29 Oct 2026 19:30:46 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-30T11:20:29.411Z"
+    "9380893": {
+      "id": "9380893",
+      "title": "‘Serious questions’ for HSE board around O’Connor sacking – Byrne",
+      "link": "https://www.limerickleader.ie/national/serious-questions-for-hse-board-around-oconnor-sacking-byrne-9380893",
+      "description": "The HSE board announced on Monday that it was ending chief executive Anne O’Connor’s five-year contract.",
+      "pubDate": "Sun, 29 Nov 2026 12:50:48 GMT",
+      "author": "Rebecca Black and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/12/cs-e6dbe55d-253c-4fc3-965c-1d0c35cba8aa.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
     "https://www.limerickpost.ie/?p=362639": {
       "id": "https://www.limerickpost.ie/?p=362639",
@@ -10886,6 +10840,56 @@
       "author": "Bernie English",
       "source": "limerickpost",
       "scrapedAt": "2026-11-28T20:51:02.843Z"
+    },
+    "https://www.limerickpost.ie/?p=364261": {
+      "id": "https://www.limerickpost.ie/?p=364261",
+      "title": "Gardaí investigating stolen cars in Newcastle West",
+      "link": "https://www.limerickpost.ie/2026/11/29/gardai-investigating-stolen-cars-in-newcastle-west/",
+      "description": "GARDA investigations are ongoing after two cars were stolen and a home was burgled in Newcastle West in recent weeks. The incident took place overnight between October 29 and 30, in which an opportunistic burglar broke into a home in Newcastle West through an unlocked front door, Gardaí said. Once inside, the burglar was able [&#8230;]\nThe post Gardaí investigating stolen cars in Newcastle West appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 12:00:44 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T14:08:19.492Z"
+    },
+    "https://www.limerickpost.ie/?p=364163": {
+      "id": "https://www.limerickpost.ie/?p=364163",
+      "title": "University Concert Hall launches dementia-friendly policy",
+      "link": "https://www.limerickpost.ie/2026/11/29/university-concert-hall-launches-dementia-friendly-policy/",
+      "description": "Venue’s new commitments include free companion tickets and ongoing staff training University Concert Hall (UCH) will officially launch its new Dementia Friendly Policy on Wednesday November 25, marking a significant step towards becoming a fully dementia-friendly and inclusive venue. University of Limerick president Professor Shane Kilcommins will join UCH interim director Máire Logue and Gráinne [&#8230;]\nThe post University Concert Hall launches dementia-friendly policy appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 11:10:54 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T14:08:19.493Z"
+    },
+    "https://www.limerickpost.ie/?p=364376": {
+      "id": "https://www.limerickpost.ie/?p=364376",
+      "title": "Light Up a Memory: Milford Care Centre invites the community to remember loved ones this Christmas",
+      "link": "https://www.limerickpost.ie/2026/11/29/light-up-a-memory-milford-care-centre-invites-the-community-to-remember-loved-ones-this-christmas/",
+      "description": "MILFORD Care Centre&#8217;s much-loved Light Up a Memory remembrance ceremony will take place on Sunday, December 6, from 3.30pm on the grounds of Milford Care Centre.  The ceremony will be held outdoors, next to the reception area and attendees are encouraged to wrap up warm for with winter weather. For more than 27 years, Light [&#8230;]\nThe post Light Up a Memory: Milford Care Centre invites the community to remember loved ones this Christmas appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 11:07:23 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T14:08:19.493Z"
+    },
+    "https://www.limerickpost.ie/?p=364112": {
+      "id": "https://www.limerickpost.ie/?p=364112",
+      "title": "Councillor calls for 100 per cent redress for Limerick defective concrete block homeowners",
+      "link": "https://www.limerickpost.ie/2026/11/29/councillor-calls-for-100-per-cent-redress-for-limerick-defective-concrete-block-homeowners/",
+      "description": "INDEPENDENT councillor Ursula Gavan has called on the Government to address the significant shortcomings in the Defective Concrete Blocks Redress Scheme after hearing the experience of a Limerick homeowner whose home must be demolished due to defective blocks. Speaking at November&#8217;s full meeting of Limerick City and County Council (LCCC), Cllr Gavan said that the [&#8230;]\nThe post Councillor calls for 100 per cent redress for Limerick defective concrete block homeowners appeared first on Limerick Post.",
+      "pubDate": "Sun, 29 Nov 2026 09:00:37 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T14:08:19.493Z"
+    },
+    "https://www.limerickpost.ie/?p=363840": {
+      "id": "https://www.limerickpost.ie/?p=363840",
+      "title": "LIMERICK IN PHOTOS: History of Aisling Annacotty AFC celebrated",
+      "link": "https://www.limerickpost.ie/2026/11/28/limerick-in-photos-history-of-aisling-annacotty-afc-celebrated/",
+      "description": "CROWDS turned out for the launch of a new book celebrating the history of Aisling Annacotty AFC. The book, by Jack O’Hurley, was launched at the Castletroy Park Hotel.\nThe post LIMERICK IN PHOTOS: History of Aisling Annacotty AFC celebrated appeared first on Limerick Post.",
+      "pubDate": "Sat, 28 Nov 2026 21:00:15 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-29T14:08:19.493Z"
     }
   },
   "rewritten": {
@@ -11519,16 +11523,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/17/cs-31e967b7-fa6c-4b9a-a5d8-40d285ed58cd.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-10-31T20:32:41.122Z"
     },
-    "9319218": {
-      "skipped": true,
-      "duplicateOf": "9319940",
-      "rewrittenAt": "2026-10-30T11:21:40.872Z"
-    },
-    "9319370": {
-      "skipped": true,
-      "duplicateOf": "9317996",
-      "rewrittenAt": "2026-10-30T11:21:40.872Z"
-    },
     "9319379": {
       "headline": "Commissioner Justin Kelly schedules meeting with Horkan family",
       "summary": "Commissioner Justin Kelly has agreed to meet the relatives of the late Detective Garda Colm Horkan.",
@@ -11560,11 +11554,6 @@
       "publishedAt": "Fri, 30 Oct 2026 00:01:00 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/00/cs-81ea26d5-9cf1-4256-a1f3-27ea70f1d57b.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-10-31T20:32:23.143Z"
-    },
-    "9319781": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362605",
-      "rewrittenAt": "2026-10-30T11:21:40.872Z"
     },
     "9319879": {
       "skipped": true,
@@ -17445,6 +17434,23 @@
       "imageCredit": "LL",
       "rewrittenAt": "2026-11-25T15:45:50.328Z"
     },
+    "9369238": {
+      "headline": "Celine O'Sullivan Marks Centenary at Absolute Hotel",
+      "summary": "Limerick resident Celine O’Sullivan recently marked her 100th birthday surrounded by family and friends.",
+      "story": "Family and friends gathered at the Absolute Hotel to celebrate Limerick woman Celine O’Sullivan reaching her milestone 100th birthday.",
+      "localAngle": "The milestone birthday celebration took place with family and friends at the Absolute Hotel in Limerick.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "PICTURES: Limerick woman celebrates milestone 100th birthday",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-woman-celebrates-milestone-100th-birthday-9369238",
+      "publishedAt": "Sat, 28 Nov 2026 21:00:40 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/30/MixCollage-23-Nov-2026-11-01-AM-2421.jpeg?width=1200&auto=webp&trim=0%2C1%2C121%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-11-29T14:11:06.587Z"
+    },
     "9369273": {
       "headline": "Limerick Set for Home Start in Munster Hurling Championship Defence",
       "summary": "John Kiely's team will begin their Munster SHC campaign with a home fixture for the first time since 2019.",
@@ -17461,6 +17467,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/17/45/3479342-(1).jpeg?width=1200&auto=webp&trim=0%2C75%2C0%2C289",
       "imageCredit": "SPORTSFILE",
       "rewrittenAt": "2026-11-23T21:19:59.253Z"
+    },
+    "9369501": {
+      "headline": "Studio Saol hosts group art exhibition exploring modern painting",
+      "summary": "A new group art exhibition has opened at Studio Saol to explore the place of art in the modern world.",
+      "story": "Titled 'Continuation', the exhibition features artists exploring the future of painting. Readers can view the original article on the Limerick Leader website for more details.",
+      "localAngle": "The exhibition is being held locally at Studio Saol, offering residents a new cultural event in the area.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "SPOTLIGHT: Continuation Art Exhibition - artists explore painting’s future",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/opinion/spotlight-kieran-beville/spotlight-continuation-art-exhibition-artists-explore-paintings-future-9369501",
+      "publishedAt": "Sun, 29 Nov 2026 07:00:14 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/18/12/Untitled.png?width=1200&auto=webp&trim=35%2C2%2C102%2C0",
+      "imageCredit": "PICTURE: Anastasiia Lapko",
+      "rewrittenAt": "2026-11-29T14:10:57.521Z"
     },
     "9369507": {
       "headline": "Dr Paul O’Brien profiles Broadford-born Chicago journalist James O’Sullivan",
@@ -17742,6 +17765,23 @@
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-11-28T20:51:52.039Z"
     },
+    "9371460": {
+      "headline": "Limerick Man Fined for Cannabis Possession at Newcastle West Court",
+      "summary": "A Limerick man has been convicted and fined for possession of cannabis for personal use following a hearing at Newcastle West District Court.",
+      "story": "The case was recently heard at Newcastle West District Court, where the Limerick man received a conviction and a fine for possessing cannabis for personal use. Further details can be found in the original report by the Limerick Leader.",
+      "localAngle": "The case was heard at Newcastle West District Court involving a local Limerick resident.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Limerick man convicted for possession of cannabis",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/limerick-man-convicted-for-possession-of-cannabis-9371460",
+      "publishedAt": "Sun, 29 Nov 2026 12:00:03 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/05/15/06/iconic-upload-GN4_DAT_8585206_1728755167.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-11-29T14:09:36.400Z"
+    },
     "9371485": {
       "headline": "Limerick Player Helps Ireland U17s Beat Costa Rica in Doha",
       "summary": "Ireland secured a 2-0 victory over Costa Rica in Doha to keep their group stage hopes alive.",
@@ -17780,6 +17820,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/24/15/25/OMVI-2i-Ultra-PC-KV-EN.png?width=1200&auto=webp&trim=0%2C170%2C0%2C0",
       "imageCredit": "Reolink",
       "rewrittenAt": "2026-11-25T15:40:06.675Z"
+    },
+    "9371906": {
+      "headline": "Top Rating Achieved by Limerick University in QS Stars Evaluation",
+      "summary": "A Limerick university has been awarded five stars across every category in the latest QS Stars assessment.",
+      "story": "The institution received five-star ratings in all categories following an evaluation by QS Stars, which assesses universities using a detailed, evidence-based framework covering individual areas of institutional performance.",
+      "localAngle": "This rating highlights the performance of a higher education institution located in Limerick.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick university receives five stars across all categories",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/school-education/limerick-university-receives-five-stars-across-all-categories-9371906",
+      "publishedAt": "Sun, 29 Nov 2026 10:00:20 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/24/17/35/TUS-5-Star-3.jpeg?width=1200&auto=webp&trim=73%2C9%2C100%2C0",
+      "imageCredit": "PICTURE: TUS",
+      "rewrittenAt": "2026-11-29T14:10:30.497Z"
     },
     "9371968": {
       "skipped": true,
@@ -18244,6 +18301,23 @@
       "imageCredit": "Tapo",
       "rewrittenAt": "2026-11-27T15:00:14.926Z"
     },
+    "9376742": {
+      "headline": "Dromin-Athlacca Prepare for Munster Intermediate Hurling Final in Mallow",
+      "summary": "Dromin-Athlacca are set to face St Mary's in Mallow on Sunday at 1pm for their third AIB Munster Intermediate Club Hurling Championship final appearance.",
+      "story": "Having reached two previous finals in the competition, Dromin-Athlacca are aiming to inspire the next generation as they travel to Mallow to take on St Mary's this Sunday at 1pm.",
+      "localAngle": "Dromin-Athlacca GAA club is carrying Limerick's hopes into the provincial intermediate club hurling final.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Inspired by past heroes, Dromin-Athlacca inspire the next generation",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/inspired-by-past-heroes-dromin-athlacca-inspire-the-next-generation-9376742",
+      "publishedAt": "Sun, 29 Nov 2026 08:30:39 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/26/15/31/Dromin-Athlacca-v-Clarecastle-5-(1).jpeg?width=1200&auto=webp&trim=122%2C3%2C80%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "rewrittenAt": "2026-11-29T14:10:48.614Z"
+    },
     "9376785": {
       "headline": "Caherline face Kilshannig in Munster JHC clash",
       "summary": "Caherline are aiming to emulate Blackrock's 2009 success as they prepare to face Cork Premier Junior champions Kilshannig in the Munster JHC.",
@@ -18503,79 +18577,59 @@
       "duplicateOf": "9370267",
       "rewrittenAt": "2026-11-28T20:51:37.540Z"
     },
-    "https://www.limerickpost.ie/?p=362625": {
-      "skipped": true,
-      "duplicateOf": "https://limerickvoice.com/?p=53250",
-      "rewrittenAt": "2026-10-30T11:21:40.872Z"
-    },
-    "https://www.limerickpost.ie/?p=362649": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362605",
-      "rewrittenAt": "2026-10-30T11:21:40.872Z"
-    },
-    "https://www.limerickpost.ie/?p=362633": {
-      "headline": "Former Milk Market takeaway transformed into training centre for adults with intellectual disabilities",
-      "summary": "A disused takeaway unit at the Limerick Milk Market has been converted into a new training hub funded by The Michael Guinee Charitable Foundation. The Rising Together Training Centre will provide adults with intellectual disabilities pathways into employment through practical food and hospitality skills.",
-      "story": "A disused takeaway unit at the heart of the Limerick Milk Market has been given a new lease of life as a fully equipped training facility for adults with intellectual disabilities. Funded by The Michael Guinee Charitable Foundation (MGCF), the new home of the Rising Together Training Centre (RTTC) aims to provide practical, vocational pathways into employment for its participants.\n\nOpen Monday to Friday, the centre offers training in baking, cooking, barista skills, catering, and hospitality. Alongside the educational programmes, the team will offer takeaway options including sandwiches, soups, treats, pizza slices, and pastries, as well as off-site catering services. \n\nDavid Fitzgerald, General Manager of the Limerick Milk Market, said the project delivers on a long-held ambition to establish a food training centre within Limerick's food community. Derek Barrett, Chief Executive of MGCF, noted that the project focuses on creating genuine opportunities for people with intellectual disabilities to participate more fully in employment and community life.\n\nLaura Holland, Founder and CEO of Rising Together Training Programmes, highlighted the positive impact the initiative has had on participants' confidence and skill development. Meanwhile, Liam Flannery, Chairman of the Limerick Market Trustees, added that the centre will also benefit the wider local hospitality industry by supplying trained personnel ready to enter the workforce.",
-      "localAngle": "The initiative transforms a vacant unit inside the iconic Limerick Milk Market into an inclusive food training hub for the local community.",
-      "section": "News",
-      "importance": 3,
+    "9380704": {
+      "headline": "Review of the Peugeot 5008 Hybrid 145 and Its Features",
+      "summary": "A recent review highlights the Peugeot 5008 Hybrid 145's fuel economy, pricing, and versatile seating for seven.",
+      "story": "The review notes that the vehicle achieved close to 50mpg on a careful run and highlights its quick transition from school pickup duties to cargo space for dogs and shopping, all while priced under £40,000.",
+      "localAngle": "This review provides local motorists with insights into the performance and practicality of the Peugeot 5008 Hybrid 145.",
+      "section": "Business",
+      "importance": 2,
       "positivity": 4,
-      "originalTitle": "Former takeaway unit at Limerick Milk Market given new lease of life",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/30/former-takeaway-unit-at-limerick-milk-market-given-new-lease-of-life/",
-      "publishedAt": "Fri, 30 Oct 2026 10:30:57 +0000",
-      "rewrittenAt": "2026-10-30T11:21:47.917Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/10/d210538a-7a82-45b3-b219-a626386a1f59.jpg",
-      "imageCheckedAt": "2026-10-30T11:23:00.046Z"
+      "brief": true,
+      "originalTitle": "Peugeot 5008 Hybrid 145 review: Seven seats and smart looks for under £40,000 ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/lifestyle/cars/peugeot-5008-hybrid-review-peugeot-5008-hybrid-145-peugeot-5008-seven-seater-peugeot-5008-boot-space-peugeot-5008-allure-car-review-9380711",
+      "publishedAt": "Sun, 29 Nov 2026 11:34:40 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/9/55/hybrid5008-2024-ext-50.jpeg?width=1200&auto=webp&trim=0%2C11%2C9%2C0",
+      "imageCredit": "Peugeot",
+      "rewrittenAt": "2026-11-29T14:09:54.591Z"
     },
-    "https://www.limerickpost.ie/?p=362631": {
-      "headline": "Prison watchdog slams single nurse on duty for 755 inmates when Limerick gang figure died",
-      "summary": "A damning report reveals just one nurse was on duty at Mountjoy Prison to handle medical emergencies for 755 inmates on the night Limerick native David Stanners died in his cell in 2023.",
-      "story": "A prison watchdog has branded it \"unacceptable\" that only a single nurse was on duty to provide emergency medical responses for 755 prisoners on the night well-known Limerick gangland figure David Stanners died in his cell.\n\nMr Stanners, 51, originally from Pineview Gardens in Moyross, was serving a life sentence for the 2003 murder of rival gang member Kieran Keane. According to a new report from the Office of the Inspector of Prisons (OIP), prison staff entered his cell just before midnight on October 25, 2023, after an officer noticed they could not see him in his bed. The sole nurse on duty attempted CPR before an Advanced Paramedic later pronounced him dead at 00:30am. A postmortem later concluded he died from ischemic cardiomyopathy, alongside severe coronary artery disease and recent consumption of cocaine.\n\nDuring a Critical Incident Review Meeting, the nurse who attempted resuscitation described how difficult it was for one staff member to perform prolonged CPR, a sentiment backed by the Chief Nurse Officer. Despite the OIP repeatedly recommending that prison officers be trained in CPR, the service continues to refuse. The watchdog noted that while the prison population has since surged to well over 1,000, a follow-up inspection in 2025 found that staffing levels at night remained unchanged at just one nurse.\n\nIn addition to the staffing concerns, the OIP recommended that doctors conduct clinical reviews when nursing staff raise alarms over the repeated requests and potential overuse of prescription medication by specific prisoners. The report highlighted that prior to his death, a nurse had noted Mr Stanners attended every drug round requesting paracetamol and required a GP review.",
-      "localAngle": "David Stanners was a 51-year-old Limerick native from Moyross who was serving a life sentence for his involvement in the city's notorious gang feud.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "originalTitle": "Only one prison nurse for 755 people on night Limerick man died",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/30/only-one-prison-nurse-for-755-people-on-night-limerick-man-died/",
-      "publishedAt": "Fri, 30 Oct 2026 09:00:05 +0000",
-      "rewrittenAt": "2026-10-30T11:22:06.394Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2023/10/David-Stanners.jpg",
-      "imageCheckedAt": "2026-10-30T11:23:00.660Z"
-    },
-    "https://www.limerickpost.ie/?p=362574": {
-      "headline": "Singer-songwriter Shirley Callaghan releases dark folk single exploring Ireland's institutional legacy",
-      "summary": "Limerick-connected singer-songwriter Shirley Callaghan has released 'House of Love', a dark folk track reflecting on the treatment of women and children in Ireland's institutions.",
-      "story": "Singer-songwriter Shirley Callaghan has released her new single, 'House of Love', a dark folk track that examines the treatment of women and children within Ireland’s institutional system and the lasting legacy of those facilities after their closure.\n\nKnown for atmospheric songwriting and emotive vocals, Callaghan says the song looks beyond the walls of those institutions to focus on the psychological and emotional scars carried by survivors and their families. Though first asked to write the track years ago, the artist struggled to find an approach until a collaborative writing session in Málaga with fellow musicians Paul and Sandra.\n\n“This is a song I was first asked to write a number of years ago. The subject stayed with me, and I made many attempts over the years to find a way into the song,” Callaghan said. “When Paul, Sandra and I eventually came together for a writing session in Málaga, the song finally found its voice.”\n\n“House of Love comes from a very difficult part of recent Irish history, but for many people its consequences are not simply history,” she added. “I wanted the song to reflect something of that experience and to honour stories that needed to be told.” The single is currently available to stream and support on Bandcamp.",
-      "localAngle": "The release comes from Limerick-connected singer-songwriter Shirley Callaghan, bringing local creative talent to a song exploring a significant chapter of Irish social history.",
+    "9380797": {
+      "headline": "Irish mythology toy designer creates dolls to inspire children",
+      "summary": "A toy designer has created dolls based on Irish mythology with the hope of inspiring children.",
+      "story": "The initiative comes as social enterprise We Make Good estimates that only 5% to 15% of toys sold in Ireland each year are domestically produced.",
+      "localAngle": "This report highlights the local landscape of toy production and design available to consumers in the 061 region.",
       "section": "Arts & Culture",
       "importance": 2,
-      "positivity": 3,
-      "originalTitle": "Shirley Callaghan releases haunting new single ‘House of Love’ on the legacy of Ireland’s institutions",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/30/shirley-callaghan-releases-haunting-new-single-house-of-love-on-the-legacy-of-irelands-institutions/",
-      "publishedAt": "Fri, 30 Oct 2026 08:50:01 +0000",
-      "rewrittenAt": "2026-10-30T11:22:15.062Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/07/shirley-callaghan-1_0022_E2-scaled.jpg",
-      "imageCheckedAt": "2026-10-30T11:23:00.889Z"
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Toy designer hopes to inspire children with Irish mythology dolls",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/toy-designer-hopes-to-inspire-children-with-irish-mythology-dolls-9380797",
+      "publishedAt": "Sun, 29 Nov 2026 11:04:44 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/11/cs-21310c07-6b5b-46bf-b8a1-6e83db470a4f.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-11-29T14:10:21.473Z"
     },
-    "https://www.limerickpost.ie/?p=362622": {
-      "headline": "Limerick Councillors Clash with Mayor Moran Over Proposed Crescent Road Closure",
-      "summary": "Elected representatives at the Metropolitan District meeting criticized Mayor John Moran’s plans to close The Crescent for six weeks over the Christmas period, arguing it disrupts traffic and impacts local businesses during peak trading.",
-      "story": "Limerick councillors have voiced strong opposition to Mayor John Moran’s plans to close The Crescent during the busy Christmas shopping period. During the latest Metropolitan District meeting, local representatives questioned the necessity of the six-week road closure, arguing it disrupts traffic on a main artery into the city.\n\nElected members raised concerns that the closure would negatively impact traders and businesses in what they described as a core commercial district. Councillors suggested alternative locations for festive markets and events, such as Bedford Row, Thomas Street, or Cruises Street, to avoid causing disruption to shoppers and local businesses during peak retail weeks.\n\nCllr Joe Leddin called on Mayor Moran to reconsider the move and show leadership, noting that the area functions primarily as a business district rather than a retail hub. Cllr Catherine Slattery also criticized the decision to block off the road, stating she is standing up for local voices affected by the traffic restrictions, while other members questioned the ongoing rationale behind the recurring closures.",
-      "localAngle": "The proposed road closure directly affects traffic flow, retail trade, and shoppers navigating Limerick city centre during the Christmas period.",
-      "section": "Council",
-      "importance": 4,
-      "positivity": 2,
-      "originalTitle": "Council Affairs – 31/10/26",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/29/council-affairs-31-10-26/",
-      "publishedAt": "Thu, 29 Oct 2026 19:30:46 +0000",
-      "rewrittenAt": "2026-10-30T11:22:51.043Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/09/Limerick-County-Council-Offices-696x464-1.jpg",
-      "imageCheckedAt": "2026-10-30T11:23:01.122Z"
+    "9380837": {
+      "headline": "German Stadium Pays Tribute to Late Limerick Boxer Lee Reeves",
+      "summary": "Queensbury honoured the late Limerick boxer Lee Reeves with a 10-bell toll at their first event since his passing.",
+      "story": "During Queensbury's first event following the boxer's tragic passing, the bell tolled 10 times in a touching tribute inside a packed German stadium for Lee Reeves.",
+      "localAngle": "The tribute was held for Lee Reeves, described as a lovely Limerick lad, following his tragic passing.",
+      "section": "Sport",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Touching tribute in packed German stadium for ‘lovely Limerick lad’ Lee Reeves",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/touching-tribute-in-packed-german-stadium-for-lovely-limerick-lad-lee-reeves-9380837",
+      "publishedAt": "Sun, 29 Nov 2026 11:49:49 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/11/01/1d124a3b-343d-40e5-a177-a1b17155b818.jpeg?width=1200&auto=webp&trim=495%2C0%2C346%2C1",
+      "rewrittenAt": "2026-11-29T14:09:45.479Z"
+    },
+    "9380893": {
+      "skipped": true,
+      "duplicateOf": "9375480",
+      "rewrittenAt": "2026-11-29T14:09:30.829Z"
     },
     "https://limerickvoice.com/?p=53280": {
       "skipped": true,
@@ -24569,6 +24623,75 @@
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364330",
       "rewrittenAt": "2026-11-28T20:51:37.541Z"
+    },
+    "https://www.limerickpost.ie/?p=364261": {
+      "skipped": true,
+      "duplicateOf": "9374459",
+      "rewrittenAt": "2026-11-29T14:09:30.829Z"
+    },
+    "https://www.limerickpost.ie/?p=364163": {
+      "headline": "University Concert Hall launches new Dementia Friendly Policy for local audiences",
+      "summary": "The University Concert Hall has introduced free companion tickets, improved signage, and staff training as part of its new Dementia Friendly Policy to make live performances more accessible.",
+      "story": "The University Concert Hall (UCH) has officially launched its new Dementia Friendly Policy, introducing practical measures to make the venue fully inclusive for people living with dementia, their families, and carers.\n\nThe initiative, developed in partnership with Music & Health Ireland, includes free companion or essential support tickets for attendees who need assistance, improved venue signage, and wayfinding landmarks. UCH staff and management have also completed dementia awareness training, with similar practices now being incorporated into agreements with visiting promoters.\n\nUniversity of Limerick president Professor Shane Kilcommins joined UCH interim director Máire Logue and Music & Health Ireland CEO Gráinne Hope for the launch. The policy forms part of the venue's wider Open Doors – For All programme, which builds on the success of the award-winning Panto For All campaign.\n\n\"At UCH, we believe that everyone deserves the opportunity to experience the joy of live performance,\" Máire Logue said. \"Sometimes it is the smallest changes that can make the biggest difference to someone’s experience of visiting our venue.\" The policy will be reviewed annually based on feedback from audiences, staff, and community partners.",
+      "localAngle": "The initiative improves accessibility at one of Limerick's primary entertainment venues for local residents living with dementia and their families.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "University Concert Hall launches dementia-friendly policy",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/29/university-concert-hall-launches-dementia-friendly-policy/",
+      "publishedAt": "Sun, 29 Nov 2026 11:10:54 +0000",
+      "rewrittenAt": "2026-11-29T14:10:04.006Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/University-Concert-Hall-Outside-2.jpg",
+      "imageCheckedAt": "2026-11-29T14:11:16.653Z"
+    },
+    "https://www.limerickpost.ie/?p=364376": {
+      "headline": "Milford Care Centre Announces Date for Annual Light Up a Memory Ceremony",
+      "summary": "Milford Care Centre will hold its 27th annual Light Up a Memory remembrance ceremony on Sunday, December 6, on the grounds of the Limerick facility to raise vital funds for patient care.",
+      "story": "Families and community members are invited to gather on the grounds of Milford Care Centre for the annual Light Up a Memory remembrance ceremony on Sunday, December 6. The outdoor event, which begins at 3.30pm next to the reception area, marks over 27 years of bringing people together to reflect on loved ones who have passed away. Attendees are advised to dress warmly for the winter weather.\n\nAt the heart of the ceremony is the lighting of the Christmas tree, which will feature thousands of sponsored lights dedicated to individuals and remaining illuminated until January 1, 2027. Mary O’Brien, Chief Executive Officer of Milford Care Centre, noted that the event offers comfort during a difficult time of year for those experiencing loss, while also highlighting the vital services the centre provides.\n\nThe organization must raise at least €2.5 million annually to fund its operations and facilities. Last year, the centre cared for over 2,000 patients and their families, while its Specialist Palliative Care Homecare team carried out more than 9,300 visits. Long-standing supporter Cook Medical is once again backing the event.\n\nMembers of the public can sponsor a light by visiting the Milford Care Centre website or contacting the Fundraising Department on 061 485859. The names of those being remembered will also be displayed online.",
+      "localAngle": "The event takes place at Limerick's Milford Care Centre, supporting essential local palliative care services for patients and families across the region.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Light Up a Memory: Milford Care Centre invites the community to remember loved ones this Christmas",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/29/light-up-a-memory-milford-care-centre-invites-the-community-to-remember-loved-ones-this-christmas/",
+      "publishedAt": "Sun, 29 Nov 2026 11:07:23 +0000",
+      "rewrittenAt": "2026-11-29T14:10:13.339Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Screenshot-2026-11-27-at-18.16.07.png",
+      "imageCheckedAt": "2026-11-29T14:11:17.132Z"
+    },
+    "https://www.limerickpost.ie/?p=364112": {
+      "headline": "Limerick Councillor Demands 100% Redress for Defective Concrete Block Homeowners",
+      "summary": "Independent Councillor Ursula Gavan has called on the Government to fix shortcomings in the Defective Concrete Blocks Redress Scheme after a Limerick homeowner faced a €200,000 funding shortfall.",
+      "story": "Independent Councillor Ursula Gavan has urged the Government to overhaul the Defective Concrete Blocks Redress Scheme following the case of a Limerick homeowner whose property must be demolished.\n\nSpeaking at the November full meeting of Limerick City and County Council (LCCC), the City East representative highlighted that the affected homeowner is facing a funding shortfall of nearly €200,000 to rebuild her home, despite doing everything right. Cllr Gavan noted that families in Castleconnell, Annacotty, Limerick City, Askeaton, and Clarina are dealing with mounting costs, delays, and excessive bureaucracy under the current scheme.\n\nCllr Gavan called for homeowners to have a direct voice in the upcoming review of the redress package and stressed that the Government must ensure no one is left out of pocket. She urged fellow councillors to support the fight for a scheme that fully covers all rebuilding expenses, including foundations, demolition, and temporary accommodation, to prevent families from falling into lifelong debt over a crisis they did not cause.",
+      "localAngle": "The issue directly impacts homeowners across Limerick City and county areas including Castleconnell, Annacotty, Askeaton, and Clarina.",
+      "section": "Council",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "Councillor calls for 100 per cent redress for Limerick defective concrete block homeowners",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/29/councillor-calls-for-100-per-cent-redress-for-limerick-defective-concrete-block-homeowners/",
+      "publishedAt": "Sun, 29 Nov 2026 09:00:37 +0000",
+      "rewrittenAt": "2026-11-29T14:10:40.193Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/03/Safety-Improvements-ursula-gavan-e1710322591212.jpg",
+      "imageCheckedAt": "2026-11-29T14:11:17.367Z"
+    },
+    "https://www.limerickpost.ie/?p=363840": {
+      "headline": "Jack O'Hurley launches new book celebrating Aisling Annacotty AFC's history in Castletroy",
+      "summary": "Crowds gathered at the Castletroy Park Hotel for the launch of a new club history book, 'Aisling Annacotty AFC a Club History 1970-1990', authored by Jack O’Hurley.",
+      "story": "Football enthusiasts and club members turned out in force at the Castletroy Park Hotel for the official launch of a new publication documenting the history of Aisling Annacotty AFC.\n\nThe book, written by Jack O’Hurley, focuses on the formative decades of the club, titled 'Aisling Annacotty AFC a Club History 1970-1990'. Attendees at the well-attended event included local figures such as Leonard Burke, Pat and Kathleen Sheehan, Vincent Murray, and Cllr Joe Pond.\n\nThe new volume captures the milestones and growth of the local soccer club from its early years through to 1990, providing supporters with a detailed look back at the people and moments that shaped the organisation.",
+      "localAngle": "The book launch celebrates the rich local sporting heritage of Aisling Annacotty AFC in the Castletroy area of Limerick.",
+      "section": "Sport",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: History of Aisling Annacotty AFC celebrated",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/28/limerick-in-photos-history-of-aisling-annacotty-afc-celebrated/",
+      "publishedAt": "Sat, 28 Nov 2026 21:00:15 +0000",
+      "rewrittenAt": "2026-11-29T14:11:16.111Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Aisling-Annacotty-AFC-a-Club-History-1970-1990-1.jpg",
+      "imageCheckedAt": "2026-11-29T14:11:17.573Z"
     }
   }
 }
