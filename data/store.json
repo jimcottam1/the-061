@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-11-30T16:49:16.131Z",
-    "totalArticles": 24
+    "lastScrape": "2026-11-30T22:20:16.027Z",
+    "totalArticles": 25
   },
   "articles": {
     "8353171": {
@@ -134,18 +134,6 @@
       "imageCredit": "PICTURE: ADRIAN BUTLER",
       "source": "limerickleader",
       "scrapedAt": "2026-11-02T19:25:37.090Z"
-    },
-    "9315010": {
-      "id": "9315010",
-      "title": "PICTURES: Limerick students take part in 'walk and talk' day",
-      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-students-take-part-in-walk-and-talk-day-9315010",
-      "description": "Students and faculty of Coláiste Iósaef Kilmallock walk together to celebrate Narrative 4 Walk and Talk Day",
-      "pubDate": "Sat, 31 Oct 2026 18:00:05 GMT",
-      "author": "Adrian Butler",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/11/58/ilim-Narrative-4-Walk-and-Talk-Day-Coliste-Isaef-Kilmallock-22-10-26-2.jpeg?width=1200&auto=webp&trim=118%2C0%2C118%2C0",
-      "imageCredit": "PICTURE: ADRIAN BUTLER",
-      "source": "limerickleader",
-      "scrapedAt": "2026-10-31T20:27:10.822Z"
     },
     "9316342": {
       "id": "9316342",
@@ -6360,6 +6348,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
+    "9381887": {
+      "id": "9381887",
+      "title": "PICTURES: Out & About at Twilight Thursday in Limerick",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-out-about-at-twilight-thursday-in-limerick-9381887",
+      "description": "Limerick City came alive with fashion, art, and festive fun for all the family during Twilight Thursday",
+      "pubDate": "Mon, 30 Nov 2026 21:00:57 GMT",
+      "author": "Photographer Kieran Ryan-Benson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/10/59/KRB-26-11-2026-LCCC-Twilight-Thursday-1046-3b582bfc.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Kieran Ryan-Benson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-30T22:20:04.280Z"
+    },
     "9382205": {
       "id": "9382205",
       "title": "Sergeant learned of Irish peacekeeper’s death after scream woke him in the night",
@@ -6395,6 +6395,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
+    "9383068": {
+      "id": "9383068",
+      "title": "REVEALED: The huge amount the HSE earned from University Hospital Limerick for parking",
+      "link": "https://www.limerickleader.ie/news/health/revealed-the-huge-amount-the-hse-earned-from-university-hospital-limerick-for-parking-9383068",
+      "description": "Parking there is free for the first 20 minutes, €2-per-hour for the first two hours, and €1 thereafter up to a €10 cap",
+      "pubDate": "Mon, 30 Nov 2026 20:00:18 GMT",
+      "author": "Nick Rabbitts",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/01/15/20/34457127.jpeg?width=1200&auto=webp&trim=0%2C11%2C0%2C11",
+      "imageCredit": "FILE PHOTO",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-30T22:20:04.280Z"
+    },
     "9383553": {
       "id": "9383553",
       "title": "‘Reliable and consistent’ Munster back signs contract extension",
@@ -6407,35 +6419,27 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
-    "https://www.limerickpost.ie/?p=362711": {
-      "id": "https://www.limerickpost.ie/?p=362711",
-      "title": "Jail for man who drove car into pedestrian",
-      "link": "https://www.limerickpost.ie/2026/10/31/jail-for-man-who-drove-car-into-pedestrian/",
-      "description": "A DRIVER who chased and drove into another man in a feud-related attack was jailed for more than two years at Limerick Circuit Criminal Court. Michael Shannon, (31), Lenihan Avenue, Prospect, Limerick, pleaded guilty in court to affray, and to producing an iron bar during the course of the violent episode at Hyde Avenue, Limerick [&#8230;]\nThe post Jail for man who drove car into pedestrian appeared first on Limerick Post.",
-      "pubDate": "Sat, 31 Oct 2026 16:30:25 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-31T17:38:13.034Z"
+    "9383660": {
+      "id": "9383660",
+      "title": "Hospital where Irish peacekeeper pronounced dead was ‘chaotic’, inquest hears",
+      "link": "https://www.limerickleader.ie/national/hospital-where-irish-peacekeeper-pronounced-dead-was-chaotic-inquest-hears-9383660",
+      "description": "An inquest into the death of Private Sean Rooney on a transport mission has heard from the Irish officer who formally identified his body.",
+      "pubDate": "Mon, 30 Nov 2026 17:02:19 GMT",
+      "author": "Mícheál Ó Scannáil and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/17/cs-a714badc-67a8-428d-b7e7-e2ab0a754ad9.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-30T22:20:04.281Z"
     },
-    "https://www.limerickpost.ie/?p=362661": {
-      "id": "https://www.limerickpost.ie/?p=362661",
-      "title": "Quick return to senior for Dromin-Athlacca",
-      "link": "https://www.limerickpost.ie/2026/10/31/quick-return-to-senior-for-dromin-athlacca/",
-      "description": "AFTER the briefest of stints, Dromin/Athlacca, DA, will return to Senior Hurling next season following a merited 2-18 (24) to 3-11 (20) defeat of neighbours Bruff in the Premier Intermediate Final at the Gaelic Grounds. Backed by the end of Storm Boelo, James Kennedy’s side were ten points (2-11 to 0-7) leaders at the interval. [&#8230;]\nThe post Quick return to senior for Dromin-Athlacca appeared first on Limerick Post.",
-      "pubDate": "Sat, 31 Oct 2026 18:00:20 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-10-31T20:27:10.469Z"
-    },
-    "https://limerickvoice.com/?p=53299": {
-      "id": "https://limerickvoice.com/?p=53299",
-      "title": "Munster Rugby defeated by The Sharks in frustrating clash",
-      "link": "https://limerickvoice.com/sport/munster-rugby-sharks-urc-result-lose/",
-      "description": "A frustrating evening for Munster sees The Sharks come away with a 15-3 victory in Thomond Park. AS FIREWORKS lit up the Limerick City skyline on Halloween night, it was far from fireworks from Munster on the hallowed Thomond Park turf.   It was an error-filled evening by both Munster and The Sharks as neither [&#8230;]\nThe post Munster Rugby defeated by The Sharks in frustrating clash appeared first on .",
-      "pubDate": "Sat, 31 Oct 2026 19:44:55 +0000",
-      "author": "Stephen Kelly",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-10-31T20:27:11.539Z"
+    "9383778": {
+      "id": "9383778",
+      "title": "Gardai investigating 2007 murder arrest two men",
+      "link": "https://www.limerickleader.ie/national/gardai-investigating-2007-murder-arrest-two-men-9383778",
+      "description": "The body of David Brett, 34, was discovered outside Foilogohig National School, Ballydesmond in May 2007 with multiple gunshot wounds.",
+      "pubDate": "Mon, 30 Nov 2026 17:38:37 GMT",
+      "author": "Jonathan McCambridge and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/17/cs-bf9435e1-e29e-454b-8527-29c2f7a7f7d5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-11-30T22:20:04.281Z"
     },
     "https://www.limerickpost.ie/?p=362667": {
       "id": "https://www.limerickpost.ie/?p=362667",
@@ -10888,6 +10892,46 @@
       "author": "Eibhlin Dean",
       "source": "limerickvoice",
       "scrapedAt": "2026-11-30T16:49:05.178Z"
+    },
+    "https://www.limerickpost.ie/?p=364076": {
+      "id": "https://www.limerickpost.ie/?p=364076",
+      "title": "LIMERICK IN PHOTOS: Centuries of Limerick-German connections celebrated in new exhibition",
+      "link": "https://www.limerickpost.ie/2026/11/30/limerick-in-photos-centuries-of-limerick-german-connections-celebrated-in-new-exhibition/",
+      "description": "MORE than 300 years of shared history between Limerick and Germany are being celebrated in a major new exhibition at Limerick Museum, open now as part of Ireland&#8217;s Presidency of the Council of the European Union. ‘Limerick and Germany 1709–2026’ traces the people, industries, and partnerships that have shaped relations between Limerick and Germany for more [&#8230;]\nThe post LIMERICK IN PHOTOS: Centuries of Limerick-German connections celebrated in new exhibition appeared first on Limerick Post.",
+      "pubDate": "Mon, 30 Nov 2026 21:00:46 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-30T22:20:04.006Z"
+    },
+    "https://www.limerickpost.ie/?p=364433": {
+      "id": "https://www.limerickpost.ie/?p=364433",
+      "title": "Limerick in the mix in Men’s Super League",
+      "link": "https://www.limerickpost.ie/2026/11/30/limerick-in-the-mix-in-mens-super-league/",
+      "description": "LIMERICK clubs Celtics (1st) and Eagles (3rd) occupy two of the top three positions in the Domino’s Men’s Super League, with holders Ballincolig sandwiched in between. Celtics outgunned Killester 87-69 following a suffocating second half of defence that held their opponents to just 25 points. Peter Turay collected an efficient double-double of 25 points and [&#8230;]\nThe post Limerick in the mix in Men&#8217;s Super League appeared first on Limerick Post.",
+      "pubDate": "Mon, 30 Nov 2026 19:30:38 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-30T22:20:04.006Z"
+    },
+    "https://www.limerickpost.ie/?p=364431": {
+      "id": "https://www.limerickpost.ie/?p=364431",
+      "title": "UHL most overcrowded hospital in worst November for overcrowding on record",
+      "link": "https://www.limerickpost.ie/2026/11/30/uhl-most-overcrowded-hospital-in-worst-november-for-overcrowding-on-record/",
+      "description": "UNIVERSITY Hospital Limerick was the most overcrowded hospital in the country for the month of November, in what is the worst November for overcrowding on record. That&#8217;s according to figures just released by the Irish Nurses and Midwives Organisation, gleaned from their weekday Trolley Watch records, which said that there were 1,695 admitted patients being [&#8230;]\nThe post UHL most overcrowded hospital in worst November for overcrowding on record appeared first on Limerick Post.",
+      "pubDate": "Mon, 30 Nov 2026 18:00:15 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-30T22:20:04.006Z"
+    },
+    "https://www.limerickpost.ie/?p=364480": {
+      "id": "https://www.limerickpost.ie/?p=364480",
+      "title": "Jury put five questions to court after first day of deliberations in Scarlett murder trial",
+      "link": "https://www.limerickpost.ie/2026/11/30/jury-put-five-questions-to-court-after-first-day-of-deliberations-in-scarlett-murder-trial/",
+      "description": "DURING the first day of deliberations in the Scarlett Faulkner murder trial, the jury put five questions surrounding the case to Mr Justice Kerida Naidoo. Having deliberated for five hours, the jury asked the judge for further clarification around the definition of &#8216;joint enterprise&#8217;, and asked a question concerning the burglary charge against the older [&#8230;]\nThe post Jury put five questions to court after first day of deliberations in Scarlett murder trial appeared first on Limerick Post.",
+      "pubDate": "Mon, 30 Nov 2026 16:49:28 +0000",
+      "author": "Sarah Coleman",
+      "source": "limerickpost",
+      "scrapedAt": "2026-11-30T22:20:04.006Z"
     }
   },
   "rewritten": {
@@ -11094,11 +11138,6 @@
       "imageCredit": "LL",
       "rewrittenAt": "2026-11-01T11:49:15.502Z"
     },
-    "9312577": {
-      "skipped": true,
-      "duplicateOf": "9320072",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
     "9312585": {
       "headline": "Kilmallock postman Sean Burchill hangs up his mailbag after forty years",
       "summary": "Sean Burchill has retired after serving as a postman in Kilmallock for four decades.",
@@ -11116,23 +11155,6 @@
       "imageCredit": "PICTURE: ADRIAN BUTLER",
       "rewrittenAt": "2026-11-02T19:26:43.723Z"
     },
-    "9313135": {
-      "headline": "Dr Paul O’Brien explores the local Quaker legacy and its impact",
-      "summary": "Columnist Dr Paul O’Brien has reflected on how a small group shaped local life for generations through business and benevolence.",
-      "story": "In a recent column, Dr Paul O’Brien examined the Quaker legacy of business and benevolence, reflecting on a small but significant group that shaped life for generations. Readers can find the full piece on the Limerick Leader website.",
-      "localAngle": "The column reflects on the historical impact of the Quaker community on local life in the area.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "IF WALLS COULD TALK: Business, benevolence and the Quaker legacy",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/opinion/if-walls-could-talk-paul-obrien/if-walls-could-talk-business-benevolence-and-the-quaker-legacy-in-limerick-9313135",
-      "publishedAt": "Fri, 30 Oct 2026 07:00:33 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/27/23/22/Untitled.png?width=1200&auto=webp&trim=735%2C0%2C139%2C0",
-      "imageCredit": "freelance",
-      "rewrittenAt": "2026-10-31T20:32:13.891Z"
-    },
     "9313655": {
       "headline": "Free Jobs Expo Returns to Limerick This November",
       "summary": "The Jobs Expo Limerick careers fair is taking place at The Greenhills Hotel on Saturday 7th November with free entry for attendees.",
@@ -11149,55 +11171,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/9/48/Jos-expo.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageCredit": "Jos expo",
       "rewrittenAt": "2026-11-01T11:50:36.423Z"
-    },
-    "9314861": {
-      "skipped": true,
-      "duplicateOf": "9320072",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
-    "9315010": {
-      "headline": "Kilmallock Students and Faculty Participate in Narrative 4 Walk and Talk Day",
-      "summary": "Students and faculty at Coláiste Iósaef in Kilmallock recently came together for a 'walk and talk' event celebrating Narrative 4 Walk and Talk Day.",
-      "story": "Photos from the event show students and faculty of Coláiste Iósaef Kilmallock walking together to celebrate Narrative 4 Walk and Talk Day. Readers can view the pictures in the original article on the Limerick Leader.",
-      "localAngle": "The event took place at Coláiste Iósaef in Kilmallock, County Limerick.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: Limerick students take part in 'walk and talk' day",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-students-take-part-in-walk-and-talk-day-9315010",
-      "publishedAt": "Sat, 31 Oct 2026 18:00:05 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/11/58/ilim-Narrative-4-Walk-and-Talk-Day-Coliste-Isaef-Kilmallock-22-10-26-2.jpeg?width=1200&auto=webp&trim=118%2C0%2C118%2C0",
-      "imageCredit": "PICTURE: ADRIAN BUTLER",
-      "rewrittenAt": "2026-10-31T20:30:44.030Z"
-    },
-    "9315666": {
-      "headline": "Family Fun Abounds at Limerick's Halloween and Harvest Festivals",
-      "summary": "Limerick's Halloween and Harvest festivals have delivered family-friendly celebrations across the city.",
-      "story": "Events including the Limerick Home of Halloween and the Limerick Harvest Festival provided spooktacular fun for all the family, according to published photographs from the celebrations.",
-      "localAngle": "The festivities took place locally in Limerick, bringing Halloween and harvest events to the community.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: Limerick's Halloween festivities bring spooktacular fun for all the family",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limericks-halloween-festivities-bring-spooktacular-fun-for-all-the-family-9315666",
-      "publishedAt": "Fri, 30 Oct 2026 15:30:19 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/11/48/KRB-25-10-2026-LCCC-Home-of-Halloween-113-81b769b5.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "PICTURE: KIERAN RYAN-BENSON",
-      "rewrittenAt": "2026-10-31T20:31:47.018Z"
-    },
-    "9315927": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362605",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
-    "9316083": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362695",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
     },
     "9316213": {
       "headline": "Sinn Féin TD Supports Ó Snodaigh Amid Charity Money Laundering Probe",
@@ -11298,11 +11271,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/00/cs-a617d0ce-b501-4759-b941-9ca79debf6da.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-11-01T11:50:18.274Z"
     },
-    "9317386": {
-      "skipped": true,
-      "duplicateOf": "9320072",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
     "9317612": {
       "headline": "Live Testing Underway as Limerick Prepares New Train Service",
       "summary": "A test unit is now on the line for upcoming driver route training as a new Limerick train service nears completion.",
@@ -11353,28 +11321,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/11/cs-52d514db-6515-4542-b06c-916293a05136.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-11-01T11:49:51.682Z"
     },
-    "9318168": {
-      "headline": "Junior Ryder Cup Qualification Details Announced for Limerick",
-      "summary": "The selection criteria for the Junior Ryder Cup event in Limerick have been made public.",
-      "story": "Details of the selection process for the Junior Ryder Cup in Limerick have been revealed, with past participants including golf stars Rory McIlroy, Nicolai Højgaard, Nicolas Colsaerts and Leona Maguire. The report was published by the Limerick Leader on October 29, 2026.",
-      "localAngle": "The selection process involves the Junior Ryder Cup event being held in Limerick.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Selection process for Junior Ryder Cup in Limerick revealed",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/ryder-cup/selection-process-for-junior-ryder-cup-in-limerick-revealed-9318168",
-      "publishedAt": "Thu, 29 Oct 2026 12:31:55 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/24/15/11/15874418-library.jpeg?width=1200&auto=webp&trim=6%2C0%2C7%2C0",
-      "imageCredit": "*",
-      "rewrittenAt": "2026-10-31T20:33:26.235Z"
-    },
-    "9318340": {
-      "skipped": true,
-      "duplicateOf": "9315666",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
     "9318362": {
       "headline": "Carl Friedrik x Hackett London Weekender features Black Friday discount",
       "summary": "The Carl Friedrik x Hackett London Compact Weekender is currently available with a 30% Black Friday discount.",
@@ -11392,11 +11338,6 @@
       "imageCredit": "Carl Friedrik x Hackett London",
       "rewrittenAt": "2026-11-24T16:12:46.988Z"
     },
-    "9318476": {
-      "skipped": true,
-      "duplicateOf": "9320072",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
     "9318583": {
       "headline": "Kenneth Sheehan charged after using pedestrian to enter Limerick rugby experience",
       "summary": "Kenneth Sheehan faces charges including the robbery of a vulnerable man with autism and Asperger’s syndrome, and enlisting a woman on the street to enter a Limerick rugby experience window.",
@@ -11413,183 +11354,10 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/22/15/iconic-upload-2024_04_16-ilim_International_Rugby_Experience_16-4-24_2-1713277886404.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-11-05T17:19:16.707Z"
     },
-    "9318776": {
-      "headline": "Donnacha Hurley Appointed as New General Manager of The Limerick Strand Hotel",
-      "summary": "Donnacha Hurley takes over as general manager at The Limerick Strand Hotel following Stephen O'Connor's passing.",
-      "story": "Donnacha Hurley joins The Limerick Strand Hotel following a period of transition for the business, succeeding the late Stephen O’Connor.",
-      "localAngle": "The appointment directly affects management at a prominent Limerick city hotel.",
-      "section": "Business",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Limerick Hotel announces its new general manager",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/business/limerick-hotel-announces-its-new-general-manager-9318776",
-      "publishedAt": "Thu, 29 Oct 2026 15:21:30 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/27/04/iconic-upload-2022_07_04-limerick-strand-hotel-1656929872044.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageCredit": "LL",
-      "rewrittenAt": "2026-10-31T20:33:17.123Z"
-    },
-    "9318843": {
-      "headline": "St Senans duo aim for consecutive promotions with Cork GAA club",
-      "summary": "Former Limerick footballer Ian Ryan and fellow St Senans clubman Jody O’Hanlon are part of the backroom team for Buttevant.",
-      "story": "Former Limerick footballer and selector Ian Ryan is part of the backroom team at Buttevant assembled by fellow St Senans clubman Jody O’Hanlon as they look to guide the Cork club to back-to-back promotions.",
-      "localAngle": "The coaching duo behind the Cork club's promotion bid both hail from the St Senans club in Limerick.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick duo looking to guide Cork club to back-to-back promotions",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/gaelic-football/limerick-duo-looking-to-guide-cork-club-to-back-to-back-promotions-9318843",
-      "publishedAt": "Fri, 30 Oct 2026 08:30:45 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/15/33/1185584.jpeg?width=1200&auto=webp&trim=57%2C0%2C148%2C0",
-      "imageCredit": "SPORTSFILE",
-      "rewrittenAt": "2026-10-31T20:32:05.136Z"
-    },
-    "9318866": {
-      "headline": "Garda Commissioner: Mental Health Calls Drawing Forces From Frontline Policing",
-      "summary": "Commissioner Justin Kelly reports that gardaí are handling more mental health interventions than ever before.",
-      "story": "Commissioner Justin Kelly stated that these mental health interventions are taking gardaí away from frontline policing. Readers can view the original article on the Limerick Leader.",
-      "localAngle": "This report from the Limerick Leader highlights policing and health challenges relevant to the local area.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Gardaí ‘dealing with more mental health interventions than ever’",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/gardai-dealing-with-more-mental-health-interventions-than-ever-9318866",
-      "publishedAt": "Thu, 29 Oct 2026 15:40:55 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/15/cs-3474ef46-64f9-4856-9b35-d423722125c6.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:33:08.404Z"
-    },
-    "9318972": {
-      "headline": "Dublin Home Features 'Dead Wedding' Halloween Display for Charity",
-      "summary": "A Dublin home has been transformed with a 'Dead Wedding' Halloween theme that is raising funds for Breast Cancer Ireland.",
-      "story": "The spooky display has been drawing scores of visitors to the area, including local schoolchildren, with this year's event supporting Breast Cancer Ireland.",
-      "localAngle": "While located in Dublin, this creative community fundraising effort for Breast Cancer Ireland may interest Limerick readers looking at seasonal displays.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "‘Dead wedding’ Halloween theme transforms Dublin home",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/dead-wedding-halloween-theme-transforms-dublin-home-9318972",
-      "publishedAt": "Thu, 29 Oct 2026 16:14:09 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/16/cs-5462080b-90d9-48c9-b497-cd2511363aa5.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:33:01.061Z"
-    },
-    "9319032": {
-      "headline": "Commissioner Kelly Warns Drug Intimidation in Limerick is Only the Tip of the Iceberg",
-      "summary": "Garda Commissioner Justin Kelly has stated that reported drug-related intimidation is only the tip of the iceberg and has resulted in death.",
-      "story": "Speaking on the issue, Commissioner Justin Kelly noted that drug-related intimidation has been around for a long time and has ultimately led to death. Authorities indicate that the currently reported cases represent only a fraction of the wider problem.",
-      "localAngle": "This Garda warning on drug-related intimidation directly impacts local communities across the 061 area.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Gardaí say reported drug-related intimidation just ‘tip of the iceberg’",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/gardai-say-reported-drug-related-intimidation-just-tip-of-the-iceberg-9319032",
-      "publishedAt": "Thu, 29 Oct 2026 16:57:51 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/17/cs-801d095c-c1de-4188-8ae8-7676970e6fe0.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:32:50.380Z"
-    },
     "9319091": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=362711",
       "rewrittenAt": "2026-11-02T22:16:52.656Z"
-    },
-    "9319206": {
-      "headline": "Sinn Féin TDs Interviewed By Police Regarding Garvaghy Road Protest",
-      "summary": "Sinn Féin TDs Pearse Doherty and Matt Carthy attended a Belfast police station for interviews on Thursday afternoon.",
-      "story": "Pearse Doherty and Matt Carthy attended a police station in Belfast on Thursday afternoon to be interviewed by police regarding the Garvaghy Road protest.",
-      "localAngle": "This national political story is reported here for Limerick readers following current affairs.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Sinn Féin TDs interviewed by police over Garvaghy Road protest",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/sinn-fein-tds-interviewed-by-police-over-garvaghy-road-protest-9319206",
-      "publishedAt": "Thu, 29 Oct 2026 17:06:21 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/17/cs-31e967b7-fa6c-4b9a-a5d8-40d285ed58cd.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:32:41.122Z"
-    },
-    "9319379": {
-      "headline": "Commissioner Justin Kelly schedules meeting with Horkan family",
-      "summary": "Commissioner Justin Kelly has agreed to meet the relatives of the late Detective Garda Colm Horkan.",
-      "story": "Commissioner Justin Kelly has committed to meeting the family of murdered Detective Garda Colm Horkan, according to reports from the Limerick Leader.",
-      "localAngle": "The Limerick Leader reported on the upcoming meeting involving Commissioner Justin Kelly and the Horkan family.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Commissioner to meet Horkan family",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/commissioner-to-meet-horkan-family-9319379",
-      "publishedAt": "Thu, 29 Oct 2026 19:13:02 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/29/19/cs-e4f76a98-bc7c-4b0a-86e2-bb120bb1b675.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:32:32.030Z"
-    },
-    "9319472": {
-      "headline": "New Shoe Insole Aims to Relieve Foot Pain Caused by Epidermolysis Bullosa",
-      "summary": "A shoe insole is being developed to help people with the most common variant of epidermolysis bullosa who suffer from severe blisters on their feet after short walks.",
-      "story": "Individuals living with the most common variant of epidermolysis bullosa experience severe blisters on their feet even after short walks, but a new shoe insole could potentially ease this pain. Read the full story on the Limerick Leader.",
-      "localAngle": "This health innovation is reported by the Limerick Leader, serving readers across the 061 area.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Shoe insole could ease pain for those living with skin condition",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/shoe-insole-could-ease-pain-for-those-living-with-skin-condition-9319472",
-      "publishedAt": "Fri, 30 Oct 2026 00:01:00 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/00/cs-81ea26d5-9cf1-4256-a1f3-27ea70f1d57b.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:32:23.143Z"
-    },
-    "9319940": {
-      "skipped": true,
-      "duplicateOf": "9320072",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
-    },
-    "9320072": {
-      "headline": "Manager Declan Nash previews historic Limerick football final appearance",
-      "summary": "Manager Declan Nash has guided his club to the Limerick senior football championship final following a rise from Junior B in 2014.",
-      "story": "Excitement is building as the club prepares for the SFC final under manager Declan Nash, marking the furthest they have ever advanced in the championship. The team's journey has seen them rise from a Junior B club in 2014 to reach the summit of Limerick football with just one step remaining.",
-      "localAngle": "The story follows a local club's historic rise through the ranks of Limerick football ahead of the county championship final.",
-      "section": "Sport",
-      "importance": 4,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "'Fantastic time to be around': Excitement builds ahead of SFC final",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/gaelic-football/fantastic-time-to-be-around-excitement-builds-ahead-of-sfc-final-9320072",
-      "publishedAt": "Fri, 30 Oct 2026 19:00:28 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/11/30/DSC_5644.jpeg?width=1200&auto=webp&trim=151%2C0%2C151%2C0",
-      "imageCredit": "PAT O'LEARY",
-      "rewrittenAt": "2026-10-31T20:31:20.640Z"
-    },
-    "9320262": {
-      "headline": "Department Attributes Delay in Homeless Figures to Industrial Action",
-      "summary": "Homeless statistics have not been published due to public sector industrial action.",
-      "story": "The Department stated that homeless figures were not published because public sector workers are engaged in a work-to-rule action and took part in a nationwide strike earlier this month. Readers can view the original report on the Limerick Leader website.",
-      "localAngle": "This department update concerns the reporting of local homelessness data that impacts the region.",
-      "section": "Council",
-      "importance": 4,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Homeless figures not published because of industrial action – department",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/homeless-figures-not-published-because-of-industrial-action-department-9320262",
-      "publishedAt": "Fri, 30 Oct 2026 15:07:47 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/15/cs-586d476e-1170-49ae-bda6-1b0aa612c878.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:31:57.387Z"
-    },
-    "9320554": {
-      "skipped": true,
-      "duplicateOf": "9320262",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
     },
     "9320896": {
       "headline": "Limerick Historian Appointed to UNESCO Committee for French Town's Heritage Bid",
@@ -11607,91 +11375,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/19/36/monsieurnicoli-chateau-2705089.jpeg?width=1200&auto=webp&trim=96%2C0%2C96%2C0",
       "imageCredit": "Pixabay",
       "rewrittenAt": "2026-11-15T12:42:28.194Z"
-    },
-    "9321327": {
-      "headline": "Cork University Hospital Staffing Levels Prompt Call for Independent Review",
-      "summary": "Clinical directors at Cork University Hospital have asked Micheál Martin to commission an independent assessment of staffing needs following a significant workforce increase.",
-      "story": "Clinical directors at Cork University Hospital urged Micheál Martin to order an independent assessment of its staffing needs after a very significant increase in the workforce had to be tempered.",
-      "localAngle": "While based in Cork, decisions regarding national hospital staffing levels and funding requests made to the government are of interest to healthcare observers in Limerick.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "‘Very significant’ increase in CUH workforce has to be ‘tempered’",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/very-significant-increase-in-cuh-workforce-has-to-be-tempered-9321327",
-      "publishedAt": "Fri, 30 Oct 2026 16:37:22 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/16/cs-8ee7163d-5c7b-43a9-aadb-e25488243d6a.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:31:38.087Z"
-    },
-    "9321394": {
-      "headline": "RTÉ Director General Kevin Bakhurst discusses Ireland's Eurovision future",
-      "summary": "RTÉ's head has stated that it will not be easy for Ireland to return to the Eurovision Song Contest and that removing Israel from the competition is unlikely.",
-      "story": "RTÉ boss Kevin Bakhurst recently addressed the broadcaster's future participation in the Eurovision Song Contest. He stated that a return would not be easy and expressed doubt that organisers would remove Israel from the event.",
-      "localAngle": "As Limerick residents and viewers tune in to the Eurovision each year, RTÉ's decisions regarding the contest impact national television audiences across the 061 region.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Not ‘going to be easy’ for Ireland to return to Eurovision, RTÉ boss says",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/not-going-to-be-easy-for-ireland-to-return-to-eurovision-rte-boss-says-9321394",
-      "publishedAt": "Fri, 30 Oct 2026 17:21:18 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/17/cs-352d26f6-e1b3-47df-b60f-44a2df7721ac.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:31:29.160Z"
-    },
-    "9321991": {
-      "headline": "Fatal Attack Reported at Co Kerry Migrant Accommodation Centre",
-      "summary": "One man has died and another was injured following an incident in Tralee, leading to the arrest of a man in his 40s.",
-      "story": "A man has died and a second man sustained injuries during an attack at a migrant accommodation centre in Tralee, County Kerry, with a man in his 40s subsequently arrested by Gardaí.",
-      "localAngle": "While this national news story occurred outside the 061 region in Co Kerry, it involves a serious incident at an accommodation centre that will be of interest to readers across the country.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Man dies after attack at centre housing migrants in Ireland",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/man-dies-after-attack-at-centre-housing-migrants-in-ireland-9321991",
-      "publishedAt": "Sat, 31 Oct 2026 11:30:23 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/31/11/cs-794fefb2-e4cd-4887-9fda-cdafe9ce1fc7.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:31:10.948Z"
-    },
-    "9322041": {
-      "headline": "Independent group proposed for pay talks following stalemate and strike threats",
-      "summary": "An independent group has been called for to handle public sector pay talks following an impasse and threats of further strike action.",
-      "story": "The call for an independent group follows 10 days of intensive negotiations on public sector pay that reached an impasse, accompanied by threats of further strike action.",
-      "localAngle": "Public sector pay talks and potential strike action impact workers and public services locally in Limerick.",
-      "section": "News",
-      "importance": 4,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Call for independent group for pay talks after impasse reached",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/call-for-independent-group-for-pay-talks-after-impasse-reached-9322041",
-      "publishedAt": "Sat, 31 Oct 2026 12:58:32 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/31/13/cs-04461036-02f0-4df6-a919-b94f030ff4e9.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:31:02.049Z"
-    },
-    "9322091": {
-      "headline": "Dublin Gardai Targeted With Suspected Firearm During Cyclist Pursuit",
-      "summary": "A suspected firearm was aimed at gardai in Dublin city centre during the early hours of Saturday morning while officers were pursuing a cyclist.",
-      "story": "The incident occurred in the early hours of Saturday during a Garda pursuit of a cyclist in Dublin city centre, at which point a firearm was aimed at the officers.",
-      "localAngle": "While this incident occurred in Dublin, breaking national news of this nature is regularly followed by readers in Limerick and across the country.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "‘Firearm’ aimed at gardai in Dublin",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/firearm-aimed-at-gardai-in-dublin-9322091",
-      "publishedAt": "Sat, 31 Oct 2026 13:45:13 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/31/13/cs-0e2476cd-80f0-4454-acc7-3b6163ed6356.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-10-31T20:30:53.185Z"
-    },
-    "9322130": {
-      "skipped": true,
-      "duplicateOf": "https://limerickvoice.com/?p=53291",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
     },
     "9322586": {
       "headline": "Mixed fortunes for Limerick clubs in the All-Ireland League",
@@ -18718,6 +18401,23 @@
       "duplicateOf": "9376742",
       "rewrittenAt": "2026-11-30T16:50:37.931Z"
     },
+    "9381887": {
+      "headline": "Photo gallery captures festive family fun at Limerick's Twilight Thursday",
+      "summary": "Limerick City recently hosted a Twilight Thursday event featuring fashion, art, and festive activities for families.",
+      "story": "Photographs from the event capture the fashion, art, and festive fun that brought Limerick City alive for all the family during Twilight Thursday. Readers can view the full picture gallery on the Limerick Leader website.",
+      "localAngle": "The event brought fashion, art, and festive activities to families in Limerick City.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Out & About at Twilight Thursday in Limerick",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-out-about-at-twilight-thursday-in-limerick-9381887",
+      "publishedAt": "Mon, 30 Nov 2026 21:00:57 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/10/59/KRB-26-11-2026-LCCC-Twilight-Thursday-1046-3b582bfc.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Kieran Ryan-Benson",
+      "rewrittenAt": "2026-11-30T22:20:53.858Z"
+    },
     "9382205": {
       "headline": "Inquest Hears Fleet Mechanic's Account of Private Sean Rooney's Death",
       "summary": "An inquest heard testimony from Sergeant Brian O’Connor regarding the transport mission death of Private Sean Rooney.",
@@ -18756,6 +18456,23 @@
       "duplicateOf": "9367906",
       "rewrittenAt": "2026-11-30T16:50:37.931Z"
     },
+    "9383068": {
+      "headline": "Figures show total revenue generated by University Hospital Limerick car park",
+      "summary": "Details have emerged regarding the substantial sum the HSE has collected from parking fees at University Hospital Limerick.",
+      "story": "Parking at the hospital is free for the initial 20 minutes, costs €2 per hour for the first two hours, and is €1 per hour thereafter up to a maximum daily cap of €10.",
+      "localAngle": "The figures relate directly to parking fees paid by patients and visitors at University Hospital Limerick.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "REVEALED: The huge amount the HSE earned from University Hospital Limerick for parking",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/health/revealed-the-huge-amount-the-hse-earned-from-university-hospital-limerick-for-parking-9383068",
+      "publishedAt": "Mon, 30 Nov 2026 20:00:18 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/01/15/20/34457127.jpeg?width=1200&auto=webp&trim=0%2C11%2C0%2C11",
+      "imageCredit": "FILE PHOTO",
+      "rewrittenAt": "2026-11-30T22:22:01.704Z"
+    },
     "9383553": {
       "headline": "Versatile Munster Back Commits to New Contract Extension",
       "summary": "A dependable back with roots at Highfield and Presentation Brothers College has signed a contract extension with Munster Rugby after entering their academy in 2016.",
@@ -18773,42 +18490,26 @@
       "imageCredit": "SPORTSFILE",
       "rewrittenAt": "2026-11-30T16:50:43.434Z"
     },
-    "https://www.limerickpost.ie/?p=362711": {
-      "headline": "Prospect man jailed for over two years after driving car into pedestrian in Hyde Avenue",
-      "summary": "Michael Shannon, 31, was sentenced to two years and three months at Limerick Circuit Criminal Court after pleading guilty to affray and producing an iron bar during a violent feud-related incident on April 4, 2025.",
-      "story": "A 31-year-old Limerick man who chased and drove a car into a pedestrian during a violent street altercation has been jailed for over two years at Limerick Circuit Criminal Court. Michael Shannon, of Lenihan Avenue, Prospect, pleaded guilty to charges of affray and producing an iron bar during the incident on Hyde Avenue on the south side of the city on April 4, 2025.\n\nCCTV footage played in court captured Shannon and his passengers encountering another group of men near a pedestrian crossing. The footage showed an altercation during which one of the other men used an iron bar to smash the windscreen of Shannon’s Nissan Qashqai. Shannon subsequently left the scene, returned shortly afterwards, and drove at speed directly into the man who had broken his window, before colliding with another car. The injured man fled on foot, while Shannon drove away on the wrong side of the road.\n\nJudge Colin Daly rejected Shannon's claim that the attack was unrelated to an ongoing local feud, noting that the accused's decision to return to the scene increased his culpability. Gardaí told the court the incident stemmed from a three-year feud between rival families in the Hyde Road area that has involved numerous violent episodes. Defence barrister Donal Cronin BL noted that Shannon had no previous convictions for violence, had apologized, accepted his behavior was wrong, and had since made peace with the other parties.\n\nJudge Daly reduced Shannon's sentence from three years to two years and three months, taking into account his guilty plea, lack of violent history, and the fact that he is a father of five who has been employed for the past two years. Shannon has over twenty previous convictions, including for road traffic offences, burglary, handling stolen property, and drug possession.",
-      "localAngle": "The violent incident occurred on Hyde Avenue and was linked by Gardaí to an ongoing local feud in the area.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 1,
-      "originalTitle": "Jail for man who drove car into pedestrian",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/31/jail-for-man-who-drove-car-into-pedestrian/",
-      "publishedAt": "Sat, 31 Oct 2026 16:30:25 +0000",
-      "rewrittenAt": "2026-10-31T17:38:47.845Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/05/tingey-injury-law-firm-DZpc4UY8ZtY-unsplash.jpg",
-      "imageCheckedAt": "2026-10-31T17:38:48.207Z"
-    },
-    "https://limerickvoice.com/?p=53299": {
+    "9383660": {
       "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362695",
-      "rewrittenAt": "2026-10-31T20:30:28.613Z"
+      "duplicateOf": "9382205",
+      "rewrittenAt": "2026-11-30T22:20:48.176Z"
     },
-    "https://www.limerickpost.ie/?p=362661": {
-      "headline": "Dromin-Athlacca Bounce Back to Senior Hurling with Final Win Over Bruff",
-      "summary": "Dromin-Athlacca secured an immediate return to senior hurling with a 2-18 to 3-11 victory over Bruff in the Premier Intermediate Final at the Gaelic Grounds. James Kennedy's side laid the foundations for the win with a commanding ten-point lead at half-time.",
-      "story": "Dromin-Athlacca made a swift return to senior hurling on Saturday, overcoming local rivals Bruff 2-18 to 3-11 in the Premier Intermediate Final at the Gaelic Grounds. \n\nBenefiting from the tail end of Storm Boelo, James Kennedy’s side stormed into a commanding ten-point lead by the interval, ahead 2-11 to 0-7. First-half goals from man of the match David Breen and Jack Fitzgibbon, alongside reliable scoring from David Reidy, put the team firmly in control during the opening 30 minutes.\n\nBruff mounted a spirited comeback in the second half with green flags from Paul Browne and Seán Finn, ensuring a tense finish, but Dromin-Athlacca successfully kept their opponents at arm's length to seal the title. Approaching their 75th Diamond Anniversary, the winning club will be led once again next season by Breen and Shane Scully.\n\nElsewhere across the weekend's county hurling deciders, Knockaderry claimed back-to-back titles with a 1-16 to 0-17 win over Bruree in the Intermediate Final. Doon captured the Premier Junior A crown by defeating Caherline 3-12 to 0-10, while Monagea swept past Killeedy 2-14 to 1-6 to take the Junior A title at Newcastle West. Additional silverware was collected by Patrickswell, Cappamore, Garryspillane, and Effin.",
-      "localAngle": "The Premier Intermediate Final at the Gaelic Grounds saw two neighboring Limerick clubs battle for a return to senior hurling ranks.",
-      "section": "Sport",
-      "importance": 4,
-      "positivity": 4,
-      "originalTitle": "Quick return to senior for Dromin-Athlacca",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/10/31/quick-return-to-senior-for-dromin-athlacca/",
-      "publishedAt": "Sat, 31 Oct 2026 18:00:20 +0000",
-      "rewrittenAt": "2026-10-31T20:30:35.930Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/10/PIHC-1.jpg",
-      "imageCheckedAt": "2026-10-31T20:33:26.628Z"
+    "9383778": {
+      "headline": "Two Men Arrested by Gardaí Over 2007 Murder of David Brett",
+      "summary": "Two men have been arrested by Gardaí investigating the 2007 murder of 34-year-old David Brett, whose body was found with multiple gunshot wounds in County Cork.",
+      "story": "Gardaí investigating the 2007 killing of David Brett have arrested two men following the discovery of his body outside Foilogohig National School in Ballydesmond with multiple gunshot wounds in May of that year. The Limerick Leader has more details on the ongoing investigation.",
+      "localAngle": "This developing criminal investigation is being covered by regional outlet the Limerick Leader.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Gardai investigating 2007 murder arrest two men",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/gardai-investigating-2007-murder-arrest-two-men-9383778",
+      "publishedAt": "Mon, 30 Nov 2026 17:38:37 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/17/cs-bf9435e1-e29e-454b-8527-29c2f7a7f7d5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-11-30T22:22:29.048Z"
     },
     "https://www.limerickpost.ie/?p=362667": {
       "headline": "New Found Footage Horror Movie 'Infirmary' Lands on Shudder Streaming Service",
@@ -24904,6 +24605,59 @@
       "rewrittenAt": "2026-11-30T16:52:41.255Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Showcase-2-melissa-obrien_waterhouse-943-days-can-23_long-exposure-digital-pinhole-image_2026-sml.jpg",
       "imageCheckedAt": "2026-11-30T16:52:53.787Z"
+    },
+    "https://www.limerickpost.ie/?p=364480": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=364324",
+      "rewrittenAt": "2026-11-30T22:20:48.176Z"
+    },
+    "https://www.limerickpost.ie/?p=364076": {
+      "headline": "Limerick Museum Opens Major Exhibition Celebrating 300 Years of German Ties",
+      "summary": "A new exhibition at Limerick Museum traces over three centuries of shared history and industrial links between Limerick and Germany. The display forms part of Ireland's Presidency of the Council of the European Union.",
+      "story": "A major new exhibition exploring more than 300 years of shared history between Limerick and Germany has officially opened at the Limerick Museum. Titled 'Limerick and Germany 1709–2026', the display is hosted at the Old Franciscan Friary on Henry Street as part of Ireland’s Presidency of the Council of the European Union and the County Pairings Initiative.\n\nThe exhibition traces the people, industries, and partnerships that have shaped relations between the two regions over three centuries. It opens with the arrival of the Palatines in 1709—Lutheran Protestant refugees who settled on the lands of Sir Thomas Southwell near Rathkeale, leaving a lasting legacy of farming traditions and surnames in West Limerick, particularly in Ballingrane, Killeheen, and Courtmatrix.\n\nAlongside the early agricultural roots, the exhibition examines 20th-century industrial and cultural connections, featuring major links such as Ardnacrusha, Irish Dresden, and Krups. The display includes insights from 'Voices of Krups', an oral history project conducted by the Centre for Irish-German Studies at the University of Limerick.\n\nThe exhibition was curated by Assistant Curator Dr Zara Power and officially opened by Dr Matthew Potter at a launch event featuring contributions from Professor Gisela Holfter of the School of Modern Languages and Applied Linguistics.",
+      "localAngle": "The exhibition explores deep historical roots across County Limerick, from Palatine settlements in Rathkeale to industrial milestones like Ardnacrusha and the Krups factory.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Centuries of Limerick-German connections celebrated in new exhibition",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/30/limerick-in-photos-centuries-of-limerick-german-connections-celebrated-in-new-exhibition/",
+      "publishedAt": "Mon, 30 Nov 2026 21:00:46 +0000",
+      "rewrittenAt": "2026-11-30T22:21:03.348Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/19-11-2026-Limerick-and-Germany-1709-2026-10.jpg",
+      "imageCheckedAt": "2026-11-30T22:22:29.376Z"
+    },
+    "https://www.limerickpost.ie/?p=364433": {
+      "headline": "Limerick's Celtics and Eagles Dominate Top Three of Men's Super League",
+      "summary": "Limerick clubs Celtics and Eagles hold first and third place respectively in the Domino's Men's Super League following crucial weekend victories over Killester and Neptune.",
+      "story": "Limerick basketball is flying high in the Domino's Men's Super League, with local clubs Celtics and Eagles currently occupying two of the top three positions in the standings, sandwiching reigning champions Ballincolig.\n\nCeltics strengthened their grip on the summit with an 87-69 victory over Killester. The Limerick side secured the win through a suffocating second-half defensive display that restricted their opponents to just 25 points after the break. Peter Turay led the charge with a 25-point and 11-rebound double-double, while teammates Philip Kearney, Tiras Morton, and Sebastian Cole also contributed 14 points each to overwhelm the visiting defensive scheme.\n\nMeanwhile, Eagles claimed a thrilling 92-90 road win against Neptune in Cork, propelled by an 18-point final quarter from Aaron Rhooms. Rhooms caught fire in the closing stages, hitting four of five from beyond the arc before sinking two crucial free throws with just 15 seconds remaining to ice the contest.\n\nBoth Limerick teams will now turn their attention away from the league as domestic action switches to the Cup scene this coming weekend.",
+      "localAngle": "Limerick clubs Celtics and Eagles sit in the top three of the Domino's Men's Super League following major weekend wins.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Limerick in the mix in Men’s Super League",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/30/limerick-in-the-mix-in-mens-super-league/",
+      "publishedAt": "Mon, 30 Nov 2026 19:30:38 +0000",
+      "rewrittenAt": "2026-11-30T22:22:11.341Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/05/kylie-osullivan-bfablvcbti8-unsplash-scaled.jpeg",
+      "imageCheckedAt": "2026-11-30T22:22:29.722Z"
+    },
+    "https://www.limerickpost.ie/?p=364431": {
+      "headline": "UHL records worst November for overcrowding with 1,695 patients on trolleys",
+      "summary": "University Hospital Limerick was the most overcrowded hospital in Ireland last month, as INMO figures show 1,695 admitted patients were treated on trolleys in Dooradoyle.",
+      "story": "University Hospital Limerick (UHL) has recorded the worst November for overcrowding in its history, with figures from the Irish Nurses and Midwives Organisation (INMO) showing that 1,695 admitted patients were treated on trolleys during the month.\n\nThe Dooradoyle facility topped national overcrowding tables for November, a sharp increase from the 1,273 patients treated on trolleys or in inappropriate spaces during the same month last year. Nationally, 13,171 patients were treated without a bed over the course of November, bringing the total for the year to 124,856.\n\nINMO General Secretary Phil Ní Sheaghdha called for immediate action to protect patient and staff safety. \"This is a critical time for the health services, and one where the focus must be on reversing the current course on restrictions and lifting the moratorium on nurse and midwife staffing,\" she said.\n\nLocal representatives have warned that the hospital faces an extremely difficult winter. Limerick TD Maurice Quinlivan said that staff have forewarned of up to 400 presentations per day, adding that it is \"beyond belief\" that the Minister for Health is not utilising available local resources, including at least 60 beds a short drive from UHL.",
+      "localAngle": "The crisis directly impacts patients and healthcare staff at University Hospital Limerick in Dooradoyle.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "originalTitle": "UHL most overcrowded hospital in worst November for overcrowding on record",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/11/30/uhl-most-overcrowded-hospital-in-worst-november-for-overcrowding-on-record/",
+      "publishedAt": "Mon, 30 Nov 2026 18:00:15 +0000",
+      "rewrittenAt": "2026-11-30T22:22:20.532Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/01/Phil-Ni-Sheaghdha.jpg",
+      "imageCheckedAt": "2026-11-30T22:22:29.975Z"
     }
   }
 }
