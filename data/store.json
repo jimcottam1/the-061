@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-01T23:43:54.999Z",
-    "totalArticles": 30
+    "lastScrape": "2026-12-02T06:47:33.029Z",
+    "totalArticles": 31
   },
   "articles": {
     "9295963": {
@@ -6507,6 +6507,17 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/22/cs-4223d5fe-6810-4bb9-9b57-2eff22c464db.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-01T23:43:42.636Z"
+    },
+    "9386845": {
+      "id": "9386845",
+      "title": "HSE board to face TDs over fallout from Anne O’Connor dismissal",
+      "link": "https://www.limerickleader.ie/national/hse-board-to-face-tds-over-fallout-from-anne-oconnor-dismissal-9386845",
+      "description": "Ciarán Devane will tell the health committee that the decision to fire Ms O’Connor was purely made by the HSE board.",
+      "pubDate": "Wed, 02 Dec 2026 02:45:51 GMT",
+      "author": "Claudia Savage and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/02/02/cs-f2d70f77-96fb-4f74-ba9d-389d77e29345.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T06:47:19.478Z"
     },
     "https://www.limerickpost.ie/?p=362685": {
       "id": "https://www.limerickpost.ie/?p=362685",
@@ -18580,6 +18591,11 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/22/cs-4223d5fe-6810-4bb9-9b57-2eff22c464db.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-01T23:46:03.032Z"
     },
+    "9386845": {
+      "skipped": true,
+      "duplicateOf": "9386588",
+      "rewrittenAt": "2026-12-02T06:47:38.427Z"
+    },
     "https://limerickvoice.com/?p=53301": {
       "skipped": true,
       "duplicateOf": "9323114",
@@ -24785,6 +24801,22 @@
       "rewrittenAt": "2026-12-01T23:48:18.519Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Bioscience-talent-From-left_-Stephen-Kinsella-iBio-course-co-founder-Dr.-Nora-Khaldi-founder-and-CEO-of-Nuritas-Jakki-Cooney-iBio-course-co-founder.-By-Patrick-Bolger.jpg",
       "imageCheckedAt": "2026-12-01T23:48:57.563Z"
+    },
+    "https://www.limerickpost.ie/?p=364354": {
+      "headline": "Curraghgower Singers to host Christmas carol evening at UHL chapel",
+      "summary": "Patients, staff, and families are invited to a free evening of festive music at the University Hospital Limerick chapel on December 3, hosted by the Mid West Hospitals Patient Council.",
+      "story": "The Mid West Hospitals Patient Council is inviting people across Limerick city and county to attend an evening of Christmas carols and music at University Hospital Limerick (UHL).\n\nThe festive event will feature performances by The Curraghgower Singers and takes place on December 3 from 6.30pm to 8pm at the UHL chapel in Dooradoyle. The gathering is free of charge and open to anyone who wishes to attend.\n\nOrganisers say the evening is intended to provide a relaxed atmosphere for patients of all ages, families, hospital staff, and members of the wider public.\n\nThe Patient Council is a voluntary organisation that advocates for patient needs within public hospitals across the Mid West region.",
+      "localAngle": "The festive community event brings music and Christmas cheer to patients, staff, and families at University Hospital Limerick in Dooradoyle.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Christmas carols and cheer at UHL for patients, staff, and families",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/01/christmas-carols-and-cheer-at-uhl-for-patients-staff-and-families/",
+      "publishedAt": "Tue, 01 Dec 2026 10:30:25 +0000",
+      "rewrittenAt": "2026-12-02T06:47:44.787Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/08/UHL-University-Hospital-Limerick-.jpg",
+      "imageCheckedAt": "2026-12-02T06:47:45.312Z"
     }
   }
 }
