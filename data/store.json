@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-02T06:47:33.029Z",
-    "totalArticles": 31
+    "lastScrape": "2026-12-02T11:44:04.437Z",
+    "totalArticles": 35
   },
   "articles": {
     "9295963": {
@@ -4759,6 +4759,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-23T15:53:27.126Z"
     },
+    "9364740": {
+      "id": "9364740",
+      "title": "No test purchases of alcohol carried out in Limerick over past year",
+      "link": "https://www.limerickleader.ie/news/crime-courts/no-test-purchases-of-alcohol-carried-out-in-limerick-over-past-year-9364740",
+      "description": "Bars, restaurants, hotels, and all other licensed premises are subject to test purchases under the Intoxicating Liquor Act of 2008",
+      "pubDate": "Wed, 02 Dec 2026 08:00:41 GMT",
+      "author": "Conor Curran",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/02/12/35/Screenshot-2026-09-02-133936.png?width=1200&auto=webp&trim=0%2C0%2C0%2C109",
+      "imageCredit": "FILE PICTURE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T11:43:52.434Z"
+    },
     "9364764": {
       "id": "9364764",
       "title": "EDITORIAL: Sore heads but no major headaches at College Christmas in Limerick",
@@ -5191,6 +5203,18 @@
       "imageCredit": "File Photo",
       "source": "limerickleader",
       "scrapedAt": "2026-11-24T15:44:53.385Z"
+    },
+    "9370094": {
+      "id": "9370094",
+      "title": "‘It went beyond our wildest dreams’: Limerick sisters raise over €8,000 for charity",
+      "link": "https://www.limerickleader.ie/community/it-went-beyond-our-wildest-dreams-limerick-sisters-raise-over-eur8000-for-charity-9370094",
+      "description": "Two sisters from Mountcollins have raised an incredible €8,200 for oncology services at University Hospital Limerick following a charity head shave",
+      "pubDate": "Wed, 02 Dec 2026 09:00:05 GMT",
+      "author": "Claire Noonan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/10/29/image2-(1).jpeg?width=1200&auto=webp&trim=0%2C4%2C338%2C0",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T11:43:52.434Z"
     },
     "9370267": {
       "id": "9370267",
@@ -6407,6 +6431,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-01T23:43:42.637Z"
     },
+    "9384964": {
+      "id": "9384964",
+      "title": "TentBox Classic 2.0 review: Can a roof-top tent convert a reluctant camper in a Scottish winter? ",
+      "link": "https://www.limerickleader.ie/recommended/tentbox-classic-2-review-scotland-winter-camping-review-9386937",
+      "description": "I hate camping and I don’t like snow, so no one was more surprised than me when I volunteered to pit the TentBox Classic 2.0 against a Scottish winter.",
+      "pubDate": "Wed, 02 Dec 2026 08:33:41 GMT",
+      "author": "Jackie Mitchell",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/11/08/IMG_4842.jpeg?width=1200&auto=webp&trim=199%2C4%2C139%2C0",
+      "imageCredit": "Jackie Mitchell",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T11:43:52.434Z"
+    },
     "9385044": {
       "id": "9385044",
       "title": "Irish-qualified Super Rugby winner set to join Munster",
@@ -6452,6 +6488,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-01T23:43:42.636Z"
     },
+    "9386098": {
+      "id": "9386098",
+      "title": "Take two: Premier U21 semi-final rematches down for decision",
+      "link": "https://www.limerickleader.ie/sport/hurling/take-two-premier-u21-semi-final-rematches-down-for-decision-9386098",
+      "description": "The second attempt at the Premier U21 Hurling Championship semi-finals are down for decision on Wednesday evening",
+      "pubDate": "Wed, 02 Dec 2026 08:30:05 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/16/21/Monaleen-v-Mungret-St-Pauls-2-(1).jpeg?width=1200&auto=webp&trim=250%2C6%2C454%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T11:43:52.434Z"
+    },
     "9386160": {
       "id": "9386160",
       "title": "‘As much as this is a grocery shop, it’s a talking shop’: Popular Limerick corner store to close",
@@ -6474,6 +6522,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/16/20/5648a1a9-60c5-4254-baed-1c324a670e85.jpeg?width=1200&auto=webp&trim=429%2C6%2C375%2C0",
       "source": "limerickleader",
       "scrapedAt": "2026-12-01T23:43:42.636Z"
+    },
+    "9386357": {
+      "id": "9386357",
+      "title": "Over €16m in research funding announced for Limerick universities",
+      "link": "https://www.limerickleader.ie/news/school-education/over-eur16m-in-research-funding-announced-for-limerick-universities-9386357",
+      "description": "These awards are part of a €150 million investment in ‘cutting-edge research infrastructure and talent’",
+      "pubDate": "Wed, 02 Dec 2026 07:30:53 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/17/12/jarmoluk-library-488690_1920.jpeg?width=1200&auto=webp&trim=0%2C2%2C0%2C0",
+      "imageCredit": "PICTURE: PIXABAY",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T11:43:52.434Z"
     },
     "9386509": {
       "id": "9386509",
@@ -6518,6 +6578,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/02/02/cs-f2d70f77-96fb-4f74-ba9d-389d77e29345.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-02T06:47:19.478Z"
+    },
+    "9387449": {
+      "id": "9387449",
+      "title": "Sister of Scarlett Faulkner ‘shown leniency’ in Limerick court",
+      "link": "https://www.limerickleader.ie/news/crime-courts/sister-of-scarlett-faulkner-shown-leniency-in-limerick-court-9387449",
+      "description": "The matter came before Kilmallock District Court in 2025, where Pamela McDonagh was disqualified from driving for four years, fined €2,250 and sentenced to one month in prison",
+      "pubDate": "Wed, 02 Dec 2026 11:00:26 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/05/15/06/iconic-upload-GN4_DAT_8585206_1728755167.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "FILE PHOTO",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-02T11:43:52.434Z"
     },
     "https://www.limerickpost.ie/?p=362685": {
       "id": "https://www.limerickpost.ie/?p=362685",
@@ -11070,6 +11142,66 @@
       "author": "Khushi Verma",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-01T23:43:43.415Z"
+    },
+    "https://www.limerickpost.ie/?p=364596": {
+      "id": "https://www.limerickpost.ie/?p=364596",
+      "title": "20 arrests in Garda operation in Rathkeale",
+      "link": "https://www.limerickpost.ie/2026/12/02/20-arrests-in-garda-operation-in-rathkeale/",
+      "description": "TWENTY people have been arrested and seizures made following a Garda operation in Rathkeale. Gardaí from the Limerick County Community Engagement Unit, supported by a number of other Divisional Units, conducted a Day of Action in Rathkeale, County Limerick, on Tuesday December 1. A total of 30 members of An Garda Síochána were also supported [&#8230;]\nThe post 20 arrests in Garda operation in Rathkeale appeared first on Limerick Post.",
+      "pubDate": "Wed, 02 Dec 2026 11:29:33 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-02T11:43:51.915Z"
+    },
+    "https://www.limerickpost.ie/?p=364590": {
+      "id": "https://www.limerickpost.ie/?p=364590",
+      "title": "What’s On in Limerick: Christmas Events, Live Music & Entertainment | December 3–10",
+      "link": "https://www.limerickpost.ie/2026/12/02/whats-on-in-limerick-christmas-events-live-music-entertainment-december-3-10/",
+      "description": "Discover what&#8217;s on in Limerick from December 3–10, with a packed programme of Christmas markets, festive family experiences, live music, comedy, theatre, exhibitions and special events. From the return of Panto: Robin Hood and the magic of the Christmas season to major live performances, local gigs and traditional music sessions, there&#8217;s something happening across the [&#8230;]\nThe post What&#8217;s On in Limerick: Christmas Events, Live Music &#038; Entertainment | December 3–10 appeared first on Limerick Post.",
+      "pubDate": "Wed, 02 Dec 2026 10:43:21 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-02T11:43:51.915Z"
+    },
+    "https://www.limerickpost.ie/?p=364362": {
+      "id": "https://www.limerickpost.ie/?p=364362",
+      "title": "Green flag awards for Limerick green space excellence",
+      "link": "https://www.limerickpost.ie/2026/12/02/green-flag-awards-for-limerick-green-space-excellence/",
+      "description": "A NUMBER of parks and green spaces across Limerick were recognised for excellence in the 2026 Green Flag Awards, announced by An Taisce. Adare Town Park, Mungret Park, the People’s Park, Lough Gur Lakeshore Park and Visitor Centre, and Abbeyfeale Town Park all retained their Green Flags, while Castletroy Park received its first. Abbeyfeale Biodiversity [&#8230;]\nThe post Green flag awards for Limerick green space excellence appeared first on Limerick Post.",
+      "pubDate": "Wed, 02 Dec 2026 10:30:59 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-02T11:43:51.915Z"
+    },
+    "https://www.limerickpost.ie/?p=364579": {
+      "id": "https://www.limerickpost.ie/?p=364579",
+      "title": "Fat Freddy’s Drop to bring anniversary tour to the Big Top",
+      "link": "https://www.limerickpost.ie/2026/12/02/fat-freddys-drop-to-bring-anniversary-tour-to-the-big-top/",
+      "description": "New Zealand dub, reggae and soul band Fat Freddy’s Drop will play the Big Top on Thursday July 15, 2027, as part of their Based On A True Story 21st anniversary tour. Tickets go on sale on Friday December 4 from Dolans.ie and Ticketmaster.ie. The eight-piece, regarded as one of the world’s finest live acts, [&#8230;]\nThe post Fat Freddy&#8217;s Drop to bring anniversary tour to the Big Top appeared first on Limerick Post.",
+      "pubDate": "Wed, 02 Dec 2026 10:28:33 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-02T11:43:51.915Z"
+    },
+    "https://www.limerickpost.ie/?p=364576": {
+      "id": "https://www.limerickpost.ie/?p=364576",
+      "title": "Sensory-friendly Santa Grotto opens at Lumen HQ",
+      "link": "https://www.limerickpost.ie/2026/12/02/sensory-friendly-santa-grotto-opens-at-lumen-hq/",
+      "description": "The Autism-friendly Christmas experience runs in a 200-year-old grain store until Wednesday December 23 A sensory-friendly Santa Grotto has opened at Lumen HQ on Roches Street, offering families a calmer alternative to traditional Christmas events. Lumen’s Santa Grotto Experience runs until Wednesday December 23. It is housed in a 200-year-old grain store and features a [&#8230;]\nThe post Sensory-friendly Santa Grotto opens at Lumen HQ appeared first on Limerick Post.",
+      "pubDate": "Wed, 02 Dec 2026 09:25:05 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-02T11:43:51.915Z"
+    },
+    "https://www.limerickpost.ie/?p=364346": {
+      "id": "https://www.limerickpost.ie/?p=364346",
+      "title": "Mayor looking to increase the number of one-bed apartments in Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/02/mayor-looking-to-increase-the-number-of-one-bed-apartments-in-limerick/",
+      "description": "MAYOR John Moran has highlighted to councillors the urgent need for one-bedroom housing in Limerick. During a special meeting on rapid-build SMART modular housing in the Dooradoyle Council chambers, the executive mayor said that Limerick City and County Council has to significantly increase the number of one-bedroom apartments its building to meet anticipated demand. He [&#8230;]\nThe post Mayor looking to increase the number of one-bed apartments in Limerick appeared first on Limerick Post.",
+      "pubDate": "Wed, 02 Dec 2026 09:00:44 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-02T11:43:51.915Z"
     }
   },
   "rewritten": {
@@ -16530,6 +16662,23 @@
       "imageCredit": "PICTURE: KEITH WISEMAN",
       "rewrittenAt": "2026-11-23T16:16:42.027Z"
     },
+    "9364740": {
+      "headline": "Zero Alcohol Test Purchases Conducted Across Limerick Premises in Past Year",
+      "summary": "Bars, restaurants, hotels, and other licensed premises in Limerick have not faced any alcohol test purchases over the past year despite being subject to them under the Intoxicating Liquor Act of 2008.",
+      "story": "No test purchases of alcohol were carried out in Limerick over the past year, according to recent reports. All licensed premises, including bars, restaurants, and hotels, remain subject to these checks under the Intoxicating Liquor Act of 2008.",
+      "localAngle": "This report covers licensed premises across Limerick city and county.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "No test purchases of alcohol carried out in Limerick over past year",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/no-test-purchases-of-alcohol-carried-out-in-limerick-over-past-year-9364740",
+      "publishedAt": "Wed, 02 Dec 2026 08:00:41 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/02/12/35/Screenshot-2026-09-02-133936.png?width=1200&auto=webp&trim=0%2C0%2C0%2C109",
+      "imageCredit": "FILE PICTURE",
+      "rewrittenAt": "2026-12-02T11:46:31.538Z"
+    },
     "9364764": {
       "headline": "Limerick Avoids Major Incidents During College Christmas Celebrations",
       "summary": "College Christmas celebrations in Limerick city saw boisterous and messy student behavior, but no major incidents were reported.",
@@ -17090,6 +17239,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/24/9/54/NATIONAL-NEWS-BANNER-TEMPLATE-2026-11-24T093819-483.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageCredit": "File Photo",
       "rewrittenAt": "2026-11-24T16:13:44.335Z"
+    },
+    "9370094": {
+      "headline": "Mountcollins Sisters Raise Over €8,000 for UHL Oncology with Charity Head Shave",
+      "summary": "Two sisters from Mountcollins have raised €8,200 for oncology services at University Hospital Limerick through a charity head shave.",
+      "story": "The sisters from Mountcollins raised an incredible €8,200 for oncology services at University Hospital Limerick following a charity head shave, describing the achievement as going beyond their wildest dreams.",
+      "localAngle": "The funds raised directly benefit oncology services at University Hospital Limerick.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "‘It went beyond our wildest dreams’: Limerick sisters raise over €8,000 for charity",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/it-went-beyond-our-wildest-dreams-limerick-sisters-raise-over-eur8000-for-charity-9370094",
+      "publishedAt": "Wed, 02 Dec 2026 09:00:05 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/10/29/image2-(1).jpeg?width=1200&auto=webp&trim=0%2C4%2C338%2C0",
+      "imageCredit": "LL",
+      "rewrittenAt": "2026-12-02T11:46:05.542Z"
     },
     "9370267": {
       "headline": "Treaty County Rugby Teams Prepare For All-Ireland League Return",
@@ -18479,6 +18645,23 @@
       "imageCredit": "Arthur Ellis",
       "rewrittenAt": "2026-12-01T23:48:27.145Z"
     },
+    "9384964": {
+      "headline": "Testing the TentBox Classic 2.0 During a Scottish Winter",
+      "summary": "A reluctant camper tests the TentBox Classic 2.0 roof-top tent against cold winter conditions in Scotland.",
+      "story": "Despite hating camping and snow, a reviewer volunteered to test the TentBox Classic 2.0 during a Scottish winter. The review explores how the roof-top tent performed in these harsh seasonal conditions.",
+      "localAngle": "While this gear review takes place in Scotland rather than Limerick, outdoor enthusiasts in the 061 area may be interested in winter camping equipment.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "TentBox Classic 2.0 review: Can a roof-top tent convert a reluctant camper in a Scottish winter? ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/tentbox-classic-2-review-scotland-winter-camping-review-9386937",
+      "publishedAt": "Wed, 02 Dec 2026 08:33:41 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/11/08/IMG_4842.jpeg?width=1200&auto=webp&trim=199%2C4%2C139%2C0",
+      "imageCredit": "Jackie Mitchell",
+      "rewrittenAt": "2026-12-02T11:46:14.828Z"
+    },
     "9385044": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364487",
@@ -18521,6 +18704,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/17/cs-af133ca1-8e07-4880-afc9-428219942b3e.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-01T23:47:06.201Z"
     },
+    "9386098": {
+      "headline": "Premier U21 Hurling Championship Semi-Final Rematches Set for Wednesday",
+      "summary": "The Premier U21 Hurling Championship semi-final rematches are scheduled to take place on Wednesday evening.",
+      "story": "The second attempt at playing the Premier U21 Hurling Championship semi-finals is down for decision this Wednesday evening following an initial postponement.",
+      "localAngle": "This hurling championship fixture is of direct interest to local GAA supporters across Limerick following the initial postponement.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Take two: Premier U21 semi-final rematches down for decision",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/take-two-premier-u21-semi-final-rematches-down-for-decision-9386098",
+      "publishedAt": "Wed, 02 Dec 2026 08:30:05 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/16/21/Monaleen-v-Mungret-St-Pauls-2-(1).jpeg?width=1200&auto=webp&trim=250%2C6%2C454%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "rewrittenAt": "2026-12-02T11:46:22.616Z"
+    },
     "9386160": {
       "headline": "Long-running Limerick corner store to shut its doors",
       "summary": "A popular Limerick corner shop operated by George since 1986 is set to close.",
@@ -18553,6 +18753,23 @@
       "publishedAt": "Tue, 01 Dec 2026 20:00:03 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/16/20/5648a1a9-60c5-4254-baed-1c324a670e85.jpeg?width=1200&auto=webp&trim=429%2C6%2C375%2C0",
       "rewrittenAt": "2026-12-01T23:46:30.018Z"
+    },
+    "9386357": {
+      "headline": "Limerick Universities Secure Over €16 Million in Research Funding",
+      "summary": "Limerick universities have been allocated more than €16 million in research funding as part of a national investment initiative.",
+      "story": "The awards form part of a broader €150 million investment directed toward cutting-edge research infrastructure and talent. Readers can find the original article on the Limerick Leader website.",
+      "localAngle": "The funding directly benefits universities located in Limerick.",
+      "section": "Business",
+      "importance": 4,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Over €16m in research funding announced for Limerick universities",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/school-education/over-eur16m-in-research-funding-announced-for-limerick-universities-9386357",
+      "publishedAt": "Wed, 02 Dec 2026 07:30:53 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/17/12/jarmoluk-library-488690_1920.jpeg?width=1200&auto=webp&trim=0%2C2%2C0%2C0",
+      "imageCredit": "PICTURE: PIXABAY",
+      "rewrittenAt": "2026-12-02T11:46:41.560Z"
     },
     "9386509": {
       "skipped": true,
@@ -18595,6 +18812,23 @@
       "skipped": true,
       "duplicateOf": "9386588",
       "rewrittenAt": "2026-12-02T06:47:38.427Z"
+    },
+    "9387449": {
+      "headline": "Pamela McDonagh receives prison sentence and driving ban in Kilmallock",
+      "summary": "Pamela McDonagh received a one-month prison sentence, a four-year driving ban, and a €2,250 fine at Kilmallock District Court in 2025.",
+      "story": "The sister of Scarlett Faulkner was shown leniency at Kilmallock District Court in 2025, where she was given a one-month prison sentence, a four-year driving disqualification, and fined €2,250.",
+      "localAngle": "The case was heard locally at Kilmallock District Court in County Limerick.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Sister of Scarlett Faulkner ‘shown leniency’ in Limerick court",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/sister-of-scarlett-faulkner-shown-leniency-in-limerick-court-9387449",
+      "publishedAt": "Wed, 02 Dec 2026 11:00:26 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/05/15/06/iconic-upload-GN4_DAT_8585206_1728755167.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "FILE PHOTO",
+      "rewrittenAt": "2026-12-02T11:45:18.363Z"
     },
     "https://limerickvoice.com/?p=53301": {
       "skipped": true,
@@ -24817,6 +25051,91 @@
       "rewrittenAt": "2026-12-02T06:47:44.787Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/08/UHL-University-Hospital-Limerick-.jpg",
       "imageCheckedAt": "2026-12-02T06:47:45.312Z"
+    },
+    "https://www.limerickpost.ie/?p=364362": {
+      "skipped": true,
+      "duplicateOf": "9377809",
+      "rewrittenAt": "2026-12-02T11:44:58.244Z"
+    },
+    "https://www.limerickpost.ie/?p=364596": {
+      "headline": "Twenty Arrested as Gardaí and Multi-Agency Units Target Rathkeale in Day of Action",
+      "summary": "Twenty people were arrested during a multi-agency Garda operation in Rathkeale on Tuesday. The day of action included drugs and firework seizures, warrant executions, and road traffic checkpoints.",
+      "story": "Twenty people have been arrested and a series of seizures made following a high-visibility multi-agency Garda operation in Rathkeale on Tuesday, December 1. \n\nThirty members of An Garda Síochána from the Limerick County Community Engagement Unit and other divisional units carried out the Day of Action. They were supported on the ground by the Department of Social Protection, Customs and Revenue, and the Limerick City and County Dog Wardens.\n\nDuring the operation, premises were searched under warrant as part of ongoing investigations into the sale and supply of drugs in the region. These searches led to the detection of drugs and illegal fireworks, alongside the seizure of a vehicle. A separate arrest was also made in connection with an ongoing investigation into an aggravated burglary that occurred outside the Limerick Division.\n\nAuthorities also executed outstanding bench warrants at Newcastle West District Court resulting in 20 arrests. Additionally, multi-agency road traffic checkpoints led to the seizure of another vehicle for various road traffic offences, while an unlicensed, unmuzzled, and unleashed dog of a restricted breed was seized by local dog wardens. Gardaí confirmed that investigations remain ongoing.",
+      "localAngle": "The multi-agency operation took place in the County Limerick town of Rathkeale, involving local Garda units and council wardens.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "20 arrests in Garda operation in Rathkeale",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/02/20-arrests-in-garda-operation-in-rathkeale/",
+      "publishedAt": "Wed, 02 Dec 2026 11:29:33 +0000",
+      "rewrittenAt": "2026-12-02T11:45:05.417Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/01/City-assault.jpg",
+      "imageCheckedAt": "2026-12-02T11:46:42.058Z"
+    },
+    "https://www.limerickpost.ie/?p=364590": {
+      "headline": "The Undertones, The Darkness and Abba Forever Lead Limerick's Festive Week Lineup",
+      "summary": "Limerick kicks off a packed week of Christmas events, live music, and family entertainment from December 3 to 10, featuring high-profile gigs at Dolans, the University Concert Hall, and the Big Top alongside seasonal markets.",
+      "story": "A packed programme of Christmas markets, live music, comedy, and family attractions is underway across Limerick this week, running from December 3 through December 10. The festive calendar brings major musical acts to local venues alongside seasonal mainstays like Limerick on Ice and the Treaty Eye at Arthur’s Quay Park.\n\nMusic fans have a busy slate of performances to choose from. The Undertones play Dolans this Thursday, followed by an after-show party on Dolans Terrace hosted by Professor Eoin Devereux. Other highlights include Abba Forever at the University Concert Hall, The Darkness live at the Big Top at the Milk Market, Onoir at the Spiegeltent Pavilion, and The 4 Of Us performing window sessions at Clearys Bar.\n\nDaily festive attractions are now open across the city, including the European-style Georgian Christmas Fayre on The Crescent, running Tuesday through Sunday. King John’s Castle hosts a new 75-minute festive experience leading visitors to meet Santa, while a free festive Christmas trail connects six light installations from the castle to O’Connell Crescent. Additionally, Lumen Street Theatre HQ on Roches Street is running a sensory-friendly Santa grotto tailored for autistic children and those with sensory processing differences.\n\nThe People’s Museum of Limerick has also launched a family-friendly Christmas programme featuring operatic recitals, festive storytelling sessions, and family photography in the Blue Room. Exhibitions including Studio Saol on Sarsfield Street add to the city's cultural offerings for the week.",
+      "localAngle": "The week-long series of events and gigs takes place across various landmark venues, streets, and community spaces throughout Limerick city centre.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "What’s On in Limerick: Christmas Events, Live Music & Entertainment | December 3–10",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/02/whats-on-in-limerick-christmas-events-live-music-entertainment-december-3-10/",
+      "publishedAt": "Wed, 02 Dec 2026 10:43:21 +0000",
+      "rewrittenAt": "2026-12-02T11:45:31.033Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/UN-NEW-undertones-WEB-copy.jpg",
+      "imageCheckedAt": "2026-12-02T11:46:42.533Z"
+    },
+    "https://www.limerickpost.ie/?p=364579": {
+      "headline": "Fat Freddy’s Drop to Play Limerick Big Top on Anniversary Tour",
+      "summary": "New Zealand dub and reggae band Fat Freddy’s Drop will perform at the Big Top on Thursday, July 15, 2027, as part of their 21st anniversary tour. Tickets go on sale this Friday, December 4.",
+      "story": "Music fans in Limerick can mark their calendars as renowned New Zealand dub, reggae, and soul band Fat Freddy’s Drop brings its upcoming tour to the Big Top on Thursday, July 15, 2027. Tickets for the gig go on sale this Friday, December 4, and will be available directly from Dolans.ie and Ticketmaster.ie.\n\nThe eight-piece ensemble, widely celebrated as one of the world’s finest live acts, is heading out on a major international run to perform their debut studio album across Australia, Aotearoa, the UK, and Europe. This upcoming tour marks the band's first series of live shows since the passing of founding member Chris Faiumu, also known as DJ Fitchie or MU, who served as the group's producer and selector until his death in July 2025.\n\nSaxophonist Scott Towers said the milestone anniversary tour will serve as a tribute to both the music and the late band member who helped establish the group. Formed in Wellington’s underground dance music scene in 1999, the independent band built an international following through improvised live shows and a distinctive sound blending dub, reggae, and soul.\n\nTheir landmark 2005 release, Based On A True Story, swept the NZ Music Awards with eight wins, claimed Gilles Peterson’s Worldwide Album of the Year, and holds the record as the longest-charting album in Aotearoa history. The band was also recently honoured with the Aotearoa Charts Icon Award at the 2026 Aotearoa Music Awards.",
+      "localAngle": "The acclaimed New Zealand band will perform live at the Limerick Big Top next July as part of their international tour.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Fat Freddy’s Drop to bring anniversary tour to the Big Top",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/02/fat-freddys-drop-to-bring-anniversary-tour-to-the-big-top/",
+      "publishedAt": "Wed, 02 Dec 2026 10:28:33 +0000",
+      "rewrittenAt": "2026-12-02T11:45:37.792Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Fat_Freddys_Drop_1600x1120-1.webp",
+      "imageCheckedAt": "2026-12-02T11:46:42.765Z"
+    },
+    "https://www.limerickpost.ie/?p=364576": {
+      "headline": "Sensory-friendly Santa Grotto opens inside 200-year-old Roches Street grain store",
+      "summary": "Lumen Street Theatre has launched a sensory-friendly Christmas experience for children at Lumen HQ. The autism-friendly event runs in a historic grain store until December 23.",
+      "story": "Families looking for a calmer alternative to traditional Christmas events can now visit a new sensory-friendly Santa Grotto at Lumen HQ on Roches Street. Organised by Lumen Street Theatre, the festive experience is housed inside a 200-year-old grain store and features a grotto entirely designed and made in Limerick.\n\nThe event has been specifically tailored for autistic children, those with sensory processing differences, and anyone who finds large crowds, bright lights, and loud noises overwhelming. To accommodate these needs, lighting is kept soft and controlled while background music is low with no loud sound effects. Visitor numbers are strictly limited, and families are assigned exact appointment times to avoid long queues.\n\nSanta and his elves have experience supporting children with autism and sensory requirements, allowing each child to engage at their own pace without pressure. Advance preparation guides are available, and each child receives an age-appropriate gift tailored to their needs. Families can book appointments and flag specific requirements through the Lumen Street Theatre Facebook page before the experience closes on Wednesday, December 23.",
+      "localAngle": "The event is hosted at Lumen HQ on Roches Street and features a grotto designed and made entirely in Limerick by Lumen Street Theatre.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Sensory-friendly Santa Grotto opens at Lumen HQ",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/02/sensory-friendly-santa-grotto-opens-at-lumen-hq/",
+      "publishedAt": "Wed, 02 Dec 2026 09:25:05 +0000",
+      "rewrittenAt": "2026-12-02T11:45:48.455Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Santa-Grotto_Lumen.jpg",
+      "imageCheckedAt": "2026-12-02T11:46:42.972Z"
+    },
+    "https://www.limerickpost.ie/?p=364346": {
+      "headline": "Mayor John Moran Pushes for More One-Bed Apartments to Tackle Limerick Rent Crisis",
+      "summary": "Limerick's executive mayor has told councillors that the local authority must drastically increase the construction of one-bedroom housing. He highlighted soaring rental costs, noting that average one-bed rents have reached €1,772 per month.",
+      "story": "Mayor John Moran has warned Limerick City and County Council that it must significantly increase its output of one-bedroom apartments to meet pressing local demand. Speaking during a special meeting on rapid-build SMART modular housing in the Dooradoyle chambers, the Mayor also pointed out that current projections for accessible units for people with disabilities are falling well short of expected numbers.\n\nCouncillors were briefed on a proposed 120-unit modular housing development on a site beside Mungret Park. The rental-only scheme, aimed at working professionals on a cost-rental basis, is set to include 30 co-living units with private 23sq/m rooms and shared cooking facilities, alongside 36 one-person studio apartments, 24 accessible studio apartments, and 30 standard one-, two-, and three-bedroom apartments. The development will also feature shared lounges, a gym, laundry facilities, e-working spaces, and ground-floor retail.\n\nHighlighting the severity of the local property market, Mayor Moran described current rental prices as \"ridiculously out of kilter.\" He noted that average one-bedroom rents in Limerick have climbed to approximately €1,772, a stark contrast to when two-bedroom units were widely available for between €800 and €1,000. \n\n\"We have a very significant problem with very high rentals and very high increases in rentals,\" the Mayor insisted, adding that monthly payments of €1,750 are entirely out of reach for a large cohort of local renters. With limited state funding available, Moran argued that the council must pursue alternative delivery methods to provide affordable rental options for those in need.",
+      "localAngle": "The proposed housing developments and soaring rental prices directly impact people living and looking for homes across Limerick City and County.",
+      "section": "Council",
+      "importance": 4,
+      "positivity": 3,
+      "originalTitle": "Mayor looking to increase the number of one-bed apartments in Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/02/mayor-looking-to-increase-the-number-of-one-bed-apartments-in-limerick/",
+      "publishedAt": "Wed, 02 Dec 2026 09:00:44 +0000",
+      "rewrittenAt": "2026-12-02T11:45:55.917Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/10/Pride-of-place.jpg",
+      "imageCheckedAt": "2026-12-02T11:46:43.161Z"
     }
   }
 }
