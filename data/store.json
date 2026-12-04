@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-04T17:51:54.332Z",
-    "totalArticles": 32
+    "lastScrape": "2026-12-04T21:27:13.077Z",
+    "totalArticles": 35
   },
   "articles": {
     "9295963": {
@@ -194,18 +194,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-05T13:06:34.454Z"
     },
-    "9325027": {
-      "id": "9325027",
-      "title": "PICTURES: Limerick GAA stars show their support to GAA club's walkathon",
-      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-gaa-stars-show-their-support-to-gaa-clubs-walkathon-9325027",
-      "description": "Limerick and Doon GAA stars Adam English, Darragh O'Donovan, Eddie Stokes, Richie English, Barry Murphy, Pat Ryan, and county minor hurlers Diarmuid Crowe, Tom Murphy, and all current and former players helped and gave support to Doon GAA's 24-hour walkathon at the weekend to improve the club's facilities for one and all.",
-      "pubDate": "Wed, 04 Nov 2026 18:00:32 GMT",
-      "author": "Limerick Live Reporter",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/02/14/37/cover-2-c6603abb.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": ".",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-04T20:22:51.430Z"
-    },
     "9325432": {
       "id": "9325432",
       "title": "PICTURES: Huge crowds attend 92nd running of point to point meeting in Limerick",
@@ -326,18 +314,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-06T12:52:51.734Z"
     },
-    "9330568": {
-      "id": "9330568",
-      "title": "Ryanair announces new route from Shannon to popular European destination ",
-      "link": "https://www.limerickleader.ie/news/ryanair-announces-new-route-from-shannon-to-popular-european-destination-9330568",
-      "description": "Commencing on March 28 2027, the service between Shannon and Milan Bergamo will operate twice weekly",
-      "pubDate": "Wed, 04 Nov 2026 17:00:27 GMT",
-      "author": "David Hurley",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/15/51/SNNAirport_Ryanair-Milan-Bergamo.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Stephen O'Malley",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-04T20:22:51.430Z"
-    },
     "9330751": {
       "id": "9330751",
       "title": "'He would never forget a face': Councillors remember titan of Limerick politics",
@@ -349,51 +325,6 @@
       "imageCredit": "Johnny Green/PA",
       "source": "limerickleader",
       "scrapedAt": "2026-11-05T13:06:34.454Z"
-    },
-    "9330832": {
-      "id": "9330832",
-      "title": "John the Baptist bow out of Harty Cup after loss to St Flannan's",
-      "link": "https://www.limerickleader.ie/sport/hurling/john-the-baptist-bow-out-of-harty-cup-after-loss-to-st-flannans-9330832",
-      "description": "St Flannan’s were too strong a challenge for John the Baptist, Hospital during their Harty Cup Round 2 clash",
-      "pubDate": "Wed, 04 Nov 2026 17:30:47 GMT",
-      "author": "Tom Clancy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/16/36/John-the-Baptist-Hospital-v-St-Flannans-1.jpeg?width=1200&auto=webp&trim=558%2C0%2C1253%2C965",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-04T20:22:51.430Z"
-    },
-    "9331130": {
-      "id": "9331130",
-      "title": "Aengus Ó Snodaigh says letter contained ‘apparently forged’ signature",
-      "link": "https://www.limerickleader.ie/national/aengus-o-snodaigh-says-letter-contained-apparently-forged-signature-9331130",
-      "description": "The Sinn Féin sought to make a personal statement to the Dáil in relation to his role at a charity at the centre of a money-laundering investigation.",
-      "pubDate": "Wed, 04 Nov 2026 18:24:03 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/18/cs-8c713079-d138-4a60-bb6f-89bb5e316132.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-04T20:22:51.430Z"
-    },
-    "9331137": {
-      "id": "9331137",
-      "title": "Spending up 6.7 billion euro as Irish Government in 3.1 billion euro of deficit",
-      "link": "https://www.limerickleader.ie/national/spending-up-67-billion-euro-as-irish-government-in-31-billion-euro-of-deficit-9331137",
-      "description": "The Fiscal Monitor revealed a 3.1 billion euro Exchequer deficit in the first 10 months of the year, up from 0.9 billion euro this time last year.",
-      "pubDate": "Wed, 04 Nov 2026 18:28:29 GMT",
-      "author": "Mícheál Ó Scannáil and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/18/cs-2f06da16-8217-4c11-8e4f-ad431d15ba74.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-04T20:22:51.430Z"
-    },
-    "9331186": {
-      "id": "9331186",
-      "title": "Family of murdered Garda ‘extremely let down’ by Justice Minister O’Callaghan",
-      "link": "https://www.limerickleader.ie/national/family-of-murdered-garda-extremely-let-down-by-justice-minister-ocallaghan-9331186",
-      "description": "The Garda watchdog, Fiosrú, has opened an investigation into the suitability of a holster issued to the detective, who was murdered with his own gun.",
-      "pubDate": "Wed, 04 Nov 2026 19:49:09 GMT",
-      "author": "David Young and Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/19/cs-d571b396-77cf-4cbf-9ae5-d1e5b22a5d8f.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-04T20:22:51.430Z"
     },
     "9331272": {
       "id": "9331272",
@@ -5998,6 +5929,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-02T06:47:19.478Z"
     },
+    "9387309": {
+      "id": "9387309",
+      "title": "Limerick barber to host charity haircut event for Treaty Suicide Prevention",
+      "link": "https://www.limerickleader.ie/community/limerick-barber-to-host-charity-haircut-event-for-treaty-suicide-prevention-9387309",
+      "description": "The charity haircut event, titled 'A Book Closed Too Early', aims to raise funds and awareness for Treaty Suicide Prevention, with all proceeds going towards supporting mental health initiatives",
+      "pubDate": "Fri, 04 Dec 2026 19:00:14 GMT",
+      "author": "Claire Noonan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/02/10/30/IMG_0667.jpeg?width=1200&auto=webp&trim=237%2C0%2C534%2C0",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-04T21:27:01.313Z"
+    },
     "9387449": {
       "id": "9387449",
       "title": "Sister of Scarlett Faulkner ‘shown leniency’ in Limerick court",
@@ -6197,6 +6140,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T15:47:49.362Z"
     },
+    "9434583": {
+      "id": "9434583",
+      "title": "PICTURES: Festive cheer as University of Limerick lights up",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-festive-cheer-as-university-of-limerick-lights-up-9434583",
+      "description": "There was a very special visitor spreading Christmas cheer at University of Limerick as Santa joined President Professor Shane Kilcommins in switching on the festive lights at a ceremony outside Plassey House",
+      "pubDate": "Fri, 04 Dec 2026 18:00:17 GMT",
+      "author": "Photographer Alan Place",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/02/16/41/UL-Christmas-Lights-011-b4f940ec.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Alan Place",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-04T21:27:01.313Z"
+    },
     "9434946": {
       "id": "9434946",
       "title": "Christmas in Limerick sees cancellation of popular family attraction",
@@ -6371,6 +6326,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-04T17:51:43.790Z"
     },
+    "9437485": {
+      "id": "9437485",
+      "title": "John Kiely uses Manchester United to make point at Limerick GAA  fundraiser ",
+      "link": "https://www.limerickleader.ie/sport/gaa/john-kiely-uses-manchester-united-to-make-point-at-limerick-gaa-fundraiser-9437485",
+      "description": "‘From Good To Great: Transferring Excellence from the Field of Play to Business’ took place at Croke Park on Thursday afternoon",
+      "pubDate": "Fri, 04 Dec 2026 19:00:14 GMT",
+      "author": "Oisín Nolan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/12/12/IMG_3204.jpeg?width=1200&auto=webp&trim=661%2C12%2C1363%2C0",
+      "imageCredit": "Limerick Leader",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-04T21:27:01.313Z"
+    },
     "9437508": {
       "id": "9437508",
       "title": "‘I’ll drink this pint for my lovely brother and sister’- Tribute to the late Scarlett Faulkner after verdict",
@@ -6429,25 +6396,38 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-04T17:51:43.790Z"
     },
-    "https://www.limerickpost.ie/?p=362762": {
-      "id": "https://www.limerickpost.ie/?p=362762",
-      "title": "New Consultant Neonatologist for UMHL",
-      "link": "https://www.limerickpost.ie/2026/11/04/new-consultant-neonatologist-for-umhl/",
-      "description": "HSE Mid West announced the appointment of Dr Rachel Mullaly as Consultant Neonatalogist at University Maternity Hospital Limerick (UMHL). Her appointment brings the number of consultant neonatologists in the Mid West region to seven. Dr Mullaly’s appointment will strengthen specialist care offerings for newborn babies and their families. She regularly presents her work in these [&#8230;]\nThe post New Consultant Neonatologist for UMHL appeared first on Limerick Post.",
-      "pubDate": "Wed, 04 Nov 2026 18:00:10 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-04T20:22:50.925Z"
+    "9450143": {
+      "id": "9450143",
+      "title": "Dior dazzles Dublin as stars flock to Trinity College",
+      "link": "https://www.limerickleader.ie/national/dior-dazzles-dublin-as-stars-flock-to-trinity-college-9450143",
+      "description": "Sabrina Carpenter sat in the front row in the famous long room at Trinity College alongside actors Josh O’Connor and George MacKay.",
+      "pubDate": "Fri, 04 Dec 2026 19:12:29 GMT",
+      "author": "Claudia Savage, Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/19/cs-c29632c1-2c45-4419-8ae1-355748ae0c23.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-04T21:27:01.313Z"
     },
-    "https://limerickvoice.com/?p=53485": {
-      "id": "https://limerickvoice.com/?p=53485",
-      "title": "UL Student Life Executive writes to Dáil to address housing crisis",
-      "link": "https://limerickvoice.com/politics/ul-student-life-executive-writes-to-dail-to-address-housing-crisis/",
-      "description": "Accommodation crisis and advocacy brought up at recent Student Forum THE UNIVERSITY of Limerick’s Student Life Executive hosted their Autumn 2026 Student Forum on October 21, providing updated agendas, advocacy and support for the student population. At a time of increasing accommodation uncertainty, the Student Life Executive established their aims and advocacy in helping students [&#8230;]\nThe post UL Student Life Executive writes to Dáil to address housing crisis appeared first on .",
-      "pubDate": "Wed, 04 Nov 2026 19:00:31 +0000",
-      "author": "Liam Croshaw",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-04T20:22:51.972Z"
+    "9450516": {
+      "id": "9450516",
+      "title": "Seán Rooney inquest hears of concerns over potential issues with vehicle fleet",
+      "link": "https://www.limerickleader.ie/national/sean-rooney-inquest-hears-of-concerns-over-potential-issues-with-vehicle-fleet-9450516",
+      "description": "An inquest into the death of Private Sean Rooney has heard from a former Irish Defence Forces Sergeant responsible for its fleet of 120 vehicles.",
+      "pubDate": "Fri, 04 Dec 2026 18:02:39 GMT",
+      "author": "Mícheál Ó Scannáil and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/18/cs-1a78d0ca-ef71-4ff4-af47-9131749b8df5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-04T21:27:01.313Z"
+    },
+    "9455567": {
+      "id": "9455567",
+      "title": "PSNI interview delayed three times over lack of Irish interpreter, says TD",
+      "link": "https://www.limerickleader.ie/national/psni-interview-delayed-three-times-over-lack-of-irish-interpreter-says-td-9455567",
+      "description": "Peadar Toibin is among a number of political representatives to be questioned over their attendance at the Garvaghy Road protest.",
+      "pubDate": "Fri, 04 Dec 2026 19:37:01 GMT",
+      "author": "Claudia Savage and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/19/cs-54ec8dc4-4a74-4d53-97dc-3c9be804428b.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-04T21:27:01.313Z"
     },
     "https://www.limerickpost.ie/?p=362827": {
       "id": "https://www.limerickpost.ie/?p=362827",
@@ -10998,6 +10978,26 @@
       "author": "Eric Fitzgerald",
       "source": "limerickpost",
       "scrapedAt": "2026-12-04T17:51:43.543Z"
+    },
+    "https://www.limerickpost.ie/?p=364411": {
+      "id": "https://www.limerickpost.ie/?p=364411",
+      "title": "LIMERICK IN PHOTOS: Childcare committee Christmas party",
+      "link": "https://www.limerickpost.ie/2026/12/04/limerick-in-photos-childcare-committee-christmas-party/",
+      "description": "THE Limerick Childcare Committee brought the festive season to a start for childcare workers across the county at its annual Christmas party.\nThe post LIMERICK IN PHOTOS: Childcare committee Christmas party appeared first on Limerick Post.",
+      "pubDate": "Fri, 04 Dec 2026 21:00:04 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-04T21:27:00.948Z"
+    },
+    "https://www.limerickpost.ie/?p=364627": {
+      "id": "https://www.limerickpost.ie/?p=364627",
+      "title": "Limerick fans help swell GAA receipts",
+      "link": "https://www.limerickpost.ie/2026/12/04/limerick-fans-help-swell-gaa-receipts/",
+      "description": "FANS of hurling kingpins Limerick helped increase gate receipts of the Munster Senior Hurling Championship 2026 to an impressive €8.4million in 2026. This figure was 85 per cent of all such income. Through its Club Development Fund, the Council will return €1.8million across the province. Set to benefit in Limerick are Glenroe €40,000, Mountcollins €40,000, [&#8230;]\nThe post Limerick fans help swell GAA receipts appeared first on Limerick Post.",
+      "pubDate": "Fri, 04 Dec 2026 19:30:36 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-04T21:27:00.948Z"
     }
   },
   "rewritten": {
@@ -11259,23 +11259,6 @@
       "duplicateOf": "9325027",
       "rewrittenAt": "2026-11-05T13:12:46.340Z"
     },
-    "9325027": {
-      "headline": "Limerick and Doon GAA Stars Back Club's 24-Hour Walkathon",
-      "summary": "Senior and minor Limerick hurling stars turned out over the weekend to support Doon GAA's 24-hour walkathon aimed at improving club facilities.",
-      "story": "Limerick and Doon GAA players including Adam English, Darragh O'Donovan, Eddie Stokes, Richie English, Barry Murphy, Pat Ryan, along with county minor hurlers Diarmuid Crowe and Tom Murphy, lent their support to the club's weekend fundraiser. Current and former players also participated in the 24-hour event to help upgrade facilities for everyone.",
-      "localAngle": "The event brought together county and club players in Doon to support local GAA facility improvements.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: Limerick GAA stars show their support to GAA club's walkathon",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-gaa-stars-show-their-support-to-gaa-clubs-walkathon-9325027",
-      "publishedAt": "Wed, 04 Nov 2026 18:00:32 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/02/14/37/cover-2-c6603abb.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": ".",
-      "rewrittenAt": "2026-11-04T20:24:00.431Z"
-    },
     "9325432": {
       "headline": "Large crowds turn out for Rathcannon point to point racing",
       "summary": "Large crowds gathered at Rathcannon, Athlacca, on Sunday for the 92nd running of the Bruff Point to Point meeting in sunny conditions.",
@@ -11434,11 +11417,6 @@
       "imageCredit": "3rd Party Image",
       "rewrittenAt": "2026-11-06T12:55:34.572Z"
     },
-    "9330568": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=362804",
-      "rewrittenAt": "2026-11-04T20:23:35.977Z"
-    },
     "9330751": {
       "headline": "Newcastle West councillors hold minute's silence to remember Gerard Collins",
       "summary": "Elected members of the Newcastle West Municipal District honored Gerard Collins at their November meeting.",
@@ -11455,49 +11433,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/24/08/v2-image-production-e6ea8cbf27d49e10a60014270733e20fY29udGVudHNlYXJjaGFwaSwxNzM1MjUwNDU1-2.1971664.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Johnny Green/PA",
       "rewrittenAt": "2026-11-05T13:26:19.933Z"
-    },
-    "9330832": {
-      "headline": "John the Baptist Eliminated from Harty Cup Following Defeat to St Flannan's",
-      "summary": "John the Baptist, Hospital exited the Harty Cup after a Round 2 loss to St Flannan's.",
-      "story": "John the Baptist, Hospital bowed out of the Harty Cup following a Round 2 clash where St Flannan's proved too strong of a challenge.",
-      "localAngle": "The match involved John the Baptist from Hospital in County Limerick.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "John the Baptist bow out of Harty Cup after loss to St Flannan's",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/hurling/john-the-baptist-bow-out-of-harty-cup-after-loss-to-st-flannans-9330832",
-      "publishedAt": "Wed, 04 Nov 2026 17:30:47 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/16/36/John-the-Baptist-Hospital-v-St-Flannans-1.jpeg?width=1200&auto=webp&trim=558%2C0%2C1253%2C965",
-      "imageCredit": "Brendan Gleeson",
-      "rewrittenAt": "2026-11-04T20:24:18.421Z"
-    },
-    "9331130": {
-      "skipped": true,
-      "duplicateOf": "9327156",
-      "rewrittenAt": "2026-11-04T20:23:35.977Z"
-    },
-    "9331137": {
-      "headline": "Irish Exchequer posts 3.1 billion euro deficit as spending rises",
-      "summary": "The Fiscal Monitor shows an Exchequer deficit of 3.1 billion euro for the first 10 months of the year, alongside a rise in spending to 6.7 billion euro.",
-      "story": "Government spending has increased by 6.7 billion euro, leading to an Exchequer deficit of 3.1 billion euro in the first 10 months of the year compared to 0.9 billion euro during the same period last year. Readers can view the full report on the Limerick Leader website.",
-      "localAngle": "This national fiscal update affects public finances and economic conditions relevant to taxpayers and residents in Limerick.",
-      "section": "Business",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Spending up 6.7 billion euro as Irish Government in 3.1 billion euro of deficit",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/spending-up-67-billion-euro-as-irish-government-in-31-billion-euro-of-deficit-9331137",
-      "publishedAt": "Wed, 04 Nov 2026 18:28:29 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/18/cs-2f06da16-8217-4c11-8e4f-ad431d15ba74.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-04T20:23:51.430Z"
-    },
-    "9331186": {
-      "skipped": true,
-      "duplicateOf": "9328737",
-      "rewrittenAt": "2026-11-04T20:23:35.977Z"
     },
     "9331272": {
       "skipped": true,
@@ -17984,6 +17919,11 @@
       "duplicateOf": "9386588",
       "rewrittenAt": "2026-12-02T06:47:38.427Z"
     },
+    "9387309": {
+      "skipped": true,
+      "duplicateOf": "https://limerickvoice.com/?p=54194",
+      "rewrittenAt": "2026-12-04T21:28:50.315Z"
+    },
     "9387449": {
       "headline": "Pamela McDonagh receives prison sentence and driving ban in Kilmallock",
       "summary": "Pamela McDonagh received a one-month prison sentence, a four-year driving ban, and a €2,250 fine at Kilmallock District Court in 2025.",
@@ -18221,6 +18161,23 @@
       "imageCredit": "©SPORTSFILE",
       "rewrittenAt": "2026-12-03T15:49:33.016Z"
     },
+    "9434583": {
+      "headline": "Santa and UL President Light Up Plassey House for Christmas",
+      "summary": "Santa Claus joined University of Limerick President Professor Shane Kilcommins to switch on the campus festive lights.",
+      "story": "A special ceremony took place outside Plassey House as Santa and University of Limerick President Professor Shane Kilcommins switched on the festive lights. Photographs from the event capture the seasonal celebrations on campus.",
+      "localAngle": "The festive event took place at the University of Limerick's Plassey House.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "PICTURES: Festive cheer as University of Limerick lights up",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-festive-cheer-as-university-of-limerick-lights-up-9434583",
+      "publishedAt": "Fri, 04 Dec 2026 18:00:17 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/02/16/41/UL-Christmas-Lights-011-b4f940ec.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Alan Place",
+      "rewrittenAt": "2026-12-04T21:30:08.137Z"
+    },
     "9434946": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364590",
@@ -18365,6 +18322,23 @@
       "duplicateOf": "9435186",
       "rewrittenAt": "2026-12-04T17:53:47.614Z"
     },
+    "9437485": {
+      "headline": "John Kiely references Manchester United during Limerick GAA event",
+      "summary": "Limerick GAA manager John Kiely used Manchester United to make a point at a fundraiser held at Croke Park on Thursday afternoon.",
+      "story": "The event, titled 'From Good To Great: Transferring Excellence from the Field of Play to Business', took place on Thursday afternoon.",
+      "localAngle": "The article covers comments made by Limerick GAA manager John Kiely at a fundraising event.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "John Kiely uses Manchester United to make point at Limerick GAA  fundraiser ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/gaa/john-kiely-uses-manchester-united-to-make-point-at-limerick-gaa-fundraiser-9437485",
+      "publishedAt": "Fri, 04 Dec 2026 19:00:14 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/12/12/IMG_3204.jpeg?width=1200&auto=webp&trim=661%2C12%2C1363%2C0",
+      "imageCredit": "Limerick Leader",
+      "rewrittenAt": "2026-12-04T21:29:49.407Z"
+    },
     "9437508": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364630",
@@ -18424,37 +18398,31 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/16/01/Untitled-Design-2026-12-04T162709-232.jpeg?width=1200&auto=webp&trim=0%2C2%2C162%2C0",
       "rewrittenAt": "2026-12-04T17:53:53.277Z"
     },
-    "https://limerickvoice.com/?p=53485": {
-      "headline": "UL Student Life Executive Writes Open Letter to Dáil Over Housing Crisis",
-      "summary": "The University of Limerick's Student Life Executive has brought the ongoing accommodation crisis directly to national decision-makers through an open letter to Dáil Éireann, media appearances, and protests following their Autumn Student Forum on October 21.",
-      "story": "The University of Limerick’s Student Life Executive has escalated its campaign against the student accommodation crisis by writing an open letter to Dáil Éireann. The move followed the executive's Autumn 2026 Student Forum on October 21, where student representatives established their core advocacy aims and held preliminary discussions with UL’s Governing Authority Chancellor regarding housing concerns.\n\nStudent Union President Eva McCormack said the executive has taken student grievances directly to national figures. Alongside the letter to the Dáil, representatives lobbied at the Fund Our Future protest and raised the accommodation shortage across national radio and television interviews. McCormack noted that the team has focused heavily on the welfare, financial stability, and personal rights of the student body.\n\nBeyond housing, the executive addressed academic systems by supporting the rollout of the Academic Transformation of Operating Model (ATOM), a project designed to streamline and standardise university operations. The team also reported involvement in broader social advocacy, including demonstrations concerning student fees, LGBTQ+ rights, and Palestinian emancipation, alongside the implementation of an updated Boycott, Divestment, Sanctions list and a preferred name system on campus.",
-      "localAngle": "The story directly impacts University of Limerick students and the wider Limerick housing and academic community.",
-      "section": "News",
-      "importance": 4,
-      "positivity": 3,
-      "originalTitle": "UL Student Life Executive writes to Dáil to address housing crisis",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/politics/ul-student-life-executive-writes-to-dail-to-address-housing-crisis/",
-      "publishedAt": "Wed, 04 Nov 2026 19:00:31 +0000",
-      "rewrittenAt": "2026-11-04T20:23:43.218Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/IMG_1957_Dearbhla-Parry-scaled.jpg",
-      "imageCheckedAt": "2026-11-04T20:24:18.731Z"
+    "9450143": {
+      "skipped": true,
+      "duplicateOf": "9384832",
+      "rewrittenAt": "2026-12-04T21:28:50.315Z"
     },
-    "https://www.limerickpost.ie/?p=362762": {
-      "headline": "Dr Rachel Mullaly Appointed Consultant Neonatologist at University Maternity Hospital Limerick",
-      "summary": "HSE Mid West has appointed Dr Rachel Mullaly as a Consultant Neonatologist at University Maternity Hospital Limerick, bringing the regional total to seven specialists. The role will enhance neonatal care following last year's €9.7 million upgrade to the facility's intensive care unit.",
-      "story": "University Maternity Hospital Limerick (UMHL) has welcomed Dr Rachel Mullaly as its newest Consultant Neonatologist, bolstering specialist care for newborn babies and their families across the region.\n\nHer appointment brings the total number of consultant neonatologists operating across the Mid West to seven. Dr Mullaly is an active researcher who regularly presents her clinical work at national and international medical meetings.\n\nThe appointment follows a major €9.7 million investment in Limerick's neonatal facilities, which saw the completion of a two-storey extension and comprehensive refurbishment at the hospital's Neonatal Intensive Care Unit in 2025.",
-      "localAngle": "The appointment directly expands specialist newborn healthcare services at University Maternity Hospital Limerick for families across the Mid West region.",
+    "9450516": {
+      "headline": "Vehicle Fleet Concerns Raised at Inquest into Private Sean Rooney's Death",
+      "summary": "An inquest into the death of Private Sean Rooney has heard testimony regarding potential issues with the Defence Forces vehicle fleet.",
+      "story": "A former Irish Defence Forces Sergeant, who was responsible for a fleet of 120 vehicles, provided testimony at the inquest. Further details can be read in the original report from the Limerick Leader.",
+      "localAngle": "The inquest proceedings are of national and local interest to readers following the ongoing inquiries into the death of Private Sean Rooney.",
       "section": "News",
-      "importance": 4,
-      "positivity": 4,
-      "originalTitle": "New Consultant Neonatologist for UMHL",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/04/new-consultant-neonatologist-for-umhl/",
-      "publishedAt": "Wed, 04 Nov 2026 18:00:10 +0000",
-      "rewrittenAt": "2026-11-04T20:24:09.813Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Dr-Rachel-Mullaly.png",
-      "imageCheckedAt": "2026-11-04T20:24:19.438Z"
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Seán Rooney inquest hears of concerns over potential issues with vehicle fleet",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/sean-rooney-inquest-hears-of-concerns-over-potential-issues-with-vehicle-fleet-9450516",
+      "publishedAt": "Fri, 04 Dec 2026 18:02:39 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/04/18/cs-1a78d0ca-ef71-4ff4-af47-9131749b8df5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-04T21:29:55.570Z"
+    },
+    "9455567": {
+      "skipped": true,
+      "duplicateOf": "9437674",
+      "rewrittenAt": "2026-12-04T21:28:50.314Z"
     },
     "https://www.limerickpost.ie/?p=362851": {
       "skipped": true,
@@ -24698,6 +24666,38 @@
       "rewrittenAt": "2026-12-04T17:57:43.550Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/TA-NaRR-web-Reflective-Glasses-.jpg",
       "imageCheckedAt": "2026-12-04T17:58:27.213Z"
+    },
+    "https://www.limerickpost.ie/?p=364411": {
+      "headline": "Limerick Childcare Committee kicks off festive season with annual Christmas party",
+      "summary": "Childcare workers and representatives from across the county gathered for the Limerick Childcare Committee's annual Christmas celebration, marking the start of the festive season.",
+      "story": "The Limerick Childcare Committee officially welcomed the festive season this week by hosting its annual Christmas party for childcare professionals from across the county.\n\nThe seasonal gathering brought together staff, local afterschool providers, and preschool representatives from various corners of Limerick. Among those attending the event were Catronia Sheehy, Heather Leonard, and Rosie Moore representing the Limerick Childcare Committee.\n\nStaff from Ballykennedy Afterschool—including Emma Hanly, Aine O'Connor, and Aoife Kelly—were also present at the celebration. Representatives from Little Wonders in Newcastle West and Dromtrasna Pre School joined colleagues for the seasonal festivities, with photographs capturing attendees including Amy Maginer, Eleanor O'Sullivan, Jennifer Leahy, Becky Griffin, Sinead Dillane, and Janet Quirke.\n\nAdditional groups of local childcare providers, including Sinead Fitzgerald, Gillian Cusack, Emma Swexton, Deirdre Conroy, Jenny Hogan, and Louise Ryan, were also in attendance at the annual event, which was photographed by Brendan Gleeson.",
+      "localAngle": "The event brought together childcare professionals and facility workers from communities across County Limerick to mark the beginning of the Christmas season.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Childcare committee Christmas party",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/04/limerick-in-photos-childcare-committee-christmas-party/",
+      "publishedAt": "Fri, 04 Dec 2026 21:00:04 +0000",
+      "rewrittenAt": "2026-12-04T21:29:30.856Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Childcare-Committee-Christmas-Party-8-525x420.jpg",
+      "imageCheckedAt": "2026-12-04T21:30:08.571Z"
+    },
+    "https://www.limerickpost.ie/?p=364627": {
+      "headline": "Limerick GAA Fans Drive Munster Hurling Gate Receipts to €8.4 Million",
+      "summary": "Limerick supporters accounted for 85 per cent of Munster Senior Hurling Championship gate receipts in 2026, helping drive total income to €8.4 million. The bumper figures will see €1.8 million returned across the province through the Club Development Fund, with seven Limerick clubs sharing in the allocation.",
+      "story": "Supporters of hurling kingpins Limerick played a massive role in swelling Munster Senior Hurling Championship gate receipts to an impressive €8.4 million in 2026. The phenomenal turnout by the county's fans accounted for 85 per cent of all such income for the provincial competition.\n\nFrom this revenue, the Council will return €1.8 million across the province through its Club Development Fund. A total of seven clubs across Limerick are set to benefit directly from the fund allocations.\n\nGlenroe and Mountcollins are each set to receive €40,000. Meanwhile, grants of €20,000 have been allocated to Ballylanders, Crecora/Mainster, Croom, Patrickswell, and St Senan’s.\n\nOn the pitch, the defending champions will soon turn their attention to early-season competitions. Holders Limerick will face away to Clare in Tulla on January 3 and host Kerry in Rathkeale on January 8 in the Munster Senior Hurling League, with the final pencilled in for January 16. In football, Limerick will face Tipperary away and Waterford at home inside five days early next month in the McGrath Cup.",
+      "localAngle": "Local hurling fans drove 85 per cent of Munster Championship gate receipts, directly securing €180,000 in club development funding across seven Limerick clubs.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "Limerick fans help swell GAA receipts",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/04/limerick-fans-help-swell-gaa-receipts/",
+      "publishedAt": "Fri, 04 Dec 2026 19:30:36 +0000",
+      "rewrittenAt": "2026-12-04T21:29:41.083Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/11/money-cash-markus-spiske-pl_HXNkyFmw-unsplash-scaled.jpg",
+      "imageCheckedAt": "2026-12-04T21:30:09.133Z"
     }
   }
 }
