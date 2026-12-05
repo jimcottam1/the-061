@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-05T17:53:58.551Z",
-    "totalArticles": 27
+    "lastScrape": "2026-12-05T21:15:22.505Z",
+    "totalArticles": 23
   },
   "articles": {
     "9295963": {
@@ -123,18 +123,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-08T15:54:30.436Z"
     },
-    "9324774": {
-      "id": "9324774",
-      "title": "New book explores history of Limerick Greenway",
-      "link": "https://www.limerickleader.ie/whats-on/arts-and-entertainment/new-book-explores-history-of-limerick-greenway-9324774",
-      "description": "The book is an account of a 678-kilometre walk from the Dingle Peninsula in Kerry to Burr Point in Co. Down and an exploration of the history of land access and ownership in Ireland",
-      "pubDate": "Thu, 05 Nov 2026 19:00:38 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/02/14/23/02.jpg?width=1200&auto=webp&trim=522%2C0%2C774%2C0",
-      "imageCredit": "Tim Hannigan",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T20:35:55.182Z"
-    },
     "9325432": {
       "id": "9325432",
       "title": "PICTURES: Huge crowds attend 92nd running of point to point meeting in Limerick",
@@ -243,18 +231,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-08T18:19:09.941Z"
     },
-    "9332001": {
-      "id": "9332001",
-      "title": "PICTURES: Mungret Regional and Geraldines lock horns in LDL clash",
-      "link": "https://www.limerickleader.ie/sport/soccer/junior-soccer/pictures-mungret-regional-and-geraldines-lock-horns-in-ldl-clash-9332001",
-      "description": "There was just the single Premier League tie over the weekend when Geraldines took  on Mungret Regional in Garryowen",
-      "pubDate": "Thu, 05 Nov 2026 20:30:29 GMT",
-      "author": "By Photographer Brendan Gleeson",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/11/06/MixCollage-05-Nov-2026-11-19-AM-8865.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T20:35:55.182Z"
-    },
     "9332081": {
       "id": "9332081",
       "title": "PICTURES: John the Baptist take on St Flannan's in Harty Cup clash",
@@ -291,30 +267,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-06T12:52:51.734Z"
     },
-    "9332939": {
-      "id": "9332939",
-      "title": "PICTURES: Leading political figures attend funeral of Limerick's Gerry Collins",
-      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-leading-political-figures-attend-funeral-of-limericks-gerry-collins-9332939",
-      "description": "Political leaders and local mourners gathered at The Church of The Assumption in Abbeyfeale to bid farewell to Limerick's Gerry Collins",
-      "pubDate": "Thu, 05 Nov 2026 18:00:28 GMT",
-      "author": "Photographer Brendan Gleeson",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/15/05/MixCollage-05-Nov-2026-02-59-PM-1169-69dd2a14.jpeg?width=1200&auto=webp&trim=60%2C0%2C60%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T20:35:55.182Z"
-    },
-    "9332966": {
-      "id": "9332966",
-      "title": "Calls for minister to intervene with funding for Limerick CCTV centre",
-      "link": "https://www.limerickleader.ie/news/calls-for-minister-to-intervene-with-funding-for-limerick-cctv-centre-9332966",
-      "description": "The CCTV monitoring centre in Moyross, Limerick will close before Christmas if funding is not secured",
-      "pubDate": "Thu, 05 Nov 2026 17:30:06 GMT",
-      "author": "Sandra Quinn",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/01/17/39/ilim-Moyross-Community-Enterprise-Centre-19-3-26-2.jpeg?width=1200&auto=webp&trim=0%2C51%2C0%2C51",
-      "imageCredit": ".",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T20:35:55.182Z"
-    },
     "9333048": {
       "id": "9333048",
       "title": "Case questioning the integrity of GoSafe dismissed in Limerick court",
@@ -350,17 +302,6 @@
       "imageCredit": "KMPD",
       "source": "limerickleader",
       "scrapedAt": "2026-11-09T13:49:23.333Z"
-    },
-    "9333567": {
-      "id": "9333567",
-      "title": "Defence Minister ‘extremely concerned’ over bomb hoaxes ahead of EU meeting",
-      "link": "https://www.limerickleader.ie/national/defence-minister-extremely-concerned-over-bomb-hoaxes-ahead-of-eu-meeting-9333567",
-      "description": "Next week will see the largest policing and security operation in Ireland’s history as it hosts around 55 heads of state.",
-      "pubDate": "Thu, 05 Nov 2026 18:23:16 GMT",
-      "author": "Mícheál Ó Scannáil and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/18/cs-ff77844d-06d8-4ada-b240-567b84ff0654.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T20:35:55.182Z"
     },
     "9333791": {
       "id": "9333791",
@@ -3197,6 +3138,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-18T17:56:23.683Z"
     },
+    "9359939": {
+      "id": "9359939",
+      "title": "Unearthing ‘Club Crypto’ - Limerick’s youth disco in a church crypt",
+      "link": "https://www.limerickleader.ie/news/nostalgia/unearthing-club-crypto-limericks-youth-disco-in-a-church-crypt-9359939",
+      "description": "While St Michael’s Church stands tall beside People’s Park,  what lies beneath it is just as interesting",
+      "pubDate": "Sat, 05 Dec 2026 20:00:27 GMT",
+      "author": "Conor Curran and Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/12/59/Crypt-under-St-Michaels.jpeg?width=1200&auto=webp&trim=79%2C2%2C42%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-05T21:15:09.845Z"
+    },
     "9359983": {
       "id": "9359983",
       "title": "Sister of boy killed by Omagh bomb speaks of ‘deep hurt’ at lack of Irish probe",
@@ -5032,6 +4984,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-29T17:39:07.060Z"
     },
+    "9378423": {
+      "id": "9378423",
+      "title": "PICTURES: Limerick Mental Health marks one year at Solace Café",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-mental-health-marks-one-year-at-solace-cafe-9378423",
+      "description": "Limerick Mental Health Association celebrated one year of community, connection, and support at Solace Cafe just off Sarsfield Bridge",
+      "pubDate": "Sat, 05 Dec 2026 21:00:26 GMT",
+      "author": "Adrian Butler",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/12/55/ilim-Limerick-mental-Health-Assoc-one-year-anniversary-at-Solace-Cafe-26-11-26-2-8623d890.jpeg?width=1200&auto=webp&trim=0%2C1%2C197%2C0",
+      "imageCredit": "Adrian Butler",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-05T21:15:09.845Z"
+    },
     "9378801": {
       "id": "9378801",
       "title": "Uisce Éireann opens first-ever national laboratory in Limerick",
@@ -6265,46 +6229,6 @@
       "imageCredit": "Brendan Gleeson",
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T17:53:48.067Z"
-    },
-    "https://www.limerickpost.ie/?p=362834": {
-      "id": "https://www.limerickpost.ie/?p=362834",
-      "title": "New novel from Limerick author launched",
-      "link": "https://www.limerickpost.ie/2026/11/05/new-novel-from-limerick-author-launched/",
-      "description": "A NEW novel by County Limerick author Pat McLoughlin was launched at the Longcourt House Hotel in Newcastle West, by Culture Minister Patrick O’Donovan. The Minister addressed a packed house at the launch, which saw an enthusiastic turnout for McLoughlin. The new novel Retribution – When Justice is Not Enough – casts a quizzical eye [&#8230;]\nThe post New novel from Limerick author launched appeared first on Limerick Post.",
-      "pubDate": "Thu, 05 Nov 2026 18:00:56 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-05T20:35:54.457Z"
-    },
-    "https://www.limerickpost.ie/?p=362876": {
-      "id": "https://www.limerickpost.ie/?p=362876",
-      "title": "Huge crowd turn out to bid farewell to political giant",
-      "link": "https://www.limerickpost.ie/2026/11/05/huge-crowd-turn-out-to-bid-farewell-to-political-giant/",
-      "description": "THE CHURCH in Abbeyfeale was packed this morning as the much loved Gerard &#8220;Gerry&#8221; Collins was laid to rest. Taoiseach Michael Martin was among the many dignitaries who attended the concelebrated Mass in the Church of the Assumption to offer condolences to the late TD and MEP&#8217;s family. The huge gathering was told by chief [&#8230;]\nThe post Huge crowd turn out to bid farewell to political giant appeared first on Limerick Post.",
-      "pubDate": "Thu, 05 Nov 2026 17:36:25 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-05T20:35:54.457Z"
-    },
-    "https://limerickvoice.com/?p=53490": {
-      "id": "https://limerickvoice.com/?p=53490",
-      "title": "BREAKING: Man arrested on suspicion of Moyross murder",
-      "link": "https://limerickvoice.com/news/man-arrested-on-suspicion-of-moyross-murder/",
-      "description": "Community of Moyross rally around family of missing Limerick woman. A MAN was yesterday confirmed to have been arrested for the suspected murder of Carrie Mullane (39).  The 39-year-old mother of four was last seen travelling to Enniskillen, County Fermanagh, on October 10.   In a statement on November 3, the PSNI confirmed that a 35-year-old man [&#8230;]\nThe post BREAKING: Man arrested on suspicion of Moyross murder appeared first on .",
-      "pubDate": "Thu, 05 Nov 2026 18:37:14 +0000",
-      "author": "Khushi Verma",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-05T20:35:56.025Z"
-    },
-    "https://limerickvoice.com/?p=53495": {
-      "id": "https://limerickvoice.com/?p=53495",
-      "title": "UL Journalism student to release third single with metal band",
-      "link": "https://limerickvoice.com/features/ul-journalism-student-to-release-third-single-with-metal-band/",
-      "description": "Local band Misery Goblin to release third single this Friday, November 3.  FIRST Year Journalism and Digital Communications student Danny Lysaght is set to release third studio single with their heavy metal band, Misery Goblin. The single, titled ‘Crossroads of Time,’ will release tomorrow, November 3, on all streaming platforms, with a music video release [&#8230;]\nThe post UL Journalism student to release third single with metal band appeared first on .",
-      "pubDate": "Thu, 05 Nov 2026 18:00:08 +0000",
-      "author": "Rohan Coleman",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-05T20:35:56.025Z"
     },
     "https://www.limerickpost.ie/?p=362860": {
       "id": "https://www.limerickpost.ie/?p=362860",
@@ -10755,6 +10679,26 @@
       "author": "Bernie English",
       "source": "limerickpost",
       "scrapedAt": "2026-12-05T17:53:47.743Z"
+    },
+    "https://www.limerickpost.ie/?p=364477": {
+      "id": "https://www.limerickpost.ie/?p=364477",
+      "title": "LIMERICK IN PHOTOS: Another top Twilight Thursday in Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/05/limerick-in-photos-another-top-twilight-thursday-in-limerick/",
+      "description": "CROWDS turned out on Shannonside for another top Twilight Thursday in Limerick. From Ladies Night by the Holman Lee Fashion Agency to art at Studio Saol, there was no shortage of fun for culture vultures.\nThe post LIMERICK IN PHOTOS: Another top Twilight Thursday in Limerick appeared first on Limerick Post.",
+      "pubDate": "Sat, 05 Dec 2026 21:00:55 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-05T21:15:09.554Z"
+    },
+    "https://www.limerickpost.ie/?p=364533": {
+      "id": "https://www.limerickpost.ie/?p=364533",
+      "title": "Christmas gift for Moyross from shopping chain",
+      "link": "https://www.limerickpost.ie/2026/12/05/christmas-gift-for-moyross-from-shopping-chain/",
+      "description": "TESCO has selected the 20 recipients of its €100,000 Lighting Up Christmas Fund, with Moyross Community Enterprise Centre in  Limerick chosen to receive €5,000 to help bring the magic of Christmas to its local community. Moyross Community Enterprise Centre plans to purchase and install reusable, energy-efficient and weather-resistant Christmas lights around the community centre and [&#8230;]\nThe post Christmas gift for Moyross from shopping chain appeared first on Limerick Post.",
+      "pubDate": "Sat, 05 Dec 2026 18:00:07 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-05T21:15:09.554Z"
     }
   },
   "rewritten": {
@@ -10927,23 +10871,6 @@
       "imageCredit": "Mark Bourke",
       "rewrittenAt": "2026-11-08T15:55:42.238Z"
     },
-    "9324774": {
-      "headline": "New publication delves into Limerick Greenway history",
-      "summary": "A newly released book examines the history of the Limerick Greenway alongside a 678-kilometre walk across Ireland.",
-      "story": "The Limerick Leader reports that a new book explores the history of the Limerick Greenway as part of an account of a 678-kilometre walk from the Dingle Peninsula in Kerry to Burr Point in Co. Down, while also exploring the history of land access and ownership in Ireland.",
-      "localAngle": "The book features an exploration of the history of the Limerick Greenway.",
-      "section": "Arts & Culture",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "New book explores history of Limerick Greenway",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/whats-on/arts-and-entertainment/new-book-explores-history-of-limerick-greenway-9324774",
-      "publishedAt": "Thu, 05 Nov 2026 19:00:38 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/02/14/23/02.jpg?width=1200&auto=webp&trim=522%2C0%2C774%2C0",
-      "imageCredit": "Tim Hannigan",
-      "rewrittenAt": "2026-11-05T20:37:01.189Z"
-    },
     "9325432": {
       "headline": "Large crowds turn out for Rathcannon point to point racing",
       "summary": "Large crowds gathered at Rathcannon, Athlacca, on Sunday for the 92nd running of the Bruff Point to Point meeting in sunny conditions.",
@@ -11085,23 +11012,6 @@
       "imageCredit": "PICTURE: BRIAN MCEVOY",
       "rewrittenAt": "2026-11-08T18:19:47.629Z"
     },
-    "9332001": {
-      "headline": "Mungret Regional face Geraldines in Limerick District League action",
-      "summary": "Mungret Regional and Geraldines met in the sole Premier League fixture over the weekend.",
-      "story": "Photographs capture the action from the recent Limerick District League clash between Mungret Regional and Geraldines in Garryowen.",
-      "localAngle": "The match took place locally in Garryowen as part of the Limerick District League.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "PICTURES: Mungret Regional and Geraldines lock horns in LDL clash",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/soccer/junior-soccer/pictures-mungret-regional-and-geraldines-lock-horns-in-ldl-clash-9332001",
-      "publishedAt": "Thu, 05 Nov 2026 20:30:29 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/11/06/MixCollage-05-Nov-2026-11-19-AM-8865.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "rewrittenAt": "2026-11-05T20:36:51.139Z"
-    },
     "9332081": {
       "skipped": true,
       "duplicateOf": "9330832",
@@ -11128,28 +11038,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/15/52/Doon-Tidy-Towns-Limerick-City-County-Council-receives-their-award-in-the-Population-3001-000-categor.webp?width=1200&auto=webp&trim=64%2C22%2C32%2C101",
       "imageCredit": "Andres Poveda",
       "rewrittenAt": "2026-11-06T12:56:10.983Z"
-    },
-    "9332939": {
-      "skipped": true,
-      "duplicateOf": "9330751",
-      "rewrittenAt": "2026-11-05T20:36:45.371Z"
-    },
-    "9332966": {
-      "headline": "Moyross CCTV centre faces Christmas closure without urgent funding",
-      "summary": "Calls are being made for a minister to intervene and provide funding to prevent the closure of the Moyross CCTV monitoring centre before Christmas.",
-      "story": "The CCTV monitoring centre in Moyross faces closure before Christmas unless funding is secured, prompting calls for ministerial intervention. Readers can view the original article on the Limerick Leader website.",
-      "localAngle": "The impending closure directly impacts the Moyross area and CCTV monitoring operations within Limerick.",
-      "section": "News",
-      "importance": 4,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Calls for minister to intervene with funding for Limerick CCTV centre",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/calls-for-minister-to-intervene-with-funding-for-limerick-cctv-centre-9332966",
-      "publishedAt": "Thu, 05 Nov 2026 17:30:06 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/01/17/39/ilim-Moyross-Community-Enterprise-Centre-19-3-26-2.jpeg?width=1200&auto=webp&trim=0%2C51%2C0%2C51",
-      "imageCredit": ".",
-      "rewrittenAt": "2026-11-05T20:38:23.084Z"
     },
     "9333048": {
       "headline": "Kilmallock District Court Dismisses GoSafe Speed Detection Case",
@@ -11201,11 +11089,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/16/53/Untitled-design-(22)-Lucia-Quinlivan.jpeg?width=1200&auto=webp&trim=0%2C29%2C0%2C29",
       "imageCredit": "KMPD",
       "rewrittenAt": "2026-11-09T13:53:00.460Z"
-    },
-    "9333567": {
-      "skipped": true,
-      "duplicateOf": "9328770",
-      "rewrittenAt": "2026-11-05T20:36:45.370Z"
     },
     "9333791": {
       "headline": "Dublin to Rome Aer Lingus flight diverted following bomb threat",
@@ -14476,6 +14359,22 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/16/cs-876b4f99-fbc3-44b3-9fa0-ac5ba278f586.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-11-18T17:58:31.373Z"
     },
+    "9359939": {
+      "headline": "Exploring Club Crypto: The youth disco located in a Limerick church crypt",
+      "summary": "A new feature explores Club Crypto, a youth disco situated in the crypt beneath St Michael’s Church near People’s Park.",
+      "story": "While St Michael's Church stands tall beside People's Park, a feature by the Limerick Leader highlights the interesting space that lies beneath it known as 'Club Crypto'.",
+      "localAngle": "The article explores the history and presence of Club Crypto located beneath St Michael's Church beside People's Park in Limerick.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Unearthing ‘Club Crypto’ - Limerick’s youth disco in a church crypt",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/nostalgia/unearthing-club-crypto-limericks-youth-disco-in-a-church-crypt-9359939",
+      "publishedAt": "Sat, 05 Dec 2026 20:00:27 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/12/59/Crypt-under-St-Michaels.jpeg?width=1200&auto=webp&trim=79%2C2%2C42%2C0",
+      "rewrittenAt": "2026-12-05T21:16:00.998Z"
+    },
     "9359983": {
       "skipped": true,
       "duplicateOf": "9355841",
@@ -16673,6 +16572,23 @@
       "duplicateOf": "9374459",
       "rewrittenAt": "2026-11-29T17:39:34.096Z"
     },
+    "9378423": {
+      "headline": "Solace Café Marks First Anniversary Supporting Limerick Mental Health",
+      "summary": "Limerick Mental Health Association has celebrated its first year of providing community support at the Solace Café near Sarsfield Bridge.",
+      "story": "The Limerick Mental Health Association marked one year of community, connection, and support at the Solace Cafe. Readers can view pictures of the anniversary milestone in the full article on the Limerick Leader.",
+      "localAngle": "The anniversary event took place at the Solace Café located just off Sarsfield Bridge in Limerick city.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Limerick Mental Health marks one year at Solace Café",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-mental-health-marks-one-year-at-solace-cafe-9378423",
+      "publishedAt": "Sat, 05 Dec 2026 21:00:26 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/12/55/ilim-Limerick-mental-Health-Assoc-one-year-anniversary-at-Solace-Cafe-26-11-26-2-8623d890.jpeg?width=1200&auto=webp&trim=0%2C1%2C197%2C0",
+      "imageCredit": "Adrian Butler",
+      "rewrittenAt": "2026-12-05T21:15:51.989Z"
+    },
     "9378801": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364338",
@@ -18016,59 +17932,6 @@
       "skipped": true,
       "duplicateOf": "9388141",
       "rewrittenAt": "2026-12-05T17:54:13.130Z"
-    },
-    "https://www.limerickpost.ie/?p=362876": {
-      "skipped": true,
-      "duplicateOf": "9330751",
-      "rewrittenAt": "2026-11-05T20:36:45.371Z"
-    },
-    "https://limerickvoice.com/?p=53490": {
-      "headline": "Moyross Man Arrested as Missing Person Probe Becomes Murder Investigation",
-      "summary": "A 35-year-old man remains in custody in Northern Ireland following his arrest over the suspected murder of missing Limerick mother-of-four Carrie Mullane. The 39-year-old was last seen travelling to Enniskillen on October 10.",
-      "story": "A 35-year-old man has been arrested on suspicion of the murder of Carrie Mullane, a 39-year-old mother of four from Moyross who was reported missing nearly four weeks ago. Detectives questioning the suspect were granted an additional 36 hours by a court to continue their inquiries.\n\nMs Mullane was last seen on October 10 while travelling to Enniskillen, County Fermanagh. Police in Northern Ireland confirmed the arrest following a shift in the investigation from a missing-person case to a suspected murder inquiry. Detective Superintendent Richard Thornton from the PSNI’s Serious Crime Branch noted that her disappearance was \"extremely out of character,\" as she was accustomed to being in daily contact with family and friends.\n\nMuddying the tragedy for her relatives, Ms Mullane's sister Sandra travelled to Northern Ireland to liaise with police, while her son Jayden shared a public plea online. The Moyross community rallied around the family on Tuesday evening, November 3, holding a vigil to show solidarity.\n\nGardaí are appealing to anyone with CCTV or dashcam footage from the Wellington Road or Trasna Park areas between 8.30pm and 10pm on October 10 to contact emergency services on 999 or 112.",
-      "localAngle": "The victim is a mother of four from Moyross whose disappearance and suspected murder has deeply impacted the local Limerick community.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "originalTitle": "BREAKING: Man arrested on suspicion of Moyross murder",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/news/man-arrested-on-suspicion-of-moyross-murder/",
-      "publishedAt": "Thu, 05 Nov 2026 18:37:14 +0000",
-      "rewrittenAt": "2026-11-05T20:37:10.093Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/image-by-PSNI_Khushi-Verma.jpg",
-      "imageCheckedAt": "2026-11-05T20:38:23.605Z"
-    },
-    "https://www.limerickpost.ie/?p=362834": {
-      "headline": "Culture Minister Patrick O’Donovan launches Pat McLoughlin's new novel in Newcastle West",
-      "summary": "County Limerick author Pat McLoughlin has launched his new crime novel, Retribution – When Justice is Not Enough, at the Longcourt House Hotel. All profits from the book will be donated to Friends of St Ita’s Hospital.",
-      "story": "County Limerick author Pat McLoughlin launched his latest novel to a packed house at the Longcourt House Hotel in Newcastle West. Minister for Culture Patrick O’Donovan officially launched the book at the well-attended local event.\n\nTitled Retribution – When Justice is Not Enough, the new novel explores the themes of crime and punishment in Ireland. The launch event featured a dynamic reading of the book’s opening chapter delivered by actor Johnny Corkery.\n\nAll profits generated from the sale of the new novel will be donated directly to Friends of St Ita’s Hospital in Newcastle West.",
-      "localAngle": "The book was launched in Newcastle West by local TD and Culture Minister Patrick O’Donovan, with all proceeds benefiting Friends of St Ita’s Hospital.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "New novel from Limerick author launched",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/05/new-novel-from-limerick-author-launched/",
-      "publishedAt": "Thu, 05 Nov 2026 18:00:56 +0000",
-      "rewrittenAt": "2026-11-05T20:37:28.676Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/New-novel-Minister-Patrick-ODonovan.jpg",
-      "imageCheckedAt": "2026-11-05T20:38:24.721Z"
-    },
-    "https://limerickvoice.com/?p=53495": {
-      "headline": "UL Student and Metal Band Misery Goblin Release Third Single",
-      "summary": "First-year UL journalism student Danny Lysaght has released a new heavy metal single titled 'Crossroads of Time' with their band Misery Goblin, alongside plans for future demo recordings and studio work.",
-      "story": "A first-year Journalism and Digital Communications student at the University of Limerick has released their third studio single with local heavy metal band Misery Goblin.\n\nFronted by vocalist Danny Lysaght alongside bandmates Luke O’Donovan on guitar, Ollie McFall on bass, and Lucy Fitzgibbon on drums, the group dropped their latest track, 'Crossroads of Time,' across all streaming platforms accompanied by a music video. The single was produced by Anthony Monahan and Richard Dowling. Since settling into their current lineup and sound in February 2026, Lysaght says the band has moved away from sprawling, ten-minute tracks like 2025's 'Tentacles of Doom' in favor of snappier death metal arrangements. “The main thing that I’ve taken to heart is the importance of conciseness in writing,” Lysaght said, noting how their UL studies have influenced the band's tighter new material.\n\nFollowing the release, Misery Goblin plans to record an album of raw demo tracks during rehearsal sessions to capture their live sound, alongside upcoming studio sessions to record earlier material from the band's formative era. The group also expects to return to live performances soon.\n\nIn addition to fronting the band, Lysaght recently released a solo album titled 'Gelatinous Chemical Sludge' under the moniker QBL, exploring a musical vision free from genre constraints.",
-      "localAngle": "The band features local Limerick musicians, with the frontman studying journalism at the University of Limerick.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "UL Journalism student to release third single with metal band",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/features/ul-journalism-student-to-release-third-single-with-metal-band/",
-      "publishedAt": "Thu, 05 Nov 2026 18:00:08 +0000",
-      "rewrittenAt": "2026-11-05T20:37:38.099Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/55583431187_01152ac79f_b_ULStudentROHAN.COLEM_.jpg",
-      "imageCheckedAt": "2026-11-05T20:38:25.302Z"
     },
     "https://limerickvoice.com/?p=53549": {
       "skipped": true,
@@ -24185,6 +24048,38 @@
       "rewrittenAt": "2026-12-05T17:54:28.539Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Double-graduate.jpg",
       "imageCheckedAt": "2026-12-05T17:54:37.312Z"
+    },
+    "https://www.limerickpost.ie/?p=364477": {
+      "headline": "Crowds pack Limerick streets for Twilight Thursday festivities",
+      "summary": "Shoppers and culture enthusiasts turned out across Shannonside for the latest Twilight Thursday event. Activities included a Holman Lee Fashion Agency fashion show at the Red Hen and festive visits at the Milk Market.",
+      "story": "Limerick city centre came alive with activity as crowds turned out for the latest Twilight Thursday event, drawing culture lovers and shoppers to Shannonside.\n\nThe evening's packed itinerary featured a stylish Ladies Night hosted by the Holman Lee Fashion Agency at the Red Hen, where Asta Lee presented her models to eager onlookers.\n\nElsewhere across the city, locals enjoyed local art exhibitions at Studio Saol and festive scenes at the Milk Market, where families caught up with Santa for photos during the vibrant evening programme.",
+      "localAngle": "The event brought a vibrant evening of fashion and culture to locations across Limerick city centre, including the Milk Market and the Red Hen.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Another top Twilight Thursday in Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/05/limerick-in-photos-another-top-twilight-thursday-in-limerick/",
+      "publishedAt": "Sat, 05 Dec 2026 21:00:55 +0000",
+      "rewrittenAt": "2026-12-05T21:15:43.639Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/KRB-26-11-2026-LCCC-Twilight-Thursday-1047.jpg",
+      "imageCheckedAt": "2026-12-05T21:16:10.837Z"
+    },
+    "https://www.limerickpost.ie/?p=364533": {
+      "headline": "Moyross Community Enterprise Centre Secures €5,000 Tesco Christmas Fund Grant",
+      "summary": "Moyross Community Enterprise Centre has been awarded €5,000 from Tesco's Lighting Up Christmas Fund to install festive lights. The funding will provide a free holiday display expected to benefit around 1,000 local residents.",
+      "story": "Moyross Community Enterprise Centre in Limerick has been chosen to receive a €5,000 grant as part of Tesco Ireland's €100,000 Lighting Up Christmas Fund.\n\nThe local centre is one of 20 recipients selected nationwide to receive funding aimed at bringing festive displays to their areas. Moyross plans to use the money to purchase and install reusable, energy-efficient, and weather-resistant Christmas lights around the community centre and suitable surrounding locations.\n\nThe free display is designed to benefit children, families, older residents, and individuals experiencing loneliness or financial disadvantage. Organizers estimate that the holiday lights will reach approximately 1,000 people across Moyross and the surrounding area.",
+      "localAngle": "The funding directly benefits residents in the Moyross area of Limerick by providing a community Christmas light display.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Christmas gift for Moyross from shopping chain",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/05/christmas-gift-for-moyross-from-shopping-chain/",
+      "publishedAt": "Sat, 05 Dec 2026 18:00:07 +0000",
+      "rewrittenAt": "2026-12-05T21:16:10.386Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Moyross-grant-CommunityFundTesco_116.jpg",
+      "imageCheckedAt": "2026-12-05T21:16:11.513Z"
     }
   }
 }
