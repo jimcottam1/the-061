@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-05T14:14:16.706Z",
-    "totalArticles": 29
+    "lastScrape": "2026-12-05T17:53:58.551Z",
+    "totalArticles": 27
   },
   "articles": {
     "9295963": {
@@ -86,17 +86,6 @@
       "imageCredit": "Carl Friedrik x Hackett London",
       "source": "limerickleader",
       "scrapedAt": "2026-11-24T15:44:53.385Z"
-    },
-    "9318583": {
-      "id": "9318583",
-      "title": "Burglar couldn't fit in Limerick rugby experience window so got woman on street to do it",
-      "link": "https://www.limerickleader.ie/news/crime-courts/burglar-couldnt-fit-in-limerick-rugby-experience-window-so-got-woman-on-street-to-do-it-9318583",
-      "description": "Kenneth Sheehan is also charged with robbery of a ‘vulnerable’ man who had autism and Asperger’s syndrome",
-      "pubDate": "Thu, 05 Nov 2026 17:00:54 GMT",
-      "author": "Ellie McCarthy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/22/15/iconic-upload-2024_04_16-ilim_International_Rugby_Experience_16-4-24_2-1713277886404.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T17:18:07.368Z"
     },
     "9320896": {
       "id": "9320896",
@@ -254,18 +243,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-08T18:19:09.941Z"
     },
-    "9331813": {
-      "id": "9331813",
-      "title": "Councillors condemn 'vile' comments slating Limerick minister Patrick O'Donovan",
-      "link": "https://www.limerickleader.ie/news/politics/councillors-condemn-vile-comments-slating-limerick-minister-patrick-odonovan-9331813",
-      "description": "Limerick councillors have condemned 'vile' comments made about Minister Patrick O'Donovan on social media, with one councillor saying he knows what it's like to not be in the best of health and 'politics just doesn't come into it'",
-      "pubDate": "Thu, 05 Nov 2026 15:11:03 GMT",
-      "author": "Mark Cusack",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/23/9/15/KRB-14-09-2026-Castleconnell-Boat-Club-1031.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Kieran Ryan-Benson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T17:18:07.369Z"
-    },
     "9332001": {
       "id": "9332001",
       "title": "PICTURES: Mungret Regional and Geraldines lock horns in LDL clash",
@@ -290,17 +267,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-06T19:55:35.567Z"
     },
-    "9332388": {
-      "id": "9332388",
-      "title": "Shannon Airport operating 'as normal' as bomb threats ground planes across Europe",
-      "link": "https://www.limerickleader.ie/news/shannon-airport-operating-as-normal-as-bomb-threats-ground-planes-across-europe-9332388",
-      "description": "One of the flights affected was travelling from Dublin to Rome when it was diverted to an airfield in northern France",
-      "pubDate": "Thu, 05 Nov 2026 13:45:57 GMT",
-      "author": "David Hurley",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/01/19/32/Shannon-Airport.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T17:18:07.369Z"
-    },
     "9332732": {
       "id": "9332732",
       "title": "Council set to sell renovated homes in Limerick town for nearly €1m",
@@ -312,17 +278,6 @@
       "imageCredit": "LCCC",
       "source": "limerickleader",
       "scrapedAt": "2026-11-13T17:07:40.888Z"
-    },
-    "9332832": {
-      "id": "9332832",
-      "title": "World facing ‘moment of deep crisis’, warns Micheal Martin",
-      "link": "https://www.limerickleader.ie/national/world-facing-moment-of-deep-crisis-warns-micheal-martin-9332832",
-      "description": "The Taoiseach made the comments as he addressed the Business Post Economic Outlook Forum 2026 in Dublin.",
-      "pubDate": "Thu, 05 Nov 2026 14:53:12 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/14/cs-427668c9-dd64-4f88-ad4c-bacc4b1116b9.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T17:18:07.369Z"
     },
     "9332907": {
       "id": "9332907",
@@ -395,17 +350,6 @@
       "imageCredit": "KMPD",
       "source": "limerickleader",
       "scrapedAt": "2026-11-09T13:49:23.333Z"
-    },
-    "9333377": {
-      "id": "9333377",
-      "title": "Man offered to give up dialysis to instead fund therapy for non-verbal grandson",
-      "link": "https://www.limerickleader.ie/national/man-offered-to-give-up-dialysis-to-instead-fund-therapy-for-non-verbal-grandson-9333377",
-      "description": "Sinn Féin TD Pearse Doherty revealed the contents of a letter from a man who was willing to end his own life-saving treatment.",
-      "pubDate": "Thu, 05 Nov 2026 16:49:11 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/16/cs-7cabeb21-372e-4892-93a7-b2a9e2d81fa9.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-05T17:18:07.368Z"
     },
     "9333567": {
       "id": "9333567",
@@ -5890,6 +5834,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T04:51:03.999Z"
     },
+    "9434053": {
+      "id": "9434053",
+      "title": "Engaged and expecting Limerick couple win bronze in ATHX World Finals",
+      "link": "https://www.limerickleader.ie/sport/engaged-and-expecting-limerick-couple-win-bronze-in-athx-world-finals-9434053",
+      "description": "Limerick’s Muireann O’Donnell is celebrating finishing third at the ATHX Games World Finals, alongside her fiancé Cathal",
+      "pubDate": "Sat, 05 Dec 2026 14:30:03 GMT",
+      "author": "Leader Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/8/36/Podium-3-Muireann-ODonnell-Cathal-Parkes.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
+      "imageCredit": "Bruno Galantin",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-05T17:53:48.067Z"
+    },
     "9434055": {
       "id": "9434055",
       "title": "Long trip facing Limerick camogie team as league fixtures released",
@@ -6207,6 +6163,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-04T17:51:43.790Z"
     },
+    "9444333": {
+      "id": "9444333",
+      "title": "Limerick man withdraws court appeal upon learning his sentence could be increased",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-man-withdraws-court-appeal-upon-learning-his-sentence-could-be-increased-9444333",
+      "description": "The court heard that Mr Corr has 88 previous convictions including previous offences for the unauthorised taking of a vehicle",
+      "pubDate": "Sat, 05 Dec 2026 16:00:20 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/05/15/06/iconic-upload-GN4_DAT_8585206_1728755167.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "FILE PHOTO",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-05T17:53:48.067Z"
+    },
     "9444386": {
       "id": "9444386",
       "title": "‘You will be missed beyond words’: Tributes paid to ‘beautiful’ Limerick paramedic",
@@ -6286,45 +6254,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T14:14:04.552Z"
     },
-    "https://www.limerickpost.ie/?p=362832": {
-      "id": "https://www.limerickpost.ie/?p=362832",
-      "title": "Limerick pharmacies recognised at national awards",
-      "link": "https://www.limerickpost.ie/2026/11/05/limerick-pharmacies-recognised-at-national-awards/",
-      "description": "LIMERICK pharmacies will be recognised for their work at the Irish Pharmacy Excellence Awards 2026. The finalists have been announced after more than 250 entries were submitted. A number of CarePlus Pharmacies across Limerick including in Dooradoyle and beyond were nominated across various categories for their work. The awards recognise the contribution of pharmacists, pharmacy [&#8230;]\nThe post Limerick pharmacies recognised at national awards appeared first on Limerick Post.",
-      "pubDate": "Thu, 05 Nov 2026 16:30:50 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-05T17:18:07.008Z"
-    },
-    "https://www.limerickpost.ie/?p=362830": {
-      "id": "https://www.limerickpost.ie/?p=362830",
-      "title": "Proposed road speed survey considered for Rathbane",
-      "link": "https://www.limerickpost.ie/2026/11/05/proposed-road-speed-survey-considered-for-rathbane/",
-      "description": "FIANNA Fáil councillor Catherine Slattery has quizzed the Council on a proposed road speed survey in Rathbane to inform future traffic calming measures. In response to Cllr Slattery at this month’s Metropolitan District meeting, the Council revealed that the traffic speed survey is scheduled to be completed in late October 2026. “Upon completion, the results [&#8230;]\nThe post Proposed road speed survey considered for Rathbane appeared first on Limerick Post.",
-      "pubDate": "Thu, 05 Nov 2026 15:00:54 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-05T17:18:07.008Z"
-    },
-    "https://www.limerickpost.ie/?p=362871": {
-      "id": "https://www.limerickpost.ie/?p=362871",
-      "title": "Banríon to play instore at Steamboat Music this Saturday to mark release of her debut album",
-      "link": "https://www.limerickpost.ie/2026/11/05/banrion-to-play-instore-at-steamboat-music-this-saturday-to-mark-release-of-her-debut-album/",
-      "description": "Banríon, aka Róisín Ní Haicéid, will perform a live instore set at Steamboat Music this Saturday November 7 at 3pm, playing music from her debut album ‘untarnishing’. Róisín has just very recently relocated to Limerick, a move inspired by the city’s independent music scene. Ní Haicéid and her band featured on the TG4 series Buille [&#8230;]\nThe post Banríon to play instore at Steamboat Music this Saturday to mark release of her debut album appeared first on Limerick Post.",
-      "pubDate": "Thu, 05 Nov 2026 14:52:01 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-05T17:18:07.009Z"
-    },
-    "https://www.limerickpost.ie/?p=362857": {
-      "id": "https://www.limerickpost.ie/?p=362857",
-      "title": "Kilmartin Educational Services Celebrates Double Win at National Business Awards",
-      "link": "https://www.limerickpost.ie/2026/11/05/kilmartin-educational-services-celebrates-double-win-at-national-business-awards/",
-      "description": "Kilmartin Educational Services is celebrating a double achievement after winning Micro Lean Business of the Year 2026 and the Sustainability Award 2026 at the Lean Business Ireland Excellence Awards, held at the Johnstown Estate, County Meath, on Thursday, 22 October 2026. The awards brought together businesses and organisations from across Ireland to recognise excellence in [&#8230;]\nThe post Kilmartin Educational Services Celebrates Double Win at National Business Awards appeared first on Limerick Post.",
-      "pubDate": "Thu, 05 Nov 2026 14:29:32 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-05T17:18:07.009Z"
+    "9488148": {
+      "id": "9488148",
+      "title": "Garryowen hold on for vital All-Ireland League win over Highfield",
+      "link": "https://www.limerickleader.ie/sport/club-rugby/garryowen-hold-on-for-vital-all-ireland-league-win-over-highfield-9488148",
+      "description": "Sean Rennison’s converted try in the 68th minute proved to be the crucial score for Garryowen against Highfield",
+      "pubDate": "Sat, 05 Dec 2026 17:48:41 GMT",
+      "author": "John Keogh",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/05/17/04/Garryowen-v-Highfield-1.jpeg?width=1200&auto=webp&trim=269%2C3%2C0%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-05T17:53:48.067Z"
     },
     "https://www.limerickpost.ie/?p=362834": {
       "id": "https://www.limerickpost.ie/?p=362834",
@@ -10805,6 +10745,16 @@
       "author": "Mal Keaveney",
       "source": "limerickpost",
       "scrapedAt": "2026-12-05T14:14:03.863Z"
+    },
+    "https://www.limerickpost.ie/?p=364532": {
+      "id": "https://www.limerickpost.ie/?p=364532",
+      "title": "Double graduation success for Glin educator",
+      "link": "https://www.limerickpost.ie/2026/12/05/double-graduation-success-for-glin-educator/",
+      "description": "PRIMARY Education graduate Maria Hynes, from Glin, had double cause for celebration after achieving ‘top of her class’ status at the 26th annual Hibernia College conferring ceremony, held at Dublin’s RDS recently. In addition to receiving her Masters qualification, Maria was honoured with An Duais Ghaeilge Gael Linn – the Gael Linn Irish prize for [&#8230;]\nThe post Double graduation success for Glin educator appeared first on Limerick Post.",
+      "pubDate": "Sat, 05 Dec 2026 15:00:06 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-05T17:53:47.743Z"
     }
   },
   "rewritten": {
@@ -10925,22 +10875,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/16/49/Luxury-Duffel-on-Marble-Steps.png?width=1200&auto=webp&trim=0%2C184%2C0%2C183",
       "imageCredit": "Carl Friedrik x Hackett London",
       "rewrittenAt": "2026-11-24T16:12:46.988Z"
-    },
-    "9318583": {
-      "headline": "Kenneth Sheehan charged after using pedestrian to enter Limerick rugby experience",
-      "summary": "Kenneth Sheehan faces charges including the robbery of a vulnerable man with autism and Asperger’s syndrome, and enlisting a woman on the street to enter a Limerick rugby experience window.",
-      "story": "Kenneth Sheehan is charged with robbing a vulnerable man who had autism and Asperger’s syndrome, as well as enlisting a woman on the street to climb through a Limerick rugby experience window after he could not fit.",
-      "localAngle": "The incident involves a Limerick rugby experience location and local court charges.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Burglar couldn't fit in Limerick rugby experience window so got woman on street to do it",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/crime-courts/burglar-couldnt-fit-in-limerick-rugby-experience-window-so-got-woman-on-street-to-do-it-9318583",
-      "publishedAt": "Thu, 05 Nov 2026 17:00:54 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/22/15/iconic-upload-2024_04_16-ilim_International_Rugby_Experience_16-4-24_2-1713277886404.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-05T17:19:16.707Z"
     },
     "9320896": {
       "headline": "Limerick Historian Appointed to UNESCO Committee for French Town's Heritage Bid",
@@ -11151,11 +11085,6 @@
       "imageCredit": "PICTURE: BRIAN MCEVOY",
       "rewrittenAt": "2026-11-08T18:19:47.629Z"
     },
-    "9331813": {
-      "skipped": true,
-      "duplicateOf": "https://limerickvoice.com/?p=53458",
-      "rewrittenAt": "2026-11-05T17:19:08.561Z"
-    },
     "9332001": {
       "headline": "Mungret Regional face Geraldines in Limerick District League action",
       "summary": "Mungret Regional and Geraldines met in the sole Premier League fixture over the weekend.",
@@ -11178,31 +11107,10 @@
       "duplicateOf": "9330832",
       "rewrittenAt": "2026-11-06T19:56:24.281Z"
     },
-    "9332388": {
-      "skipped": true,
-      "duplicateOf": "9328770",
-      "rewrittenAt": "2026-11-05T17:19:08.561Z"
-    },
     "9332732": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=363185",
       "rewrittenAt": "2026-11-13T17:08:51.290Z"
-    },
-    "9332832": {
-      "headline": "Taoiseach Micheál Martin Warns of Global Deep Crisis in Dublin Address",
-      "summary": "Taoiseach Micheál Martin has stated that the world is facing a moment of deep crisis while speaking in Dublin.",
-      "story": "The Taoiseach delivered the warning during his address at the Business Post Economic Outlook Forum 2026. Further details of his remarks were reported by the Limerick Leader.",
-      "localAngle": "The story is reported by the Limerick Leader, keeping readers in the 061 area informed on national political commentary.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "World facing ‘moment of deep crisis’, warns Micheal Martin",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/world-facing-moment-of-deep-crisis-warns-micheal-martin-9332832",
-      "publishedAt": "Thu, 05 Nov 2026 14:53:12 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/14/cs-427668c9-dd64-4f88-ad4c-bacc4b1116b9.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-05T17:20:22.199Z"
     },
     "9332907": {
       "headline": "Limerick groups represented at 2026 IPB Pride of Place Awards",
@@ -11293,22 +11201,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/16/53/Untitled-design-(22)-Lucia-Quinlivan.jpeg?width=1200&auto=webp&trim=0%2C29%2C0%2C29",
       "imageCredit": "KMPD",
       "rewrittenAt": "2026-11-09T13:53:00.460Z"
-    },
-    "9333377": {
-      "headline": "Grandfather considered stopping dialysis to pay for non-verbal grandson's therapy",
-      "summary": "Sinn Féin TD Pearse Doherty shared a letter from a man willing to sacrifice his life-saving treatment to fund his grandson's therapy.",
-      "story": "Sinn Féin TD Pearse Doherty revealed the contents of a letter from a man who was willing to end his own life-saving dialysis treatment to instead fund therapy for his non-verbal grandson.",
-      "localAngle": "The story was reported by the Limerick Leader, connecting national political disclosures to local readership.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Man offered to give up dialysis to instead fund therapy for non-verbal grandson",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/man-offered-to-give-up-dialysis-to-instead-fund-therapy-for-non-verbal-grandson-9333377",
-      "publishedAt": "Thu, 05 Nov 2026 16:49:11 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/16/cs-7cabeb21-372e-4892-93a7-b2a9e2d81fa9.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-05T17:19:55.172Z"
     },
     "9333567": {
       "skipped": true,
@@ -17683,6 +17575,23 @@
       "duplicateOf": "9386098",
       "rewrittenAt": "2026-12-03T04:53:18.859Z"
     },
+    "9434053": {
+      "headline": "Limerick couple take bronze medal at ATHX World Finals",
+      "summary": "Muireann O’Donnell and her fiancé Cathal finished in third place at the ATHX Games World Finals.",
+      "story": "Limerick’s Muireann O’Donnell is celebrating a third-place finish at the ATHX Games World Finals alongside her fiancé Cathal. The engaged couple are also expecting.",
+      "localAngle": "The achievement was earned by Limerick native Muireann O’Donnell and her fiancé Cathal.",
+      "section": "Sport",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Engaged and expecting Limerick couple win bronze in ATHX World Finals",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/engaged-and-expecting-limerick-couple-win-bronze-in-athx-world-finals-9434053",
+      "publishedAt": "Sat, 05 Dec 2026 14:30:03 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/8/36/Podium-3-Muireann-ODonnell-Cathal-Parkes.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
+      "imageCredit": "Bruno Galantin",
+      "rewrittenAt": "2026-12-05T17:54:36.918Z"
+    },
     "9434055": {
       "headline": "Limerick Camogie Faces Travel-Heavy Schedule in New League Fixtures",
       "summary": "David Deady prepares for his second year in charge of the Limerick camogie team following the release of the league fixtures.",
@@ -17994,6 +17903,23 @@
       "imageCredit": "FILE PICTURE",
       "rewrittenAt": "2026-12-04T17:54:11.551Z"
     },
+    "9444333": {
+      "headline": "Limerick Man Drops Court Appeal After Warning of Longer Sentence",
+      "summary": "A Limerick man dropped his court appeal when he was informed that his sentence might be increased.",
+      "story": "The court heard that Mr Corr has 88 previous convictions, which include prior offences for the unauthorised taking of a vehicle. Consequently, he chose to withdraw his court appeal upon learning his sentence could be increased.",
+      "localAngle": "The legal proceedings involve a Limerick resident with dozens of previous convictions.",
+      "section": "Courts",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Limerick man withdraws court appeal upon learning his sentence could be increased",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/limerick-man-withdraws-court-appeal-upon-learning-his-sentence-could-be-increased-9444333",
+      "publishedAt": "Sat, 05 Dec 2026 16:00:20 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/05/15/06/iconic-upload-GN4_DAT_8585206_1728755167.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "FILE PHOTO",
+      "rewrittenAt": "2026-12-05T17:54:19.017Z"
+    },
     "9444386": {
       "headline": "Tributes paid following the death of a Limerick paramedic",
       "summary": "Tributes have been paid to a Limerick paramedic following their death.",
@@ -18086,69 +18012,10 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/05/12/cs-0e8f6dbc-92c8-4b7d-adfc-7bbc39b275ee.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-05T14:15:13.869Z"
     },
-    "https://www.limerickpost.ie/?p=362832": {
-      "headline": "Limerick pharmacies secure finalist spots in Irish Pharmacy Excellence Awards",
-      "summary": "Several Limerick pharmacies, including branches in Dooradoyle, have reached the final stage of the Irish Pharmacy Excellence Awards 2026 following a competitive selection process involving over 250 entries.",
-      "story": "A number of pharmacies across Limerick have been named as finalists for the Irish Pharmacy Excellence Awards 2026. The shortlist was announced following a high volume of entries, with more than 250 submissions received across the various categories.\n\nAmong the nominees are CarePlus Pharmacies located in Dooradoyle and other areas throughout the county. The national awards program is designed to acknowledge the work carried out by pharmacists, pharmacy technicians, pharmacy assistants, and wider teams operating within community pharmacies, hospitals, and other healthcare settings across the Republic of Ireland.\n\nFollowing the announcement of the finalists, the overall winners will be revealed later this month. A black-tie ceremony is scheduled to take place at the Dublin Royal Convention Centre on Saturday, November 21, 2026, where the successful candidates across all categories will be officially announced.",
-      "localAngle": "Local pharmacies across Limerick have been shortlisted for national recognition at the upcoming Irish Pharmacy Excellence Awards.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Limerick pharmacies recognised at national awards",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/05/limerick-pharmacies-recognised-at-national-awards/",
-      "publishedAt": "Thu, 05 Nov 2026 16:30:50 +0000",
-      "rewrittenAt": "2026-11-05T17:20:04.951Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2017/03/vet-meds.jpg",
-      "imageCheckedAt": "2026-11-05T17:21:02.334Z"
-    },
-    "https://www.limerickpost.ie/?p=362830": {
-      "headline": "Rathbane Road Speed Survey Scheduled to Inform Traffic Calming Measures",
-      "summary": "Limerick City and County Council has confirmed a traffic speed survey in Rathbane following queries from Cllr Catherine Slattery, with results expected to determine future road safety measures.",
-      "story": "A road speed survey in Rathbane is set to pave the way for potential traffic calming measures in the area, following a query from Fianna Fáil councillor Catherine Slattery at this month's Metropolitan District meeting.\n\nIn response to Cllr Slattery, the Council revealed that the traffic speed survey is scheduled to be completed in late October 2026. The findings will then be assessed to establish whether traffic calming or other road safety interventions are required at the location.\n\nSubject to the results of the survey, the local authority will develop appropriate design proposals and explore funding opportunities to implement any necessary measures in line with the Council's Traffic Calming Policy.",
-      "localAngle": "The proposed survey addresses local road safety concerns raised by a public representative for the Limerick Metropolitan District.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 3,
-      "originalTitle": "Proposed road speed survey considered for Rathbane",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/05/proposed-road-speed-survey-considered-for-rathbane/",
-      "publishedAt": "Thu, 05 Nov 2026 15:00:54 +0000",
-      "rewrittenAt": "2026-11-05T17:20:14.051Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/01/Yellow-box-scaled-e1705916344958.jpg",
-      "imageCheckedAt": "2026-11-05T17:21:03.031Z"
-    },
-    "https://www.limerickpost.ie/?p=362871": {
-      "headline": "Banríon to play live in-store set at Steamboat Music this Saturday",
-      "summary": "Indie-rock project banríon will perform live at Steamboat Music this Saturday, November 7, at 3pm to celebrate the release of her debut album, 'untarnishing'. Róisín Ní Haicéid recently relocated to Limerick, drawing inspiration from the city's independent music scene.",
-      "story": "Indie-rock artist Róisín Ní Haicéid, performing under the moniker banríon, is set to play a live in-store set at Steamboat Music this Saturday, November 7, at 3pm. The performance marks the release of her debut nine-track album, 'untarnishing'.\n\nNí Haicéid recently relocated to Limerick, a move directly inspired by her experiences attending Féile na Gréine since 2022. She is already building a new band in the city and has rehearsals underway. \"The DIY scene here is amazing, and there are so many talented musicians, but there’s also this ethos of helping each other out and supporting each other that I think is really special,\" she said.\n\nThe debut album captures her musical journey from 2022 to 2024 and explores themes of love, loss, belonging, and self-forgiveness. It follows her earlier work with two EPs and support slots for bands such as NewDad, Lime Garden, and Pillow Queens, alongside a 2023 appearance on the TG4 series Buille, which was filmed in Dolans.",
-      "localAngle": "The artist recently relocated to Limerick after being drawn to the city's independent music scene through her involvement with Féile na Gréine.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Banríon to play instore at Steamboat Music this Saturday to mark release of her debut album",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/05/banrion-to-play-instore-at-steamboat-music-this-saturday-to-mark-release-of-her-debut-album/",
-      "publishedAt": "Thu, 05 Nov 2026 14:52:01 +0000",
-      "rewrittenAt": "2026-11-05T17:20:37.012Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/banrion.jpg",
-      "imageCheckedAt": "2026-11-05T17:21:03.219Z"
-    },
-    "https://www.limerickpost.ie/?p=362857": {
-      "headline": "Limerick's Kilmartin Educational Services wins two national Lean business awards",
-      "summary": "Kilmartin Educational Services has won Micro Lean Business of the Year and the Sustainability Award at the Lean Business Ireland Excellence Awards in County Meath.",
-      "story": "Limerick-based Kilmartin Educational Services is celebrating a double win after picking up two accolades at the Lean Business Ireland Excellence Awards held at the Johnstown Estate in County Meath on Thursday, 22 October.\n\nThe local educational provider took home both the Micro Lean Business of the Year Award and the Sustainability Award. The annual event brings together organisations from across Ireland to recognise excellence in continuous improvement, operational efficiency, innovation, and sustainability, with other notable participants including Tirlán and Europcar.\n\nPrincipal Julie Kilmartin expressed delight at the double win, noting that the business has always focused on identifying areas for improvement and finding better ways of working. \"Our focus remains on providing high-quality educational support while making our business as efficient and sustainable as possible,\" she said.\n\nBased in Limerick, Kilmartin Educational Services offers tuition, supervised study, examination preparation, and study skills development, alongside online learning services that extend its reach beyond the local area. The awards highlight the integration of Lean principles and environmental practices into the company's daily operations.",
-      "localAngle": "The award-winning educational services provider is based in Limerick, offering local tuition, supervised study, and exam preparation.",
-      "section": "Business",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Kilmartin Educational Services Celebrates Double Win at National Business Awards",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/05/kilmartin-educational-services-celebrates-double-win-at-national-business-awards/",
-      "publishedAt": "Thu, 05 Nov 2026 14:29:32 +0000",
-      "rewrittenAt": "2026-11-05T17:21:02.032Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Screenshot-2026-11-05-at-14.26.20.png",
-      "imageCheckedAt": "2026-11-05T17:21:03.425Z"
+    "9488148": {
+      "skipped": true,
+      "duplicateOf": "9388141",
+      "rewrittenAt": "2026-12-05T17:54:13.130Z"
     },
     "https://www.limerickpost.ie/?p=362876": {
       "skipped": true,
@@ -24302,6 +24169,22 @@
       "rewrittenAt": "2026-12-05T14:15:58.971Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/James-Ryan.jpg",
       "imageCheckedAt": "2026-12-05T14:16:09.501Z"
+    },
+    "https://www.limerickpost.ie/?p=364532": {
+      "headline": "Glin educator Maria Hynes tops her class at Hibernia College graduation",
+      "summary": "Maria Hynes from Glin achieved top of her class status and won the Gael Linn Irish prize at the 26th annual Hibernia College conferring ceremony in Dublin.",
+      "story": "A West Limerick educator had double cause for celebration after graduating at the top of her class during the recent Hibernia College conferring ceremony at Dublin’s RDS.\n\nMaria Hynes, from Glin, secured her Masters in Primary Education alongside a prestigious subject honour. In addition to her qualification, she was awarded An Duais Ghaeilge Gael Linn, which recognises the student who achieves the highest grade in Irish within their cohort on the Primary programme.\n\nMs Hynes was among a record cohort of more than 1,030 graduates from across all 26 counties who qualified with Masters degrees in Primary or Post-Primary Teaching at the 26th annual ceremony.",
+      "localAngle": "Maria Hynes is a primary education graduate from Glin who achieved top honours at her graduation ceremony in Dublin.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "originalTitle": "Double graduation success for Glin educator",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/05/double-graduation-success-for-glin-educator/",
+      "publishedAt": "Sat, 05 Dec 2026 15:00:06 +0000",
+      "rewrittenAt": "2026-12-05T17:54:28.539Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Double-graduate.jpg",
+      "imageCheckedAt": "2026-12-05T17:54:37.312Z"
     }
   }
 }
