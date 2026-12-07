@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-07T16:52:50.031Z",
-    "totalArticles": 32
+    "lastScrape": "2026-12-07T22:43:19.817Z",
+    "totalArticles": 35
   },
   "articles": {
     "9295963": {
@@ -123,18 +123,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-08T15:54:30.436Z"
     },
-    "9329730": {
-      "id": "9329730",
-      "title": "Rare Limerick football relic resurfaces over 80 years after printing",
-      "link": "https://www.limerickleader.ie/community/rare-limerick-football-relic-resurfaces-over-80-years-after-printing-9329730",
-      "description": "82-year-old Tony O’Driscoll stumbled upon a rare piece of Limerick FC history when he found a match-day programme issued the same year he was born",
-      "pubDate": "Sat, 07 Nov 2026 16:00:16 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/11/00/EAB564B2-9485-4E85-9CFD-8DCCF954AE4F-(1).jpeg?width=1200&auto=webp&trim=98%2C0%2C196%2C0",
-      "imageCredit": "Tony O'Driscoll",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-07T17:59:40.196Z"
-    },
     "9331493": {
       "id": "9331493",
       "title": "Event to remember Magdalene women of Limerick on site of former laundry",
@@ -253,29 +241,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/16/34/WhatsApp-Image-2026-11-07-at-16-28-26-(3).jpeg?width=1200&auto=webp&trim=67%2C0%2C67%2C0",
       "source": "limerickleader",
       "scrapedAt": "2026-11-09T13:49:23.333Z"
-    },
-    "9336764": {
-      "id": "9336764",
-      "title": "Old Crescent earn Limerick bragging rights with AIL win over Thomond",
-      "link": "https://www.limerickleader.ie/sport/club-rugby/old-crescent-earn-limerick-bragging-rights-with-ail-win-over-thomond-9336764",
-      "description": "Old Crescent got a big win over Limerick rivals Thomond in Division 2B South in the All-Ireland League",
-      "pubDate": "Sat, 07 Nov 2026 17:30:28 GMT",
-      "author": "John Keogh",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/16/16/1Y3A5988.jpeg?width=1200&auto=webp&trim=0%2C0%2C120%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-07T17:59:40.196Z"
-    },
-    "9336824": {
-      "id": "9336824",
-      "title": "Gardaí expected to ‘undertake duties as directed’ during EU presidency events",
-      "link": "https://www.limerickleader.ie/national/gardai-expected-to-undertake-duties-as-directed-during-eu-presidency-events-9336824",
-      "description": "Upcoming major EU presidency events pose ‘a lot of potential risks’, Garda Commissioner Justin Kelly has warned members.",
-      "pubDate": "Sat, 07 Nov 2026 17:24:18 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/17/cs-d40d4bea-e4a5-4b83-8783-f154716d9f55.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-07T17:59:40.196Z"
     },
     "9337140": {
       "id": "9337140",
@@ -4977,6 +4942,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T22:20:04.280Z"
     },
+    "9383116": {
+      "id": "9383116",
+      "title": "PICTURES: Unique four bed Limerick home with large gardens on the market for €369,000",
+      "link": "https://www.limerickleader.ie/property/pictures-unique-four-bed-limerick-home-with-large-gardens-on-the-market-for-eur369000-9383116",
+      "description": "Algernon House located in Moanleana, less than 6km from Newcastle West is on the market for €369,000",
+      "pubDate": "Mon, 07 Dec 2026 18:00:18 GMT",
+      "author": "Ciara Nolan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/14/59/Moanleana-Newcastle-West-Co--Limerick.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "daft.ie",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
+    },
     "9383197": {
       "id": "9383197",
       "title": "PICTURES: Opening of Uisce Éireann’s national laboratory in Limerick",
@@ -6061,6 +6038,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-07T16:52:40.886Z"
     },
+    "9489467": {
+      "id": "9489467",
+      "title": "The Oxford weekend for anyone who wants to put winter on pause",
+      "link": "https://www.limerickleader.ie/recommended/oxford-winter-weekend-without-car-hilton-9489467",
+      "description": "Oxford makes a January weekend out of grand university streets, the Covered Market and a hotel with its own Inspector Morse connection.",
+      "pubDate": "Mon, 07 Dec 2026 18:01:02 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/16/34/The-Randolph-Hotel-Oxford.jpeg?width=1200&auto=webp&trim=0%2C4%2C7%2C0",
+      "imageCredit": "Hilton",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
+    },
     "9489976": {
       "id": "9489976",
       "title": "Minister denies intervening to ask for patient to be re-added to treatment list",
@@ -6071,6 +6060,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/11/cs-0ce62561-546a-4c8c-97f1-c01b21caf347.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-07T16:52:40.886Z"
+    },
+    "9490515": {
+      "id": "9490515",
+      "title": "Man who stole €2.4m from Limerick company blows kiss at wife as he is jailed",
+      "link": "https://www.limerickleader.ie/news/crime-courts/man-who-stole-eur24m-from-limerick-company-blows-kiss-at-wife-as-he-is-jailed-9490515",
+      "description": "Following an investigation, it was established that the defendant used a substantial amount of these funds to gamble in online trading platforms",
+      "pubDate": "Mon, 07 Dec 2026 21:30:15 GMT",
+      "author": "Ellie McCarthy",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/13/21/Limerick-Courthouse-Mulgrave-Street.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Adrian Butler",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
     },
     "9490606": {
       "id": "9490606",
@@ -6118,35 +6119,63 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-07T16:52:40.886Z"
     },
-    "https://www.limerickpost.ie/?p=362939": {
-      "id": "https://www.limerickpost.ie/?p=362939",
-      "title": "Tributes after passing of Garryowen stalwart",
-      "link": "https://www.limerickpost.ie/2026/11/07/tributes-after-passing-of-garryowen-stalwart/",
-      "description": "GARRYOWEN has paid a warm tribute on the passing of John Fahey, a former President and Chairman of the club. He was also a club Trustee at the time of his death. “John’s commitment, dedication and contribution to the club and Irish rugby were immense,” a statement from Honorary Secretary Sandra Maher read. “As recently [&#8230;]\nThe post Tributes after passing of Garryowen stalwart appeared first on Limerick Post.",
-      "pubDate": "Sat, 07 Nov 2026 16:30:19 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-07T17:59:39.585Z"
+    "9491323": {
+      "id": "9491323",
+      "title": "Tipp edge Limerick in entertaining U20 hurling challenge",
+      "link": "https://www.limerickleader.ie/sport/hurling/tipp-edge-limerick-in-entertaining-u20-hurling-challenge-9491323",
+      "description": "The match was played to raise funds for Tipp Town Meals on Wheels and provided new manager Diarmuid Mullins an opportunity to give some game-time to players",
+      "pubDate": "Mon, 07 Dec 2026 17:30:36 GMT",
+      "author": "Enda Treacy",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/16/55/Tipperary-U20s.jpeg?width=1200&auto=webp&trim=0%2C32%2C0%2C31",
+      "imageCredit": "TIPPERARY STAR",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
     },
-    "https://limerickvoice.com/?p=53598": {
-      "id": "https://limerickvoice.com/?p=53598",
-      "title": "Concern over welfare of Limerick cats after habitat is paved over",
-      "link": "https://limerickvoice.com/environment/concern-over-welfare-of-limerick-cats-after-habitat-is-paved-over/",
-      "description": "When the green disappears, who speaks for the cats of Adare? IN ADARE, a wooded area that had long provided a home for a colony of feral cats has been paved over, raising concerns about what the change means for the cats and the volunteers who have cared for them over the years.  The issue [&#8230;]\nThe post Concern over welfare of Limerick cats after habitat is paved over appeared first on .",
-      "pubDate": "Sat, 07 Nov 2026 17:00:23 +0000",
-      "author": "Khushi Verma",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-07T17:59:41.043Z"
+    "9491363": {
+      "id": "9491363",
+      "title": "I will never engage on the ‘abolition’ of Northern Ireland, says Little-Pengelly",
+      "link": "https://www.limerickleader.ie/national/i-will-never-engage-on-the-abolition-of-northern-ireland-says-little-pengelly-9491363",
+      "description": "The deputy First Minister was asked in the Assembly whether she had engaged with Tánaiste Simon Harris’s blueprint on constitutional change.",
+      "pubDate": "Mon, 07 Dec 2026 16:54:44 GMT",
+      "author": "David Young and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/16/cs-5da0f494-239f-41be-b4eb-e373b0fa5cea.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
     },
-    "https://limerickvoice.com/?p=53587": {
-      "id": "https://limerickvoice.com/?p=53587",
-      "title": "Kingfishr take over Cruises Street today for surprise pop-up",
-      "link": "https://limerickvoice.com/news/kingfishr-take-over-cruises-street-today-for-surprise-pop-up/",
-      "description": "The folk band visited Limerick as one of four surprise gig locations across Ireland. LIMERICK fans were in for a treat as Kingfishr brought their surprise pop-up tour to the Treaty City, with Cruises Street as the location for their eagerly anticipated appearance.  The hugely popular trio are embarking on a whistle-stop tour of four Irish [&#8230;]\nThe post Kingfishr take over Cruises Street today for surprise pop-up appeared first on .",
-      "pubDate": "Sat, 07 Nov 2026 15:50:14 +0000",
-      "author": "Christina O&#039;Mahony",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-07T17:59:41.043Z"
+    "9491592": {
+      "id": "9491592",
+      "title": "Limerick GAA reveal record cost of running inter-county teams",
+      "link": "https://www.limerickleader.ie/sport/hurling/limerick-gaa-reveal-record-cost-of-running-inter-county-teams-9491592",
+      "description": "The figure is being revealed to delegates at the county convention this Monday night in Na Piarsaigh GAA club",
+      "pubDate": "Mon, 07 Dec 2026 18:36:17 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/8/52/TUS-GENERIC.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
+    },
+    "9491605": {
+      "id": "9491605",
+      "title": "Lebanese probe identified suspected gunman in Seán Rooney attack, inquest told",
+      "link": "https://www.limerickleader.ie/national/lebanese-probe-identified-suspected-gunman-in-sean-rooney-attack-inquest-told-9491605",
+      "description": "Pte Seán Rooney, 24, was skilled in an ambush on peacekeeping forces in the south of Lebanon in December 2022.",
+      "pubDate": "Mon, 07 Dec 2026 18:45:32 GMT",
+      "author": "Claudia Savage and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/18/cs-754e7efa-7547-4373-b5ee-97a364c710e1.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
+    },
+    "9491642": {
+      "id": "9491642",
+      "title": "Munster Rugby coach signs one-year contract extension",
+      "link": "https://www.limerickleader.ie/sport/rugby/munster-rugby/munster-rugby-coach-signs-one-year-contract-extension-9491642",
+      "description": "Munster Rugby have confirmed that Defence Coach Denis Leamy has signed a one-year contract extension, keeping him at the province until 2028.",
+      "pubDate": "Mon, 07 Dec 2026 21:30:24 GMT",
+      "author": "Leader Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/19/31/3238229.jpeg?width=1200&auto=webp&trim=0%2C13%2C1708%2C0",
+      "imageCredit": "SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-07T22:43:10.566Z"
     },
     "https://www.limerickpost.ie/?p=362898": {
       "id": "https://www.limerickpost.ie/?p=362898",
@@ -10527,6 +10556,36 @@
       "author": "Emma Dineen",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-07T16:52:41.404Z"
+    },
+    "https://www.limerickpost.ie/?p=364713": {
+      "id": "https://www.limerickpost.ie/?p=364713",
+      "title": "LIMERICK IN PHOTOS: New sports facilities opened at iconic city spots",
+      "link": "https://www.limerickpost.ie/2026/12/07/limerick-in-photos-new-sports-facilities-opened-at-iconic-city-spots/",
+      "description": "TWO well-known spots in Limerick City saw the opening of new sporting facilities aimed at creating opportunities for the people of Limerick to try out some new sporting pursuits. A new sports area and walking facilities were officially opened at Shelbourne Park. The development includes a full-size basketball court, a pickleball court, a pétanque court, [&#8230;]\nThe post LIMERICK IN PHOTOS: New sports facilities opened at iconic city spots appeared first on Limerick Post.",
+      "pubDate": "Mon, 07 Dec 2026 21:00:53 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-07T22:43:10.146Z"
+    },
+    "https://www.limerickpost.ie/?p=364782": {
+      "id": "https://www.limerickpost.ie/?p=364782",
+      "title": "Post Ryder Cup break for Rory McIlroy?",
+      "link": "https://www.limerickpost.ie/2026/12/07/post-ryder-cup-break-for-rory-mcilroy/",
+      "description": "NEXT year’s Centennial Ryder Cup in Adare could be the last competitive action for Rory McIlroy for a while. The Masters champion revealed the same in an interview after the Australian Open, a tournament at which he finished tied for 34th at the weekend. He said: “Yeah, just sort of how I feel. I do have [&#8230;]\nThe post Post Ryder Cup break for Rory McIlroy? appeared first on Limerick Post.",
+      "pubDate": "Mon, 07 Dec 2026 19:30:01 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-07T22:43:10.146Z"
+    },
+    "https://www.limerickpost.ie/?p=364792": {
+      "id": "https://www.limerickpost.ie/?p=364792",
+      "title": "The Mary Wallopers to headline Live at the Docklands in August 2027",
+      "link": "https://www.limerickpost.ie/2026/12/07/the-mary-wallopers-to-headline-live-at-the-docklands-in-august-2027/",
+      "description": "THE Mary Wallopers will play Live at the Docklands on Wednesday August 18, 2027, in one of the most anticipated gigs of next summer&#8217;s Limerick calendar. The Dundalk band&#8217;s show on the banks of the Shannon is promoted by Dolans and Seoda Shows. Tickets cost €59.85, including booking fee, and go on sale on Thursday [&#8230;]\nThe post The Mary Wallopers to headline Live at the Docklands in August 2027 appeared first on Limerick Post.",
+      "pubDate": "Mon, 07 Dec 2026 17:00:45 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-07T22:43:10.146Z"
     }
   },
   "rewritten": {
@@ -10699,23 +10758,6 @@
       "imageCredit": "Mark Bourke",
       "rewrittenAt": "2026-11-08T15:55:42.238Z"
     },
-    "9329730": {
-      "headline": "Eighty-two-year-old discovers rare Limerick FC match programme from his birth year",
-      "summary": "Tony O’Driscoll found a historic match-day programme printed 82 years ago.",
-      "story": "Eighty-two-year-old Tony O’Driscoll stumbled upon a rare piece of Limerick FC history when he found a match-day programme issued the same year he was born.",
-      "localAngle": "The discovery unearths a rare piece of local sporting history connected to Limerick FC.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Rare Limerick football relic resurfaces over 80 years after printing",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/community/rare-limerick-football-relic-resurfaces-over-80-years-after-printing-9329730",
-      "publishedAt": "Sat, 07 Nov 2026 16:00:16 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/04/11/00/EAB564B2-9485-4E85-9CFD-8DCCF954AE4F-(1).jpeg?width=1200&auto=webp&trim=98%2C0%2C196%2C0",
-      "imageCredit": "Tony O'Driscoll",
-      "rewrittenAt": "2026-11-07T18:00:57.066Z"
-    },
     "9331493": {
       "headline": "Remembrance event for Limerick Magdalene women planned at former laundry site",
       "summary": "A remembrance event dedicated to the Magdalene laundries will take place at the Limerick School of Art and Design later this month.",
@@ -10872,28 +10914,6 @@
       "publishedAt": "Mon, 09 Nov 2026 10:38:21 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/16/34/WhatsApp-Image-2026-11-07-at-16-28-26-(3).jpeg?width=1200&auto=webp&trim=67%2C0%2C67%2C0",
       "rewrittenAt": "2026-11-09T13:52:33.488Z"
-    },
-    "9336764": {
-      "headline": "Old Crescent Triumph Over Thomond in All-Ireland League Clash",
-      "summary": "Old Crescent secured a significant victory against their Limerick rivals Thomond in Division 2B South of the All-Ireland League.",
-      "story": "Old Crescent claimed a major win over local rivals Thomond in an All-Ireland League Division 2B South fixture, according to the Limerick Leader.",
-      "localAngle": "The match featured a derby between two local Limerick rugby clubs competing in the All-Ireland League.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Old Crescent earn Limerick bragging rights with AIL win over Thomond",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/club-rugby/old-crescent-earn-limerick-bragging-rights-with-ail-win-over-thomond-9336764",
-      "publishedAt": "Sat, 07 Nov 2026 17:30:28 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/16/16/1Y3A5988.jpeg?width=1200&auto=webp&trim=0%2C0%2C120%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "rewrittenAt": "2026-11-07T18:00:23.300Z"
-    },
-    "9336824": {
-      "skipped": true,
-      "duplicateOf": "9335708",
-      "rewrittenAt": "2026-11-07T18:00:17.369Z"
     },
     "9337140": {
       "headline": "St Ailbes Reach Munster Final After Defeating Cooraclare",
@@ -16406,6 +16426,23 @@
       "imageCredit": "FILE PHOTO",
       "rewrittenAt": "2026-11-30T22:22:01.704Z"
     },
+    "9383116": {
+      "headline": "Algernon House in Newcastle West listed for sale at €369,000",
+      "summary": "A four-bed property with large gardens in Moanleana has been put on the market.",
+      "story": "Algernon House, situated less than 6km from Newcastle West, is currently listed for €369,000 with accompanying pictures showing its large gardens.",
+      "localAngle": "This property listing offers new housing options for buyers looking in the Newcastle West area of County Limerick.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "PICTURES: Unique four bed Limerick home with large gardens on the market for €369,000",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/property/pictures-unique-four-bed-limerick-home-with-large-gardens-on-the-market-for-eur369000-9383116",
+      "publishedAt": "Mon, 07 Dec 2026 18:00:18 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/14/59/Moanleana-Newcastle-West-Co--Limerick.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "daft.ie",
+      "rewrittenAt": "2026-12-07T22:45:42.476Z"
+    },
     "9383197": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364338",
@@ -17591,6 +17628,23 @@
       "imageCredit": "Brendan Gleeson",
       "rewrittenAt": "2026-12-06T21:13:52.249Z"
     },
+    "9489119": {
+      "headline": "Adare Triumph Over Ballybrown to Secure U21 A Hurling Crown",
+      "summary": "Adare overcame a half-time deficit against Ballybrown by scoring 1-5 without reply at the start of the second half.",
+      "story": "Brian Foley's Adare side claimed the U21 'A' hurling title following a strong start to the second half that overturned their earlier deficit against Ballybrown.",
+      "localAngle": "This match report covers a local club hurling final between Limerick sides Adare and Ballybrown.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Adare claim U21 ‘A’ hurling title in Christmas cracker with Ballybrown",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/adare-claim-u21-a-hurling-title-in-christmas-cracker-with-ballybrown-9489119",
+      "publishedAt": "Sun, 06 Dec 2026 21:25:22 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/18/8/51/16774205-library.jpg?width=1200&auto=webp&trim=26%2C0%2C27%2C0",
+      "imageCredit": "SPORTSFILE",
+      "rewrittenAt": "2026-12-07T22:46:16.903Z"
+    },
     "9489421": {
       "skipped": true,
       "duplicateOf": "9435596",
@@ -17613,10 +17667,44 @@
       "imageCredit": "Dermot Lynch",
       "rewrittenAt": "2026-12-07T16:57:14.910Z"
     },
+    "9489467": {
+      "headline": "Planning a January Oxford weekend trip to escape the winter",
+      "summary": "An Oxford weekend offers grand university streets, the Covered Market, and a hotel with an Inspector Morse connection.",
+      "story": "A January weekend in Oxford features visits to grand university streets and the Covered Market, alongside a stay at a hotel connected to Inspector Morse.",
+      "localAngle": "This travel feature may interest Limerick readers looking for a winter break destination.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "The Oxford weekend for anyone who wants to put winter on pause",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/oxford-winter-weekend-without-car-hilton-9489467",
+      "publishedAt": "Mon, 07 Dec 2026 18:01:02 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/16/34/The-Randolph-Hotel-Oxford.jpeg?width=1200&auto=webp&trim=0%2C4%2C7%2C0",
+      "imageCredit": "Hilton",
+      "rewrittenAt": "2026-12-07T22:45:33.429Z"
+    },
     "9489976": {
       "skipped": true,
       "duplicateOf": "9490840",
       "rewrittenAt": "2026-12-07T16:55:33.638Z"
+    },
+    "9490515": {
+      "headline": "Limerick Man Jailed After Stealing €2.4 Million from Local Company",
+      "summary": "A man has been jailed after stealing €2.4 million from a Limerick company and blowing a kiss to his wife in court.",
+      "story": "Following an investigation, it was established that the defendant used a substantial amount of these funds to gamble on online trading platforms before being jailed. The man blew a kiss to his wife as the sentence was handed down.",
+      "localAngle": "The case involves the theft of millions of euros from a company based in Limerick.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Man who stole €2.4m from Limerick company blows kiss at wife as he is jailed",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/man-who-stole-eur24m-from-limerick-company-blows-kiss-at-wife-as-he-is-jailed-9490515",
+      "publishedAt": "Mon, 07 Dec 2026 21:30:15 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/13/21/Limerick-Courthouse-Mulgrave-Street.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Adrian Butler",
+      "rewrittenAt": "2026-12-07T22:45:16.570Z"
     },
     "9490606": {
       "headline": "Hundreds Attend Funeral of Broadcaster PJ Gallagher as Tributes Paid",
@@ -17672,53 +17760,65 @@
       "duplicateOf": "9444386",
       "rewrittenAt": "2026-12-07T16:55:33.638Z"
     },
-    "https://limerickvoice.com/?p=53598": {
-      "headline": "O’Donovan Seeks Council Answers After Adare Feral Cat Habitat Paved Over",
-      "summary": "Limerick City and County Council has paved over a wooded area in Adare used by a feral cat colony to install a rainwater system. While shelters remain accessible, Councillor Elisa O’Donovan is calling for assurances regarding the cats' welfare and ecological impact assessments.",
-      "story": "A wooded area in Adare that served as a long-standing home for a colony of feral cats has been paved over, prompting calls for clarification from local representatives. The council-owned site was altered to accommodate a rainwater-harvesting system installed by Adare Tidy Towns, alongside the replacement of surrounding fencing for health and safety reasons.\n\nCouncillor Elisa O’Donovan raised the issue with Limerick City and County Council after learning of the works. While the local authority has confirmed that the cats' shelters remain in place and that the new fencing allows continued access for both the animals and the volunteers who feed them, Cllr O’Donovan argues that the broader environmental impact requires scrutiny.\n\nSpeaking to the Limerick Voice, Cllr O’Donovan said she is seeking assurances regarding the suitability of the current shelters and whether any ecological assessments were conducted before the project began. She emphasized that even small green spaces function as vital local habitats that demand careful planning.\n\nThe councillor has urged the local authority to consult directly with the volunteers who have cared for the Adare colony over the years, ensuring the animals retain secure living conditions and that greenery is restored where possible. She noted that supporting community volunteers and protecting vulnerable local wildlife are important responsibilities for the local community.",
-      "localAngle": "The issue involves council-owned land and local animal welfare volunteers in the County Limerick town of Adare.",
+    "9491323": {
+      "headline": "Tipperary defeats Limerick in Under-20 hurling challenge match",
+      "summary": "Tipperary narrowly defeated Limerick in an entertaining U20 hurling challenge match held to raise funds for Tipp Town Meals on Wheels.",
+      "story": "The fixture gave new manager Diarmuid Mullins an opportunity to give some game-time to players while raising funds for Tipp Town Meals on Wheels. You can read the full report on the Limerick Leader.",
+      "localAngle": "The match featured the Limerick U20 hurling team under their new manager.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Tipp edge Limerick in entertaining U20 hurling challenge",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/tipp-edge-limerick-in-entertaining-u20-hurling-challenge-9491323",
+      "publishedAt": "Mon, 07 Dec 2026 17:30:36 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/16/55/Tipperary-U20s.jpeg?width=1200&auto=webp&trim=0%2C32%2C0%2C31",
+      "imageCredit": "TIPPERARY STAR",
+      "rewrittenAt": "2026-12-07T22:45:51.021Z"
+    },
+    "9491363": {
+      "headline": "Northern Ireland Deputy First Minister Rules Out Constitutional Abolition Talks",
+      "summary": "Emma Little-Pengelly stated she will not engage on the abolition of Northern Ireland following questions regarding a blueprint by Tánaiste Simon Harris.",
+      "story": "During an appearance in the Assembly, the deputy First Minister was asked about whether she had engaged with Tánaiste Simon Harris’s blueprint on constitutional change. In response, she stated that she would never engage on the abolition of Northern Ireland.",
+      "localAngle": "This national political development regarding constitutional change may be of interest to readers in Limerick following broader political discussions across the island.",
       "section": "Council",
       "importance": 3,
-      "positivity": 2,
-      "originalTitle": "Concern over welfare of Limerick cats after habitat is paved over",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/environment/concern-over-welfare-of-limerick-cats-after-habitat-is-paved-over/",
-      "publishedAt": "Sat, 07 Nov 2026 17:00:23 +0000",
-      "rewrittenAt": "2026-11-07T18:00:35.037Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/Adare-Cats_ULStudentKHUSHI.VERM_-e1794068227297.jpeg",
-      "imageCheckedAt": "2026-11-07T18:01:15.418Z"
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "I will never engage on the ‘abolition’ of Northern Ireland, says Little-Pengelly",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/i-will-never-engage-on-the-abolition-of-northern-ireland-says-little-pengelly-9491363",
+      "publishedAt": "Mon, 07 Dec 2026 16:54:44 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/16/cs-5da0f494-239f-41be-b4eb-e373b0fa5cea.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-07T22:46:07.780Z"
     },
-    "https://www.limerickpost.ie/?p=362939": {
-      "headline": "Tributes Paid Following Passing of Garryowen Stalwart John Fahey",
-      "summary": "Garryowen Football Club has paid warm tributes following the death of former President, Chairman, and Trustee John Fahey. Fahey, a familiar face around the club, presided over the historic 2006/07 season when the club achieved a unique clean sweep of four major trophies.",
-      "story": "Garryowen Football Club is mourning the loss of John Fahey, a prominent club stalwart who served as President, Chairman, and Trustee. Tributes have poured in from across the local rugby community following his passing.\n\nHonorary Secretary Sandra Maher remembered Fahey for his immense contribution to the club and Irish rugby. She noted that as recently as the previous Saturday, he had been supporting the senior team, enjoying a pre-match meal with friend Steve McDonagh, and looking forward to an upcoming trip to Armagh. \n\n\"We will miss his gentle manner, his kindness, his friendship and the genuine interest he took in everyone around him,\" Ms Maher said in a statement. She added that he was reunited in death with his dearest wife, Kathleen.\n\nRecalling his leadership, past President Billy Purcell noted on rip.ie that during Fahey’s tenure as Chairman in the 2006/07 season, Garryowen accomplished a nationwide unique feat by winning the Grand Slam, All-Ireland League, All-Ireland Cup, Munster Senior Cup, and Munster Junior Cup. Outside of his deep involvement in local rugby, Fahey was widely known in Limerick for his many years working as General Manager at the Limerick Inn.",
-      "localAngle": "John Fahey was a deeply embedded figure in Limerick rugby and hospitality, having served as General Manager of the Limerick Inn and leader of Garryowen FC.",
+    "9491592": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=364646",
+      "rewrittenAt": "2026-12-07T22:44:12.728Z"
+    },
+    "9491605": {
+      "skipped": true,
+      "duplicateOf": "9450516",
+      "rewrittenAt": "2026-12-07T22:44:12.728Z"
+    },
+    "9491642": {
+      "headline": "Denis Leamy commits to Munster Rugby with contract extension",
+      "summary": "Denis Leamy has agreed to a one-year contract extension with Munster Rugby to remain as Defence Coach until 2028.",
+      "story": "Munster Rugby has announced that Defence Coach Denis Leamy has signed a one-year contract extension, which secures his role with the province until 2028.",
+      "localAngle": "This contract extension directly impacts Munster Rugby, the province's professional rugby team based in Limerick.",
       "section": "Sport",
-      "importance": 5,
-      "positivity": 1,
-      "originalTitle": "Tributes after passing of Garryowen stalwart",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/07/tributes-after-passing-of-garryowen-stalwart/",
-      "publishedAt": "Sat, 07 Nov 2026 16:30:19 +0000",
-      "rewrittenAt": "2026-11-07T18:00:46.115Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/JF.jpg",
-      "imageCheckedAt": "2026-11-07T18:01:16.259Z"
-    },
-    "https://limerickvoice.com/?p=53587": {
-      "headline": "Folk Band Kingfishr Surprise Limerick Fans with Pop-Up Gig on Cruises Street",
-      "summary": "Limerick shoppers got a surprise treat when folk trio Kingfishr performed an impromptu gig on Cruises Street as part of a four-city whistle-stop tour to announce their upcoming second album.",
-      "story": "Shoppers on Cruises Street were treated to an unexpected performance on Saturday afternoon as folk band Kingfishr arrived in the city for a surprise pop-up gig.\n\nThe trio—made up of Eddie Keogh, Eoghan McGrath and Eoin Fitzgibbon—took to the Limerick street at approximately 1.30pm as part of a whirlwind tour across four Irish cities in one day. The band kicked off their schedule in Galway at 10.30am before heading to the Treaty City, with subsequent stops planned for Cork at 5pm and Dublin at 9.30pm.\n\nThe surprise visit was organised to celebrate the announcement of their second album, 'Weight of the Feather', which is scheduled for release on April 9, 2027. The album's title track will be released next Friday, November 13.\n\nThe appearance carried a strong local resonance for the band, who are former University of Limerick students. The visit comes ahead of two major homecoming concerts at Thomond Park scheduled for July 2027, following a string of successes that includes their breakthrough hit 'Killeagh' and their debut album, 'Halcyon'.",
-      "localAngle": "The band have strong ties to Limerick as former University of Limerick students and are returning to the city for major concerts at Thomond Park in July 2027.",
-      "section": "Arts & Culture",
       "importance": 3,
       "positivity": 4,
-      "originalTitle": "Kingfishr take over Cruises Street today for surprise pop-up",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/news/kingfishr-take-over-cruises-street-today-for-surprise-pop-up/",
-      "publishedAt": "Sat, 07 Nov 2026 15:50:14 +0000",
-      "rewrittenAt": "2026-11-07T18:01:14.977Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/IMG_8128_ULStudentCHRISTINA.O-scaled.jpeg",
-      "imageCheckedAt": "2026-11-07T18:01:16.846Z"
+      "brief": true,
+      "originalTitle": "Munster Rugby coach signs one-year contract extension",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/rugby/munster-rugby/munster-rugby-coach-signs-one-year-contract-extension-9491642",
+      "publishedAt": "Mon, 07 Dec 2026 21:30:24 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/19/31/3238229.jpeg?width=1200&auto=webp&trim=0%2C13%2C1708%2C0",
+      "imageCredit": "SPORTSFILE",
+      "rewrittenAt": "2026-12-07T22:45:03.220Z"
     },
     "https://www.limerickpost.ie/?p=362898": {
       "headline": "TUS President Vincent Cunnane oversees final graduation before January retirement",
@@ -23745,6 +23845,43 @@
       "rewrittenAt": "2026-12-07T17:00:03.276Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Family-Business-Awards-2026-311.jpg",
       "imageCheckedAt": "2026-12-07T17:02:21.930Z"
+    },
+    "https://www.limerickpost.ie/?p=364713": {
+      "skipped": true,
+      "duplicateOf": "9437292",
+      "rewrittenAt": "2026-12-07T22:44:12.728Z"
+    },
+    "https://www.limerickpost.ie/?p=364782": {
+      "headline": "Rory McIlroy considers career sabbatical following the Adare Ryder Cup",
+      "summary": "Masters champion Rory McIlroy has revealed he plans to front-load his schedule ahead of the Centennial Ryder Cup in Adare and may take an extended break from competitive golf until 2028.",
+      "story": "Golf star Rory McIlroy has hinted that the upcoming Centennial Ryder Cup in Adare could mark his final competitive action for a prolonged period. Speaking following a tied-34th finish at the Australian Open over the weekend, the Masters champion outlined his plans to step away from the sport temporarily after next September's tournament.\n\nMcIlroy explained that he intends to front-load his schedule across the PGA Tour and DP World Tour to satisfy contractual obligations with sponsors before turning his full attention to the high-profile event in Limerick. \n\n“The Ryder Cup next year is a big deal for me, and I’m going to really put my head down and just grind up until that point in September,” McIlroy said. “I do have it half in my head to take a bit of a sabbatical after the Ryder Cup and just not turn up again until 2028.”\n\nThe comments come as anticipation builds for the historic tournament at Adare, which will draw global attention to County Limerick for the major golfing showdown.",
+      "localAngle": "The news directly impacts Limerick as the global golf spotlight turns toward the Centennial Ryder Cup at Adare next September.",
+      "section": "Sport",
+      "importance": 5,
+      "positivity": 3,
+      "originalTitle": "Post Ryder Cup break for Rory McIlroy?",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/07/post-ryder-cup-break-for-rory-mcilroy/",
+      "publishedAt": "Mon, 07 Dec 2026 19:30:01 +0000",
+      "rewrittenAt": "2026-12-07T22:45:23.752Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2021/07/95384752-4A98-45F2-8A90-91501A70EA67-2048x1397-1-e1796644274756.jpeg",
+      "imageCheckedAt": "2026-12-07T22:46:17.432Z"
+    },
+    "https://www.limerickpost.ie/?p=364792": {
+      "headline": "The Mary Wallopers to play Live at the Docklands in August 2027",
+      "summary": "The Dundalk folk-punk band will perform on the banks of the Shannon on Wednesday, August 18, 2027. Tickets go on sale this Thursday.",
+      "story": "The Mary Wallopers are heading to Limerick to headline Live at the Docklands on Wednesday, August 18, 2027. Promoted locally by Dolans and Seoda Shows, the gig is already shaping up as one of the standout dates on next summer’s entertainment calendar.\n\nTickets for the over-18s show are priced at €59.85, including the booking fee, and go on sale this Thursday, December 10, at 10am via Dolans.ie and marywallopers.com. Gates for the waterside concert will open at 7pm, with strict ID requirements in place.\n\nDolans promoter Mick Dolan said the band had earned a strong following through their energetic live performances. “We are absolutely delighted to bring The Mary Wallopers to Live at the Docklands,” he said. “They are one of the most exciting bands in Irish music right now. We are really looking forward to welcoming them to Limerick as part of our summer programme for 2027.”\n\nFormed by brothers Charles and Andrew Hendy, the Dundalk outfit gained widespread attention during lockdown with their live-streamed sessions blending traditional Irish ballads with punk attitude. Their growing catalogue includes millions of streams and music featured on the Netflix series House of Guinness, with the group recently releasing their third album, Paddywhackery.",
+      "localAngle": "The Dundalk band will perform a major headline outdoor concert on the banks of the Shannon as part of Limerick's summer gig series.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "The Mary Wallopers to headline Live at the Docklands in August 2027",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/07/the-mary-wallopers-to-headline-live-at-the-docklands-in-august-2027/",
+      "publishedAt": "Mon, 07 Dec 2026 17:00:45 +0000",
+      "rewrittenAt": "2026-12-07T22:46:00.201Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Mary-Wallopers-Pic.jpg",
+      "imageCheckedAt": "2026-12-07T22:46:18.078Z"
     }
   }
 }
