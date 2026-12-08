@@ -1,9 +1,20 @@
 {
   "meta": {
-    "lastScrape": "2026-12-08T16:35:02.421Z",
-    "totalArticles": 34
+    "lastScrape": "2026-12-08T21:17:48.735Z",
+    "totalArticles": 36
   },
   "articles": {
+    "8849667": {
+      "id": "8849667",
+      "title": "Out now! Pick up the Christmas edition of Limerick Life magazine",
+      "link": "https://www.limerickleader.ie/news/lifestyle/out-now-pick-up-the-christmas-edition-of-limerick-life-magazine-9493804",
+      "description": "The December/January edition of Limerick Life is packed full of fantastic local content and winter inspiration",
+      "pubDate": "Tue, 08 Dec 2026 18:15:15 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/16/26/LIfe-Mags-three-by-two-(36).jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
+    },
     "9295963": {
       "id": "9295963",
       "title": "Give your home a glow-up with 15% off gorgeous lighting at Pagazzi ",
@@ -111,18 +122,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-09T19:43:14.700Z"
     },
-    "9331808": {
-      "id": "9331808",
-      "title": "Miss Limerick campaign sees registered defibrillators in Limerick rise",
-      "link": "https://www.limerickleader.ie/community/miss-limerick-campaign-sees-registered-defibrillators-in-limerick-rise-9331808",
-      "description": "A campaign led by Miss Limerick, Leah Marie Sheehan, has helped increase the number of registered defibrillators across the city and county",
-      "pubDate": "Sun, 08 Nov 2026 18:00:39 GMT",
-      "author": "Claire Noonan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/11/00/Miss-Ireland-launch-2026-13.webp?width=1200&auto=webp&trim=22%2C0%2C366%2C0",
-      "imageCredit": "PICTURE: BRIAN MCEVOY",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-08T18:19:09.941Z"
-    },
     "9332732": {
       "id": "9332732",
       "title": "Council set to sell renovated homes in Limerick town for nearly €1m",
@@ -205,39 +204,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/16/34/WhatsApp-Image-2026-11-07-at-16-28-26-(3).jpeg?width=1200&auto=webp&trim=67%2C0%2C67%2C0",
       "source": "limerickleader",
       "scrapedAt": "2026-11-09T13:49:23.333Z"
-    },
-    "9337621": {
-      "id": "9337621",
-      "title": "Two more arrests in investigation into suspected murder of Carrie Mullane",
-      "link": "https://www.limerickleader.ie/national/two-more-arrests-in-investigation-into-suspected-murder-of-carrie-mullane-9337621",
-      "description": "A man and a woman have been arrested on suspicion of murder by police investigating the disappearance of Limerick woman Carrie Mullane.",
-      "pubDate": "Sun, 08 Nov 2026 15:51:03 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/08/15/cs-01344b19-6d39-4906-9b18-fa1c3349c821.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-08T18:19:09.941Z"
-    },
-    "9337622": {
-      "id": "9337622",
-      "title": "Government makes ‘substantially improved’ pay offer to public sector unions",
-      "link": "https://www.limerickleader.ie/national/government-makes-substantially-improved-pay-offer-to-public-sector-unions-9337622",
-      "description": "Public sector workers were still being advised by union leadership to prepare for strike action on Thursday.",
-      "pubDate": "Sun, 08 Nov 2026 15:50:39 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/08/15/cs-2b2e6031-1d3d-4e7e-b7d5-59f4696bbe8a.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-08T18:19:09.941Z"
-    },
-    "9337752": {
-      "id": "9337752",
-      "title": "‘Warrior’: Limerick mum-of-five tragically passes away from motor neurone disease",
-      "link": "https://www.limerickleader.ie/news/warrior-limerick-mum-of-five-tragically-passes-away-from-motor-neurone-disease-9337752",
-      "description": "Athea GAA Club organised a guard of honour as her funeral cortège passed through the village this Sunday",
-      "pubDate": "Sun, 08 Nov 2026 17:47:14 GMT",
-      "author": "Donal O'Regan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/08/17/43/carol-liston-new.jpeg?width=1200&auto=webp&trim=0%2C0%2C22%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-08T18:19:09.941Z"
     },
     "9337934": {
       "id": "9337934",
@@ -2209,6 +2175,18 @@
       "imageCredit": "Iconic Media Group",
       "source": "limerickleader",
       "scrapedAt": "2026-11-17T14:18:12.634Z"
+    },
+    "9356327": {
+      "id": "9356327",
+      "title": "MABS Survey Reveals many people may be missing out on free help for bills, mortgages, and debt",
+      "link": "https://www.limerickleader.ie/sponsored-content/many-people-may-be-missing-out-on-free-help-for-bills-mortgages-and-debt-9493867",
+      "description": "MABS is reminding local communities that their services are completely free, confidential, and non-judgemental.",
+      "pubDate": "Tue, 08 Dec 2026 16:53:07 GMT",
+      "author": "Sponsored Content",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/17/12/25/Untitled-Design-(32)-Grainne-Ryan.png?width=1200&auto=webp&trim=0%2C39%2C0%2C19",
+      "imageCredit": "Supplied",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
     },
     "9356493": {
       "id": "9356493",
@@ -5958,6 +5936,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-07T22:43:10.566Z"
     },
+    "9489572": {
+      "id": "9489572",
+      "title": "PICTURES: Garryowen feeling festive with vital AIL win over Highfield",
+      "link": "https://www.limerickleader.ie/sport/rugby/pictures-garryowen-feeling-festive-with-vital-ail-win-over-highfield-9489572",
+      "description": "Sean Rennison’s converted try in the 68th minute proved to be the crucial score for Garryowen against Highfield",
+      "pubDate": "Tue, 08 Dec 2026 20:30:55 GMT",
+      "author": "By Photographer Brendan Gleeson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/9/34/MixCollage-07-Dec-2026-09-55-AM-4457-2b74dc5e.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.014Z"
+    },
     "9489976": {
       "id": "9489976",
       "title": "Minister denies intervening to ask for patient to be re-added to treatment list",
@@ -5980,6 +5970,18 @@
       "imageCredit": "Iconic Media Group",
       "source": "limerickleader",
       "scrapedAt": "2026-12-08T16:34:50.653Z"
+    },
+    "9490302": {
+      "id": "9490302",
+      "title": "PICTURES: Popular Limerick store closing after 80 years in business",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-popular-limerick-store-closing-after-80-years-in-business-9490302",
+      "description": "Shannon Stores in Castleconnell will be closing permanently.Owner George Lee is retiring after four decades running the shop.The family run shop has been part of Castleconnell village life for 80 years",
+      "pubDate": "Tue, 08 Dec 2026 18:00:45 GMT",
+      "author": "Adrian Butler",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/12/51/George-Lee-retiring-(8)-290723c3.jpeg?width=1200&auto=webp&trim=0%2C1%2C158%2C0",
+      "imageCredit": "Adrian Butler",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
     },
     "9490515": {
       "id": "9490515",
@@ -6179,6 +6181,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-08T16:34:50.653Z"
     },
+    "9492850": {
+      "id": "9492850",
+      "title": "Limerick venue to host pair of All-Ireland club semi-finals",
+      "link": "https://www.limerickleader.ie/sport/gaelic-football/limerick-venue-to-host-pair-of-all-ireland-club-semi-finals-9492850",
+      "description": "On January 3, the Ennis Road venue hosts the AIB All-Ireland Club Senior Football Championship semi-final",
+      "pubDate": "Tue, 08 Dec 2026 17:30:50 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/11/8/57/3460592-(1).jpeg?width=1200&auto=webp&trim=81%2C513%2C121%2C49",
+      "imageCredit": "SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
+    },
     "9493034": {
       "id": "9493034",
       "title": "Reason given for temporary removal of Christmas in Limerick Express",
@@ -6214,15 +6228,50 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-08T16:34:50.653Z"
     },
-    "https://www.limerickpost.ie/?p=362906": {
-      "id": "https://www.limerickpost.ie/?p=362906",
-      "title": "Over €150,000 announced in youth facilities and equipment in Limerick",
-      "link": "https://www.limerickpost.ie/2026/11/08/over-e150000-announced-in-youth-facilities-and-equipment-in-limerick/",
-      "description": "OVER €150,000 in funding has been secured for youth facilities and equipment across Limerick.  The allocations include €8,530 for Limerick Youth Service’s Rathkeale/Askeaton project and a combined €24,739 for the two Foróige Loobagh projects. Other recipients include Limerick Sports Partnership, Limerick Youth Theatre, Bluebox Creative Learning and youth services across Limerick city. The funding supports [&#8230;]\nThe post Over €150,000 announced in youth facilities and equipment in Limerick appeared first on Limerick Post.",
-      "pubDate": "Sun, 08 Nov 2026 18:00:26 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-08T18:19:09.402Z"
+    "9493470": {
+      "id": "9493470",
+      "title": "‘It broke my soul’ - Man jailed for the rape and sexual assault of young cousins ",
+      "link": "https://www.limerickleader.ie/national/it-broke-my-soul-man-jailed-for-the-rape-and-sexual-assault-of-young-cousins-9493964",
+      "description": "The attacks took place at various places including a pitch and putt shed, a turf shed and in a car on the beach",
+      "pubDate": "Tue, 08 Dec 2026 18:15:38 GMT",
+      "author": "Declan Brennan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/17/40/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-08T171723-267.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "File Photo",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
+    },
+    "9494028": {
+      "id": "9494028",
+      "title": "Irish parliament passes motion of confidence in Health Minister Carroll MacNeill",
+      "link": "https://www.limerickleader.ie/national/irish-parliament-passes-motion-of-confidence-in-health-minister-carroll-macneill-9494028",
+      "description": "The Irish Government motion of confidence in Ms Carroll MacNeill has been passed by the Dáil parliament.",
+      "pubDate": "Tue, 08 Dec 2026 20:37:01 GMT",
+      "author": "Cillian Sherlock and Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/20/cs-b6e0a085-7503-48d8-b82b-f2335a3aef42.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.014Z"
+    },
+    "9494151": {
+      "id": "9494151",
+      "title": "Inquest jury weighs evidence on killing of Irish peacekeeper Seán Rooney",
+      "link": "https://www.limerickleader.ie/national/inquest-jury-weighs-evidence-on-killing-of-irish-peacekeeper-sean-rooney-9494151",
+      "description": "Pte Rooney was killed when a convoy of Irish troops serving with a UN peacekeeping force was ambushed and fired upon in December 2022.",
+      "pubDate": "Tue, 08 Dec 2026 18:34:08 GMT",
+      "author": "Claudia Savage and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/18/cs-0aea1c33-5cf7-4e80-9b2c-a3c0c99401be.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
+    },
+    "9494160": {
+      "id": "9494160",
+      "title": "‘No-one should have to live in these conditions’, says report into prison death",
+      "link": "https://www.limerickleader.ie/national/no-one-should-have-to-live-in-these-conditions-says-report-into-prison-death-9494160",
+      "description": "An official investigation into the man’s death found the deceased was accommodated in a cell, designed for single occupancy, with another adult man.",
+      "pubDate": "Tue, 08 Dec 2026 18:39:24 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/18/cs-4d35211f-a06a-4dd1-b078-8c9ffcfcdb00.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-08T21:17:39.015Z"
     },
     "https://www.limerickpost.ie/?p=362937": {
       "id": "https://www.limerickpost.ie/?p=362937",
@@ -10673,9 +10722,65 @@
       "author": "Alan Jacques",
       "source": "limerickpost",
       "scrapedAt": "2026-12-08T16:34:49.997Z"
+    },
+    "https://www.limerickpost.ie/?p=364772": {
+      "id": "https://www.limerickpost.ie/?p=364772",
+      "title": "LIMERICK IN PHOTOS: Out and about in Limerick City",
+      "link": "https://www.limerickpost.ie/2026/12/08/limerick-in-photos-out-and-about-in-limerick-city-44/",
+      "description": "AS the season of Christmas parties and reunions gets underway, the Limerick Post photographer got out and about in the city at the weekend to soak up the seasonal scenes. Do you know someone spotted out and about? Share and let them know.\nThe post LIMERICK IN PHOTOS: Out and about in Limerick City appeared first on Limerick Post.",
+      "pubDate": "Tue, 08 Dec 2026 21:00:55 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-08T21:17:38.674Z"
+    },
+    "https://www.limerickpost.ie/?p=364757": {
+      "id": "https://www.limerickpost.ie/?p=364757",
+      "title": "F2 Champion’s connection with Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/08/f2-champions-connection-with-limerick/",
+      "description": "THERE is a strong connection between Limerick and Alex Dunne, the young Offaly man who secured the 2026 FIA Formula 2 Championship in Abu Dhabi at the weekend. The 21-year-old is the first Irish man to win the series. Formerly a McLaren junior and an Alpine academy member, Dunne has now won his second single-seater [&#8230;]\nThe post F2 Champion’s connection with Limerick appeared first on Limerick Post.",
+      "pubDate": "Tue, 08 Dec 2026 19:30:47 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-08T21:17:38.675Z"
+    },
+    "https://www.limerickpost.ie/?p=364802": {
+      "id": "https://www.limerickpost.ie/?p=364802",
+      "title": "Jail for man who stole €2.4m from employer to ‘gamble’ on day trading",
+      "link": "https://www.limerickpost.ie/2026/12/08/jail-for-man-who-stole-e2-4m-from-employer-to-gamble-on-day-trading/",
+      "description": "A FORMER director of a global trade and investments firm, which he admitted stealing €2.4million from, was jailed for four years and six months with the final 12 months suspended. Gert De Wet (51), with an address at Gateway Park, Skagh, Croom, County Limerick, blew a kiss to loved ones as he was led by [&#8230;]\nThe post Jail for man who stole €2.4m from employer to ‘gamble’ on day trading appeared first on Limerick Post.",
+      "pubDate": "Tue, 08 Dec 2026 18:00:54 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-08T21:17:38.675Z"
+    },
+    "https://limerickvoice.com/?p=54222": {
+      "id": "https://limerickvoice.com/?p=54222",
+      "title": "How a 17-year-old built his own nationwide business",
+      "link": "https://limerickvoice.com/features/how-a-17-year-old-built-his-own-nationwide-business/",
+      "description": "The story behind one young entrepreneur&#8217;s rise from local start-up to national success. LIMERICK people can now purchase products online and in stores from the growing business of a young entrepreneur. 17-year-old Daniel Cronin from Ballyhar, County Kerry, has been operating ZENT for seven months as of November this year. His products are now stocked [&#8230;]\nThe post How a 17-year-old built his own nationwide business appeared first on .",
+      "pubDate": "Tue, 08 Dec 2026 15:17:41 +0000",
+      "author": "Lily Field",
+      "source": "limerickvoice",
+      "scrapedAt": "2026-12-08T21:17:39.417Z"
     }
   },
   "rewritten": {
+    "8849667": {
+      "headline": "December and January Edition of Limerick Life Magazine Hits Shelves",
+      "summary": "The December/January edition of Limerick Life magazine is now available with local content and winter inspiration.",
+      "story": "Readers can now pick up the latest Christmas edition of Limerick Life magazine, which is packed full of fantastic local content and winter inspiration. The publication covers the December and January period.",
+      "localAngle": "The magazine focuses on Limerick-related content and winter inspiration for local readers.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Out now! Pick up the Christmas edition of Limerick Life magazine",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/lifestyle/out-now-pick-up-the-christmas-edition-of-limerick-life-magazine-9493804",
+      "publishedAt": "Tue, 08 Dec 2026 18:15:15 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/16/26/LIfe-Mags-three-by-two-(36).jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "rewrittenAt": "2026-12-08T21:20:40.566Z"
+    },
     "9295963": {
       "headline": "Pagazzi Offers 15% Discount on New Lighting Range",
       "summary": "Pagazzi is currently offering a 15% discount on its latest arrivals and lighting collection.",
@@ -10828,23 +10933,6 @@
       "imageCredit": "Boots",
       "rewrittenAt": "2026-11-09T19:45:58.386Z"
     },
-    "9331808": {
-      "headline": "Miss Limerick Campaign Increases Registered Defibrillators in City and County",
-      "summary": "A campaign led by Miss Limerick Leah Marie Sheehan has led to a rise in registered defibrillators across Limerick city and county.",
-      "story": "Leah Marie Sheehan, serving as Miss Limerick, has led a campaign that resulted in an increased number of registered defibrillators across the city and county.",
-      "localAngle": "The campaign directly impacts the availability of registered defibrillators throughout Limerick city and county.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Miss Limerick campaign sees registered defibrillators in Limerick rise",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/community/miss-limerick-campaign-sees-registered-defibrillators-in-limerick-rise-9331808",
-      "publishedAt": "Sun, 08 Nov 2026 18:00:39 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/05/11/00/Miss-Ireland-launch-2026-13.webp?width=1200&auto=webp&trim=22%2C0%2C366%2C0",
-      "imageCredit": "PICTURE: BRIAN MCEVOY",
-      "rewrittenAt": "2026-11-08T18:19:47.629Z"
-    },
     "9332732": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=363185",
@@ -10950,32 +11038,6 @@
       "publishedAt": "Mon, 09 Nov 2026 10:38:21 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/07/16/34/WhatsApp-Image-2026-11-07-at-16-28-26-(3).jpeg?width=1200&auto=webp&trim=67%2C0%2C67%2C0",
       "rewrittenAt": "2026-11-09T13:52:33.488Z"
-    },
-    "9337621": {
-      "skipped": true,
-      "duplicateOf": "https://limerickvoice.com/?p=53490",
-      "rewrittenAt": "2026-11-08T18:19:42.079Z"
-    },
-    "9337622": {
-      "skipped": true,
-      "duplicateOf": "9335708",
-      "rewrittenAt": "2026-11-08T18:19:42.079Z"
-    },
-    "9337752": {
-      "headline": "Limerick mother-of-five loses battle with motor neurone disease",
-      "summary": "Athea GAA Club formed a guard of honour on Sunday as the funeral cortège passed through the village.",
-      "story": "A Limerick mother-of-five, described as a 'warrior', has tragically passed away from motor neurone disease. Athea GAA Club organised a guard of honour as her funeral cortège passed through the village this Sunday.",
-      "localAngle": "The funeral took place in Athea with the local GAA club participating in the guard of honour.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "‘Warrior’: Limerick mum-of-five tragically passes away from motor neurone disease",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/warrior-limerick-mum-of-five-tragically-passes-away-from-motor-neurone-disease-9337752",
-      "publishedAt": "Sun, 08 Nov 2026 17:47:14 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/08/17/43/carol-liston-new.jpeg?width=1200&auto=webp&trim=0%2C0%2C22%2C0",
-      "rewrittenAt": "2026-11-08T18:20:05.687Z"
     },
     "9337934": {
       "skipped": true,
@@ -13267,6 +13329,23 @@
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=363515",
       "rewrittenAt": "2026-11-17T14:25:32.051Z"
+    },
+    "9356327": {
+      "headline": "MABS survey shows households could be missing out on debt and mortgage support",
+      "summary": "A new survey indicates that many people may not be accessing free assistance for mortgages, bills, and debt.",
+      "story": "The Money Advice and Budgeting Service is reminding communities that its support remains entirely confidential, free, and non-judgemental. Readers can view the original report on the Limerick Leader website.",
+      "localAngle": "The reminder is aimed at local communities in Limerick who may need financial guidance.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "MABS Survey Reveals many people may be missing out on free help for bills, mortgages, and debt",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sponsored-content/many-people-may-be-missing-out-on-free-help-for-bills-mortgages-and-debt-9493867",
+      "publishedAt": "Tue, 08 Dec 2026 16:53:07 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/17/12/25/Untitled-Design-(32)-Grainne-Ryan.png?width=1200&auto=webp&trim=0%2C39%2C0%2C19",
+      "imageCredit": "Supplied",
+      "rewrittenAt": "2026-12-08T21:21:19.698Z"
     },
     "9356493": {
       "headline": "Micheál Martin Urges Christian Brothers to Acknowledge Obligations",
@@ -17650,6 +17729,11 @@
       "imageCredit": "Hilton",
       "rewrittenAt": "2026-12-07T22:45:33.429Z"
     },
+    "9489572": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=364758",
+      "rewrittenAt": "2026-12-08T21:19:05.251Z"
+    },
     "9489976": {
       "skipped": true,
       "duplicateOf": "9490840",
@@ -17671,6 +17755,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/12/38/RS17157_200_DSC04633_lpr.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-12-08T16:45:09.937Z"
+    },
+    "9490302": {
+      "headline": "Castleconnell's Shannon Stores to close permanently as owner retires",
+      "summary": "Shannon Stores in Castleconnell is closing permanently after 80 years in business as owner George Lee retires after four decades.",
+      "story": "The family-run shop has been a part of Castleconnell village life for eight decades, but will now permanently close its doors following the retirement of owner George Lee, who has run the business for forty years. Read the full story on the Limerick Leader.",
+      "localAngle": "The closure marks the end of an 80-year family-run business in the Limerick village of Castleconnell.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "PICTURES: Popular Limerick store closing after 80 years in business",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-popular-limerick-store-closing-after-80-years-in-business-9490302",
+      "publishedAt": "Tue, 08 Dec 2026 18:00:45 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/12/51/George-Lee-retiring-(8)-290723c3.jpeg?width=1200&auto=webp&trim=0%2C1%2C158%2C0",
+      "imageCredit": "Adrian Butler",
+      "rewrittenAt": "2026-12-08T21:20:51.489Z"
     },
     "9490515": {
       "headline": "Limerick Man Jailed After Stealing €2.4 Million from Local Company",
@@ -17885,6 +17986,23 @@
       "imageCredit": "Samsung",
       "rewrittenAt": "2026-12-08T16:41:10.261Z"
     },
+    "9492850": {
+      "headline": "Ennis Road venue set for All-Ireland club semi-finals in January",
+      "summary": "An Ennis Road venue in Limerick is scheduled to host two All-Ireland club semi-finals, including the senior football championship, on January 3.",
+      "story": "The Ennis Road venue will host a pair of All-Ireland club semi-finals on January 3, starting with the AIB All-Ireland Club Senior Football Championship semi-final. Readers can find the full story on the Limerick Leader website.",
+      "localAngle": "The matches will take place at a venue located on the Ennis Road in Limerick.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Limerick venue to host pair of All-Ireland club semi-finals",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/gaelic-football/limerick-venue-to-host-pair-of-all-ireland-club-semi-finals-9492850",
+      "publishedAt": "Tue, 08 Dec 2026 17:30:50 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/11/8/57/3460592-(1).jpeg?width=1200&auto=webp&trim=81%2C513%2C121%2C49",
+      "imageCredit": "SPORTSFILE",
+      "rewrittenAt": "2026-12-08T21:20:59.452Z"
+    },
     "9493034": {
       "headline": "Explanation provided for temporary absence of Limerick Christmas Express",
       "summary": "An explanation has been given for the temporary removal of the Christmas in Limerick Express, which will connect King John's Castle, Arthur's Quay Park, and O'Connell Street upon its return.",
@@ -17935,21 +18053,59 @@
       "imageCredit": "File Photo",
       "rewrittenAt": "2026-12-08T16:40:51.659Z"
     },
-    "https://www.limerickpost.ie/?p=362906": {
-      "headline": "Over €150,000 Allocated for Youth Facilities and Equipment Across Limerick",
-      "summary": "More than €150,000 in funding has been secured for youth facilities and equipment across Limerick, supporting projects from Rathkeale to the city. The investment will fund minor works, digital equipment, and safety upgrades.",
-      "story": "More than €150,000 in funding has been secured for youth facilities and equipment across Limerick, following an announcement made last month by Minister Patrick O'Donovan.\n\nThe funding package includes €8,530 for Limerick Youth Service’s Rathkeale/Askeaton project and a combined €24,739 for the two Foróige Loobagh projects. Additional allocations will go to Limerick Sports Partnership, Limerick Youth Theatre, Bluebox Creative Learning, and various youth services operating across Limerick city.\n\nThe investment is earmarked to support a range of improvements, including minor building works, digital equipment, recreation resources, arts and music equipment, accessibility improvements, and safety upgrades.\n\n“This is a practical investment in our young people,” Minister O’Donovan said. “It will help youth services across Limerick replace ageing equipment, improve their buildings and provide welcoming spaces.”",
-      "localAngle": "The funding directly benefits youth clubs, organizations, and services across Limerick city and county, including Rathkeale, Askeaton, and the Loobagh projects.",
+    "9493470": {
+      "headline": "Man Sentenced to Prison for Raping and Assaulting Young Relatives",
+      "summary": "A man has been jailed for raping and sexually assaulting his young cousins at multiple locations.",
+      "story": "The offender was sentenced to prison following attacks that occurred at various sites, including a pitch and putt shed, a turf shed, and a car on a beach. A victim stated that the ordeal 'broke my soul.'",
+      "localAngle": "This court case involves serious criminal proceedings reported by the Limerick Leader.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "‘It broke my soul’ - Man jailed for the rape and sexual assault of young cousins ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/it-broke-my-soul-man-jailed-for-the-rape-and-sexual-assault-of-young-cousins-9493964",
+      "publishedAt": "Tue, 08 Dec 2026 18:15:38 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/17/40/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-08T171723-267.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "File Photo",
+      "rewrittenAt": "2026-12-08T21:20:34.770Z"
+    },
+    "9494028": {
+      "skipped": true,
+      "duplicateOf": "9493336",
+      "rewrittenAt": "2026-12-08T21:19:05.250Z"
+    },
+    "9494151": {
+      "headline": "Inquest Deliberates on Death of Irish Peacekeeper Seán Rooney",
+      "summary": "An inquest jury is considering evidence regarding the killing of Private Seán Rooney during a December 2022 UN convoy ambush.",
+      "story": "Pte Rooney lost his life when an ambush targeted a convoy of Irish troops serving with a UN peacekeeping force and opened fire on them in December 2022. The jury is now weighing the evidence surrounding the incident.",
+      "localAngle": "The inquest into the death of the Irish peacekeeper is of national significance, drawing attention from communities across the country including Limerick.",
+      "section": "Courts",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Inquest jury weighs evidence on killing of Irish peacekeeper Seán Rooney",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/inquest-jury-weighs-evidence-on-killing-of-irish-peacekeeper-sean-rooney-9494151",
+      "publishedAt": "Tue, 08 Dec 2026 18:34:08 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/18/cs-0aea1c33-5cf7-4e80-9b2c-a3c0c99401be.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-08T21:20:09.323Z"
+    },
+    "9494160": {
+      "headline": "Official Report Condemns Conditions Following Man's Death in Prison Cell",
+      "summary": "An official investigation into a man's death revealed he shared a single-occupancy cell with another adult.",
+      "story": "An official investigation into the man's death found that the deceased was accommodated in a cell designed for single occupancy with another adult man, prompting a report stating that no-one should have to live in those conditions.",
+      "localAngle": "This report examines the circumstances surrounding a death in custody within the region.",
       "section": "News",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "Over €150,000 announced in youth facilities and equipment in Limerick",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/08/over-e150000-announced-in-youth-facilities-and-equipment-in-limerick/",
-      "publishedAt": "Sun, 08 Nov 2026 18:00:26 +0000",
-      "rewrittenAt": "2026-11-08T18:19:57.034Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/09/KRB-14-09-2026-Castleconnell-Boat-Club-1031.jpg",
-      "imageCheckedAt": "2026-11-08T18:20:05.971Z"
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "‘No-one should have to live in these conditions’, says report into prison death",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/no-one-should-have-to-live-in-these-conditions-says-report-into-prison-death-9494160",
+      "publishedAt": "Tue, 08 Dec 2026 18:39:24 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/18/cs-4d35211f-a06a-4dd1-b078-8c9ffcfcdb00.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-08T21:19:45.328Z"
     },
     "https://www.limerickpost.ie/?p=362908": {
       "skipped": true,
@@ -24066,6 +24222,59 @@
       "rewrittenAt": "2026-12-08T16:46:00.511Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2023/04/Sean-Hartigan_1-scaled.jpg",
       "imageCheckedAt": "2026-12-08T16:46:03.633Z"
+    },
+    "https://www.limerickpost.ie/?p=364802": {
+      "skipped": true,
+      "duplicateOf": "9490515",
+      "rewrittenAt": "2026-12-08T21:19:05.251Z"
+    },
+    "https://www.limerickpost.ie/?p=364772": {
+      "headline": "Limerick City social scene captures festive spirit as Christmas party season kicks off",
+      "summary": "Photographers captured locals enjoying the start of the Christmas party and reunion season at popular city venues over the weekend. Revellers were spotted out and about at spots including The Old Quarter and Mother Macs.",
+      "story": "The festive season is officially underway across the Treaty County, with residents turning out in force over the weekend to kick off Christmas parties and reunions. \n\nPhotographer Brendan Gleeson was out and about capturing the seasonal scenes across Limerick City. Among those spotted enjoying the atmosphere at The Old Quarter were Paull Melcaffe and Darren Griffin.\n\nMeanwhile, a steady stream of familiar faces was also photographed soaking up the festive cheer at Mother Macs. Patrons enjoying the weekend social scene included Janet Toomey, Lorna Lipper, Iain Haskell, Shashank Venratwsh, Hrushikesh Pardeshi, along with Lorna and Darren McGlynn.\n\nPubs and restaurants across the city are expected to see a busy few weeks ahead as the Christmas party calendar swings into full gear leading up to the holidays.",
+      "localAngle": "The snapshot captures the vibrant start to the Christmas social calendar in Limerick City's popular local venues.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Out and about in Limerick City",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/08/limerick-in-photos-out-and-about-in-limerick-city-44/",
+      "publishedAt": "Tue, 08 Dec 2026 21:00:55 +0000",
+      "rewrittenAt": "2026-12-08T21:19:22.252Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/the-Old-Quarter-11.jpg",
+      "imageCheckedAt": "2026-12-08T21:21:26.991Z"
+    },
+    "https://www.limerickpost.ie/?p=364757": {
+      "headline": "Offaly's Alex Dunne Crowned 2026 FIA Formula 2 Champion in Abu Dhabi",
+      "summary": "Twenty-one-year-old Alex Dunne has become the first Irish driver to win the FIA Formula 2 Championship, securing the title in Abu Dhabi over the weekend.",
+      "story": "Alex Dunne cemented his place in motorsport history over the weekend by securing the 2026 FIA Formula 2 Championship in Abu Dhabi. The 21-year-old Offaly native made history as the first Irish driver to claim the prestigious series title.\n\nFormerly a McLaren junior and an Alpine academy member, Dunne adds this F2 crown to his previous single-seater success. In 2022, he won the British Formula 4 championship, an achievement that earned him the Motorsport Ireland Young Driver of the Year accolade.\n\nFollowing his championship victory, Dunne is preparing for a move to the United States next year, where he will compete for Dale Coyne Racing in the IndyCar Series.\n\nWhile representing Offaly on the international stage, Dunne also holds strong family ties to County Limerick. His grandmother, Bella Dunne—a member of the O’Shaugnessy family—is a native of Kilcornan before moving to Dublin to build a successful business career.",
+      "localAngle": "The newly crowned F2 champion has strong family roots in Kilcornan through his grandmother, Bella Dunne.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "F2 Champion’s connection with Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/08/f2-champions-connection-with-limerick/",
+      "publishedAt": "Tue, 08 Dec 2026 19:30:47 +0000",
+      "rewrittenAt": "2026-12-08T21:19:38.721Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Dunne.webp",
+      "imageCheckedAt": "2026-12-08T21:21:27.445Z"
+    },
+    "https://limerickvoice.com/?p=54222": {
+      "headline": "Kerry Teenager's Sleep Aid Business Lands on Shelves in Limerick",
+      "summary": "Seventeen-year-old entrepreneur Daniel Cronin has grown his sleep-aid company, ZENT, into a nationwide business with products now stocked in Limerick pharmacies.",
+      "story": "Limerick shoppers can now purchase sleep-aid products from a nationwide business founded by a 17-year-old entrepreneur. Daniel Cronin, a student from Ballyhar, County Kerry, has spent seven months operating ZENT, a company that produces chamomile-scented mouth tapes and nasal strips designed to promote nasal breathing and better sleep.\n\nWhat began as a Transition Year initiative has quickly expanded into more than 35 pharmacies and health food stores across Ireland. Locally, the products are now stocked at Racefield Pharmacy in Dooradoyle and Ann Gray’s Total Health Pharmacy, with further expansion into SuperValu stores currently underway.\n\nCronin funded his initial stock intake after conceiving the idea one night, incorporating aromatherapy into his mouth tapes to differentiate them from generic competitors. The business has already drawn high-profile attention, including praise from Limerick hurler Aaron Gillane, who credited the scented tapes with improving his sleep.\n\n\"The product itself, I really believe in it,\" Cronin said. \"I think it can go pretty far, to be honest. It’s one step at a time, really.\" ZENT products remain available online at zentsleep.ie alongside their nationwide retail presence.",
+      "localAngle": "ZENT products are now available in Limerick at Racefield Pharmacy in Dooradoyle and Ann Gray’s Total Health Pharmacy, backed by endorsement from Limerick hurler Aaron Gillane.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "How a 17-year-old built his own nationwide business",
+      "originalSource": "limerickvoice",
+      "originalLink": "https://limerickvoice.com/features/how-a-17-year-old-built-his-own-nationwide-business/",
+      "publishedAt": "Tue, 08 Dec 2026 15:17:41 +0000",
+      "rewrittenAt": "2026-12-08T21:21:26.449Z",
+      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/IMG_2078_fb44b70f-130c-427d-ac0c-62ec06a51d08.avif",
+      "imageCheckedAt": "2026-12-08T21:21:27.643Z"
     }
   }
 }
