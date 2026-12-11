@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastScrape": "2026-12-10T20:46:20.080Z",
+    "lastScrape": "2026-12-11T02:30:25.729Z",
     "totalArticles": 28
   },
   "articles": {
@@ -6218,6 +6218,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-10T20:46:10.069Z"
     },
+    "9498983": {
+      "id": "9498983",
+      "title": "Over €50k raised for Limerick mum diagnosed with breast cancer when baby was just four months old ",
+      "link": "https://www.limerickleader.ie/community/over-eur50k-raised-for-limerick-mum-diagnosed-with-breast-cancer-when-baby-was-four-months-old-9498983",
+      "description": "Limerick mother Lizanne Kearney, her loving husband Rob, 2-year-old daughter Lily, and 5-year-old son Luke, recently received devastating news that there were no further treatment options available for her aggressive breast cancer and that her care was now palliative",
+      "pubDate": "Thu, 10 Dec 2026 21:00:47 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/10/16/11/a-pic-1.jpg?width=1200&auto=webp&trim=135%2C4%2C442%2C0",
+      "imageCredit": "PICTURE: ORLA O’LEARY",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-11T02:30:16.737Z"
+    },
     "9499009": {
       "id": "9499009",
       "title": "Broadcaster Eamonn Holmes dies aged 67",
@@ -10599,6 +10611,16 @@
       "author": "Bernie English",
       "source": "limerickpost",
       "scrapedAt": "2026-12-10T20:46:09.489Z"
+    },
+    "https://www.limerickpost.ie/?p=364876": {
+      "id": "https://www.limerickpost.ie/?p=364876",
+      "title": "LIMERICK IN PHOTOS: 2026 Limerick GAA convention",
+      "link": "https://www.limerickpost.ie/2026/12/10/limerick-in-photos-2026-limerick-gaa-convention/",
+      "description": "Limerick GAA Convention 2026 was held at Na Piarsaigh, at which all officers were returned unopposed.\nThe post LIMERICK IN PHOTOS: 2026 Limerick GAA convention appeared first on Limerick Post.",
+      "pubDate": "Thu, 10 Dec 2026 21:00:53 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-11T02:30:16.542Z"
     }
   },
   "rewritten": {
@@ -17248,6 +17270,23 @@
       "imageCredit": "Stock",
       "rewrittenAt": "2026-12-08T16:44:15.184Z"
     },
+    "9492305": {
+      "headline": "Limerick School Choir Raises €2,000 for Children’s Grief Centre",
+      "summary": "Pupils from national schools across Limerick raised nearly two thousand euro this Christmas to support children affected by loss.",
+      "story": "Students from a number of Limerick national schools joined forces this Christmas to raise over a thousand euro for the Children’s Grief Centre. Read the full story on the Limerick Leader.",
+      "localAngle": "The fundraising effort involved national school pupils from across Limerick coming together to support a local service.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "Limerick primary school choir raises almost €2k for Children’s Grief Centre",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/christmas/limerick-primary-school-choir-raises-almost-eur2k-for-childrens-grief-centre-9492305",
+      "publishedAt": "Thu, 10 Dec 2026 07:00:23 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/10/33/8V9A7956-(1).jpeg?width=1200&auto=webp&trim=30%2C2%2C78%2C0",
+      "imageCredit": "PHOTO: HOLLY HENNESSY",
+      "rewrittenAt": "2026-12-11T02:31:26.337Z"
+    },
     "9492798": {
       "headline": "Vodafone Trade-In Offer for Galaxy S26 Ultra Closes This Wednesday",
       "summary": "Vodafone is offering up to £534 for eligible trade-ins ahead of the Galaxy S26 Ultra deal ending on Wednesday.",
@@ -17433,6 +17472,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/16/06/KRB-13-02-2025-LCCC-Hedge-Cutting-Briefing-3000x2000-1075.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageCredit": "PICTURE: KIERAN RYAN BENSON",
       "rewrittenAt": "2026-12-09T18:57:27.069Z"
+    },
+    "9493727": {
+      "headline": "Kerry man convicted of careless driving at Kilmallock District Court",
+      "summary": "A motorist from Kerry was convicted of careless driving following a collision on a rural road near Broadford.",
+      "story": "During a hearing at Kilmallock District Court, a witness account was found not to match the evidence in a case involving a collision on a rural road near Broadford. Consequently, a man from Kerry was convicted of careless driving for his part in the incident.",
+      "localAngle": "The court case took place at Kilmallock District Court regarding a collision near Broadford in the Limerick region.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Witness account does not match evidence in Limerick court case",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/witness-account-does-not-match-evidence-in-limerick-court-case-9493727",
+      "publishedAt": "Thu, 10 Dec 2026 09:00:39 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/24/9/01/kilmallock-court.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Kilmallock District Court",
+      "rewrittenAt": "2026-12-11T02:31:17.475Z"
     },
     "9494028": {
       "skipped": true,
@@ -17864,6 +17920,23 @@
       "skipped": true,
       "duplicateOf": "9493336",
       "rewrittenAt": "2026-12-10T20:48:41.761Z"
+    },
+    "9498983": {
+      "headline": "Limerick Family Raises Over €50k Following Palliative Breast Cancer Diagnosis",
+      "summary": "Over €50,000 has been raised for Limerick mother Lizanne Kearney after her aggressive breast cancer reached palliative care.",
+      "story": "Limerick mother Lizanne Kearney, alongside her husband Rob and children Lily and Luke, received the news that no further treatment options are available for her aggressive breast cancer. The fundraising campaign has successfully raised over €50,000.",
+      "localAngle": "The appeal supports a local Limerick mother and her young family facing a palliative cancer diagnosis.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Over €50k raised for Limerick mum diagnosed with breast cancer when baby was just four months old ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/over-eur50k-raised-for-limerick-mum-diagnosed-with-breast-cancer-when-baby-was-four-months-old-9498983",
+      "publishedAt": "Thu, 10 Dec 2026 21:00:47 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/10/16/11/a-pic-1.jpg?width=1200&auto=webp&trim=135%2C4%2C442%2C0",
+      "imageCredit": "PICTURE: ORLA O’LEARY",
+      "rewrittenAt": "2026-12-11T02:31:01.804Z"
     },
     "9499009": {
       "headline": "Television Presenter Eamonn Holmes Passes Away at 67",
@@ -23908,6 +23981,38 @@
       "rewrittenAt": "2026-12-10T20:52:17.775Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/04/housing-house-home-prices-marek-studzinski-7rbArQLvQqc-unsplash.jpg",
       "imageCheckedAt": "2026-12-10T20:52:30.996Z"
+    },
+    "https://www.limerickpost.ie/?p=364876": {
+      "headline": "All officers returned unopposed at Limerick GAA Convention in Na Piarsaigh",
+      "summary": "The Limerick GAA Convention 2026 took place at Na Piarsaigh GAA Clubhouse, where all serving officers were returned unopposed to their positions.",
+      "story": "Delegates gathered at the Na Piarsaigh GAA Clubhouse for the annual Limerick GAA Convention 2026, where stability at the top of the county board was confirmed.\n\nDuring the proceedings, Secretary Michael O'Riordan addressed the delegates, outlining reports and updates for the year. Chairman Seamus McNamara was also on hand during the event, including presenting a recognition award to Irish Officer Veronica Callinan.\n\nWith all officer positions returning unopposed, the county board enters the next period with continuity in its leadership as preparations continue for future sporting campaigns across the county.",
+      "localAngle": "The annual convention sets the administrative leadership for Limerick's county GAA board ahead of the upcoming sporting season.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "LIMERICK IN PHOTOS: 2026 Limerick GAA convention",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/10/limerick-in-photos-2026-limerick-gaa-convention/",
+      "publishedAt": "Thu, 10 Dec 2026 21:00:53 +0000",
+      "rewrittenAt": "2026-12-11T02:30:50.879Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/15745e46-547d-4c7b-b8ef-3ce7037cdfea.jpeg",
+      "imageCheckedAt": "2026-12-11T02:31:26.766Z"
+    },
+    "https://www.limerickpost.ie/?p=364895": {
+      "headline": "Limerick youth addiction service faces threat as HSE plans tender",
+      "summary": "A Limerick-based addiction service helping children as young as 11 is under threat as the HSE initiates a re-tendering process for under-18 services in the Mid West. Current funding for the Community Substance Misuse Team is guaranteed only until the procurement process concludes in early 2027.",
+      "story": "A vital Limerick addiction service helping children as young as 11 is facing uncertainty after the HSE announced plans to re-tender for under-18 treatment services across the Mid West. The Community Substance Misuse Team (CSMT), operated by the Clondalkin Addiction Support Programme (CASP), has delivered support in Limerick for the past 14 years, assisting young people up to age 24 and their families.\n\nThe service's recently published 2025 annual report revealed 161 new referrals last year—an 18 per cent increase—with 170 referrals recorded by the end of November this year. Sixty-three per cent of those referred were aged 18 or under, with workers noting an increasingly young client profile driven largely by the popularity of nitrous oxide, commonly known as 'fast gas'. CSMT currently employs two full-time and five part-time staff in Limerick.\n\nSharon Harty, CEO of CASP, confirmed that the HSE advised the organisation of its intention to re-tender the under-18 service, with existing funding continuing on an interim basis during the procurement process. Ms Harty stated that CASP has formally raised concerns and requested a review, noting that the organisation has not yet decided whether to participate in the future tender. \n\nA spokesperson for HSE Mid West stated that the addiction service and the Mid West Regional Drug and Alcohol Forum started the re-tendering process for under-18 treatment services in the region, with the formal tender scheduled to commence in early 2027 and interim funding maintained to ensure continuity.",
+      "localAngle": "The Community Substance Misuse Team provides crucial drug addiction support services directly to young people and families across Limerick and the wider Mid West region.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "Service helping drug users whose average age is 16 under threat",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/10/service-helping-drug-users-whose-average-age-is-16-under-threat/",
+      "publishedAt": "Thu, 10 Dec 2026 09:45:31 +0000",
+      "rewrittenAt": "2026-12-11T02:31:09.599Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/11/Crack-Addiction-Crack.webp",
+      "imageCheckedAt": "2026-12-11T02:31:27.200Z"
     }
   }
 }
