@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:59:48.456Z",
+  "updatedAt": "2026-12-12T02:24:36.574Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -43,14 +43,14 @@
       "place": "Kilfinane"
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "111916",
       "title": "Santa's Magical Cabin",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/santas-magical-cabin",
       "start": "2026-11-14T12:00:00.000Z",
       "end": "2026-12-23T13:00:00.000Z",
       "place": "Jetland Shopping Centre, Limerick City",
-      "price": "Adult €7",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "price": "Adult €7"
     },
     {
       "checkedAt": "2026-12-10T20:52:32.465Z",
@@ -118,13 +118,13 @@
       "price": "Child - €20"
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "112369",
       "title": "Christmas in Limerick Express",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/christmas-in-limerick-express",
       "start": "2026-11-27T09:00:00.000Z",
       "end": "2026-12-23T18:00:00.000Z",
-      "place": "Limerick City",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "place": "Limerick City"
     },
     {
       "checkedAt": "2026-12-09T18:57:33.348Z",
@@ -217,15 +217,16 @@
       "place": "Fitzgerald's Woodlands House Hotel, Adare"
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "112484",
       "title": "Christmas in Georgian Limerick: Music, Stories and Memories",
       "url": "https://www.limerick.ie/discover/whats-on/community/christmas-in-georgian-limerick-music-stories-and-memories",
       "start": "2026-12-03T17:00:00.000Z",
       "end": "2026-12-19T22:00:00.000Z",
-      "place": "The People's Museum of Limerick, Limerick City",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "place": "The People's Museum of Limerick, Limerick City"
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "112584",
       "title": "Limerick Showcase 2",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/limerick-showcase-2",
@@ -233,10 +234,10 @@
       "end": "2026-12-18T17:00:00.000Z",
       "place": "Limerick City",
       "price": "Free",
-      "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "free": true
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "112195",
       "title": "Limerick Printmakers Winter Print Fair",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/limerick-printmakers-winter-print-fair",
@@ -244,8 +245,7 @@
       "end": "2026-12-23T13:00:00.000Z",
       "place": "Limerick Printmakers Children and Teen Art Classes, Limerick City",
       "price": "FREE",
-      "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "free": true
     },
     {
       "checkedAt": "2026-12-09T18:57:33.348Z",
@@ -323,27 +323,7 @@
       "start": "2026-12-10T16:00:00.000Z",
       "end": "2026-12-13T18:00:00.000Z",
       "place": "Wickham Way, Limerick City",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
-    },
-    {
-      "id": "111163",
-      "title": "Hermitage Green",
-      "url": "https://www.limerick.ie/discover/whats-on/music/hermitage-green-0",
-      "start": "2026-12-11T19:00:00.000Z",
-      "end": "2026-12-11T22:30:00.000Z",
-      "place": "Limerick City",
-      "price": "€39.50",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
-    },
-    {
-      "id": "111236",
-      "title": "Tidings of Tradition",
-      "url": "https://www.limerick.ie/discover/whats-on/music/tidings-of-tradition",
-      "start": "2026-12-11T20:00:00.000Z",
-      "end": "2026-12-11T22:00:00.000Z",
-      "place": "Friars Gate Theatre, Kilmallock",
-      "price": "Adult €34.50",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112253",
@@ -353,7 +333,7 @@
       "end": "2026-12-13T18:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
       "price": "Children U12 years, with gift: €14",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "107328",
@@ -362,7 +342,7 @@
       "start": "2026-12-12T10:30:00.000Z",
       "end": "2026-12-13T12:30:00.000Z",
       "place": "Weekend Popup Gallery, Limerick City",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "107521",
@@ -373,7 +353,7 @@
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "Free",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112707",
@@ -383,7 +363,7 @@
       "end": "2026-12-12T12:00:00.000Z",
       "place": "The Hunt Museum, Limerick City",
       "price": "€5 per child",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112695",
@@ -394,7 +374,7 @@
       "place": "Watch House Cross Community Library",
       "price": "Free",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112237",
@@ -405,7 +385,7 @@
       "place": "Fab Lab Limerick, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112388",
@@ -416,7 +396,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "111532",
@@ -427,7 +407,7 @@
       "place": "Dance Limerick, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112398",
@@ -437,7 +417,7 @@
       "end": "2026-12-12T17:00:00.000Z",
       "place": "The People's Museum of Limerick, Limerick City",
       "price": "€6.34",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112192",
@@ -448,7 +428,7 @@
       "place": "St. Mary's Cathedral, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "110419",
@@ -457,7 +437,7 @@
       "start": "2026-12-12T19:00:00.000Z",
       "end": "2026-12-12T22:30:00.000Z",
       "place": "Limerick City",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "110639",
@@ -467,7 +447,7 @@
       "end": "2026-12-12T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€34",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "110987",
@@ -477,7 +457,7 @@
       "end": "2026-12-12T22:00:00.000Z",
       "place": "Foynes Flying Boat & Maritime Museum",
       "price": "€25",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "111934",
@@ -487,7 +467,7 @@
       "end": "2026-12-13T13:00:00.000Z",
       "place": "Absolute Hotel Limerick, Limerick City",
       "price": "€55",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112451",
@@ -497,7 +477,7 @@
       "end": "2026-12-13T16:00:00.000Z",
       "place": "Wickham Way, Limerick City",
       "price": "€20",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112177",
@@ -507,7 +487,7 @@
       "end": "2026-12-13T16:30:00.000Z",
       "place": "101 O'Connell Street, Limerick City",
       "price": "€55",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112358",
@@ -517,7 +497,7 @@
       "end": "2026-12-13T17:00:00.000Z",
       "place": "Radisson Blu Hotel & Spa Limerick, Limerick City",
       "price": "Adult €45",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112151",
@@ -526,7 +506,7 @@
       "start": "2026-12-13T15:00:00.000Z",
       "end": "2026-12-13T18:00:00.000Z",
       "price": "Free Entry",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112428",
@@ -537,7 +517,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "110937",
@@ -547,7 +527,7 @@
       "end": "2026-12-13T22:00:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€19.99",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112455",
@@ -557,7 +537,7 @@
       "end": "2026-12-13T20:30:00.000Z",
       "place": "Wickham Way, Limerick City",
       "price": "€40",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112541",
@@ -568,7 +548,7 @@
       "place": "Limerick Milk Market, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "id": "112175",
@@ -578,7 +558,7 @@
       "end": "2026-12-13T21:00:00.000Z",
       "place": "No.1 Pery Square Hotel and Spa, Limerick City",
       "price": "€35",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "checkedAt": "2026-12-11T06:31:42.535Z",
@@ -592,7 +572,6 @@
       "free": true
     },
     {
-      "checkedAt": "2026-12-09T00:00:05.587Z",
       "id": "109321",
       "title": "Toddler Storytime",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/toddler-storytime-34",
@@ -600,17 +579,18 @@
       "end": "2026-12-16T11:30:00.000Z",
       "place": "Limerick City Library",
       "price": "FREE",
-      "free": true
+      "free": true,
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
-      "checkedAt": "2026-12-09T00:00:05.587Z",
       "id": "112717",
       "title": "Festive Centrepiece-Making Workshop",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/festive-centrepiece-making-workshop",
       "start": "2026-12-16T11:00:00.000Z",
       "end": "2026-12-16T12:00:00.000Z",
       "place": "The Hunt Museum, Limerick City",
-      "price": "€35 per person"
+      "price": "€35 per person",
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     },
     {
       "checkedAt": "2026-12-10T00:01:03.816Z",
@@ -760,6 +740,7 @@
       "place": "Weekend Popup Gallery, Limerick City"
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "107523",
       "title": "Crafty Saturday",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/crafty-saturday-91",
@@ -767,8 +748,7 @@
       "end": "2026-12-19T16:00:00.000Z",
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "Free",
-      "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "free": true
     },
     {
       "checkedAt": "2026-12-11T02:31:28.676Z",
@@ -781,6 +761,7 @@
       "price": "€5 per child"
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "112391",
       "title": "Christmas Street Shows",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/christmas-street-shows-0",
@@ -788,41 +769,78 @@
       "end": "2026-12-24T18:00:00.000Z",
       "place": "Limerick City",
       "price": "FREE",
-      "free": true,
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "free": true
     },
     {
+      "checkedAt": "2026-12-11T21:59:48.456Z",
       "id": "111847",
       "title": "K-POP Superslayers Live A Very K-POP Christmas",
       "url": "https://www.limerick.ie/discover/whats-on/music/k-pop-superslayers-live-a-very-k-pop-christmas",
       "start": "2026-12-19T14:30:00.000Z",
       "end": "2026-12-19T17:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€30",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
+      "price": "€30"
+    },
+    {
+      "id": "112569",
+      "title": "Nicholas Street Christmas",
+      "url": "https://www.limerick.ie/discover/whats-on/community/nicholas-street-christmas",
+      "start": "2026-12-19T15:00:00.000Z",
+      "end": "2026-12-20T21:00:00.000Z",
+      "place": "Limerick City",
+      "checkedAt": "2026-12-12T02:24:36.574Z"
+    },
+    {
+      "id": "112399",
+      "title": "Christmas Tales by the Limerick Fireside",
+      "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/christmas-tales-by-the-limerick-fireside-3",
+      "start": "2026-12-19T16:00:00.000Z",
+      "end": "2026-12-19T17:00:00.000Z",
+      "place": "The People's Museum of Limerick, Limerick City",
+      "price": "€6.34",
+      "checkedAt": "2026-12-12T02:24:36.574Z"
+    },
+    {
+      "id": "107067",
+      "title": "Greyhound Racing",
+      "url": "https://www.limerick.ie/discover/whats-on/sport/greyhound-racing-72",
+      "start": "2026-12-19T18:30:00.000Z",
+      "end": "2026-12-19T20:30:00.000Z",
+      "place": "Limerick Greyhound Stadium, Limerick City",
+      "checkedAt": "2026-12-12T02:24:36.574Z"
+    },
+    {
+      "id": "112300",
+      "title": "Craic Sabbath",
+      "url": "https://www.limerick.ie/discover/whats-on/music/craic-sabbath",
+      "start": "2026-12-19T21:00:00.000Z",
+      "end": "2026-12-19T23:30:00.000Z",
+      "place": "Kasbah Social Club, Limerick City",
+      "price": "€16",
+      "checkedAt": "2026-12-12T02:24:36.574Z"
+    },
+    {
+      "id": "112434",
+      "title": "Make Some Christmas Noise!",
+      "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/make-some-christmas-noise",
+      "start": "2026-12-20T13:00:00.000Z",
+      "end": "2026-12-20T15:00:00.000Z",
+      "place": "Limerick City",
+      "price": "FREE",
+      "free": true,
+      "checkedAt": "2026-12-12T02:24:36.574Z"
+    },
+    {
+      "id": "112361",
+      "title": "Santa Experience at the Radisson",
+      "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/santa-experience-at-the-radisson-0",
+      "start": "2026-12-20T14:00:00.000Z",
+      "end": "2026-12-20T17:00:00.000Z",
+      "place": "Radisson Blu Hotel & Spa Limerick, Limerick City",
+      "price": "Adult €45",
+      "checkedAt": "2026-12-12T02:24:36.574Z"
     }
   ],
-  "past": [
-    {
-      "id": "107719",
-      "title": "Parent & Toddler Morning",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
-    },
-    {
-      "id": "112431",
-      "title": "An Irish-German Christmas at Limerick Milk Market",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
-    },
-    {
-      "id": "112657",
-      "title": "An Evening of Opera at the People's Museum of Limerick",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
-    },
-    {
-      "id": "111892",
-      "title": "An Enchanted Christmas With The O'Neill Sisters & Rebecca Winckworth",
-      "checkedAt": "2026-12-11T21:59:48.456Z"
-    }
-  ],
+  "past": [],
   "failed": []
 }
