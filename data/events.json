@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:30:47.932Z",
+  "updatedAt": "2026-12-15T10:46:08.012Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -306,7 +306,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "id": "109321",
@@ -317,7 +317,7 @@
       "place": "Limerick City Library",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "id": "112717",
@@ -327,7 +327,7 @@
       "end": "2026-12-16T12:00:00.000Z",
       "place": "The Hunt Museum, Limerick City",
       "price": "€35 per person",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "id": "112179",
@@ -337,7 +337,7 @@
       "end": "2026-12-16T20:30:00.000Z",
       "place": "Hook and Ladder (Castletroy), Limerick City",
       "price": "€37",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "id": "111153",
@@ -347,7 +347,7 @@
       "end": "2026-12-16T21:30:00.000Z",
       "place": "Limerick City",
       "price": "Standard €30",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "id": "110903",
@@ -357,7 +357,7 @@
       "end": "2026-12-16T23:59:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
       "price": "€22",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "id": "111988",
@@ -367,7 +367,7 @@
       "end": "2026-12-16T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€30",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "checkedAt": "2026-12-15T10:46:08.012Z"
     },
     {
       "checkedAt": "2026-12-13T05:10:19.197Z",
@@ -519,44 +519,45 @@
       "price": "€30"
     },
     {
+      "checkedAt": "2026-12-15T06:30:47.932Z",
       "id": "112569",
       "title": "Nicholas Street Christmas",
       "url": "https://www.limerick.ie/discover/whats-on/community/nicholas-street-christmas",
       "start": "2026-12-19T15:00:00.000Z",
       "end": "2026-12-20T21:00:00.000Z",
-      "place": "Limerick City",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "place": "Limerick City"
     },
     {
+      "checkedAt": "2026-12-15T06:30:47.932Z",
       "id": "112399",
       "title": "Christmas Tales by the Limerick Fireside",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/christmas-tales-by-the-limerick-fireside-3",
       "start": "2026-12-19T16:00:00.000Z",
       "end": "2026-12-19T17:00:00.000Z",
       "place": "The People's Museum of Limerick, Limerick City",
-      "price": "€6.34",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "price": "€6.34"
     },
     {
+      "checkedAt": "2026-12-15T06:30:47.932Z",
       "id": "107067",
       "title": "Greyhound Racing",
       "url": "https://www.limerick.ie/discover/whats-on/sport/greyhound-racing-72",
       "start": "2026-12-19T18:30:00.000Z",
       "end": "2026-12-19T20:30:00.000Z",
-      "place": "Limerick Greyhound Stadium, Limerick City",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "place": "Limerick Greyhound Stadium, Limerick City"
     },
     {
+      "checkedAt": "2026-12-15T06:30:47.932Z",
       "id": "112300",
       "title": "Craic Sabbath",
       "url": "https://www.limerick.ie/discover/whats-on/music/craic-sabbath",
       "start": "2026-12-19T21:00:00.000Z",
       "end": "2026-12-19T23:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
-      "price": "€16",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "price": "€16"
     },
     {
+      "checkedAt": "2026-12-15T06:30:47.932Z",
       "id": "112434",
       "title": "Make Some Christmas Noise!",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/make-some-christmas-noise",
@@ -564,18 +565,17 @@
       "end": "2026-12-20T15:00:00.000Z",
       "place": "Limerick City",
       "price": "FREE",
-      "free": true,
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "free": true
     },
     {
+      "checkedAt": "2026-12-15T06:30:47.932Z",
       "id": "112361",
       "title": "Santa Experience at the Radisson",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/santa-experience-at-the-radisson-0",
       "start": "2026-12-20T14:00:00.000Z",
       "end": "2026-12-20T17:00:00.000Z",
       "place": "Radisson Blu Hotel & Spa Limerick, Limerick City",
-      "price": "Adult €45",
-      "checkedAt": "2026-12-15T06:30:47.932Z"
+      "price": "Adult €45"
     },
     {
       "checkedAt": "2026-12-12T20:43:13.511Z",

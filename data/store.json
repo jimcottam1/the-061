@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastScrape": "2026-12-15T06:29:41.940Z",
+    "lastScrape": "2026-12-15T10:44:34.793Z",
     "totalArticles": 29
   },
   "articles": {
@@ -6102,6 +6102,30 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T22:22:18.858Z"
     },
+    "9504250": {
+      "id": "9504250",
+      "title": "University of Limerick campus recognised with arboretum status due to ‘unique variety’ of trees",
+      "link": "https://www.limerickleader.ie/news/eco-live/university-of-limerick-campus-recognised-with-arboretum-status-due-to-unique-variety-of-trees-9504250",
+      "description": "The University of Limerick has been accredited with arboretum status in recognition of both the “unique variety of tree species on campus the importance of the woodland to academic study.”",
+      "pubDate": "Tue, 15 Dec 2026 10:00:20 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/11/32/UL-Scots-Pine-024.jpg?width=1200&auto=webp&trim=0%2C12%2C107%2C0",
+      "imageCredit": "PICTURE: Arthur Ellis",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-15T10:44:26.472Z"
+    },
+    "9504546": {
+      "id": "9504546",
+      "title": "Pope asks how everyone on Limerick’s O’Connell Street is as Christmas approaches",
+      "link": "https://www.limerickleader.ie/community/pope-asks-how-everyone-on-limericks-oconnell-street-is-as-christmas-approaches-9504546",
+      "description": "Bishop of Limerick Brendan Leahy met Pope Leo XIV in Rome and recalls how he once asked how everyone in O’Connell Street is",
+      "pubDate": "Tue, 15 Dec 2026 10:22:22 GMT",
+      "author": "Claire Noonan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/12/21/S-E--LEAHY-00232_26112026.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "PICTURE: VATICAN MEDIA",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-15T10:44:26.472Z"
+    },
     "9504988": {
       "id": "9504988",
       "title": "PICTURES: Oola and Mungret St Paul’s clash in bizarre U21 semi-final",
@@ -6161,6 +6185,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T22:22:18.858Z"
     },
+    "9505654": {
+      "id": "9505654",
+      "title": "ALERT: Limerick city centre road closures extended into new year for flood relief works",
+      "link": "https://www.limerickleader.ie/traffic-updates/alert-limerick-city-centre-road-closures-extended-into-new-year-for-flood-relief-works-9505654",
+      "description": "The road closures are part of the King's Island Flood Relief Scheme, which aims to alleviate flooding in the area, with some roads set to remain closed until December 2027",
+      "pubDate": "Tue, 15 Dec 2026 08:00:30 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjRmNjk4OWFjLThlNTUtNDgxMy04ZTgyLWEzMTljYTNhMjY5MDo5OTFkNTNiMi1jYzliLTQwYjUtOTdkMi0xOGU3YTk4ZjZlMTE=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-15T10:44:26.472Z"
+    },
     "9506032": {
       "id": "9506032",
       "title": "Revenue officers seize carved elephant ivory tusks at Irish sea port",
@@ -6171,6 +6207,17 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/20/cs-a5316f12-224a-4f1f-afaa-e49a45f44424.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T22:22:18.858Z"
+    },
+    "9506650": {
+      "id": "9506650",
+      "title": "Changes to citizenship rules will not impact arrival of people – O’Callaghan",
+      "link": "https://www.limerickleader.ie/national/changes-to-citizenship-rules-will-not-impact-arrival-of-people-ocallaghan-9506650",
+      "description": "Tech giant Intel warned the changes will damage Ireland’s competitiveness and ability to attract top talent.",
+      "pubDate": "Tue, 15 Dec 2026 10:07:49 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/10/cs-8a2355c5-e090-4d0a-9c41-c8c264ddac1c.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-15T10:44:26.472Z"
     },
     "https://www.limerickpost.ie/?p=363213": {
       "id": "https://www.limerickpost.ie/?p=363213",
@@ -10271,6 +10318,36 @@
       "author": "Suzan McCreadie",
       "source": "limerickchamber",
       "scrapedAt": "2026-12-14T22:22:31.162Z"
+    },
+    "https://www.limerickpost.ie/?p=365091": {
+      "id": "https://www.limerickpost.ie/?p=365091",
+      "title": "Limerick councillor welcomes €4m development for St Nessan’s NS",
+      "link": "https://www.limerickpost.ie/2026/12/15/limerick-councillor-welcomes-e4m-development-for-st-nessans-ns/",
+      "description": "FINE Gael councillor Daniel Butler has welcomed the announcement that sanction has been received for a major new development at St Nessan&#8217;s National School in Mungret, representing an investment of over €4million. The development, which will be located in the field adjacent to the existing school, will provide a much-needed expansion of the school&#8217;s accommodation [&#8230;]\nThe post Limerick councillor welcomes €4m development for St Nessan&#8217;s NS appeared first on Limerick Post.",
+      "pubDate": "Tue, 15 Dec 2026 10:30:50 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-15T10:44:26.152Z"
+    },
+    "https://www.limerickpost.ie/?p=365088": {
+      "id": "https://www.limerickpost.ie/?p=365088",
+      "title": "Limerick lady’s dedication earns her Red Cross award",
+      "link": "https://www.limerickpost.ie/2026/12/15/limerick-ladys-dedication-earns-her-red-cross-award/",
+      "description": "FROM doing a first aid course to becoming a trusted ambulance duty volunteer, Limerick&#8217;s Amy O&#8217;Dwyer was named Newcomer of the Year at the Irish Red Cross National Volunteer Awards 2026, held at Croke Park in Dublin. The Irish Red Cross National Volunteer Awards recognise the exceptional contributions of volunteers who generously give their time, [&#8230;]\nThe post Limerick lady&#8217;s dedication earns her Red Cross award appeared first on Limerick Post.",
+      "pubDate": "Tue, 15 Dec 2026 09:00:24 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-15T10:44:26.152Z"
+    },
+    "https://www.limerickpost.ie/?p=365082": {
+      "id": "https://www.limerickpost.ie/?p=365082",
+      "title": "Sustainability to be key to Ryder Cup 2027",
+      "link": "https://www.limerickpost.ie/2026/12/15/sustainability-to-be-key-to-ryder-cup-2027/",
+      "description": "SEVERAL local companies will strive to make the 2027 Ryder Cup in Adare the most sustainable yet in its 100th year. Ryder Cup Europe has signed the EU’s SHARE 2.0 Green Sport Manifesto. Through this, the hosts commit to strong sustainability governance, a strategy aligned with the European Green Deal, environmental measurement and reporting, knowledge [&#8230;]\nThe post Sustainability to be key to Ryder Cup 2027 appeared first on Limerick Post.",
+      "pubDate": "Tue, 15 Dec 2026 07:30:32 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-15T10:44:26.152Z"
     }
   },
   "rewritten": {
@@ -17560,6 +17637,40 @@
       "imageCredit": "Basketball Ireland",
       "rewrittenAt": "2026-12-14T22:27:04.383Z"
     },
+    "9504250": {
+      "headline": "University of Limerick Campus Receives Official Arboretum Status",
+      "summary": "The University of Limerick has earned arboretum accreditation for its diverse tree species and their value to academic study.",
+      "story": "The campus has been recognised with arboretum status in acknowledgement of its unique variety of trees and the importance of its woodland for academic pursuits.",
+      "localAngle": "The accredited campus is located right here in Limerick.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "University of Limerick campus recognised with arboretum status due to ‘unique variety’ of trees",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/eco-live/university-of-limerick-campus-recognised-with-arboretum-status-due-to-unique-variety-of-trees-9504250",
+      "publishedAt": "Tue, 15 Dec 2026 10:00:20 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/11/32/UL-Scots-Pine-024.jpg?width=1200&auto=webp&trim=0%2C12%2C107%2C0",
+      "imageCredit": "PICTURE: Arthur Ellis",
+      "rewrittenAt": "2026-12-15T10:45:35.604Z"
+    },
+    "9504546": {
+      "headline": "Pope Leo XIV inquired about Limerick's O'Connell Street during meeting with Bishop Leahy",
+      "summary": "Bishop of Limerick Brendan Leahy recalled the Pope asking about the wellbeing of everyone on O'Connell Street during a meeting in Rome.",
+      "story": "During a meeting with Pope Leo XIV in Rome, the Bishop of Limerick Brendan Leahy recalled how the Pope once asked how everyone on O'Connell Street is doing as Christmas approaches.",
+      "localAngle": "The story connects the Vatican directly to the heart of Limerick city through the Bishop's recollections of O'Connell Street.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Pope asks how everyone on Limerick’s O’Connell Street is as Christmas approaches",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/pope-asks-how-everyone-on-limericks-oconnell-street-is-as-christmas-approaches-9504546",
+      "publishedAt": "Tue, 15 Dec 2026 10:22:22 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/12/21/S-E--LEAHY-00232_26112026.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "PICTURE: VATICAN MEDIA",
+      "rewrittenAt": "2026-12-15T10:45:17.660Z"
+    },
     "9504988": {
       "headline": "Oola and Mungret U21 semi-final abandoned after 55 minutes at Mick Neville Park",
       "summary": "Photographs capture the unusual circumstances of the U21 semi-final clash between Oola and Mungret St Paul’s.",
@@ -17644,6 +17755,23 @@
       "imageCredit": "Stacey Solomon/Instagram",
       "rewrittenAt": "2026-12-14T22:25:11.221Z"
     },
+    "9505654": {
+      "headline": "King's Island Flood Relief Works Extend City Centre Road Closures to December 2027",
+      "summary": "Limerick city centre road closures for the King's Island Flood Relief Scheme have been extended, with some remaining in place until December 2027.",
+      "story": "Road closures in Limerick city centre have been extended into the new year as part of the King's Island Flood Relief Scheme. The project aims to alleviate flooding in the area, and certain roads will remain closed until December 2027.",
+      "localAngle": "The road closures directly impact motorists and residents traveling through Limerick city centre and the King's Island area.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "ALERT: Limerick city centre road closures extended into new year for flood relief works",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/traffic-updates/alert-limerick-city-centre-road-closures-extended-into-new-year-for-flood-relief-works-9505654",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:30 GMT",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjRmNjk4OWFjLThlNTUtNDgxMy04ZTgyLWEzMTljYTNhMjY5MDo5OTFkNTNiMi1jYzliLTQwYjUtOTdkMi0xOGU3YTk4ZjZlMTE=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "LL",
+      "rewrittenAt": "2026-12-15T10:45:54.414Z"
+    },
     "9506032": {
       "headline": "Revenue Officers Confiscate Carved Elephant Ivory Tusks at Rosslare",
       "summary": "Revenue officers have seized carved elephant ivory tusks from a truck and trailer arriving on a ferry from France.",
@@ -17659,6 +17787,22 @@
       "publishedAt": "Mon, 14 Dec 2026 20:18:26 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/20/cs-a5316f12-224a-4f1f-afaa-e49a45f44424.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-14T22:24:44.424Z"
+    },
+    "9506650": {
+      "headline": "O'Callaghan Says Citizenship Rule Changes Won't Affect New Arrivals",
+      "summary": "Tech giant Intel has warned that upcoming citizenship rule changes will negatively impact Ireland's competitiveness and its ability to attract top talent.",
+      "story": "O'Callaghan stated that recent changes to citizenship rules will not impact the arrival of people, despite warnings from tech giant Intel that the adjustments will damage Ireland's competitiveness and ability to attract top talent.",
+      "localAngle": "This national policy discussion on citizenship rules and tech sector competitiveness is of interest to readers in Limerick following developments via the Limerick Leader.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Changes to citizenship rules will not impact arrival of people – O’Callaghan",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/changes-to-citizenship-rules-will-not-impact-arrival-of-people-ocallaghan-9506650",
+      "publishedAt": "Tue, 15 Dec 2026 10:07:49 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/10/cs-8a2355c5-e090-4d0a-9c41-c8c264ddac1c.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-15T10:45:27.064Z"
     },
     "https://www.limerickpost.ie/?p=363213": {
       "headline": "Limerick's First Private Cemetery Opens in Castletroy Offering Pre-Purchased Plots",
@@ -23396,6 +23540,54 @@
       "rewrittenAt": "2026-12-15T06:30:16.979Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2014/11/santa1.jpg",
       "imageCheckedAt": "2026-12-15T06:30:44.594Z"
+    },
+    "https://www.limerickpost.ie/?p=365091": {
+      "headline": "Mungret's St Nessan's National School secures €4m funding for major two-storey expansion",
+      "summary": "St Nessan’s National School in Mungret has received sanction for a €4million development featuring new mainstream and special education classrooms. The project will ease current accommodation pressures once planning permission is secured.",
+      "story": "A major expansion project worth over €4 million has been approved for St Nessan’s National School in Mungret. The sanction paves the way for a new two-storey building in the field adjacent to the existing school grounds.\n\nThe development will deliver three mainstream classrooms, three special education classes catering for up to 18 pupils with additional needs, and associated quiet spaces. Plans also include three support rooms, a multi-activity room, an external soft-play area, and internal lift facilities.\n\nFine Gael councillor Daniel Butler, who is a parent of a child attending the school, welcomed the announcement. He noted that the three mainstream classrooms are designed to accommodate existing pupil numbers rather than increase overall enrolment, helping to ease current space pressures and allow for smaller class numbers.\n\nCllr Butler added that he had originally zoned the adjacent field for education and community use to protect it for potential future school expansion. While formal planning permission is still required, receiving official sanction for the multi-million euro project marks a significant milestone for the school community.",
+      "localAngle": "The €4million investment addresses growing school accommodation needs in the Mungret area of Limerick.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "Limerick councillor welcomes €4m development for St Nessan’s NS",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/15/limerick-councillor-welcomes-e4m-development-for-st-nessans-ns/",
+      "publishedAt": "Tue, 15 Dec 2026 10:30:50 +0000",
+      "rewrittenAt": "2026-12-15T10:45:09.270Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/05/Cllr-Daniel-Butler-1-1-scaled-e1718108117546.jpg",
+      "imageCheckedAt": "2026-12-15T10:46:04.007Z"
+    },
+    "https://www.limerickpost.ie/?p=365088": {
+      "headline": "East Limerick student named Newcomer of the Year at Irish Red Cross Awards",
+      "summary": "Leaving Cert student Amy O'Dwyer from the East Limerick Branch has been named Newcomer of the Year at the Irish Red Cross National Volunteer Awards in Dublin.",
+      "story": "A Limerick teenager has been recognized nationally for her contributions to emergency response and community support. Amy O'Dwyer, a Leaving Cert student and member of the East Limerick Branch, was awarded Newcomer of the Year at the Irish Red Cross National Volunteer Awards 2026, held at Croke Park in Dublin.\n\nSince joining the organization roughly two years ago, O'Dwyer progressed from a novice member to completing First Aid Response training. She now undertakes trusted ambulance duties at both local events and major national gatherings, including providing medical cover at Electric Picnic.\n\nAlongside her operational duties, O'Dwyer has taken on a youth leadership role within the East Limerick Branch, assisting younger members to develop skills and confidence. Deirdre Garvey, secretary general of the Irish Red Cross, commended her rapid achievements, enthusiasm for learning, and willingness to support newer volunteers.",
+      "localAngle": "A local East Limerick Branch member and Leaving Cert student has been honored on the national stage for her emergency response work across Limerick and major events.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "originalTitle": "Limerick lady’s dedication earns her Red Cross award",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/15/limerick-ladys-dedication-earns-her-red-cross-award/",
+      "publishedAt": "Tue, 15 Dec 2026 09:00:24 +0000",
+      "rewrittenAt": "2026-12-15T10:45:45.258Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/RS17158_203_DSC04640_hpr.jpg",
+      "imageCheckedAt": "2026-12-15T10:46:04.545Z"
+    },
+    "https://www.limerickpost.ie/?p=365082": {
+      "headline": "Local Limerick businesses sign on to make 2027 Ryder Cup zero-waste event",
+      "summary": "Ryder Cup Europe has signed the EU’s SHARE 2.0 Green Sport Manifesto, partnering with Limerick firms like Mr Binman and Master Chefs to deliver the most sustainable tournament yet in Adare.",
+      "story": "Several local Limerick companies will play a central role in making the 2027 Ryder Cup in Adare the most sustainable tournament in the event's 100-year history. The initiative comes as Ryder Cup Europe officially signs the European Union’s SHARE 2.0 Green Sport Manifesto, committing the hosts to strict environmental measurement, reporting, and strong sustainability governance aligned with the European Green Deal.\n\nKey local partnerships are already in place to curb environmental impact ahead of the historic event. A collaboration with waste management firm Mr Binman has set an objective of achieving zero waste to landfill at the Adare venue. Meanwhile, Master Chefs and other local suppliers are working to prioritise locally sourced Irish food and seasonal produce, alongside implementing responsible food packaging systems and waste prevention measures.\n\nFurther boosting the local supply chain, official water partner Ballygowan will source and bottle its water just 30 minutes away in Newcastle West. The facility operates on 100 per cent renewable electricity, manages over 40 acres of protected land, and utilizes recycled plastic alongside Ireland's Deposit Return Scheme.\n\n\"As we celebrate 30 years of Green Drive, our teams, suppliers, and host venue are working together to deliver our most sustainable Ryder Cup to date,\" said Maria Graninett-Milton, Director of Sustainability and Impact with Ryder Cup Europe. \"Through responsible procurement, we can influence environmental and social practices far beyond the event itself.\"",
+      "localAngle": "The 2027 Ryder Cup is being hosted in Adare, Co Limerick, with local companies providing key services like waste management, catering, and water supply for the landmark tournament.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "Sustainability to be key to Ryder Cup 2027",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/15/sustainability-to-be-key-to-ryder-cup-2027/",
+      "publishedAt": "Tue, 15 Dec 2026 07:30:32 +0000",
+      "rewrittenAt": "2026-12-15T10:46:03.672Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/2e360606-990a-bfd5-90e7-070b42c20560.jpg",
+      "imageCheckedAt": "2026-12-15T10:46:04.931Z"
     }
   }
 }
