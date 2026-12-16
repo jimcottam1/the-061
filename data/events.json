@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:27:36.904Z",
+  "updatedAt": "2026-12-16T16:04:47.442Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -298,27 +298,6 @@
       "price": "Kids - €23"
     },
     {
-      "id": "109321",
-      "title": "Toddler Storytime",
-      "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/toddler-storytime-34",
-      "start": "2026-12-16T10:30:00.000Z",
-      "end": "2026-12-16T11:30:00.000Z",
-      "place": "Limerick City Library",
-      "price": "FREE",
-      "free": true,
-      "checkedAt": "2026-12-16T06:27:36.904Z"
-    },
-    {
-      "id": "112717",
-      "title": "Festive Centrepiece-Making Workshop",
-      "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/festive-centrepiece-making-workshop",
-      "start": "2026-12-16T11:00:00.000Z",
-      "end": "2026-12-16T12:00:00.000Z",
-      "place": "The Hunt Museum, Limerick City",
-      "price": "€35 per person",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
-    },
-    {
       "id": "112179",
       "title": "Christmas Tree Paint & Sip",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/christmas-tree-paint-sip",
@@ -326,7 +305,7 @@
       "end": "2026-12-16T20:30:00.000Z",
       "place": "Hook and Ladder (Castletroy), Limerick City",
       "price": "€37",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "111153",
@@ -336,7 +315,7 @@
       "end": "2026-12-16T21:30:00.000Z",
       "place": "Limerick City",
       "price": "Standard €30",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "110903",
@@ -346,7 +325,7 @@
       "end": "2026-12-16T23:59:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
       "price": "€22",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "111988",
@@ -356,7 +335,7 @@
       "end": "2026-12-16T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€30",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "112456",
@@ -365,7 +344,7 @@
       "start": "2026-12-17T13:30:00.000Z",
       "end": "2026-12-17T21:30:00.000Z",
       "place": "Wickham Way, Limerick City",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "107615",
@@ -376,7 +355,7 @@
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "Free",
       "free": true,
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "111874",
@@ -385,7 +364,7 @@
       "start": "2026-12-17T16:00:00.000Z",
       "end": "2026-12-20T18:00:00.000Z",
       "place": "Wickham Way, Limerick City",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "112533",
@@ -393,7 +372,7 @@
       "url": "https://www.limerick.ie/discover/whats-on/community/project-believe-christmas-drive-thru",
       "start": "2026-12-17T17:00:00.000Z",
       "end": "2026-12-20T21:00:00.000Z",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "109133",
@@ -403,7 +382,7 @@
       "end": "2027-01-10T13:00:00.000Z",
       "place": "University Concert Hall, Limerick City",
       "price": "Standard €28",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "112826",
@@ -413,7 +392,7 @@
       "end": "2026-12-17T21:30:00.000Z",
       "place": "Katie Dalys Heritage Pub & Kitchen, Limerick City",
       "price": "€10",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "111712",
@@ -423,7 +402,7 @@
       "end": "2026-12-17T23:00:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€30",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "id": "112181",
@@ -433,10 +412,9 @@
       "end": "2026-12-17T22:00:00.000Z",
       "place": "Friars Gate Theatre, Kilmallock",
       "price": "€25",
-      "checkedAt": "2026-12-16T06:27:36.904Z"
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
-      "checkedAt": "2026-12-14T04:20:25.054Z",
       "id": "107720",
       "title": "Parent & Toddler Morning",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/parent-toddler-morning-140",
@@ -444,7 +422,8 @@
       "end": "2026-12-18T12:00:00.000Z",
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "Free",
-      "free": true
+      "free": true,
+      "checkedAt": "2026-12-16T16:04:47.442Z"
     },
     {
       "checkedAt": "2026-12-14T04:20:25.054Z",
@@ -925,6 +904,17 @@
       "place": "Limerick Greyhound Stadium, Limerick City"
     }
   ],
-  "past": [],
+  "past": [
+    {
+      "id": "109321",
+      "title": "Toddler Storytime",
+      "checkedAt": "2026-12-16T16:04:47.442Z"
+    },
+    {
+      "id": "112717",
+      "title": "Festive Centrepiece-Making Workshop",
+      "checkedAt": "2026-12-16T16:04:47.442Z"
+    }
+  ],
   "failed": []
 }

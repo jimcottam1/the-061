@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-16T06:27:34.484Z",
-    "totalArticles": 36
+    "lastScrape": "2026-12-16T15:55:31.010Z",
+    "totalArticles": 26
   },
   "articles": {
     "8849667": {
@@ -49,18 +49,6 @@
       "imageCredit": "Carl Friedrik x Hackett London",
       "source": "limerickleader",
       "scrapedAt": "2026-11-24T15:44:53.385Z"
-    },
-    "9335552": {
-      "id": "9335552",
-      "title": "I slept on Simba’s Hybrid Pro for weeks. One feature won me over ",
-      "link": "https://www.limerickleader.ie/recommended/simba-mattress-hybrid-heatrelease-sleep-review-9353702",
-      "description": "I slept remarkably well on the Simba Hybrid Pro. It feels soft when you first lie down, with firmer support underneath. But the optional cooling upgrade did something I noticed before I’d even fallen asleep",
-      "pubDate": "Mon, 16 Nov 2026 13:06:38 GMT",
-      "author": "Gareth Butterfield",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/06/15/30/Pro_Gallery_lifestyle.jpg?width=1200&auto=webp&trim=50%2C0%2C50%2C0",
-      "imageCredit": "Simba",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
     },
     "9339002": {
       "id": "9339002",
@@ -144,30 +132,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T14:14:04.552Z"
     },
-    "9346373": {
-      "id": "9346373",
-      "title": "Limerick artist running a one-day art retreat with award-winning artist",
-      "link": "https://www.limerickleader.ie/news/limerick-artist-running-a-one-day-art-retreat-with-award-winning-artist-9346373",
-      "description": "Limerick artist Carol Ahern and Belfast artist Aly Harte will host a one-day floral painting workshop in Granagh Community Centre on November 29",
-      "pubDate": "Mon, 16 Nov 2026 10:00:24 GMT",
-      "author": "Sandra Quinn",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/10/18/image-(1).png?width=1200&auto=webp&trim=160%2C0%2C160%2C0",
-      "imageCredit": "Iconic Media Group",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9346973": {
-      "id": "9346973",
-      "title": "University students gather in Limerick for annual STEMFest celebrations",
-      "link": "https://www.limerickleader.ie/news/school-education/university-students-gather-in-limerick-for-annual-stemfest-celebrations-9346973",
-      "description": "The event brought together participants in J&J’s Winning in STEM²D university programme, university representatives and J&J colleagues",
-      "pubDate": "Mon, 16 Nov 2026 07:00:35 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/12/48/STEMFEST-JJ.jpeg?width=1200&auto=webp&trim=72%2C0%2C72%2C0",
-      "imageCredit": "Conor McCabe Photography",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
     "9347305": {
       "id": "9347305",
       "title": "Boots unveils £93 Liz Earle skincare gift set for just £38 - that’s 59% off ",
@@ -180,18 +144,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-16T19:29:39.169Z"
     },
-    "9347605": {
-      "id": "9347605",
-      "title": "Limerick village shop to close its doors after more than 100 years",
-      "link": "https://www.limerickleader.ie/community/limerick-village-shop-to-close-its-doors-after-more-than-100-years-9347605",
-      "description": "A special all-day retirement celebration will be held to honour Nuala Cleary after 56 years of serving the community",
-      "pubDate": "Mon, 16 Nov 2026 13:00:42 GMT",
-      "author": "Claire Noonan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/14/27/IMG_0200.jpeg?width=1200&auto=webp&trim=0%2C62%2C0%2C62",
-      "imageCredit": "PICTURE: FACEBOOK",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
     "9347882": {
       "id": "9347882",
       "title": "Garmin Fenix 9 Pro review: A brilliant premium smartwatch ",
@@ -203,18 +155,6 @@
       "imageCredit": "Garmin",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T04:51:04.000Z"
-    },
-    "9348958": {
-      "id": "9348958",
-      "title": "Two men suspected of illegally hunting in Limerick to face prosecution",
-      "link": "https://www.limerickleader.ie/news/crime-courts/two-men-suspected-of-illegally-hunting-in-limerick-to-face-prosecution-9348958",
-      "description": "An Garda Siochana are continuing to work closely with the National Parks and Wildlife Service to tackle illegal hunting and associated trespassing offences",
-      "pubDate": "Sun, 15 Nov 2026 20:00:29 GMT",
-      "author": "Ellie McCarthy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/19/04/iconic-upload-2025_09_03-My_project-10_%2817%29-1756913232614.jpeg?width=1200&auto=webp&crop=3%3A2",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
     },
     "9350142": {
       "id": "9350142",
@@ -252,75 +192,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-19T14:20:31.691Z"
     },
-    "9352147": {
-      "id": "9352147",
-      "title": "Limerick City and County Council recognised at social media awards",
-      "link": "https://www.limerickleader.ie/community/limerick-city-and-county-council-recognised-at-social-media-awards-9352147",
-      "description": "The award recognised the Council's strategic approach to storytelling, community engagement, destination marketing and place promotion across its digital platforms",
-      "pubDate": "Mon, 16 Nov 2026 11:00:18 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/15/15/38/Sockies-2026-Backdrop.jpeg?width=1200&auto=webp&trim=480%2C6%2C548%2C0",
-      "imageCredit": "3rd Party Image",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9352160": {
-      "id": "9352160",
-      "title": "Andersen Quartz review: We test an EV charger worth putting on show ",
-      "link": "https://www.limerickleader.ie/lifestyle/cars/andersen-quartz-charging-electric-review-ev-9352191",
-      "description": "With nearly 200 colour and finish combinations, the Andersen Quartz makes home charging a surprisingly personal affair. But do its smart features and installation service match its looks?",
-      "pubDate": "Sun, 15 Nov 2026 19:32:19 GMT",
-      "author": "Gareth Butterfield",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/15/16/59/Andersen-charging-socket-flap-open.png?width=1200&auto=webp&trim=0%2C6%2C422%2C0",
-      "imageCredit": "Andersen EV",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9352311": {
-      "id": "9352311",
-      "title": "Limerick electro-pop duo ready to storm the Spiegeltent ",
-      "link": "https://www.limerickleader.ie/whats-on/arts-and-entertainment/limerick-electro-pop-duo-ready-to-storm-the-spiegeltent-9352311",
-      "description": "Chilhood friends who formed TA Narrative will share their musical story and journey on Saturday, December 5",
-      "pubDate": "Sun, 15 Nov 2026 20:30:54 GMT",
-      "author": "Donal O'Regan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/15/19/06/image001-(1).jpeg?width=1200&auto=webp&trim=437%2C4%2C415%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9352410": {
-      "id": "9352410",
-      "title": "Disappeared families to meet Pope Leo at Vatican",
-      "link": "https://www.limerickleader.ie/national/disappeared-families-to-meet-pope-leo-at-vatican-9352410",
-      "description": "The group will have an audience in the Vatican with the Pope, who will also read a poem written by supporter Father Joe Gormley.",
-      "pubDate": "Mon, 16 Nov 2026 00:01:00 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/00/cs-29cf2793-8a5e-4964-8ca8-ed294ceb518b.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9352420": {
-      "id": "9352420",
-      "title": "Irish company aims to solve GP crisis by targeting doctors who have emigrated",
-      "link": "https://www.limerickleader.ie/national/irish-company-aims-to-solve-gp-crisis-by-targeting-doctors-who-have-emigrated-9352420",
-      "description": "Cora Medical is establishing a network of primary care facilities allowing people same-day access to see a GP.",
-      "pubDate": "Mon, 16 Nov 2026 00:01:00 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/00/cs-f87825b1-e273-4869-a677-03987dfae66d.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9352891": {
-      "id": "9352891",
-      "title": "‘It’s pure magic’: Block Rockin’ Beats to return to Limerick city this summer",
-      "link": "https://www.limerickleader.ie/whats-on/its-pure-magic-block-rockin-beats-to-return-to-limerick-city-this-summer-9352891",
-      "description": "Combining the biggest anthems of the 90s and beyond with powerful live instrumentation, production and an electric atmosphere, the show has become a standout attraction at venues and festivals nationwide",
-      "pubDate": "Mon, 16 Nov 2026 10:19:28 GMT",
-      "author": "Ellie McCarthy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/10/22/Its-pure-magic-Block-Rockin-Beats-to-return-to-Limerick-city-this-summer.jpeg?width=1200&auto=webp&trim=238%2C3%2C431%2C0",
-      "imageCredit": "Dolans",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
     "9352979": {
       "id": "9352979",
       "title": "‘You will be towed’: Limerick motorists warned as controversial road closure takes effect",
@@ -343,30 +214,6 @@
       "imageCredit": "SPORTSFILE",
       "source": "limerickleader",
       "scrapedAt": "2026-11-16T22:50:20.679Z"
-    },
-    "9353185": {
-      "id": "9353185",
-      "title": "Top soccer Christmas jumpers to buy for the festive season (aff)",
-      "link": "https://www.limerickleader.ie/recommended/top-soccer-christmas-jumpers-to-buy-for-the-festive-season-aff-9353185",
-      "description": "Classic Football Shirts have plenty Christmas jumper options ahead of the festive season, which we have narrowed down to five.",
-      "pubDate": "Mon, 16 Nov 2026 11:39:19 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/11/23/Top-soccer-Christmas-jumpers-to-buy-for-the-festive-season-(aff).jpeg?width=1200&auto=webp&trim=0%2C0%2C283%2C3",
-      "imageCredit": "Classic Football Shirts",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9353227": {
-      "id": "9353227",
-      "title": "Munster joy for Templeglantine who win epic Munster camogie final",
-      "link": "https://www.limerickleader.ie/sport/camogie/munster-joy-for-templeglantine-who-win-epic-munster-camogie-final-9353227",
-      "description": "The big-name players stood up for Templeglantine with Sarah O’Brien (2) and Michelle Curtin getting the goals and Stephanie Woulfe reliable over placed balls",
-      "pubDate": "Mon, 16 Nov 2026 11:31:50 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/11/28/IMG_0533-(1).jpeg?width=1200&auto=webp&trim=278%2C7%2C279%2C0",
-      "imageCredit": "DERMOT LYNCH",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
     },
     "9353241": {
       "id": "9353241",
@@ -414,28 +261,6 @@
       "imageCredit": "Limerick City and Count Council",
       "source": "limerickleader",
       "scrapedAt": "2026-11-21T16:43:46.502Z"
-    },
-    "9353438": {
-      "id": "9353438",
-      "title": "Dublin riots: How violence unfolded after attack on children",
-      "link": "https://www.limerickleader.ie/national/dublin-riots-how-violence-unfolded-after-attack-on-children-9353438",
-      "description": "A garda car, buses and a Luas tram were set on fire, shops were looted and infrastructure such as traffic lights were damaged during the riot.",
-      "pubDate": "Mon, 16 Nov 2026 12:07:19 GMT",
-      "author": "Press Association reporter",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/12/cs-857b5f00-2e1c-4450-a076-ee13d2c193af.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
-    },
-    "9353440": {
-      "id": "9353440",
-      "title": "Members of public intervened in Dublin attack on children",
-      "link": "https://www.limerickleader.ie/national/members-of-public-intervened-in-dublin-attack-on-children-9353440",
-      "description": "Several members of the public made dramatic interventions in attempts to save the lives of a group of children attacked by Riad Bouchaker.",
-      "pubDate": "Mon, 16 Nov 2026 12:04:53 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/12/cs-4e62a6dd-ad6b-4723-aa48-38983b9f2c93.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-16T13:32:57.415Z"
     },
     "9353808": {
       "id": "9353808",
@@ -6225,6 +6050,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T01:03:20.373Z"
     },
+    "9508014": {
+      "id": "9508014",
+      "title": "Limerick and Clare hairdressing apprentices shine at catwalk showcase",
+      "link": "https://www.limerickleader.ie/news/limerick-and-clare-hairdressing-apprentices-shine-at-catwalk-showcase-9508014",
+      "description": "Hairdressing apprentices from Limerick and Clare Education and Training Board’s College of FET showcased their work at the Capstone 2026 Showcase in Rine Hotel in Clare",
+      "pubDate": "Wed, 16 Dec 2026 08:00:42 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/14/45/Capstone-2026-Hairdressing-Showcase-036.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Brian Arthur",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T15:55:15.358Z"
+    },
     "9508048": {
       "id": "9508048",
       "title": "Limerick company announced as Munster GAA’s new streaming partner",
@@ -6272,95 +6109,64 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T01:03:20.373Z"
     },
-    "https://www.limerickpost.ie/?p=363403": {
-      "id": "https://www.limerickpost.ie/?p=363403",
-      "title": "Proceedings in Scarlett Faulkner murder trial adjourned for day due to juror illness",
-      "link": "https://www.limerickpost.ie/2026/11/16/proceedings-in-scarlett-faulkner-murder-trial-adjourned-for-day-due-to-juror-illness/",
-      "description": "PROCEEDINGS in the Scarlett Faulkner murder trial have been adjourned today (Monday, November 16) after one of the 12 jurors became unwell. The 11th day of the trial was due to get underway this morning at the Central Criminal Court in Dublin when the court was informed that one of the jurors could not attend [&#8230;]\nThe post Proceedings in Scarlett Faulkner murder trial adjourned for day due to juror illness appeared first on Limerick Post.",
-      "pubDate": "Mon, 16 Nov 2026 13:05:20 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
+    "9509276": {
+      "id": "9509276",
+      "title": "Aer Lingus warns thousands of passengers will be stranded if strike goes ahead",
+      "link": "https://www.limerickleader.ie/national/aer-lingus-warns-thousands-of-passengers-will-be-stranded-if-strike-goes-ahead-9509276",
+      "description": "Airline workers are set to take part in a 12-hour stoppage next week in a move against proposed redundancies and company restructures.",
+      "pubDate": "Wed, 16 Dec 2026 11:38:24 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/11/cs-a384e67c-7ea7-5bd3-8c53-ca6bf9f68532.png?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Stock",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
-    "https://www.limerickpost.ie/?p=363224": {
-      "id": "https://www.limerickpost.ie/?p=363224",
-      "title": "Widow tells court of ‘never-ending cycle of loneliness’ after husband killed by motorist",
-      "link": "https://www.limerickpost.ie/2026/11/16/widow-tells-court-of-never-ending-cycle-of-loneliness-after-husband-killed-by-motorist/",
-      "description": "THE widow of a motorcyclist killed by a motorist, who was trying to avoid colliding with a “stationary” van on a main road, said she is “forever haunted’ by his death. Dan Curtin (63), of Dromahane, Co Cork, originally from Tournafulla, County Limerick, was killed instantly when his motorbike was struck by an SUV being [&#8230;]\nThe post Widow tells court of &#8216;never-ending cycle of loneliness&#8217; after husband killed by motorist appeared first on Limerick Post.",
-      "pubDate": "Mon, 16 Nov 2026 12:00:06 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
+    "9509285": {
+      "id": "9509285",
+      "title": "Daylight burglary reported outside of Limerick village",
+      "link": "https://www.limerickleader.ie/news/crime-courts/daylight-burglary-reported-outside-of-limerick-village-9509285",
+      "description": "Posts on social media suggest there were multiple reports of break-ins in the Crecora area of County Limerick",
+      "pubDate": "Wed, 16 Dec 2026 10:15:10 GMT",
+      "author": "Conor Curran",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/15/04/Iconicstockimage_backs-of-two-gardai-(new-uniforms)-(1).png?width=1200&auto=webp&trim=0%2C31%2C0%2C57",
+      "imageCredit": "File Photo",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
-    "https://www.limerickpost.ie/?p=363238": {
-      "id": "https://www.limerickpost.ie/?p=363238",
-      "title": "Limerick schools urged to join campaign against gender-based violence",
-      "link": "https://www.limerickpost.ie/2026/11/16/limerick-schools-urged-to-join-campaign-against-gender-based-violence/",
-      "description": "SCHOOLS across Limerick are being urged to join White Ribbon Ireland’s Post-Primary Schools programme – led by the Men’s Development Network – which highlights schools as the potential missing link in addressing Ireland’s gender-based violence crisis. The programme supports school staff to create safer, more respectful school environments. It helps staff build confidence challenging harmful [&#8230;]\nThe post Limerick schools urged to join campaign against gender-based violence appeared first on Limerick Post.",
-      "pubDate": "Mon, 16 Nov 2026 10:30:27 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
+    "9509548": {
+      "id": "9509548",
+      "title": "Christmastime at the Redemptorists Limerick: Hamper appeal and Christmas concert mark festive celebrations",
+      "link": "https://www.limerickleader.ie/community/christmastime-at-the-redemptorists-limerick-hamper-appeal-and-christmas-concert-mark-festive-celebrations-9509548",
+      "description": "The Redemptorists are asking the community to help provide hampers for those facing hardship this Christmas",
+      "pubDate": "Wed, 16 Dec 2026 14:00:16 GMT",
+      "author": "Abigail Hayden",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/10/59/Redemptorist-Food-Appeal.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "PICTURE: MICHAEL COWHEY",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
-    "https://www.limerickpost.ie/?p=363107": {
-      "id": "https://www.limerickpost.ie/?p=363107",
-      "title": "Jimmy MacCarthy brings The Song of the Singing Horseman to UCH",
-      "link": "https://www.limerickpost.ie/2026/11/16/jimmy-maccarthy-brings-the-song-of-the-singing-horseman-to-uch/",
-      "description": "Celebrated songwriter Jimmy MacCarthy will perform in University Concert Hall (UCH) on Wednesday November 25, as part of a special run of concerts celebrating his songbook. The show, titled The Song of the Singing Horseman – The Best of Jimmy MacCarthy, gives Limerick audiences a rare chance to hear his songs performed by the man [&#8230;]\nThe post Jimmy MacCarthy brings The Song of the Singing Horseman to UCH appeared first on Limerick Post.",
-      "pubDate": "Mon, 16 Nov 2026 10:10:07 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
+    "9509732": {
+      "id": "9509732",
+      "title": "HSE criticised for not centrally recording staff vacancy numbers",
+      "link": "https://www.limerickleader.ie/national/hse-criticised-for-not-centrally-recording-staff-vacancy-numbers-9509732",
+      "description": "Sinn Féin’s David Cullinane told interim HSE chief executive Damien McCallion there was a ‘long list of failures’ within the health service.",
+      "pubDate": "Wed, 16 Dec 2026 11:10:01 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/11/cs-2fafbb22-6c6c-4a89-99f3-63f51fe99b8e.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
-    "https://www.limerickpost.ie/?p=363223": {
-      "id": "https://www.limerickpost.ie/?p=363223",
-      "title": "Pig Park on the pig’s back says Limerick Council",
-      "link": "https://www.limerickpost.ie/2026/11/16/pig-park-on-the-pigs-back-says-limerick-council/",
-      "description": "LIMERICK Council completed the acquisition of a key city centre site on Wickham Street set to be transformed into a new public pocket park celebrating the area&#8217;s unique Pigtown heritage. The site is located at numbers 20-24 Wickham Street at its junction with Lower Gerald Griffin Street. At the time of acquisition, the site had [&#8230;]\nThe post Pig Park on the pig&#8217;s back says Limerick Council appeared first on Limerick Post.",
-      "pubDate": "Mon, 16 Nov 2026 09:00:04 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
-    },
-    "https://www.limerickpost.ie/?p=363216": {
-      "id": "https://www.limerickpost.ie/?p=363216",
-      "title": "Lawlink – Boss is asking me to me ‘on call’ during my first holiday in years, what should I do?",
-      "link": "https://www.limerickpost.ie/2026/11/15/lawlink-boss-is-asking-me-to-me-on-call-during-my-first-holiday-in-years-what-should-i-do/",
-      "description": "Q. I work in a management position for a company which has recently gone through some changes. We have unfortunately had to let some people go and are a bit short handed, but the finances seem to be getting back on track. I haven’t taken any leave in over a year, but my employer and [&#8230;]\nThe post Lawlink – Boss is asking me to me &#8216;on call&#8217; during my first holiday in years, what should I do? appeared first on Limerick Post.",
-      "pubDate": "Sun, 15 Nov 2026 21:30:09 +0000",
-      "author": "Alex O'Neill",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
-    },
-    "https://www.limerickpost.ie/?p=363282": {
-      "id": "https://www.limerickpost.ie/?p=363282",
-      "title": "Munster camogie title for Templeglantine",
-      "link": "https://www.limerickpost.ie/2026/11/15/munster-camogie-title-for-templeglantine/",
-      "description": "TEMPLEGLANTINE overcame Cillard (Kerry), 3-12 to 4-6, to capture the Munster Junior Camogie Championship title after an exciting final in Charleville. The Limerick side were 1-10 to 1-2 ahead at the turnaround an eventually came through with three points to spare. Goals for ‘Glatine were flashed to the net by Sarah O’Brien (2) and Michelle [&#8230;]\nThe post Munster camogie title for Templeglantine appeared first on Limerick Post.",
-      "pubDate": "Sun, 15 Nov 2026 20:00:32 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-16T13:32:56.940Z"
-    },
-    "https://limerickvoice.com/?p=53825": {
-      "id": "https://limerickvoice.com/?p=53825",
-      "title": "Mixed results for Limerick hurling clubs in Munster Championships",
-      "link": "https://limerickvoice.com/sport/mixed-results-for-limerick-hurling-clubs-in-munster-championships/",
-      "description": "IT was two from three for the Limerick sides competing in the Munster Junior, Intermediate and Senior Hurling Championships this weekend as Kilmallock bowed out to All-Ireland holders Ballygunner on Sunday afternoon.  Dessie Hutchinson top-scored for the Waterford side with 1-4, with his goal coming after a superb initial save from Kilmallock keeper Conor Hanley Clarke [&#8230;]\nThe post Mixed results for Limerick hurling clubs in Munster Championships appeared first on .",
-      "pubDate": "Mon, 16 Nov 2026 12:00:18 +0000",
-      "author": "Fionn Murtagh",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-16T13:32:58.009Z"
-    },
-    "https://limerickvoice.com/?p=53815": {
-      "id": "https://limerickvoice.com/?p=53815",
-      "title": "Film in Limerick announce free filmmaking training workshops",
-      "link": "https://limerickvoice.com/entertainment/film-in-limerick-announce-free-filmmaking-training-workshops/",
-      "description": "The workshops are set to take place over November and December this year.   FILM in Limerick, in partnership with the Local Authorities and the Limerick and Clare Education and Training Board, has announced a series of filmmaking training workshops.  These workshops are a part of the Engine Shorts Film Training and Production Scheme and are [&#8230;]\nThe post Film in Limerick announce free filmmaking training workshops appeared first on .",
-      "pubDate": "Mon, 16 Nov 2026 09:00:14 +0000",
-      "author": "Tara Lowth",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-16T13:32:58.009Z"
+    "9510548": {
+      "id": "9510548",
+      "title": "Popular Christmas in Limerick attraction ‘will not operate’ for remainder of season",
+      "link": "https://www.limerickleader.ie/news/christmas/popular-christmas-in-limerick-attraction-will-not-operate-for-remainder-of-season-9510548",
+      "description": "This comes after the popular attraction had been cancelled ‘until further notice’ on Thursday, December 3",
+      "pubDate": "Wed, 16 Dec 2026 14:12:42 GMT",
+      "author": "Abigail Hayden and Azra Dervish",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/12/05/IMG_8117.jpg?width=1200&auto=webp&trim=219%2C2%2C151%2C0",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
     "https://www.limerickpost.ie/?p=363434": {
       "id": "https://www.limerickpost.ie/?p=363434",
@@ -10451,6 +10257,126 @@
       "author": "Leo O’Muiri",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-16T01:03:21.046Z"
+    },
+    "https://www.limerickpost.ie/?p=365408": {
+      "id": "https://www.limerickpost.ie/?p=365408",
+      "title": "Limerick people caught out as scams rife during festive season",
+      "link": "https://www.limerickpost.ie/2026/12/16/limerick-people-caught-out-as-scams-rife-during-festive-season/",
+      "description": "SCAMMERS who caught a shop assistant out by confusing them made off the money from a Limerick City store. Crime Prevention Officer, Sergeant Michelle O&#8217;Halloran, warned that this is a scam in which two men are working together. &#8220;It appears that two males were working together. One male appeared to be making a purchase, while [&#8230;]\nThe post Limerick people caught out as scams rife during festive season appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 13:30:24 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365396": {
+      "id": "https://www.limerickpost.ie/?p=365396",
+      "title": "Young braves honoured at awards",
+      "link": "https://www.limerickpost.ie/2026/12/16/young-braves-honoured-at-awards/",
+      "description": "YOUNG people who showed extraordinary bravery despite their tender age were honoured in the national bravery awards. On the afternoon of Friday May 10, 1968, three young boys were involved in a dramatic rescue on the River Shannon in Limerick City. An eight-man crew from the Garda Rowing Club had put out on the river, [&#8230;]\nThe post Young braves honoured at awards appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 13:30:08 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365224": {
+      "id": "https://www.limerickpost.ie/?p=365224",
+      "title": "Artists scheme could give Bono a grant ahead of struggling new names, MEP says",
+      "link": "https://www.limerickpost.ie/2026/12/16/artists-scheme-could-give-bono-a-grant-ahead-of-struggling-new-names-mep-says/",
+      "description": "A SCHEME intended to give working artists a basic income could see Bono qualify for funding while broke unknowns are refused, an Ireland South Member of the European Parliament pointed out. MEP Michael McNamara criticised the Department of Culture, Communications, and Sport for its handling of the scheme. He said that after applications closed on [&#8230;]\nThe post Artists scheme could give Bono a grant ahead of struggling new names, MEP says appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 12:00:14 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365386": {
+      "id": "https://www.limerickpost.ie/?p=365386",
+      "title": "Suspended sentence for man who had over 100 child sex abuse images and videos on phone",
+      "link": "https://www.limerickpost.ie/2026/12/16/suspended-sentence-for-man-who-had-over-100-child-sex-abuse-images-and-videos-on-phone/",
+      "description": "A YOUNG man who was found in possession of over 100 child sex abuse images and videos, some with children as young as five, received a fully suspended sentence. Aaron Naughton (21), also known as Aaron Milstein, of O’Callaghan Avenue, Kileely, Limerick, pleaded guilty at Limerick Circuit Criminal Court to possession of “child pornography”. Mr [&#8230;]\nThe post Suspended sentence for man who had over 100 child sex abuse images and videos on phone appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 11:13:15 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365367": {
+      "id": "https://www.limerickpost.ie/?p=365367",
+      "title": "Becoming U2 launched in Stella Ballroom where band won 1978 competition",
+      "link": "https://www.limerickpost.ie/2026/12/16/becoming-u2-launched-in-stella-ballroom-where-band-won-1978-competition/",
+      "description": "LIMERICK&#8217;S role in Irish music history was celebrated at the launch of Brian O’Connell’s Becoming U2, which took place in the Stella Ballroom, more than 48 years after the band performed there. The book, published by Hot Press Books, tells the story of the band&#8217;s first official gig under the U2 name. Fans, friends and [&#8230;]\nThe post Becoming U2 launched in Stella Ballroom where band won 1978 competition appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 10:48:07 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365374": {
+      "id": "https://www.limerickpost.ie/?p=365374",
+      "title": "The return of Limerick FC to LOI as new look unveiled",
+      "link": "https://www.limerickpost.ie/2026/12/16/the-return-of-limerick-fc-to-loi-as-crest-unveiled/",
+      "description": "NINETY years on from its foundation, Limerick FC will takeover from Treaty United as the brand to represent senior soccer in the midwest in the next year’s League of Ireland season. The club unveiled its new crest in front of a packed room, which included managers Tommy Barrett and Laurie Ryan and Club Managing Director [&#8230;]\nThe post The return of Limerick FC to LOI as new look unveiled appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 10:41:06 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365218": {
+      "id": "https://www.limerickpost.ie/?p=365218",
+      "title": "Bishop urges Limerick families to share the joy of giving this Advent",
+      "link": "https://www.limerickpost.ie/2026/12/16/bishop-urges-limerick-families-to-share-the-joy-of-giving-this-advent/",
+      "description": "BISHOP of Limerick Brendan Leahy urged parents, grandparents, and older people across Limerick to make Advent a season to pass on to younger generations the spirit of giving to the poor at Christmas. In his Advent pastoral letter, &#8216;The Poor are part of our Family&#8217;, Bishop Leahy said the weeks leading to Christmas offer a [&#8230;]\nThe post Bishop urges Limerick families to share the joy of giving this Advent appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 10:30:50 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365347": {
+      "id": "https://www.limerickpost.ie/?p=365347",
+      "title": "What’s On in Limerick This Christmas | Events & Live Music",
+      "link": "https://www.limerickpost.ie/2026/12/16/whats-on-in-limerick-christmas-events/",
+      "description": "Discover what&#8217;s happening in Limerick this Christmas, with a packed programme of festive family attractions, Christmas markets, live music, theatre, pantomimes and nights out. From seasonal experiences and traditional entertainment to some of the best live music venues in the city and county, there&#8217;s plenty to enjoy from December 17 onwards. Here&#8217;s your guide to [&#8230;]\nThe post What&#8217;s On in Limerick This Christmas | Events &#038; Live Music appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 09:56:32 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365213": {
+      "id": "https://www.limerickpost.ie/?p=365213",
+      "title": "Dementia café opens in Dooradoyle",
+      "link": "https://www.limerickpost.ie/2026/12/16/dementia-cafe-opens-in-dooradoyle/",
+      "description": "A NEW dementia café, which will allow people living with dementia, their family, and carers access information and build connections has been launched in Limerick. The Alzheimer Society of Ireland (ASI) launched the new café at the Dooradoyle Library, marking an important step in raising awareness of dementia and strengthening community-based supports for people living [&#8230;]\nThe post Dementia café opens in Dooradoyle appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 09:00:10 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://www.limerickpost.ie/?p=365130": {
+      "id": "https://www.limerickpost.ie/?p=365130",
+      "title": "Limerick-based engineering firm announced as official Ryder Cup supporter",
+      "link": "https://www.limerickpost.ie/2026/12/16/limerick-based-engineering-firm-announced-as-official-ryder-cup-supporter/",
+      "description": "A LIMERICK-based engineering firm has been announced as an official supporter of the Ryder Cup next year. H&#38;MV, a high-voltage engineering and critical power infrastructure specialist, was named an official supporter of the Ryder Cup in Adare next September. “The Ryder Cup partnership connects the company’s Irish heritage with its growing international presence and builds [&#8230;]\nThe post Limerick-based engineering firm announced as official Ryder Cup supporter appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 07:30:21 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T15:55:15.184Z"
+    },
+    "https://limerickvoice.com/?p=54327": {
+      "id": "https://limerickvoice.com/?p=54327",
+      "title": "Limerick FC learn opening opponents as 2027 League of Ireland fixtures released",
+      "link": "https://limerickvoice.com/sport/limerick-fc-learn-opening-opponents-as-2027-league-of-ireland-fixtures-released/",
+      "description": "Limerick will open their men&#8217;s and women&#8217;s campaigns at the Markets Field in 2027. LIMERICK FC will open their 2027 League of Ireland First Division campaign at the Markets Field, with Wexford the visitors on Friday, February 5. The fixture release marks the first competitive outing under the historic name since its return was confirmed, [&#8230;]\nThe post Limerick FC learn opening opponents as 2027 League of Ireland fixtures released appeared first on .",
+      "pubDate": "Wed, 16 Dec 2026 11:26:17 +0000",
+      "author": "Emma Dineen",
+      "source": "limerickvoice",
+      "scrapedAt": "2026-12-16T15:55:15.746Z"
+    },
+    "https://limerickvoice.com/?p=54242": {
+      "id": "https://limerickvoice.com/?p=54242",
+      "title": "UL students choose to study off campus amid study space pressures",
+      "link": "https://limerickvoice.com/education/ul-students-choose-to-study-off-campus-amid-study-space-pressures/",
+      "description": "As UL&#8217;s student population continues to grow, finding a study space on campus has become increasingly difficult for students. WITH Christmas examinations fast approaching, students across the University of Limerick are making an unexpected choice: leaving campus to study elsewhere.  Faced with crowded libraries, limited seating, and ongoing parking difficulties, many students say nearby cafés, [&#8230;]\nThe post UL students choose to study off campus amid study space pressures appeared first on .",
+      "pubDate": "Wed, 16 Dec 2026 09:00:06 +0000",
+      "author": "Laura Nolan",
+      "source": "limerickvoice",
+      "scrapedAt": "2026-12-16T15:55:15.746Z"
     }
   },
   "rewritten": {
@@ -10519,23 +10445,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/30/16/49/Luxury-Duffel-on-Marble-Steps.png?width=1200&auto=webp&trim=0%2C184%2C0%2C183",
       "imageCredit": "Carl Friedrik x Hackett London",
       "rewrittenAt": "2026-11-24T16:12:46.988Z"
-    },
-    "9335552": {
-      "headline": "Reviewer Praises Simba Hybrid Pro Mattress After Weeks of Testing",
-      "summary": "A recent review highlights the comfort and cooling features of the Simba Hybrid Pro mattress after several weeks of use.",
-      "story": "A reviewer who slept on the Simba Hybrid Pro for weeks noted that it offers soft initial comfort with firmer support underneath, alongside a noticeable cooling upgrade.",
-      "localAngle": "This product review was reported by the Limerick Leader for local readers.",
-      "section": "Business",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "I slept on Simba’s Hybrid Pro for weeks. One feature won me over ",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/recommended/simba-mattress-hybrid-heatrelease-sleep-review-9353702",
-      "publishedAt": "Mon, 16 Nov 2026 13:06:38 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/06/15/30/Pro_Gallery_lifestyle.jpg?width=1200&auto=webp&trim=50%2C0%2C50%2C0",
-      "imageCredit": "Simba",
-      "rewrittenAt": "2026-11-16T13:35:01.847Z"
     },
     "9339002": {
       "headline": "Review of Devolo BE9300 Wi-Fi 7 system for large homes",
@@ -10654,40 +10563,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/01/21/29/ONE-housing-Sarsfield-Barracks.jpeg?width=1200&auto=webp&trim=154%2C99%2C61%2C54",
       "rewrittenAt": "2026-12-05T14:15:50.368Z"
     },
-    "9346373": {
-      "headline": "Carol Ahern and Aly Harte to lead Granagh art workshop",
-      "summary": "Limerick artist Carol Ahern and Belfast artist Aly Harte are hosting a one-day floral painting workshop in Granagh Community Centre on November 29.",
-      "story": "The one-day art retreat will be led by the two artists at the Granagh venue later this month. Read the full story on the Limerick Leader.",
-      "localAngle": "The event is being hosted by Limerick artist Carol Ahern at the Granagh Community Centre in County Limerick.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick artist running a one-day art retreat with award-winning artist",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/limerick-artist-running-a-one-day-art-retreat-with-award-winning-artist-9346373",
-      "publishedAt": "Mon, 16 Nov 2026 10:00:24 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/10/18/image-(1).png?width=1200&auto=webp&trim=160%2C0%2C160%2C0",
-      "imageCredit": "Iconic Media Group",
-      "rewrittenAt": "2026-11-16T13:36:37.601Z"
-    },
-    "9346973": {
-      "headline": "Limerick Hosts Annual STEMFest for University Participants",
-      "summary": "University students, representatives, and J&J colleagues gathered in Limerick for the annual STEMFest celebrations.",
-      "story": "The event brought together participants in J&J’s Winning in STEM²D university programme alongside university representatives and J&J colleagues. Read the full story on the Limerick Leader.",
-      "localAngle": "The annual STEMFest event took place locally in Limerick, bringing together university students and industry representatives.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "University students gather in Limerick for annual STEMFest celebrations",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/school-education/university-students-gather-in-limerick-for-annual-stemfest-celebrations-9346973",
-      "publishedAt": "Mon, 16 Nov 2026 07:00:35 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/12/48/STEMFEST-JJ.jpeg?width=1200&auto=webp&trim=72%2C0%2C72%2C0",
-      "imageCredit": "Conor McCabe Photography",
-      "rewrittenAt": "2026-11-16T13:37:04.273Z"
-    },
     "9347305": {
       "headline": "Boots offers Liz Earle skincare gift set at over half price",
       "summary": "Boots has launched the Liz Earle Ultimate Collection skincare gift set at a 59% discount.",
@@ -10705,23 +10580,6 @@
       "imageCredit": "Liz Earle",
       "rewrittenAt": "2026-11-16T19:33:03.871Z"
     },
-    "9347605": {
-      "headline": "Century-old Limerick village shop closing after Nuala Cleary retires",
-      "summary": "A Limerick village shop is closing after more than a century in business, with a retirement event planned for Nuala Cleary following her 56 years of service.",
-      "story": "The long-running shop in a Limerick village is set to close its doors after operating for more than 100 years. An all-day retirement celebration is being held to honour Nuala Cleary after her 56 years serving the local community.",
-      "localAngle": "The closure marks the end of a century-old retail tradition and a 56-year community service career in a local Limerick village.",
-      "section": "Business",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Limerick village shop to close its doors after more than 100 years",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/community/limerick-village-shop-to-close-its-doors-after-more-than-100-years-9347605",
-      "publishedAt": "Mon, 16 Nov 2026 13:00:42 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/14/27/IMG_0200.jpeg?width=1200&auto=webp&trim=0%2C62%2C0%2C62",
-      "imageCredit": "PICTURE: FACEBOOK",
-      "rewrittenAt": "2026-11-16T13:35:17.752Z"
-    },
     "9347882": {
       "headline": "Review Highlights Features and Cost of New Garmin Smartwatch",
       "summary": "A recent review explores the technology, titanium design, and drawbacks of the Garmin Fenix 9 Pro.",
@@ -10738,23 +10596,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/12/15/58/Garmin-watch-showing-fitness-activity-summary.png?width=1200&auto=webp&trim=128%2C0%2C128%2C0",
       "imageCredit": "Garmin",
       "rewrittenAt": "2026-12-03T11:19:50.784Z"
-    },
-    "9348958": {
-      "headline": "Two Men Face Prosecution Over Illegal Hunting in Limerick",
-      "summary": "Two men are facing prosecution following suspected illegal hunting offences in Limerick.",
-      "story": "An Garda Síochána are continuing to work closely with the National Parks and Wildlife Service to tackle illegal hunting and associated trespassing offences.",
-      "localAngle": "The suspected offences and ongoing Garda investigations took place within County Limerick.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Two men suspected of illegally hunting in Limerick to face prosecution",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/crime-courts/two-men-suspected-of-illegally-hunting-in-limerick-to-face-prosecution-9348958",
-      "publishedAt": "Sun, 15 Nov 2026 20:00:29 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/19/04/iconic-upload-2025_09_03-My_project-10_%2817%29-1756913232614.jpeg?width=1200&auto=webp&crop=3%3A2",
-      "imageCredit": "LL",
-      "rewrittenAt": "2026-11-16T13:38:59.153Z"
     },
     "9350142": {
       "headline": "Man Pleads Guilty to Child Sexual Exploitation and Anime Pornography Charges",
@@ -10807,23 +10648,6 @@
       "imageCredit": "Omoda UK",
       "rewrittenAt": "2026-11-19T14:25:07.139Z"
     },
-    "9352147": {
-      "headline": "Limerick City and County Council Wins Social Media Award",
-      "summary": "Limerick City and County Council has received an award for its digital platforms and community engagement.",
-      "story": "The Council was recognized at a social media awards event for its strategic approach to storytelling, community engagement, destination marketing, and place promotion across its digital platforms.",
-      "localAngle": "The award highlights the digital communication efforts of Limerick City and County Council.",
-      "section": "Council",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick City and County Council recognised at social media awards",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/community/limerick-city-and-county-council-recognised-at-social-media-awards-9352147",
-      "publishedAt": "Mon, 16 Nov 2026 11:00:18 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/15/15/38/Sockies-2026-Backdrop.jpeg?width=1200&auto=webp&trim=480%2C6%2C548%2C0",
-      "imageCredit": "3rd Party Image",
-      "rewrittenAt": "2026-11-16T13:36:01.759Z"
-    },
     "9352160": {
       "headline": "Testing the Andersen Quartz EV Charger: Style Meets Smart Features",
       "summary": "A recent review tests whether the Andersen Quartz EV charger lives up to its stylish design and smart features.",
@@ -10840,71 +10664,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/15/16/59/Andersen-charging-socket-flap-open.png?width=1200&auto=webp&trim=0%2C6%2C422%2C0",
       "imageCredit": "Andersen EV",
       "rewrittenAt": "2026-11-16T19:33:25.146Z"
-    },
-    "9352311": {
-      "headline": "TA Narrative set for Spiegeltent performance in December",
-      "summary": "Childhood friends who formed the electro-pop duo TA Narrative are scheduled to perform at the Spiegeltent on Saturday, December 5.",
-      "story": "The electro-pop duo, consisting of childhood friends, will share their musical story and journey when they perform at the Spiegeltent on Saturday, December 5.",
-      "localAngle": "The Limerick electro-pop duo TA Narrative will perform locally at the Spiegeltent.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick electro-pop duo ready to storm the Spiegeltent ",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/whats-on/arts-and-entertainment/limerick-electro-pop-duo-ready-to-storm-the-spiegeltent-9352311",
-      "publishedAt": "Sun, 15 Nov 2026 20:30:54 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/15/19/06/image001-(1).jpeg?width=1200&auto=webp&trim=437%2C4%2C415%2C0",
-      "rewrittenAt": "2026-11-16T13:38:14.343Z"
-    },
-    "9352410": {
-      "headline": "Vatican Audience Scheduled for Disappeared Families and Pope Leo",
-      "summary": "A group representing disappeared families is set to meet Pope Leo at the Vatican, where a poem by Father Joe Gormley will be read.",
-      "story": "The group will have an audience in the Vatican with the Pope, who is also scheduled to read a poem written by their supporter Father Joe Gormley.",
-      "localAngle": "The Limerick Leader reported on the upcoming Vatican visit involving the families and the Pope.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Disappeared families to meet Pope Leo at Vatican",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/disappeared-families-to-meet-pope-leo-at-vatican-9352410",
-      "publishedAt": "Mon, 16 Nov 2026 00:01:00 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/00/cs-29cf2793-8a5e-4964-8ca8-ed294ceb518b.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-16T13:37:14.835Z"
-    },
-    "9352420": {
-      "headline": "Cora Medical targets emigrated doctors to tackle GP shortage",
-      "summary": "A new Irish company called Cora Medical is setting up primary care facilities to offer patients same-day GP access.",
-      "story": "Cora Medical aims to solve the ongoing GP crisis by focusing on doctors who have emigrated from Ireland. The company is establishing a network of primary care facilities designed to give people same-day access to see a general practitioner.",
-      "localAngle": "This healthcare initiative addresses the national GP shortage that impacts patients locally in Limerick.",
-      "section": "Business",
-      "importance": 4,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Irish company aims to solve GP crisis by targeting doctors who have emigrated",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/irish-company-aims-to-solve-gp-crisis-by-targeting-doctors-who-have-emigrated-9352420",
-      "publishedAt": "Mon, 16 Nov 2026 00:01:00 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/00/cs-f87825b1-e273-4869-a677-03987dfae66d.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-16T13:37:22.064Z"
-    },
-    "9352891": {
-      "headline": "Block Rockin' Beats Set for Limerick City Return This Summer",
-      "summary": "The popular live music show combining 90s anthems and production is coming back to Limerick city.",
-      "story": "The event, known for blending big 90s anthems with powerful live instrumentation and an electric atmosphere, is scheduled to return to Limerick city this summer. Organisers and attendees can expect the production that has made the show a standout attraction at venues and festivals across the country.",
-      "localAngle": "The event is returning to Limerick city for the summer months.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "‘It’s pure magic’: Block Rockin’ Beats to return to Limerick city this summer",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/whats-on/its-pure-magic-block-rockin-beats-to-return-to-limerick-city-this-summer-9352891",
-      "publishedAt": "Mon, 16 Nov 2026 10:19:28 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/10/22/Its-pure-magic-Block-Rockin-Beats-to-return-to-Limerick-city-this-summer.jpeg?width=1200&auto=webp&trim=238%2C3%2C431%2C0",
-      "imageCredit": "Dolans",
-      "rewrittenAt": "2026-11-16T13:36:18.949Z"
     },
     "9352979": {
       "headline": "Limerick Drivers Face Towing Warning Due to Controversial Road Closure",
@@ -10926,28 +10685,6 @@
       "skipped": true,
       "duplicateOf": "https://limerickvoice.com/?p=53825",
       "rewrittenAt": "2026-11-16T22:50:53.648Z"
-    },
-    "9353185": {
-      "headline": "Five festive football Christmas jumpers selected by Classic Football Shirts",
-      "summary": "Classic Football Shirts has released a selection of five festive soccer Christmas jumpers for the holiday season.",
-      "story": "Classic Football Shirts has a variety of Christmas jumper options available for the festive season, which have been narrowed down to a top five.",
-      "localAngle": "Limerick readers looking for festive football wear can view the narrowed-down selection of five Christmas jumpers.",
-      "section": "Sport",
-      "importance": 1,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Top soccer Christmas jumpers to buy for the festive season (aff)",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/recommended/top-soccer-christmas-jumpers-to-buy-for-the-festive-season-aff-9353185",
-      "publishedAt": "Mon, 16 Nov 2026 11:39:19 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/11/23/Top-soccer-Christmas-jumpers-to-buy-for-the-festive-season-(aff).jpeg?width=1200&auto=webp&trim=0%2C0%2C283%2C3",
-      "imageCredit": "Classic Football Shirts",
-      "rewrittenAt": "2026-11-16T13:35:52.831Z"
-    },
-    "9353227": {
-      "skipped": true,
-      "duplicateOf": "9351463",
-      "rewrittenAt": "2026-11-16T13:34:51.215Z"
     },
     "9353241": {
       "headline": "Redemptorists Launch Appeal for 7,000 Limerick Christmas Hampers",
@@ -11015,27 +10752,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/13/10/RATHKEALE-PLAYRGOUND.jpg?width=1200&auto=webp&trim=0%2C15%2C0%2C113",
       "imageCredit": "Limerick City and Count Council",
       "rewrittenAt": "2026-11-21T16:44:35.033Z"
-    },
-    "9353438": {
-      "headline": "Timeline of Violence and Destruction During Dublin Riots Following Child Attack",
-      "summary": "Vehicles were burned, shops looted, and infrastructure damaged during unrest in the capital.",
-      "story": "A garda car, buses, and a Luas tram were set on fire while shops were looted and traffic lights damaged during the riot that unfolded after an attack on children.",
-      "localAngle": "While this is a national news story, Limerick residents follow major public order incidents across the country.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Dublin riots: How violence unfolded after attack on children",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/dublin-riots-how-violence-unfolded-after-attack-on-children-9353438",
-      "publishedAt": "Mon, 16 Nov 2026 12:07:19 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/12/cs-857b5f00-2e1c-4450-a076-ee13d2c193af.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-16T13:35:34.062Z"
-    },
-    "9353440": {
-      "skipped": true,
-      "duplicateOf": "9353438",
-      "rewrittenAt": "2026-11-16T13:34:51.215Z"
     },
     "9353808": {
       "headline": "Fairview Rangers secure 2-0 win against Athlunkard Villa in FAI Junior Cup",
@@ -17959,6 +17675,23 @@
       "imageCredit": "SPORTSFILE",
       "rewrittenAt": "2026-12-16T01:08:22.713Z"
     },
+    "9508014": {
+      "headline": "Limerick and Clare Hairdressing Apprentices Feature at Capstone 2026 Showcase",
+      "summary": "Hairdressing apprentices from the Limerick and Clare Education and Training Board’s College of FET recently displayed their work at a regional showcase.",
+      "story": "Apprentices trained through the Limerick and Clare Education and Training Board’s College of FET presented their hairdressing work at the Capstone 2026 Showcase held at the Rine Hotel in Clare.",
+      "localAngle": "The apprentices involved study through the Limerick and Clare Education and Training Board’s College of FET.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick and Clare hairdressing apprentices shine at catwalk showcase",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/limerick-and-clare-hairdressing-apprentices-shine-at-catwalk-showcase-9508014",
+      "publishedAt": "Wed, 16 Dec 2026 08:00:42 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/14/45/Capstone-2026-Hairdressing-Showcase-036.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Brian Arthur",
+      "rewrittenAt": "2026-12-16T16:04:30.673Z"
+    },
     "9508048": {
       "headline": "Limerick's StreamSport Secures Three-Year Munster GAA Streaming Deal",
       "summary": "Local firm StreamSport has secured a three-year agreement to serve as Munster GAA's official streaming partner.",
@@ -18026,138 +17759,77 @@
       "imageCredit": "File Photo",
       "rewrittenAt": "2026-12-16T01:06:52.785Z"
     },
-    "https://www.limerickpost.ie/?p=363224": {
+    "9509276": {
       "skipped": true,
-      "duplicateOf": "9352167",
-      "rewrittenAt": "2026-11-16T13:34:51.215Z"
+      "duplicateOf": "9508632",
+      "rewrittenAt": "2026-12-16T15:57:03.463Z"
     },
-    "https://www.limerickpost.ie/?p=363403": {
-      "headline": "Scarlett Faulkner Murder Trial Adjourned at Central Criminal Court Due to Juror Illness",
-      "summary": "The 11th day of the murder trial for Limerick mother Scarlett Faulkner was halted on Monday after a juror fell ill, adjourning proceedings at the Central Criminal Court until Tuesday afternoon.",
-      "story": "Proceedings in the trial of two people accused of murdering Limerick mother Scarlett Faulkner were adjourned on Monday at the Central Criminal Court in Dublin after a juror became unwell.\n\nThe 28-year-old Limerick woman, who had an address at Longpavement, died on April 13 following an incident in Birdhill, County Tipperary, on March 21. Last week, Assistant State Pathologist Dr Margaret Bolster told the jury that Ms Faulkner died of a severe traumatic brain injury caused by multiple force blows with an iron bar.\n\nForensic and witness evidence presented earlier in the trial included testimony from individuals who came across the scene, alongside DNA evidence matching Ms Faulkner's blood on a 64.5-centimetre iron bar and a silver transit van door. The court also heard a series of voice notes and Garda interviews involving the two accused individuals.\n\nA 41-year-old woman has pleaded not guilty to murder, burglary, and assault charges. A 17-year-old girl has pleaded not guilty to murder but guilty to manslaughter. The trial is scheduled to resume before Mr Justice Kerida Naidoo and the jury on Tuesday afternoon.",
-      "localAngle": "The trial concerns the tragic death of 28-year-old Limerick mother Scarlett Faulkner, who had an address at Longpavement in the city.",
-      "section": "Courts",
-      "importance": 5,
-      "positivity": 1,
-      "originalTitle": "Proceedings in Scarlett Faulkner murder trial adjourned for day due to juror illness",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/16/proceedings-in-scarlett-faulkner-murder-trial-adjourned-for-day-due-to-juror-illness/",
-      "publishedAt": "Mon, 16 Nov 2026 13:05:20 +0000",
-      "rewrittenAt": "2026-11-16T13:35:09.265Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/03/IMG_6095-e1774353742329.jpg",
-      "imageCheckedAt": "2026-11-16T13:38:59.559Z"
-    },
-    "https://limerickvoice.com/?p=53825": {
-      "headline": "Kilmallock exit Munster championship as Dromin-Athlacca and Caherline reach finals",
-      "summary": "Limerick clubs recorded two wins from three outings in the Munster hurling championships over the weekend, with Kilmallock bowing out against Ballygunner while Dromin-Athlacca and Caherline both advanced to provincial finals.",
-      "story": "It was a mixed weekend for Limerick hurling clubs in the Munster Junior, Intermediate and Senior Hurling Championships, highlighted by Kilmallock's exit at the hands of All-Ireland holders Ballygunner on Sunday. The Limerick Senior champions battled courageously and found a lifeline through Oisin O’Reilly’s 43rd-minute goal. However, Ballygunner finished strongly with the final eight points—driven by top-scorer Dessie Hutchinson’s 1-4 and Pauric Mahony's impressive display—to seal a 1-20 to 1-11 victory and book a Munster final spot against Thurles Sarsfields.\n\nThere was better news for Limerick Intermediate champions Dromin-Athlacca, who edged past Clarecastle 1-20 to 0-22 in a fierce encounter on Sunday. Corner-forward Jack Fitzgibbon struck the game's only goal in the 14th minute, while county man David Reidy led the scoring with 10 points, including seven frees and a 65. The south Limerick men advance to face Tipperary side Saint Mary’s in the final on November 29.\n\nMeanwhile, Limerick Junior champions Caherline secured a comfortable 2-20 to 0-13 win against Dr Croke’s on Saturday. Full-forward Hugh Murnane laid the foundations with two first-half goals, finishing with a personal tally of 2-5. Caherline now progress to the Munster Junior Hurling Final, where they will meet Cork’s Killshannig in two weeks' time.",
-      "localAngle": "Three Limerick club hurling sides represented the county across the Munster junior, intermediate, and senior championship fixtures over the weekend.",
-      "section": "Sport",
-      "importance": 4,
-      "positivity": 3,
-      "originalTitle": "Mixed results for Limerick hurling clubs in Munster Championships",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/sport/mixed-results-for-limerick-hurling-clubs-in-munster-championships/",
-      "publishedAt": "Mon, 16 Nov 2026 12:00:18 +0000",
-      "rewrittenAt": "2026-11-16T13:35:46.557Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/adrian-payne-Mf_nmDrHbFE-unsplash-scaled.jpg",
-      "imageCheckedAt": "2026-11-16T13:39:00.562Z"
-    },
-    "https://www.limerickpost.ie/?p=363238": {
-      "headline": "Limerick Post-Primary Schools Urged to Join Gender-Based Violence Campaign",
-      "summary": "Secondary schools across Limerick are being called upon to participate in White Ribbon Ireland's Post-Primary Schools programme. The initiative aims to help staff challenge harmful gender norms and guide conversations with students on healthy relationships.",
-      "story": "Secondary schools across Limerick are being urged to join White Ribbon Ireland’s Post-Primary Schools programme, which positions educational facilities as a key part of addressing Ireland’s gender-based violence crisis.\n\nLed by the Men’s Development Network, the programme is designed to support school staff in fostering safer and more respectful environments. It aims to build educators' confidence in challenging harmful gender norms and attitudes, while providing guidance on how to facilitate conversations with young people about equality and healthy relationships.\n\nThe initiative comes ahead of the White Ribbon Ireland Conference 2026, hosted by the Men’s Development Network at the Aviva Stadium on November 19 under the theme “Change the Story”. Local school staff and administrators seeking further information on how to participate can visit mensnetwork.ie.",
-      "localAngle": "Secondary schools throughout Limerick are being directly targeted by the national campaign to help address gender-based violence locally.",
+    "9509285": {
+      "headline": "Daylight Break-ins Reported Near Crecora Village in County Limerick",
+      "summary": "Social media reports indicate multiple daylight burglaries occurred outside a Limerick village.",
+      "story": "Social media posts suggest that multiple break-ins took place during the day in the Crecora area of County Limerick.",
+      "localAngle": "The reported incidents occurred in the Crecora area of County Limerick.",
       "section": "News",
       "importance": 3,
-      "positivity": 3,
-      "originalTitle": "Limerick schools urged to join campaign against gender-based violence",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/16/limerick-schools-urged-to-join-campaign-against-gender-based-violence/",
-      "publishedAt": "Mon, 16 Nov 2026 10:30:27 +0000",
-      "rewrittenAt": "2026-11-16T13:36:11.275Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/White-robbin-Sean-Cooke-CEO-of-Mens-Development-Network.jpg",
-      "imageCheckedAt": "2026-11-16T13:39:01.273Z"
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Daylight burglary reported outside of Limerick village",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/daylight-burglary-reported-outside-of-limerick-village-9509285",
+      "publishedAt": "Wed, 16 Dec 2026 10:15:10 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/15/04/Iconicstockimage_backs-of-two-gardai-(new-uniforms)-(1).png?width=1200&auto=webp&trim=0%2C31%2C0%2C57",
+      "imageCredit": "File Photo",
+      "rewrittenAt": "2026-12-16T16:03:23.908Z"
     },
-    "https://www.limerickpost.ie/?p=363107": {
-      "headline": "Jimmy MacCarthy brings songbook tour to University Concert Hall",
-      "summary": "Renowned songwriter Jimmy MacCarthy will perform his greatest hits at the University Concert Hall on November 25, accompanied by his band The Acoustic Horseman and a string quartet.",
-      "story": "Limerick audiences will soon have a rare opportunity to experience some of Ireland's most enduring modern songs performed by their creator. Celebrated songwriter Jimmy MacCarthy is set to bring his special concert tour, *The Song of the Singing Horseman – The Best of Jimmy MacCarthy*, to the University Concert Hall on Wednesday, November 25.\n\nThe show follows recent performances at Cork Opera House and Dublin's National Concert Hall. During the Limerick date, MacCarthy will take to the stage alongside his backing band, The Acoustic Horseman. The performance features special string arrangements by Nollaig Casey and Bill Whelan, delivered by Casey and a live string quartet. They will be joined by guest musicians Steve Cooney, James Blennerhassett, and Paul McAteer to recreate the sound of the original recordings while sharing the stories behind the music.\n\nMacCarthy's extensive catalogue includes modern classics such as \"Ride On\", \"No Frontiers\", \"The Contender\", and \"Ancient Rain\", which have been recorded by prominent artists including Christy Moore, Mary Black, The Corrs, and Westlife. Born in Macroom, County Cork, MacCarthy established himself on the Cork music circuit before his debut solo album launched a decades-long career that led to his induction into the IMRO Academy in 2013.",
-      "localAngle": "The acclaimed songwriter performs at the University Concert Hall on November 25 as part of his national tour.",
-      "section": "Arts & Culture",
+    "9509548": {
+      "headline": "Limerick Redemptorists Launch Annual Christmas Hamper Appeal and Concert",
+      "summary": "The Redemptorists in Limerick have launched their Christmas hamper appeal and festive concert celebrations.",
+      "story": "The community is being asked by the Redemptorists to help provide hampers for individuals facing hardship this Christmas. The festive celebrations also feature a Christmas concert.",
+      "localAngle": "The Redemptorists are a well-known institution in Limerick, engaging the local community to support residents facing hardship during the festive season.",
+      "section": "News",
       "importance": 2,
       "positivity": 4,
-      "originalTitle": "Jimmy MacCarthy brings The Song of the Singing Horseman to UCH",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/16/jimmy-maccarthy-brings-the-song-of-the-singing-horseman-to-uch/",
-      "publishedAt": "Mon, 16 Nov 2026 10:10:07 +0000",
-      "rewrittenAt": "2026-11-16T13:36:29.303Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Jimmy-MacCarthy-Live-In-Concert-The-Song-of-the-Singing-Horseman-%E2%80%93-The-Best-of-Jimmy-MacCarthy-RORCD2026_FRONT.webp",
-      "imageCheckedAt": "2026-11-16T13:39:01.844Z"
+      "brief": true,
+      "originalTitle": "Christmastime at the Redemptorists Limerick: Hamper appeal and Christmas concert mark festive celebrations",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/christmastime-at-the-redemptorists-limerick-hamper-appeal-and-christmas-concert-mark-festive-celebrations-9509548",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:16 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/10/59/Redemptorist-Food-Appeal.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "PICTURE: MICHAEL COWHEY",
+      "rewrittenAt": "2026-12-16T15:57:51.513Z"
     },
-    "https://limerickvoice.com/?p=53815": {
-      "headline": "Film in Limerick launches free training workshops for emerging directors and writers",
-      "summary": "Film in Limerick has announced three free weekend workshops covering producing, screenwriting, and directing at the Engine building across November and December.",
-      "story": "Emerging filmmakers across the Mid-West are being offered the chance to hone their craft through a series of free training workshops running at the Engine building in Limerick throughout November and December.\n\nOrganised by Film in Limerick in partnership with local authorities and the Limerick and Clare Education and Training Board, the initiative is part of the Engine Shorts Film Training and Production Scheme. The programme features three distinct weekend events led by industry professionals, covering producing with Aoibhín Murphy on November 21–22, screenwriting with Kate Leys on November 28, and directing with Hannah Quinn on December 5.\n\nRegional Film Manager Paul C. Ryan said the sessions are designed to help participants take a creative concept and bring it to the screen. \"From developing an initial concept and writing a script, to understanding the practicalities of planning, budgeting and producing a film, participants will gain an insight into the different stages involved,\" he said.\n\nThe workshops are open to anyone aged 18 and over in Ireland, though preference will be given to applicants from the Mid-West region. While the events are free, places are limited and successful applicants will be notified by email, with applications now open via limerick.ie.",
-      "localAngle": "The training workshops take place at the Engine building in Limerick and are backed by local authorities and the Limerick and Clare Education and Training Board.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Film in Limerick announce free filmmaking training workshops",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/entertainment/film-in-limerick-announce-free-filmmaking-training-workshops/",
-      "publishedAt": "Mon, 16 Nov 2026 09:00:14 +0000",
-      "rewrittenAt": "2026-11-16T13:36:46.955Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/AoibhinMurphyfilminlimerickcreditIMDb_ULStudentTARA.LOWTH_-e1794818194846.jpg",
-      "imageCheckedAt": "2026-11-16T13:39:02.112Z"
-    },
-    "https://www.limerickpost.ie/?p=363223": {
-      "headline": "Limerick Council acquires Wickham Street site to build Pigtown-themed pocket park",
-      "summary": "Limerick Council has completed the acquisition of a derelict site at 20-24 Wickham Street to transform it into a public pocket park celebrating the city's pork industry heritage. The €80,000 project, supported by the 2026 Mayoral Fund, is scheduled for completion by the end of 2026.",
-      "story": "Work is already underway to transform a fenced-off, overgrown site at 20-24 Wickham Street, at its junction with Lower Gerald Griffin Street, into a new public amenity for the city centre. Limerick Council completed the acquisition of the location to create the Wickham Street Pocket Park, which aims to provide a vibrant and multifunctional space for the neighbourhood.\n\nThe park's design is themed around Limerick's historic pork industry. Proposed timber sculptures and murals created by Draw Out will reflect on the area's Pigtown heritage. The facility will also feature age-friendly seating, herbaceous and tree planting, and a dog-friendly layout to encourage greater public use of the previously underutilised space.\n\nTallybrooke Civil Engineering Ltd has already completed site clearance and wall stabilisation works at the location. The project is backed by €80,000 in funding from the 2026 Mayoral Fund and is on track to open by the end of 2026.\n\nLimerick Mayor John Moran welcomed the completion of the acquisition. \"This project demonstrates how relatively small interventions can make a significant difference to the quality and attractiveness of our city centre,\" he said. \"By transforming a neglected and inaccessible site into a welcoming public space, we are creating another reason for people to spend time in the city while also celebrating an important piece of Limerick’s heritage.\"",
-      "localAngle": "The project transforms a neglected city centre site in Limerick while celebrating the local area's historic Pigtown heritage.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "Pig Park on the pig’s back says Limerick Council",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/16/pig-park-on-the-pigs-back-says-limerick-council/",
-      "publishedAt": "Mon, 16 Nov 2026 09:00:04 +0000",
-      "rewrittenAt": "2026-11-16T13:36:55.945Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/wickham-st-contract-810x456-1.jpg",
-      "imageCheckedAt": "2026-11-16T13:39:02.392Z"
-    },
-    "https://www.limerickpost.ie/?p=363216": {
-      "headline": "Limerick manager advised on rights as boss demands holiday availability",
-      "summary": "A local manager preparing for their first Christmas break in over a year has been told to remain on call. Legal guidance clarifies that annual leave is a statutory right and working time legislation applies.",
-      "story": "A Limerick employee facing pressure to stay on call during a hard-earned Christmas break has been advised to check their contract and clarify how any working time will be compensated. The worker, who holds a management position in a company that recently underwent restructuring and redundancies, has not taken leave in over a year.\n\nDespite agreeing a three-week holiday period to catch up on much-needed time off, the employer insisted the worker remain reachable by phone and email for urgent issues. Legal guidance highlights that under the Organisation of Working Time Act 1997, employees are entitled to paid annual leave, and both parties share a duty to ensure it is taken.\n\nWhile the Workplace Relations Commission (WRC) has issued a Code of Practice on the Right to Disconnect, it notes that senior employees may occasionally be contacted in genuinely urgent circumstances. However, experts advise that remaining available should not be treated as a default expectation and any required work during leave should result in time being rescheduled or restored rather than simply deducted.",
-      "localAngle": "Local workers and employers across Limerick are navigating holiday entitlements and remote availability rules as the busy Christmas period approaches.",
-      "section": "Business",
-      "importance": 3,
-      "positivity": 3,
-      "originalTitle": "Lawlink – Boss is asking me to me ‘on call’ during my first holiday in years, what should I do?",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/15/lawlink-boss-is-asking-me-to-me-on-call-during-my-first-holiday-in-years-what-should-i-do/",
-      "publishedAt": "Sun, 15 Nov 2026 21:30:09 +0000",
-      "rewrittenAt": "2026-11-16T13:38:06.183Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2020/02/4646-scaled.jpg",
-      "imageCheckedAt": "2026-11-16T13:39:02.656Z"
-    },
-    "https://www.limerickpost.ie/?p=363282": {
-      "headline": "Templeglantine Clinch Munster Junior Camogie Title with Three-Point Win Over Cillard",
-      "summary": "Templeglantine captured the Munster Junior Camogie Championship title after defeating Kerry side Cillard 3-12 to 4-6 in an exciting final in Charleville.",
-      "story": "Templeglantine are celebrating a historic Munster Junior Camogie Championship title after holding off a resilient Cillard side to claim a 3-12 to 4-6 victory in an action-packed final held in Charleville.\n\nThe Limerick side laid the groundwork for their victory in the opening half, building a commanding 1-10 to 1-2 lead by the interval. Although Cillard mounted a strong challenge in the second half, the West Limerick outfit maintained their composure to cross the finish line with three points to spare.\n\nA crucial part of the victory came from the lethal goal-scoring form of Sarah O'Brien, who netted twice, alongside a vital goal from Michelle Curtin. Curtin's standout performance was further recognized when she was named Player of the Match, receiving her award from Munster Camogie Secretary Mairi McMahon.\n\nAdditional points were contributed across the attack by O'Brien, Curtin, Stephanie Woulfe, Noelle Curtin, and Ciara Curtin. The winning side proudly lifted the cup under the captaincy of Connie Sheehan.",
-      "localAngle": "Templeglantine brought home a Munster camogie title to Limerick following a hard-fought provincial final against Kerry opposition.",
-      "section": "Sport",
+    "9509732": {
+      "headline": "HSE Faces Criticism From Sinn Féin Over Central Vacancy Record Failures",
+      "summary": "Sinn Féin TD David Cullinane has criticised the interim HSE chief executive over a lack of central staff vacancy records.",
+      "story": "During an exchange with interim HSE chief executive Damien McCallion, Sinn Féin’s David Cullinane highlighted a 'long list of failures' within the health service, including the failure to centrally record staff vacancy numbers.",
+      "localAngle": "This national health service issue is of interest to patients and healthcare workers relying on the HSE across Limerick and the Mid-West region.",
+      "section": "News",
       "importance": 4,
-      "positivity": 4,
-      "originalTitle": "Munster camogie title for Templeglantine",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/15/munster-camogie-title-for-templeglantine/",
-      "publishedAt": "Sun, 15 Nov 2026 20:00:32 +0000",
-      "rewrittenAt": "2026-11-16T13:38:32.364Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Captain.jpg",
-      "imageCheckedAt": "2026-11-16T13:39:02.911Z"
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "HSE criticised for not centrally recording staff vacancy numbers",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/hse-criticised-for-not-centrally-recording-staff-vacancy-numbers-9509732",
+      "publishedAt": "Wed, 16 Dec 2026 11:10:01 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/11/cs-2fafbb22-6c6c-4a89-99f3-63f51fe99b8e.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-16T16:03:03.959Z"
+    },
+    "9510548": {
+      "headline": "Limerick Christmas attraction remains closed for rest of the season",
+      "summary": "A popular festive attraction in Limerick will not reopen for the remainder of the season following its earlier closure.",
+      "story": "The popular Christmas attraction, which was initially cancelled until further notice on Thursday, December 3, will not operate for the rest of the season.",
+      "localAngle": "The closure affects a popular festive attraction located within the 061 area during the Christmas period.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Popular Christmas in Limerick attraction ‘will not operate’ for remainder of season",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/christmas/popular-christmas-in-limerick-attraction-will-not-operate-for-remainder-of-season-9510548",
+      "publishedAt": "Wed, 16 Dec 2026 14:12:42 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/12/05/IMG_8117.jpg?width=1200&auto=webp&trim=219%2C2%2C151%2C0",
+      "imageCredit": "LL",
+      "rewrittenAt": "2026-12-16T15:57:40.088Z"
     },
     "https://www.limerickpost.ie/?p=363444": {
       "skipped": true,
@@ -23868,6 +23540,138 @@
       "rewrittenAt": "2026-12-16T04:16:32.781Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/07/5-Mayor.jpeg",
       "imageCheckedAt": "2026-12-16T04:16:33.604Z"
+    },
+    "https://www.limerickpost.ie/?p=365408": {
+      "skipped": true,
+      "duplicateOf": "9498717",
+      "rewrittenAt": "2026-12-16T15:57:03.463Z"
+    },
+    "https://limerickvoice.com/?p=54327": {
+      "skipped": true,
+      "duplicateOf": "https://limerickvoice.com/?p=54300",
+      "rewrittenAt": "2026-12-16T15:57:03.463Z"
+    },
+    "https://www.limerickpost.ie/?p=365367": {
+      "skipped": true,
+      "duplicateOf": "9500168",
+      "rewrittenAt": "2026-12-16T15:57:03.463Z"
+    },
+    "https://www.limerickpost.ie/?p=365374": {
+      "skipped": true,
+      "duplicateOf": "https://limerickvoice.com/?p=54300",
+      "rewrittenAt": "2026-12-16T15:57:03.463Z"
+    },
+    "https://www.limerickpost.ie/?p=365396": {
+      "headline": "Limerick rowing heroes and young Clare surfer honoured at National Bravery Awards",
+      "summary": "Four individuals connected to historic and recent rescues on the River Shannon and in Clare have received Bronze Medals and Certificates of Bravery at the National Bravery Awards 2026.",
+      "story": "Three men who risked their lives as youths to rescue six Garda oarsmen from the River Shannon in Limerick nearly six decades ago have finally been recognised at the National Bravery Awards 2026. On the afternoon of May 10, 1968, an eight-man crew from the Garda Rowing Club was trapped against a central pillar of Sarsfield Bridge after a sudden squall hit the full tide. \n\nWatching from the nearby Limerick Rowing Club, 12-year-old Frank White, 15-year-old John Allen, and 18-year-old Liam Madden were instructed by their coach to take out a tub boat. Despite most of them being unable to swim and having no lifejackets, the boys made three separate trips between the bridge and the boat slip, hauling at least six men to safety as their own craft threatened to capsize and the Garda boat disintegrated.\n\nThe three Limerick men were honoured alongside 15-year-old Caoimhe Moroney from Clare, who received a Bronze Medal and Certificate of Bravery for rescuing an elderly man caught in a riptide at Ballyvaughan's Bishop’s Quarter Beach on July 11, 2025. Utilising water safety training, Moroney instructed the struggling swimmer to grab her surfboard before paddling them both safely back to shore against a strong current.",
+      "localAngle": "The awards celebrate the historic heroism of three Limerick boys who rescued Garda oarsmen from the River Shannon at Sarsfield Bridge in 1968.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 5,
+      "originalTitle": "Young braves honoured at awards",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/young-braves-honoured-at-awards/",
+      "publishedAt": "Wed, 16 Dec 2026 13:30:08 +0000",
+      "rewrittenAt": "2026-12-16T15:58:34.835Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/NAT-BRAVERY-AWD-MORONEY-CLARE-MAX-2.jpg",
+      "imageCheckedAt": "2026-12-16T16:04:40.693Z"
+    },
+    "https://www.limerickpost.ie/?p=365386": {
+      "headline": "Kileely Man Receives Suspended Sentence for Possession of Child Sexual Abuse Material",
+      "summary": "Aaron Naughton-Milstein, 21, was handed a fully suspended 18-month sentence at Limerick Circuit Criminal Court after pleading guilty to possessing 127 child abuse images and videos on his phone.",
+      "story": "A 21-year-old Limerick man found in possession of over 100 child sexual abuse images and videos has received a fully suspended prison sentence at Limerick Circuit Criminal Court.\n\nAaron Naughton-Milstein, also known as Aaron Naughton, of O’Callaghan Avenue, Kileely, pleaded guilty to possession of child pornography. The court heard that Gardaí received a tip-off from a US-based child exploitation unit in January 2024, leading to a search of his home where his mobile phone was seized. Forensic examination revealed 127 files, including 75 'Category One' images and videos featuring children aged between five and 10 years old.\n\nProsecuting barrister John O’Sullivan BL noted that Naughton-Milstein, who was arrested in May 2024 at the age of 19, was cooperative with the investigation and had no previous convictions. Defence barrister Johanna O’Connor told the court her client had initially become embroiled in the offences when he was 16 years old.\n\nJudge Colin Daly set a headline sentence of one and a half years, fully suspended for three years, citing the defendant's guilty plea, lack of previous convictions, genuine remorse, and engagement with probation and addiction services. Judge Daly also ordered Naughton-Milstein to sign a bond to keep the peace, place him on the national sex offenders register for five years, and mandate ongoing engagement with the probation service for the next 18 months. A legal application to maintain reporting restrictions regarding his age when the offences began was declined by the judge.",
+      "localAngle": "The case was handled at Limerick Circuit Criminal Court following an investigation into a local resident from Kileely.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "Suspended sentence for man who had over 100 child sex abuse images and videos on phone",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/suspended-sentence-for-man-who-had-over-100-child-sex-abuse-images-and-videos-on-phone/",
+      "publishedAt": "Wed, 16 Dec 2026 11:13:15 +0000",
+      "rewrittenAt": "2026-12-16T16:02:58.322Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Aaron-Naughton-Milstein.jpeg",
+      "imageCheckedAt": "2026-12-16T16:04:41.857Z"
+    },
+    "https://www.limerickpost.ie/?p=365218": {
+      "headline": "Bishop Brendan Leahy Calls on Limerick Families to Aid the Poor This Advent",
+      "summary": "In his new pastoral letter, the Bishop of Limerick has urged parents and grandparents across the county to teach younger generations the values of generosity and charity during the lead-up to Christmas.",
+      "story": "Bishop of Limerick Brendan Leahy has called on parents, grandparents, and older residents across the county to use the Advent season to pass on the spirit of giving to younger generations. In his pastoral letter, titled 'The Poor are part of our Family', Bishop Leahy stated that the weeks leading to Christmas provide a vital opportunity to instill values of solidarity, justice, and generosity in children and teenagers.\n\nHighlighting that the home is where children first learn empathy for those in hardship, the Bishop noted that simple, everyday actions—such as donating to charities, visiting lonely neighbours, or speaking respectfully about those experiencing poverty—leave a lasting impression. He also outlined the many forms of hardship facing individuals today, including material poverty, homelessness, social isolation, fuel poverty, digital exclusion, and loneliness, while acknowledging the ongoing resilience found across Limerick communities.\n\nWhile recognising that the government has a major role to play in tackling societal issues, Bishop Leahy emphasised that citizens cannot simply stand idly by. He encouraged families to make room for concrete acts of charity, such as supporting local appeals, donating gifts, or involving teenagers directly in outreach initiatives, ensuring that giving becomes a shared family experience rather than an abstract concept.",
+      "localAngle": "The appeal is directed specifically at families, parents, and older residents living across communities in Limerick county and city.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Bishop urges Limerick families to share the joy of giving this Advent",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/bishop-urges-limerick-families-to-share-the-joy-of-giving-this-advent/",
+      "publishedAt": "Wed, 16 Dec 2026 10:30:50 +0000",
+      "rewrittenAt": "2026-12-16T16:03:18.626Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/08/Bishop-Leahy.jpeg",
+      "imageCheckedAt": "2026-12-16T16:04:42.552Z"
+    },
+    "https://www.limerickpost.ie/?p=365347": {
+      "headline": "Limerick Unveils Packed Festive Programme Featuring Markets, Ice Skating, and Pantomimes",
+      "summary": "Limerick's Christmas schedule offers a wide range of events starting December 17, including the Georgian Christmas Fayre, ice skating at Arthur's Quay Park, and three major local panto productions.",
+      "story": "Limerick city and county have rolled out a comprehensive festive programme for the Christmas period, featuring markets, family attractions, live music, and theatrical performances beginning December 17.\n\nAmong the daily attractions, the Georgian Christmas Fayre at The Crescent on O’Connell Avenue runs Tuesday through Sunday, offering European-style market stalls, festive food, artisan gifts, and a traditional carousel. Arthur’s Quay Park plays host to Limerick on Ice and The Treaty Eye, both open daily with extended weekend hours from 10am.\n\nFamilies can also experience Castle Christmas at King John’s Castle, featuring a 75-minute festive journey to meet Santa. Additionally, a free festive Christmas trail connects six light installations starting from the historic castle and leading to O’Connell Crescent. Lumen Street Theatre HQ on Roches Street is hosting a specialized Santa Grotto tailored for autistic children and those with sensory processing differences.\n\nTheatregoers have three major pantomime productions to choose from: Robin Hood runs at the Lime Tree Theatre until January 4, Jack & The Beanstalk is staging at the University Concert Hall, and Alice in Wonderland opens at the TUS Millennium Theatre on December 27. Other local events include operatic recitals and storytelling at the People’s Museum Limerick, a Christmas Tree Showcase at Saint Michael’s Church on Pery Square, and workshops and music at the Hunt Museum for Nollaig na Chéile.",
+      "localAngle": "The festive events take place across prominent Limerick city locations including King John's Castle, Arthur's Quay Park, and local theatres.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "What’s On in Limerick This Christmas | Events & Live Music",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/whats-on-in-limerick-christmas-events/",
+      "publishedAt": "Wed, 16 Dec 2026 09:56:32 +0000",
+      "rewrittenAt": "2026-12-16T16:04:04.485Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Robin-Hood-Panto-16.jpg",
+      "imageCheckedAt": "2026-12-16T16:04:42.920Z"
+    },
+    "https://www.limerickpost.ie/?p=365213": {
+      "headline": "Alzheimer Society of Ireland launches monthly dementia café at Dooradoyle Library",
+      "summary": "A new support café for people living with dementia and their families has opened at Dooradoyle Library, offering monthly meet-ups for information and social connection.",
+      "story": "A new dementia café has opened its doors in Dooradoyle, providing a dedicated space for people living with dementia, their families, and carers to access information and build local connections.\n\nThe initiative was launched by The Alzheimer Society of Ireland (ASI) at Dooradoyle Library and was officially opened by Limerick TD and Minister of State for Older People and Housing, Kieran O’Donnell. The café will hold monthly meetings designed to offer a welcoming, inclusive, and relaxed environment.\n\nSpeaking at the launch, Minister O’Donnell said that community-based supports are essential for helping people maintain their independence and quality of life. He thanked the ASI, library staff, volunteers, and carers for making the service possible.\n\nSiobhán O’Connor, head of operations and community engagement with the ASI, noted that the library provides a warm space where families can come together to share experiences and access support. Further details on the organization's services are available on the ASI website.",
+      "localAngle": "The new support service establishes a regular, community-based meeting space for Limerick families and individuals affected by dementia.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Dementia café opens in Dooradoyle",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/dementia-cafe-opens-in-dooradoyle/",
+      "publishedAt": "Wed, 16 Dec 2026 09:00:10 +0000",
+      "rewrittenAt": "2026-12-16T16:04:15.402Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/ASI-CAFE-GROUP-PHOTO.jpg",
+      "imageCheckedAt": "2026-12-16T16:04:43.271Z"
+    },
+    "https://limerickvoice.com/?p=54242": {
+      "headline": "UL Students Abandon Crowded Campus Library for Off-Campus Study Spaces",
+      "summary": "Facing packed libraries and parking shortages ahead of Christmas exams, University of Limerick students are increasingly turning to local cafes and home study spaces.",
+      "story": "As Christmas examinations approach, students at the University of Limerick (UL) are bypassing the campus entirely, driven away by crowded libraries, limited seating, and ongoing parking difficulties. With the student population growing from 17,250 in 2020/21 to 19,065 in 2024/25, campus facilities are struggling to keep pace with demand during peak assessment periods.\n\nFinal-year business student Sarah O’Brien told the Limerick Voice that finding a seat during exam season is profoundly frustrating. \"There have been days when I’ve walked around for over 20 minutes looking for somewhere to sit before giving up and heading to a nearby café instead,\" she said. Students living off campus noted that the prospect of travelling to university only to struggle for both a parking spot and a study desk has made local cafes, accommodation common rooms, and home study spaces more practical alternatives.\n\nUL student academic officer Abbie Lapin said she could completely understand why students are seeking alternatives. The university has responded by extending library hours to seven days a week—from 7am to midnight on weekdays and 10am to 10pm on weekends—alongside the \"Every Seat Counts\" initiative. Meanwhile, the Students’ Union continues to advocate for better facilities and maintains an open study room on the second floor of the Glucksman Library.",
+      "localAngle": "The growing pains at the University of Limerick's campus facilities directly impact hundreds of students studying and living in the local area ahead of exam season.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "originalTitle": "UL students choose to study off campus amid study space pressures",
+      "originalSource": "limerickvoice",
+      "originalLink": "https://limerickvoice.com/education/ul-students-choose-to-study-off-campus-amid-study-space-pressures/",
+      "publishedAt": "Wed, 16 Dec 2026 09:00:06 +0000",
+      "rewrittenAt": "2026-12-16T16:04:22.627Z",
+      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/image00001.jpeg",
+      "imageCheckedAt": "2026-12-16T16:04:43.638Z"
+    },
+    "https://www.limerickpost.ie/?p=365130": {
+      "headline": "Limerick engineering firm H&MV named official Ryder Cup supporter",
+      "summary": "High-voltage engineering specialist H&MV has been announced as an official supporter of next September's Ryder Cup in Adare. The partnership ties the local firm's Irish roots with its growing international footprint.",
+      "story": "A Limerick-based engineering firm has secured a major partnership for next year's high-profile golf tournament. H&MV, a specialist in high-voltage engineering and critical power infrastructure, was officially named as a supporter of the Ryder Cup, which takes place in Adare next September.\n\nA spokesperson for the company said the partnership connects its local Irish heritage with an expanding international presence. The agreement also builds upon H&MV's previous sponsorship of the Amgen Irish Open.\n\nPJ Flanagan, CEO of H&MV, noted that the tournament aligns with the core values of his company. \"The Ryder Cup represents everything that is great about high-performance sport: teamwork, preparation, precision, and performing when it matters,\" he said. \"Those are qualities we recognise at H&MV and they are a big part of how we approach our own business.\"",
+      "localAngle": "The partnership highlights a Limerick-based engineering firm taking a prominent role in supporting the upcoming Ryder Cup event in Adare.",
+      "section": "Business",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "Limerick-based engineering firm announced as official Ryder Cup supporter",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/limerick-based-engineering-firm-announced-as-official-ryder-cup-supporter/",
+      "publishedAt": "Wed, 16 Dec 2026 07:30:21 +0000",
+      "rewrittenAt": "2026-12-16T16:04:40.312Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/06/Ryder-Cup.jpg",
+      "imageCheckedAt": "2026-12-16T16:04:44.000Z"
     }
   }
 }
