@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-16T15:55:31.010Z",
-    "totalArticles": 26
+    "lastScrape": "2026-12-16T19:24:31.124Z",
+    "totalArticles": 28
   },
   "articles": {
     "8849667": {
@@ -5813,6 +5813,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T00:44:44.431Z"
     },
+    "9503632": {
+      "id": "9503632",
+      "title": "PICTURES: Smiles all round at Limerick community Christmas dinner",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-smiles-all-round-at-limerick-community-christmas-dinner-9503632",
+      "description": "Guests gathered at St Munchin's Community Enterprise Centre to celebrate the season with a special community Christmas dinner",
+      "pubDate": "Wed, 16 Dec 2026 18:00:14 GMT",
+      "author": "Photographer Brendan Gleeson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/9/21/St-Munchins-Christmas-Dinner-10-ba17c1b7.jpeg?width=1200&auto=webp&trim=112%2C0%2C90%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T19:24:17.946Z"
+    },
     "9503910": {
       "id": "9503910",
       "title": "Two beach hotels worth a look if you’re already fed up with the British winter",
@@ -6074,6 +6086,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T01:03:20.373Z"
     },
+    "9508113": {
+      "id": "9508113",
+      "title": "Upgrade works for one Limerick town will deliver more dependable water supply",
+      "link": "https://www.limerickleader.ie/news/upgrade-works-for-one-limerick-town-will-deliver-more-dependable-9508113",
+      "description": "Upgrade works, which saw more than 1.2km of older pipes being replaced by Uisce Éireann, have now been completed and will deliver a more dependable water supply to families and businesses in Abbeyfeale",
+      "pubDate": "Wed, 16 Dec 2026 17:00:47 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/15/07/Brian-McCarthy-Uisce-ireann-Programme-Manager.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Daragh Mc Sweeney/Provision",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T19:24:17.946Z"
+    },
     "9508234": {
       "id": "9508234",
       "title": "Bessborough survivors ‘left in the dark’ over site plans",
@@ -6167,6 +6191,51 @@
       "imageCredit": "LL",
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T15:55:15.357Z"
+    },
+    "9511267": {
+      "id": "9511267",
+      "title": "Minister considering treating existing expats under current citizenship rules",
+      "link": "https://www.limerickleader.ie/national/minister-considering-treating-existing-expats-under-current-citizenship-rules-9511267",
+      "description": "The Irish Nationality and Citizenship (Amendment) Bill 2026 was published on Monday and was in its Dáil second stage on Wednesday evening.",
+      "pubDate": "Wed, 16 Dec 2026 17:03:15 GMT",
+      "author": "Mícheál Ó Scannáil and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/17/cs-f2929e4e-a0f9-4ba5-9f77-80109932a5e5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T19:24:17.946Z"
+    },
+    "9511314": {
+      "id": "9511314",
+      "title": "New year blow for Irish households as energy provider announces major price hikes",
+      "link": "https://www.limerickleader.ie/national/new-year-blow-for-irish-households-as-energy-provider-announces-major-price-hikes-9511314",
+      "description": "The increases will add more than €300 to the average annual electricity bill and over €240 to the annual gas bill",
+      "pubDate": "Wed, 16 Dec 2026 18:15:16 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/17/39/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-16T171604-353.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Stock",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T19:24:17.946Z"
+    },
+    "9511381": {
+      "id": "9511381",
+      "title": "TDs and senators set for increase in expenses",
+      "link": "https://www.limerickleader.ie/national/tds-and-senators-set-for-increase-in-expenses-9511381",
+      "description": "Jack Chambers said the public representation allowance (PRA) had been frozen since 2013 and will be increased in line with inflation.",
+      "pubDate": "Wed, 16 Dec 2026 17:52:21 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/17/cs-03abe9bb-2ed9-470d-9e4c-10bf7260b0ca.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T19:24:17.946Z"
+    },
+    "9511413": {
+      "id": "9511413",
+      "title": "Union announces second day of strike action by Aer Lingus workers",
+      "link": "https://www.limerickleader.ie/national/union-announces-second-day-of-strike-action-by-aer-lingus-workers-9511413",
+      "description": "Forsa has announced a second day of strike action on December 26, in addition to a stoppage on December 23.",
+      "pubDate": "Wed, 16 Dec 2026 17:54:35 GMT",
+      "author": "Mícheál Ó Scannáil and Rebecca Black and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/17/cs-865e85d7-c4a5-4fae-8d8b-cbef2df468e5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-16T19:24:17.946Z"
     },
     "https://www.limerickpost.ie/?p=363434": {
       "id": "https://www.limerickpost.ie/?p=363434",
@@ -10377,6 +10446,26 @@
       "author": "Laura Nolan",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-16T15:55:15.746Z"
+    },
+    "https://www.limerickpost.ie/?p=365232": {
+      "id": "https://www.limerickpost.ie/?p=365232",
+      "title": "More public toilets in Mungret Park, Cllr says",
+      "link": "https://www.limerickpost.ie/2026/12/16/more-public-toilets-in-mungret-park-cllr-says/",
+      "description": "SOCIAL Democrats councillor Elisa O&#8217;Donovan has asked the Council to consider the provision of public toilet facilities at the multi-use sports facility in Mungret Park. She asked this considering the increasing use of recreational facilities and amenities used by sports groups, including Rounders Limerick, Softball Limerick and Mungret Park Run training in this area. In [&#8230;]\nThe post More public toilets in Mungret Park, Cllr says appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 18:00:41 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T19:24:17.636Z"
+    },
+    "https://www.limerickpost.ie/?p=365227": {
+      "id": "https://www.limerickpost.ie/?p=365227",
+      "title": "Limerick man recognised for hard work at Garda Youth Awards",
+      "link": "https://www.limerickpost.ie/2026/12/16/limerick-man-recognised-for-hard-work-at-garda-youth-awards/",
+      "description": "AN IMPRESSIVE young Limerick man has his hard work and dedication recognised at the 2026 Garda Youth Awards. An Individual Award was presented to Martin Casey for his dedication for making sport and community wellbeing accessible to others across Limerick. The award was lauded by the Limerick Garda Division on the An Garda Síochána Limerick [&#8230;]\nThe post Limerick man recognised for hard work at Garda Youth Awards appeared first on Limerick Post.",
+      "pubDate": "Wed, 16 Dec 2026 15:00:59 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-16T19:24:17.636Z"
     }
   },
   "rewritten": {
@@ -17350,6 +17439,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/13/19/45/WhatsApp-Image-2026-12-13-at-19-27-45.jpeg?width=1200&auto=webp&trim=37%2C2%2C97%2C0",
       "rewrittenAt": "2026-12-14T00:45:04.986Z"
     },
+    "9503632": {
+      "headline": "St Munchin's Community Enterprise Centre Hosts Festive Christmas Dinner",
+      "summary": "Guests recently gathered at St Munchin's Community Enterprise Centre to enjoy a special community Christmas dinner.",
+      "story": "Attendees came together at St Munchin's Community Enterprise Centre to celebrate the season with a special community Christmas dinner.",
+      "localAngle": "The community Christmas dinner took place locally at St Munchin's Community Enterprise Centre in Limerick.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "PICTURES: Smiles all round at Limerick community Christmas dinner",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-smiles-all-round-at-limerick-community-christmas-dinner-9503632",
+      "publishedAt": "Wed, 16 Dec 2026 18:00:14 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/9/21/St-Munchins-Christmas-Dinner-10-ba17c1b7.jpeg?width=1200&auto=webp&trim=112%2C0%2C90%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-12-16T19:25:33.396Z"
+    },
     "9503910": {
       "headline": "Two Atlantic beach hotels featured for winter sun getaways",
       "summary": "Two hotels located on a beach in Cabo Verde and the Moroccan Atlantic coast have been highlighted as options for escaping the British winter.",
@@ -17709,6 +17815,23 @@
       "imageCredit": "Munster GAA",
       "rewrittenAt": "2026-12-16T01:07:01.729Z"
     },
+    "9508113": {
+      "headline": "Abbeyfeale Water Supply Upgraded Following Completion of Pipe Replacement",
+      "summary": "Uisce Éireann has completed upgrade works involving the replacement of over 1.2km of older pipes in Abbeyfeale.",
+      "story": "The completed upgrade works replaced more than 1.2km of older pipes and will deliver a more dependable water supply to families and businesses in Abbeyfeale.",
+      "localAngle": "The infrastructure upgrade directly benefits residents and businesses in the County Limerick town of Abbeyfeale.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Upgrade works for one Limerick town will deliver more dependable water supply",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/upgrade-works-for-one-limerick-town-will-deliver-more-dependable-9508113",
+      "publishedAt": "Wed, 16 Dec 2026 17:00:47 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/15/07/Brian-McCarthy-Uisce-ireann-Programme-Manager.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "Daragh Mc Sweeney/Provision",
+      "rewrittenAt": "2026-12-16T19:25:51.463Z"
+    },
     "9508234": {
       "headline": "Bessborough Survivors Raise Concerns as An Coimisiún Pleanála Approves 106 Apartments",
       "summary": "Survivors state they are left in the dark after An Coimisiún Pleanála granted permission for a private developer to build 106 apartments on the Bessborough site.",
@@ -17830,6 +17953,49 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/12/05/IMG_8117.jpg?width=1200&auto=webp&trim=219%2C2%2C151%2C0",
       "imageCredit": "LL",
       "rewrittenAt": "2026-12-16T15:57:40.088Z"
+    },
+    "9511267": {
+      "skipped": true,
+      "duplicateOf": "9506650",
+      "rewrittenAt": "2026-12-16T19:25:07.851Z"
+    },
+    "9511314": {
+      "headline": "Energy Provider Announces Major Price Hikes for Irish Households",
+      "summary": "An energy provider has announced major price hikes that will increase average annual electricity bills by over €300 and gas bills by more than €240.",
+      "story": "The increases, announced on December 16, 2026, will add more than €300 to the average annual electricity bill and over €240 to the annual gas bill for households.",
+      "localAngle": "This energy price increase directly impacts households across Limerick and the rest of Ireland.",
+      "section": "Business",
+      "importance": 5,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "New year blow for Irish households as energy provider announces major price hikes",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/new-year-blow-for-irish-households-as-energy-provider-announces-major-price-hikes-9511314",
+      "publishedAt": "Wed, 16 Dec 2026 18:15:16 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/17/39/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-16T171604-353.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Stock",
+      "rewrittenAt": "2026-12-16T19:25:14.038Z"
+    },
+    "9511381": {
+      "headline": "Oireachtas Members to Receive Public Representation Allowance Increase",
+      "summary": "TDs and senators are set to receive an increase in their expenses as the public representation allowance is raised in line with inflation.",
+      "story": "Jack Chambers announced that the public representation allowance, which has remained frozen since 2013, will now be increased in line with inflation for TDs and senators.",
+      "localAngle": "This decision impacts local representatives serving the Limerick constituency in the Dáil and Seanad.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "TDs and senators set for increase in expenses",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/tds-and-senators-set-for-increase-in-expenses-9511381",
+      "publishedAt": "Wed, 16 Dec 2026 17:52:21 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/17/cs-03abe9bb-2ed9-470d-9e4c-10bf7260b0ca.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-16T19:25:44.035Z"
+    },
+    "9511413": {
+      "skipped": true,
+      "duplicateOf": "9508632",
+      "rewrittenAt": "2026-12-16T19:25:07.851Z"
     },
     "https://www.limerickpost.ie/?p=363444": {
       "skipped": true,
@@ -23672,6 +23838,54 @@
       "rewrittenAt": "2026-12-16T16:04:40.312Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/06/Ryder-Cup.jpg",
       "imageCheckedAt": "2026-12-16T16:04:44.000Z"
+    },
+    "https://www.limerickpost.ie/?p=365232": {
+      "headline": "O'Donovan calls for new toilets at Mungret Park sports facility",
+      "summary": "Social Democrats Councillor Elisa O'Donovan has asked Limerick City and County Council to install public toilets near Mungret Park's multi-use sports facility to accommodate growing local sports groups.",
+      "story": "Social Democrats Councillor Elisa O’Donovan has called on the local authority to consider providing additional public toilet facilities at the multi-use sports facility in Mungret Park.\n\nCllr O’Donovan raised the issue during November’s Metropolitan District meeting, pointing to the rising number of sports groups and recreational users relying on the area. Among the clubs and activities utilizing the park are Rounders Limerick, Softball Limerick, and Mungret Park Run training.\n\nIn response to the query, Limerick City and County Council advised that public toilet facilities are already in place within the park. The local authority stated that these existing toilets are located adjacent to the playground and remain accessible to all park users.",
+      "localAngle": "The call addresses facility needs at Mungret Park, a major recreational hub used by local sports groups and residents in Limerick.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "More public toilets in Mungret Park, Cllr says",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/more-public-toilets-in-mungret-park-cllr-says/",
+      "publishedAt": "Wed, 16 Dec 2026 18:00:41 +0000",
+      "rewrittenAt": "2026-12-16T19:25:25.699Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/06/Mungret-Park.jpg",
+      "imageCheckedAt": "2026-12-16T19:26:14.176Z"
+    },
+    "https://www.limerickpost.ie/?p=365227": {
+      "headline": "Limerick's Martin Casey receives Individual Award at 2026 Garda Youth Awards",
+      "summary": "Local youth Martin Casey has been honoured at the 2026 Garda Youth Awards for his extensive community work, including supporting inclusive sports programmes and volunteering with suicide prevention services.",
+      "story": "A young Limerick man has been officially recognised for his contributions to the local community at the 2026 Garda Youth Awards. Martin Casey was presented with the Individual Award in acknowledgement of his work making sport and community wellbeing accessible across Limerick.\n\nThe Limerick Garda Division highlighted Mr Casey's achievements on social media, praising his role in supporting inclusive sports programmes through the Limerick Sports Partnership. The division noted that his efforts have helped young people build confidence and engage in physical activity.\n\nAlongside his work in sports accessibility, Mr Casey has contributed to local safety initiatives by helping to develop a Women’s Self-Defence Programme. He also volunteers his time with Limerick Treaty Suicide Prevention, assisting with the organisation's vital work in the city.",
+      "localAngle": "The award celebrates the positive community contributions of a young Limerick native working across local sports and support services.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "originalTitle": "Limerick man recognised for hard work at Garda Youth Awards",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/limerick-man-recognised-for-hard-work-at-garda-youth-awards/",
+      "publishedAt": "Wed, 16 Dec 2026 15:00:59 +0000",
+      "rewrittenAt": "2026-12-16T19:26:04.368Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Garda-awards.jpg",
+      "imageCheckedAt": "2026-12-16T19:26:14.851Z"
+    },
+    "https://www.limerickpost.ie/?p=365224": {
+      "headline": "MEP claims artist basic income scheme could fund Bono while rejecting struggling creatives",
+      "summary": "Ireland South MEP Michael McNamara has criticised the Department of Culture's handling of a basic income scheme for artists, warning that a lottery system lacks means-testing and leaves thousands of applicants in the dark.",
+      "story": "A basic income scheme intended to support working artists has faced criticism from Ireland South MEP Michael McNamara, who warned that high-profile figures like Bono could potentially qualify for funding while struggling local unknowns are turned away.\n\nMr McNamara criticised the Department of Culture, Communications, and Sport over its administration of the initiative. Following the closure of applications on May 12, more than 10,000 artists faced a prolonged wait without published timelines or clear decision-making processes. Offers began rolling out in batches in October, with some successful applicants facing a wait until 2027 to receive payments while appeals are processed.\n\nThe MEP highlighted that the lack of a means test means the system operates purely as a lottery. He noted that many unsuccessful applicants spent hours gathering three proofs of professional practice and completing surveys of up to 70 questions, only to be told their application fell below the assessment threshold because their randomly drawn lottery number was never reached.\n\nWhile acknowledging that nobody expected a scheme with over 10,000 applicants competing for 2,000 places to run perfectly, Mr McNamara condemned the Department's communication. He stated that artists received vague, confusing emails and were left without a roadmap or firm dates for seven months.",
+      "localAngle": "The scheme directly impacts working artists across Limerick and the wider Ireland South constituency who applied for the basic income funding.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 2,
+      "originalTitle": "Artists scheme could give Bono a grant ahead of struggling new names, MEP says",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/16/artists-scheme-could-give-bono-a-grant-ahead-of-struggling-new-names-mep-says/",
+      "publishedAt": "Wed, 16 Dec 2026 12:00:14 +0000",
+      "rewrittenAt": "2026-12-16T19:26:13.681Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/07/Michael-McNamara-MEP.jpg",
+      "imageCheckedAt": "2026-12-16T19:26:15.265Z"
     }
   }
 }
