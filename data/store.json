@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-17T15:44:01.926Z",
-    "totalArticles": 33
+    "lastScrape": "2026-12-17T18:19:12.396Z",
+    "totalArticles": 31
   },
   "articles": {
     "8849667": {
@@ -5369,6 +5369,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T22:22:18.858Z"
     },
+    "9501342": {
+      "id": "9501342",
+      "title": "PICTURES: Limerick Civic Trust Christmas Lunch",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-civic-trust-christmas-lunch-9501342",
+      "description": "The Limerick Civic Trust Christmas Lunch was held at No. 1 Pery Square, with guest speaker University of Limerick President Prof. Shane Kilcommins",
+      "pubDate": "Thu, 17 Dec 2026 18:00:23 GMT",
+      "author": "Adrian Butler",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/11/16/42/ilim-Limerick-Civic-Trust-Christmas-Lunch-11-12-26-10-2b4eab92.jpeg?width=1200&auto=webp&trim=0%2C2%2C314%2C0",
+      "imageCredit": "Adrian Butler",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-17T18:18:56.578Z"
+    },
     "9501680": {
       "id": "9501680",
       "title": "Taoiseach ‘encourages’ Oireachtas members to comply with HSE probe",
@@ -5693,6 +5705,18 @@
       "imageCredit": "LL",
       "source": "limerickleader",
       "scrapedAt": "2026-12-15T10:44:26.472Z"
+    },
+    "9505757": {
+      "id": "9505757",
+      "title": "Evan O’Connell looking ahead to busy festive period for Munster",
+      "link": "https://www.limerickleader.ie/sport/rugby/munster-rugby/evan-oconnell-looking-ahead-to-busy-festive-period-for-munster-9505757",
+      "description": "Munster’s Evan O’Connell admits there are a ‘big few weeks ahead’ of the club, who are riding the wave of a heroic Champions Cup fixture last weekend",
+      "pubDate": "Thu, 17 Dec 2026 17:30:03 GMT",
+      "author": "Oisín Nolan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/16/07/3609294.jpeg?width=1200&auto=webp&trim=0%2C238%2C0%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-17T18:18:56.578Z"
     },
     "9506032": {
       "id": "9506032",
@@ -6089,6 +6113,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/15/cs-eac6fd44-df32-45d3-b018-8eaa1db2d502.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-17T15:43:51.714Z"
+    },
+    "9513878": {
+      "id": "9513878",
+      "title": "Virgin Media to air new documentary 30 years after death of Sophie Toscan Du Plantier ",
+      "link": "https://www.limerickleader.ie/national/virgin-media-to-air-new-documentary-30-years-after-death-of-sophie-toscan-du-plantier-9513878",
+      "description": "The Virgin Media documentary will  examine the events surrounding the murder of the French film producer",
+      "pubDate": "Thu, 17 Dec 2026 17:02:45 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/16/23/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-17T165457-707.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "File Photo",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-17T18:18:56.578Z"
     },
     "https://www.limerickpost.ie/?p=363246": {
       "id": "https://www.limerickpost.ie/?p=363246",
@@ -10259,6 +10295,36 @@
       "author": "Kady McHale",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-17T15:43:52.142Z"
+    },
+    "https://www.limerickpost.ie/?p=365442": {
+      "id": "https://www.limerickpost.ie/?p=365442",
+      "title": "Update on new bus shelter for Old Cratloe Road",
+      "link": "https://www.limerickpost.ie/2026/12/17/update-on-new-bus-shelter-for-old-cratloe-road/",
+      "description": "SOCIAL Democrats councillor Shane Hickey-O&#8217;Mara has asked the Council about when it will have the new bus shelter on the Old Cratloe Road facing Caherdavin Meadows installed. Cllr Hickey-O&#8217;Mara was informed at November&#8217;s Metropolitan District meeting that the foundation for the proposed bus shelter has been installed. However a date for the installation of the [&#8230;]\nThe post Update on new bus shelter for Old Cratloe Road appeared first on Limerick Post.",
+      "pubDate": "Thu, 17 Dec 2026 18:00:03 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-17T18:18:56.225Z"
+    },
+    "https://www.limerickpost.ie/?p=365413": {
+      "id": "https://www.limerickpost.ie/?p=365413",
+      "title": "LIMERICK IN PHOTOS: Curtin pulls down memory lane once more",
+      "link": "https://www.limerickpost.ie/2026/12/17/in-photos-curtin-pulls-down-memory-lane-once-more/",
+      "description": "IT was Winston Churchill that said, &#8220;Christmas is a season not only of rejoicing but of reflection&#8221;. This sentiment is certainly one that rings true for Sean Curtin, who has just release volume 26 of his festive season staple, Limerick, A Stroll Down Memory Lane. This perfect stocking filler’s arrival in the shops is always [&#8230;]\nThe post LIMERICK IN PHOTOS: Curtin pulls down memory lane once more appeared first on Limerick Post.",
+      "pubDate": "Thu, 17 Dec 2026 16:30:52 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-17T18:18:56.226Z"
+    },
+    "https://www.limerickpost.ie/?p=365600": {
+      "id": "https://www.limerickpost.ie/?p=365600",
+      "title": "BREAKING: Man arrested as part of ongoing investigation into murder of Lee Slattery",
+      "link": "https://www.limerickpost.ie/2026/12/17/breaking-man-arrested-as-part-of-ongoing-investigation-into-murder-of-lee-slattery/",
+      "description": "A MAN in his 30s has been arrested today as part of an ongoing investigation into the murder of Limerick man Lee Slattery. He is currently being detained at a Garda Station in Limerick under Section 50 of the Criminal Justice Act. 24-year-old Lee Slattery&#8217;s body was discovered at Delmege Estate, Knocklisheen Road near Moyross, [&#8230;]\nThe post BREAKING: Man arrested as part of ongoing investigation into murder of Lee Slattery appeared first on Limerick Post.",
+      "pubDate": "Thu, 17 Dec 2026 16:07:31 +0000",
+      "author": "Sarah Coleman",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-17T18:18:56.226Z"
     }
   },
   "rewritten": {
@@ -16739,6 +16805,23 @@
       "imageCredit": "Limerick City and County Council",
       "rewrittenAt": "2026-12-15T06:30:34.368Z"
     },
+    "9501342": {
+      "headline": "University of Limerick President Guest Speaker at Civic Trust Event",
+      "summary": "The Limerick Civic Trust hosted its annual Christmas Lunch at No. 1 Pery Square with guest speaker Prof. Shane Kilcommins.",
+      "story": "The Limerick Civic Trust Christmas Lunch took place at No. 1 Pery Square, featuring University of Limerick President Prof. Shane Kilcommins as the guest speaker. Photographs from the event have been published.",
+      "localAngle": "The event was held at No. 1 Pery Square in Limerick and attended by figures from the local university and civic community.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Limerick Civic Trust Christmas Lunch",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-limerick-civic-trust-christmas-lunch-9501342",
+      "publishedAt": "Thu, 17 Dec 2026 18:00:23 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/11/16/42/ilim-Limerick-Civic-Trust-Christmas-Lunch-11-12-26-10-2b4eab92.jpeg?width=1200&auto=webp&trim=0%2C2%2C314%2C0",
+      "imageCredit": "Adrian Butler",
+      "rewrittenAt": "2026-12-17T18:19:46.922Z"
+    },
     "9501680": {
       "headline": "Taoiseach urges Oireachtas members to cooperate with HSE data breach probe",
       "summary": "The Taoiseach has encouraged Oireachtas members to comply with a Health Service Executive investigation into an alleged patient data breach.",
@@ -17158,6 +17241,23 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjRmNjk4OWFjLThlNTUtNDgxMy04ZTgyLWEzMTljYTNhMjY5MDo5OTFkNTNiMi1jYzliLTQwYjUtOTdkMi0xOGU3YTk4ZjZlMTE=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "LL",
       "rewrittenAt": "2026-12-15T10:45:54.414Z"
+    },
+    "9505757": {
+      "headline": "Munster's Evan O'Connell Prepares for Busy Festive Schedule",
+      "summary": "Munster rugby player Evan O'Connell acknowledges a major few weeks ahead for the club following a heroic Champions Cup match.",
+      "story": "Munster's Evan O'Connell has admitted that the club faces a big few weeks ahead as they look forward to a busy festive period. The team is currently riding the wave of a heroic Champions Cup fixture from last weekend.",
+      "localAngle": "As Munster's home ground is Thomond Park, the province's upcoming festive fixtures are of direct interest to local rugby supporters in Limerick.",
+      "section": "Sport",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Evan O’Connell looking ahead to busy festive period for Munster",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/rugby/munster-rugby/evan-oconnell-looking-ahead-to-busy-festive-period-for-munster-9505757",
+      "publishedAt": "Thu, 17 Dec 2026 17:30:03 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/16/07/3609294.jpeg?width=1200&auto=webp&trim=0%2C238%2C0%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "rewrittenAt": "2026-12-17T18:20:05.324Z"
     },
     "9506032": {
       "headline": "Revenue Officers Confiscate Carved Elephant Ivory Tusks at Rosslare",
@@ -17656,6 +17756,23 @@
       "skipped": true,
       "duplicateOf": "9512445",
       "rewrittenAt": "2026-12-17T15:44:54.899Z"
+    },
+    "9513878": {
+      "headline": "Virgin Media announces documentary thirty years after Sophie Toscan Du Plantier's death",
+      "summary": "A new Virgin Media documentary will examine the events surrounding the murder of the French film producer.",
+      "story": "Virgin Media is set to air a new documentary examining the events surrounding the murder of French film producer Sophie Toscan Du Plantier, 30 years after her death.",
+      "localAngle": "As a national broadcast by Virgin Media, the documentary will be available for viewers in Limerick to watch.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Virgin Media to air new documentary 30 years after death of Sophie Toscan Du Plantier ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/virgin-media-to-air-new-documentary-30-years-after-death-of-sophie-toscan-du-plantier-9513878",
+      "publishedAt": "Thu, 17 Dec 2026 17:02:45 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/16/23/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-17T165457-707.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "File Photo",
+      "rewrittenAt": "2026-12-17T18:20:16.779Z"
     },
     "https://www.limerickpost.ie/?p=363526": {
       "skipped": true,
@@ -23494,6 +23611,43 @@
       "rewrittenAt": "2026-12-17T15:48:20.767Z",
       "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/1b615d5d-9493-4782-aeaf-41a7311acb83.jpeg",
       "imageCheckedAt": "2026-12-17T15:48:23.777Z"
+    },
+    "https://www.limerickpost.ie/?p=365600": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365127",
+      "rewrittenAt": "2026-12-17T18:19:39.244Z"
+    },
+    "https://www.limerickpost.ie/?p=365442": {
+      "headline": "Old Cratloe Road bus shelter installation delayed until March 2027",
+      "summary": "While the foundation for a new bus shelter facing Caherdavin Meadows has been laid, the national installer has yet to confirm an installation date. Commuters can expect the structure to be completed by the end of March 2027.",
+      "story": "Commuters waiting for a new bus shelter on the Old Cratloe Road in Caherdavin will have to wait until early next year for the structure to be put in place.\n\nSocial Democrats Councillor Shane Hickey-O'Mara raised the issue with Limerick City and County Council to find out when the shelter, facing Caherdavin Meadows, would be installed.\n\nHe was informed during the November Metropolitan District meeting that the foundation for the proposed shelter has already been completed. However, the final installation date rests with the national installer, which has not yet confirmed a schedule.\n\nDespite the lack of a firm date from the contractor, it is currently anticipated that the bus shelter structure will be fully installed before the end of March 2027.",
+      "localAngle": "The new public transport infrastructure directly impacts commuters travelling along the Old Cratloe Road and through the Caherdavin area of Limerick.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Update on new bus shelter for Old Cratloe Road",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/17/update-on-new-bus-shelter-for-old-cratloe-road/",
+      "publishedAt": "Thu, 17 Dec 2026 18:00:03 +0000",
+      "rewrittenAt": "2026-12-17T18:19:59.430Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/07/Cllr-Shane-Hickey-OMara-scaled-e1721142812911.jpg",
+      "imageCheckedAt": "2026-12-17T18:20:30.315Z"
+    },
+    "https://www.limerickpost.ie/?p=365413": {
+      "headline": "Sean Curtin publishes 26th volume of 'Limerick, A Stroll Down Memory Lane'",
+      "summary": "Former Limerick Leader compositor Sean Curtin has released the 26th volume of his annual photographic publication, featuring historic local images and treasured memories.",
+      "story": "Former Limerick Leader compositor Sean Curtin has released the 26th volume of his festive photographic annual, 'Limerick, A Stroll Down Memory Lane'. \n\nHaving spent 43 years working at the Limerick Leader, Curtin remains passionate about compiling the evocative images and historic photographs that have become a seasonal staple for local readers. The latest volume features a wide array of bygone-era pictures, ranging from local figures to historic moments, such as Emperor Haile Selassie's visit to Shannon Airport in July 1954.\n\nCurtin expressed gratitude for the local contribution to the project, noting the vast amount of people who continue to share their treasured memories and photographs for the annual publication. He confirmed that he intends to continue producing the memory lane volumes well into the future.",
+      "localAngle": "The annual publication celebrates the rich photographic history of Limerick city and county through the decades.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Curtin pulls down memory lane once more",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/17/in-photos-curtin-pulls-down-memory-lane-once-more/",
+      "publishedAt": "Thu, 17 Dec 2026 16:30:52 +0000",
+      "rewrittenAt": "2026-12-17T18:20:29.929Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Burke-brothers.jpg",
+      "imageCheckedAt": "2026-12-17T18:20:31.036Z"
     }
   }
 }
