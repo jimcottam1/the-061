@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-18T15:41:46.619Z",
-    "totalArticles": 24
+    "lastScrape": "2026-12-18T18:03:20.346Z",
+    "totalArticles": 25
   },
   "articles": {
     "6672916": {
@@ -83,18 +83,6 @@
       "imageCredit": "Chloe Keogh",
       "source": "limerickleader",
       "scrapedAt": "2026-11-19T14:20:31.691Z"
-    },
-    "9344190": {
-      "id": "9344190",
-      "title": "Appeal lodged over rejection of medical centre plan in Limerick estate",
-      "link": "https://www.limerickleader.ie/news/planning/appeal-lodged-over-rejection-of-medical-centre-plan-in-limerick-estate-9344190",
-      "description": "The original planning application was refused due to traffic hazards in the surrounding residential estates",
-      "pubDate": "Wed, 18 Nov 2026 17:00:50 GMT",
-      "author": "Olivia O’Dwyer",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/11/11/52/Raheen-Medical-Centre.jpeg?width=1200&auto=webp&trim=0%2C318%2C0%2C318",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
     },
     "9345305": {
       "id": "9345305",
@@ -380,29 +368,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-20T21:00:24.221Z"
     },
-    "9359185": {
-      "id": "9359185",
-      "title": "‘Far too good for this world’: Son’s tribute at Carrie Mullane funeral",
-      "link": "https://www.limerickleader.ie/national/far-too-good-for-this-world-sons-tribute-at-carrie-mullane-funeral-9359185",
-      "description": "Hundreds attended the funeral mass of the 39-year-old woman who was murdered after going missing in Northern Ireland.",
-      "pubDate": "Wed, 18 Nov 2026 15:02:40 GMT",
-      "author": "Claudia Savage and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/15/cs-6fabbed3-f712-42af-a51b-fbc76965424f.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
-    },
-    "9359290": {
-      "id": "9359290",
-      "title": "Castletroy College finish Harty Cup campaign with defeat to Blackwater",
-      "link": "https://www.limerickleader.ie/sport/hurling/castletroy-college-finish-harty-cup-campaign-with-defeat-to-blackwater-9359290",
-      "description": "Castletroy College knew coming into this round 3 clash that they would be unable to progress to the last eight regardless of the result",
-      "pubDate": "Wed, 18 Nov 2026 14:50:39 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/13/49/ilim-Harty-cup-Castletroy-College-v-St-Colmans-12-10-26-8.jpeg?width=1200&auto=webp&trim=54%2C2%2C96%2C0",
-      "imageCredit": "ADRIAN BUTLER",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
-    },
     "9359329": {
       "id": "9359329",
       "title": "My Smart Home: I put off replacing my old boiler, but the installation surprised me ",
@@ -439,18 +404,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-18T21:20:09.845Z"
     },
-    "9359601": {
-      "id": "9359601",
-      "title": "Ardscoil Ris exit Dr Harty Cup after dramatic late defeat to Nenagh CBS",
-      "link": "https://www.limerickleader.ie/sport/hurling/ardscoil-ris-exit-dr-harty-cup-after-dramatic-late-defeat-to-nenagh-cbs-9359601",
-      "description": "There was late drama in Newport as Ardscoil Ris were defeated by Nenagh CBS in a crucial Dr Harty Cup clash",
-      "pubDate": "Wed, 18 Nov 2026 15:50:14 GMT",
-      "author": "Tom Clancy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/15/55/1Y3A0322.jpeg?width=1200&auto=webp&trim=32%2C2%2C89%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
-    },
     "9359708": {
       "id": "9359708",
       "title": "Four Munster Rugby players to start for Ireland XV in Fiji clash",
@@ -475,28 +428,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-23T15:53:27.126Z"
     },
-    "9359794": {
-      "id": "9359794",
-      "title": "Irish peacekeepers ‘said goodbyes’ during fatal attack on vehicle, inquest hears",
-      "link": "https://www.limerickleader.ie/national/irish-peacekeepers-said-goodbyes-during-fatal-attack-on-vehicle-inquest-hears-9359794",
-      "description": "Private Sean Rooney showed skilful driving as he attempted to get his fellow peacekeepers out of an attack, the inquest into his death was told.",
-      "pubDate": "Wed, 18 Nov 2026 16:22:31 GMT",
-      "author": "Cillian Sherlock and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/16/cs-1f702d70-345a-4348-9661-680d460dfeba.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
-    },
-    "9359831": {
-      "id": "9359831",
-      "title": "Social Democrats accuse Taoiseach of ‘dismiss, deflect, repeat’ amid CUH row",
-      "link": "https://www.limerickleader.ie/national/social-democrats-accuse-taoiseach-of-dismiss-deflect-repeat-amid-cuh-row-9359831",
-      "description": "Opposition TDs said the Government needs to take responsibility for not resolving a row over patient safety concerns in Cork University Hospital.",
-      "pubDate": "Wed, 18 Nov 2026 16:33:32 GMT",
-      "author": "Mícheál Ó Scannáil and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/16/cs-876b4f99-fbc3-44b3-9fa0-ac5ba278f586.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
-    },
     "9359939": {
       "id": "9359939",
       "title": "Unearthing ‘Club Crypto’ - Limerick’s youth disco in a church crypt",
@@ -507,29 +438,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/12/59/Crypt-under-St-Michaels.jpeg?width=1200&auto=webp&trim=79%2C2%2C42%2C0",
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T21:15:09.845Z"
-    },
-    "9359983": {
-      "id": "9359983",
-      "title": "Sister of boy killed by Omagh bomb speaks of ‘deep hurt’ at lack of Irish probe",
-      "link": "https://www.limerickleader.ie/national/sister-of-boy-killed-by-omagh-bomb-speaks-of-deep-hurt-at-lack-of-irish-probe-9359983",
-      "description": "Lisa Dillon said her younger brother Oran, born in Co Donegal, was an eight-year-old Irish citizen and their family deserve answers.",
-      "pubDate": "Wed, 18 Nov 2026 17:12:22 GMT",
-      "author": "Rebecca Black and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/17/cs-c65847d4-a38b-4233-9bae-462f35fa4dbc.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
-    },
-    "9359984": {
-      "id": "9359984",
-      "title": "‘It all got out of hand’: Trial hears interviews with teen accused of murder of Limerick’s Scarlett",
-      "link": "https://www.limerickleader.ie/news/crime-courts/it-all-got-out-of-hand-trial-hears-interviews-with-teen-accused-of-murder-of-limericks-scarlett-9359984",
-      "description": "The prosecution alleges that the 17-year-old inflicted all the injuries to Ms Faulkner using an iron bar",
-      "pubDate": "Wed, 18 Nov 2026 17:16:35 GMT",
-      "author": "Alison O'Riordan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/11/19/14/ILIM-Scarlett-Faulkner-trial-CCOJ-inset.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T17:56:23.683Z"
     },
     "9360230": {
       "id": "9360230",
@@ -5340,6 +5248,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T00:44:44.431Z"
     },
+    "9503584": {
+      "id": "9503584",
+      "title": "PICTURES: Festive fun as Project Believe visits Limerick community",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-festive-fun-as-project-believe-visits-limerick-community-9503584",
+      "description": "Locals gathered on Hyde Road as the Project Believe tour stopped off for a special Community Christmas Day celebration",
+      "pubDate": "Fri, 18 Dec 2026 18:00:20 GMT",
+      "author": "Photographer Brendan Gleeson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/9/21/Project-Believe-on-tour-for-Community-Christmas-Day-1-8d21677a.jpeg?width=1200&auto=webp&trim=37%2C0%2C165%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-18T18:03:11.360Z"
+    },
     "9503632": {
       "id": "9503632",
       "title": "PICTURES: Smiles all round at Limerick community Christmas dinner",
@@ -5975,6 +5895,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-17T18:18:56.578Z"
     },
+    "9514874": {
+      "id": "9514874",
+      "title": "OFX Irish Legends announced for Limerick Golf Club in 2027 ",
+      "link": "https://www.limerickleader.ie/sport/golf/ofx-irish-legends-announced-for-limerick-golf-club-in-2027-9514874",
+      "description": "Limerick City and County Council is welcoming the announcement that Limerick Golf Club will host the OFX Irish Legends in June 2027",
+      "pubDate": "Fri, 18 Dec 2026 16:00:53 GMT",
+      "author": "Leader Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/11/44/KRB-23-04-2026-LCCC-Limerick-Golf-Club-129.jpeg?width=1200&auto=webp&trim=0%2C48%2C1%2C421",
+      "imageCredit": "KIERAN RYAN BENSON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-18T18:03:11.361Z"
+    },
     "9515367": {
       "id": "9515367",
       "title": "Over 50 motorists caught drink or drug driving in Christmas Garda crackdown",
@@ -6010,65 +5942,28 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T15:41:36.731Z"
     },
-    "https://www.limerickpost.ie/?p=363537": {
-      "id": "https://www.limerickpost.ie/?p=363537",
-      "title": "Gardaí investigating tool thefts in Limerick",
-      "link": "https://www.limerickpost.ie/2026/11/18/gardai-investigating-tool-thefts-in-limerick/",
-      "description": "GARDAÍ are investigating a number of tool thefts across the county in recent weeks. On October 30, between 3.15pm and 3.30pm, tools were stolen from a van parked at a hotel in Adare, Sergeant Michelle O’Halloran revealed. Between October 24 and 27, in a separate incident, power tools were stolen from a construction site on [&#8230;]\nThe post Gardaí investigating tool thefts in Limerick appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 16:30:45 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T17:56:23.222Z"
+    "9515979": {
+      "id": "9515979",
+      "title": "Early release for son of publican sentenced for ‘vicious’ Limerick assault",
+      "link": "https://www.limerickleader.ie/news/crime-courts/early-release-for-son-of-publican-sentenced-for-vicious-limerick-assault-9515979",
+      "description": "Bill Chawke, who was sentenced in Limerick Circuit Court, has been released early from prison for his part in an unprovoked assault in Dunraven Arms Hotel, Adare, Limerick, in 2023",
+      "pubDate": "Fri, 18 Dec 2026 16:00:55 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/18/01/iconic-upload-2026_02_24-MixCollage-24-Feb-2026-11-59-AM-7303-1771934456555.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-18T18:03:11.361Z"
     },
-    "https://www.limerickpost.ie/?p=363661": {
-      "id": "https://www.limerickpost.ie/?p=363661",
-      "title": "Book of condolence opened for Lee Reeves by Limerick Council",
-      "link": "https://www.limerickpost.ie/2026/11/18/book-of-condolence-opened-for-lee-reeves-by-limerick-council/",
-      "description": "BOOKS of condolence have been opened at Limerick City and County Council headquarters in City Hall, Merchant&#8217;s Quay, and County Hall on the Dooradoyle Road, for the late hero Limerick boxer Lee Reeves. Members of the public are invited to sign the books and pay their respects to a young man whose achievements in sport and positive [&#8230;]\nThe post Book of condolence opened for Lee Reeves by Limerick Council appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 15:46:42 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T17:56:23.222Z"
-    },
-    "https://www.limerickpost.ie/?p=363642": {
-      "id": "https://www.limerickpost.ie/?p=363642",
-      "title": "Teen accused in Scarlett murder claims victim was hit with a hatchet",
-      "link": "https://www.limerickpost.ie/2026/11/18/teen-accused-in-scarlett-murder-claims-victim-was-hit-with-a-hatchet/",
-      "description": "A TEENAGE girl accused of the murder of Limerick woman Scarlett Faulkner alleged to Gardai that her co-accused&#8217;s former partner hit the victim with a hatchet. She also told Gardaí that she herself hit Ms Faulkner “with a pole”, a trial at the Central Criminal Court has heard. During the course of five interviews with [&#8230;]\nThe post Teen accused in Scarlett murder claims victim was hit with a hatchet appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 15:02:37 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T17:56:23.223Z"
-    },
-    "https://www.limerickpost.ie/?p=363535": {
-      "id": "https://www.limerickpost.ie/?p=363535",
-      "title": "435 children homeless in the Mid West",
-      "link": "https://www.limerickpost.ie/2026/11/18/435-children-homeless-in-the-mid-west/",
-      "description": "THE NUMBER of children homeless in Limerick and Clare has shot up in the last year to 435 recorded as having accessed emergency accommodation in September 2026. And the total number of people homeless in the region has also risen to 809 compared to 619 in September 2025. In September 2025, Government figures recorded 269 [&#8230;]\nThe post 435 children homeless in the Mid West appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 15:00:27 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T17:56:23.223Z"
-    },
-    "https://www.limerickpost.ie/?p=363639": {
-      "id": "https://www.limerickpost.ie/?p=363639",
-      "title": "‘We all miss you mum’: Limerick mother Carrie ‘always put everyone before herself’",
-      "link": "https://www.limerickpost.ie/2026/11/18/we-all-miss-you-mum-limerick-mother-carrie-always-put-everyone-before-herself/",
-      "description": "THE DAUGHTER and son of a Limerick woman found murdered in County Fermanagh received ovations as they paid emotional tributes to her at her funeral mass. The body of Carrie Mullane-Noonan was recovered from Lough Erne on November 9, almost a month after she was last seen alive on October 10. Three people, with addresses [&#8230;]\nThe post ‘We all miss you mum’: Limerick mother Carrie ‘always put everyone before herself’ appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 14:50:30 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T17:56:23.223Z"
-    },
-    "https://limerickvoice.com/?p=53861": {
-      "id": "https://limerickvoice.com/?p=53861",
-      "title": "Artists Carol Ahern and Aly Harte bring floral painting workshop to Granagh Community Centre",
-      "link": "https://limerickvoice.com/arts-and-culture/artists-carol-ahern-and-aly-harte-bring-floral-painting-workshop-to-granagh-community-centre/",
-      "description": "Limerick artist Carol Ahern and Belfast artist Aly Harte will bring their &#8216;Loosen Up Your Floral Painting&#8217; workshop to local community centre. PAINTBRUSHES, colour palettes and creative conversations will fill Granagh Community Centre on November 29 when Limerick artist Carol Ahern brings award-winning Belfast painter Aly Harte to the rural community for a day-long workshop [&#8230;]\nThe post Artists Carol Ahern and Aly Harte bring floral painting workshop to Granagh Community Centre appeared first on .",
-      "pubDate": "Wed, 18 Nov 2026 16:00:21 +0000",
-      "author": "Kayleigh Downey",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-18T17:56:24.192Z"
+    "9516235": {
+      "id": "9516235",
+      "title": "‘Best Christmas ever’: Limerick woman wins ‘biggest ever’ Cash Machine prize",
+      "link": "https://www.limerickleader.ie/community/best-christmas-ever-limerick-woman-wins-biggest-ever-cash-machine-prize-9516235",
+      "description": "She was the second person the team called, as the first person failed to answer within the first five rings",
+      "pubDate": "Fri, 18 Dec 2026 16:46:43 GMT",
+      "author": "Abigail Hayden and David Hurley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/16/48/fotoblend-banknotes-7850299_1920.jpeg?width=1200&auto=webp&trim=0%2C5%2C0%2C0",
+      "imageCredit": "PICTURE: PIXABAY",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-18T18:03:11.360Z"
     },
     "https://www.limerickpost.ie/?p=363423": {
       "id": "https://www.limerickpost.ie/?p=363423",
@@ -10119,6 +10014,66 @@
       "author": "Sarah Coleman",
       "source": "limerickpost",
       "scrapedAt": "2026-12-18T15:41:36.293Z"
+    },
+    "https://www.limerickpost.ie/?p=365518": {
+      "id": "https://www.limerickpost.ie/?p=365518",
+      "title": "Cllr Donoghue calls for bins to be collected in timely manner",
+      "link": "https://www.limerickpost.ie/2026/12/18/cllr-donoghue-calls-for-bins-to-be-collected-in-timely-manner/",
+      "description": "INDEPENDENT councillor Maria Donoghue has asked the Council about the measures in place to ensure domestic and commercial waste bins are removed in a timely manner following waste collection. Cllr Donoghue was told at the November Metropolitan District meeting that under Section 6 of the Limerick City and County Council Segregation, Storage and Presentation of [&#8230;]\nThe post Cllr Donoghue calls for bins to be collected in timely manner appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 18:00:43 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-18T18:03:10.905Z"
+    },
+    "https://www.limerickpost.ie/?p=365685": {
+      "id": "https://www.limerickpost.ie/?p=365685",
+      "title": "Ryder Cup airline partner returning to Shannon",
+      "link": "https://www.limerickpost.ie/2026/12/18/ryder-cup-airline-partner-returning-to-shannon/",
+      "description": "AMERICAN Airlines, the official airline of Ryder Cup USA, is set to return to Shannon Airport in September 2027. The US airline will operate a daily, non-stop service between Philadelphia and Shannon for a month, as the Mid West prepares to host the tournament at Adare Manor. The return of one of the world&#8217;s largest [&#8230;]\nThe post Ryder Cup airline partner returning to Shannon appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 17:30:14 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-18T18:03:10.905Z"
+    },
+    "https://www.limerickpost.ie/?p=365520": {
+      "id": "https://www.limerickpost.ie/?p=365520",
+      "title": "Appeal to give families of sick children a Christmas gift of memories",
+      "link": "https://www.limerickpost.ie/2026/12/18/appeal-to-give-families-of-sick-children-a-christmas-gift-of-memories/",
+      "description": "LAURALYNN, Ireland’s Children&#8217;s Hospice, is calling on the public to support its Christmas appeal by helping more families receive the same extraordinary care that transformed the life of seven-year-old Maia and her family. Maia, described by her parents Sinéad and Noel as their &#8220;rare, magic girl&#8221;, lived with complex medical conditions throughout her short life. [&#8230;]\nThe post Appeal to give families of sick children a Christmas gift of memories appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 17:00:25 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-18T18:03:10.905Z"
+    },
+    "https://www.limerickpost.ie/?p=365668": {
+      "id": "https://www.limerickpost.ie/?p=365668",
+      "title": "€2million settlement in case of Limerick woman who died after home birth",
+      "link": "https://www.limerickpost.ie/2026/12/18/e2million-settlement-in-case-of-limerick-woman-who-died-after-home-birth/",
+      "description": "THE HUSBAND of a Limerick women who died after a home birth  has made a €2million settlement with the HSE over her death. Laura Liston died on June 5, 2022, after giving birth to her first child, a healthy baby boy, in Croom, County Limerick, under HSE home birth services. The 36-year-old developed trouble with [&#8230;]\nThe post €2million settlement in case of Limerick woman who died after home birth appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 16:37:12 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-18T18:03:10.905Z"
+    },
+    "https://www.limerickpost.ie/?p=365513": {
+      "id": "https://www.limerickpost.ie/?p=365513",
+      "title": "New doctorate programme at MIC",
+      "link": "https://www.limerickpost.ie/2026/12/18/new-doctorate-programme-at-mic/",
+      "description": "A NEW doctorate programme has been launched at Mary Immaculate College (MIC) with the aim of supporting education professional in leading positive system change across educational settings locally, nationally, and internationally. MIC announced the launch of its new Doctorate of Education programme, which will be delivered in a blend of online and in-person learning, and [&#8230;]\nThe post New doctorate programme at MIC appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 16:30:17 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-18T18:03:10.905Z"
+    },
+    "https://www.limerickpost.ie/?p=365652": {
+      "id": "https://www.limerickpost.ie/?p=365652",
+      "title": "Bluebird Care Limerick Staff Take the Plunge for Breast Cancer Ireland",
+      "link": "https://www.limerickpost.ie/2026/12/18/bluebird-care-limerick-staff-take-the-plunge-for-breast-cancer-ireland/",
+      "description": "Staff from Bluebird Care Limerick recently braved the chilly waters of Lough Derg as part of their Dipcember Challenge, raising funds in support of Breast Cancer Ireland. The event, held at Youghal Quay, Co. Tipperary, saw members of the team come together to take on the icy waters in support of a very worthwhile cause. [&#8230;]\nThe post Bluebird Care Limerick Staff Take the Plunge for Breast Cancer Ireland appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 15:47:26 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-18T18:03:10.905Z"
     }
   },
   "rewritten": {
@@ -10236,23 +10191,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/10/15/06/1000012822.jpeg?width=1200&auto=webp&trim=290%2C0%2C508%2C0",
       "imageCredit": "Chloe Keogh",
       "rewrittenAt": "2026-11-19T14:27:24.683Z"
-    },
-    "9344190": {
-      "headline": "Planning Appeal Filed Following Refusal of Limerick Estate Medical Facility",
-      "summary": "An appeal has been lodged after an initial plan for a medical centre in a Limerick estate was turned down.",
-      "story": "The original planning application was refused because of traffic hazards in the surrounding residential estates. An appeal has now been lodged against this decision.",
-      "localAngle": "The proposed medical centre development is located within a Limerick residential estate.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Appeal lodged over rejection of medical centre plan in Limerick estate",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/planning/appeal-lodged-over-rejection-of-medical-centre-plan-in-limerick-estate-9344190",
-      "publishedAt": "Wed, 18 Nov 2026 17:00:50 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/11/11/52/Raheen-Medical-Centre.jpeg?width=1200&auto=webp&trim=0%2C318%2C0%2C318",
-      "imageCredit": "LL",
-      "rewrittenAt": "2026-11-18T17:58:19.959Z"
     },
     "9345305": {
       "headline": "Review of Huawei FreeBuds SE 5 MAX Earbuds",
@@ -10622,28 +10560,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/13/31/IMG_0383.jpeg?width=1200&auto=webp&trim=42%2C0%2C42%2C0",
       "rewrittenAt": "2026-11-20T21:01:18.247Z"
     },
-    "9359185": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=363492",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
-    },
-    "9359290": {
-      "headline": "Castletroy College Conclude Harty Cup Journey With Blackwater Defeat",
-      "summary": "Castletroy College ended their Harty Cup campaign with a defeat against Blackwater in round three.",
-      "story": "Castletroy College entered the round three clash already knowing they could not progress to the last eight regardless of the outcome. The match concluded their run in the competition.",
-      "localAngle": "Castletroy College represents Limerick in this schools hurling competition.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Castletroy College finish Harty Cup campaign with defeat to Blackwater",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/hurling/castletroy-college-finish-harty-cup-campaign-with-defeat-to-blackwater-9359290",
-      "publishedAt": "Wed, 18 Nov 2026 14:50:39 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/13/49/ilim-Harty-cup-Castletroy-College-v-St-Colmans-12-10-26-8.jpeg?width=1200&auto=webp&trim=54%2C2%2C96%2C0",
-      "imageCredit": "ADRIAN BUTLER",
-      "rewrittenAt": "2026-11-18T17:59:18.991Z"
-    },
     "9359329": {
       "headline": "Homeowner shares surprising experience of replacing an ageing boiler",
       "summary": "A homeowner who delayed replacing their old boiler found that good advice and a straightforward installation made a big difference.",
@@ -10695,11 +10611,6 @@
       "imageCredit": "SPORTSFILE",
       "rewrittenAt": "2026-11-18T21:21:14.383Z"
     },
-    "9359601": {
-      "skipped": true,
-      "duplicateOf": "9357829",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
-    },
     "9359708": {
       "headline": "Four Munster players named in Ireland XV to face Fiji",
       "summary": "Four Munster Rugby players have been selected to start for the Ireland XV against the Fijian Latui at Virgin Media Park this Friday night.",
@@ -10722,27 +10633,6 @@
       "duplicateOf": "https://www.limerickpost.ie/?p=363774",
       "rewrittenAt": "2026-11-23T16:04:41.147Z"
     },
-    "9359794": {
-      "skipped": true,
-      "duplicateOf": "9359032",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
-    },
-    "9359831": {
-      "headline": "Social Democrats Criticise Taoiseach Over Cork University Hospital Dispute",
-      "summary": "Opposition TDs have accused the Government of failing to take responsibility for an unresolved patient safety dispute at Cork University Hospital.",
-      "story": "Social Democrats have accused the Taoiseach of a 'dismiss, deflect, repeat' strategy amid the ongoing row. Opposition TDs stated that the Government needs to take responsibility for not resolving the patient safety concerns.",
-      "localAngle": "This national political debate involving opposition TDs addresses wider health service governance and patient safety standards that are of interest to readers in Limerick.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Social Democrats accuse Taoiseach of ‘dismiss, deflect, repeat’ amid CUH row",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/social-democrats-accuse-taoiseach-of-dismiss-deflect-repeat-amid-cuh-row-9359831",
-      "publishedAt": "Wed, 18 Nov 2026 16:33:32 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/16/cs-876b4f99-fbc3-44b3-9fa0-ac5ba278f586.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-18T17:58:31.373Z"
-    },
     "9359939": {
       "headline": "Exploring Club Crypto: The youth disco located in a Limerick church crypt",
       "summary": "A new feature explores Club Crypto, a youth disco situated in the crypt beneath St Michael’s Church near People’s Park.",
@@ -10758,28 +10648,6 @@
       "publishedAt": "Sat, 05 Dec 2026 20:00:27 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/12/59/Crypt-under-St-Michaels.jpeg?width=1200&auto=webp&trim=79%2C2%2C42%2C0",
       "rewrittenAt": "2026-12-05T21:16:00.998Z"
-    },
-    "9359983": {
-      "skipped": true,
-      "duplicateOf": "9355841",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
-    },
-    "9359984": {
-      "headline": "Teen Trial Hears Accused Told Gardaí Murder of Scarlett 'Got Out of Hand'",
-      "summary": "The prosecution in the trial of a 17-year-old accused of murdering Limerick's Scarlett alleges he inflicted all injuries with an iron bar.",
-      "story": "During the trial, the court heard police interviews with the 17-year-old defendant in which he stated that 'it all got out of hand.' The prosecution alleges that the teenager inflicted all of the injuries to Ms Faulkner using an iron bar.",
-      "localAngle": "The trial concerns the alleged murder of Scarlett Faulkner in Limerick.",
-      "section": "Courts",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "‘It all got out of hand’: Trial hears interviews with teen accused of murder of Limerick’s Scarlett",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/crime-courts/it-all-got-out-of-hand-trial-hears-interviews-with-teen-accused-of-murder-of-limericks-scarlett-9359984",
-      "publishedAt": "Wed, 18 Nov 2026 17:16:35 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/11/19/14/ILIM-Scarlett-Faulkner-trial-CCOJ-inset.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "LL",
-      "rewrittenAt": "2026-11-18T17:58:07.612Z"
     },
     "9360230": {
       "headline": "UK Ministers Demand Answers for Troubles Victims at British-Irish Talks",
@@ -16501,6 +16369,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/13/19/45/WhatsApp-Image-2026-12-13-at-19-27-45.jpeg?width=1200&auto=webp&trim=37%2C2%2C97%2C0",
       "rewrittenAt": "2026-12-14T00:45:04.986Z"
     },
+    "9503584": {
+      "headline": "Project Believe Brings Christmas Celebrations to Hyde Road",
+      "summary": "Locals gathered on Hyde Road as the Project Believe tour stopped off for a special Community Christmas Day celebration.",
+      "story": "Residents gathered on Hyde Road for a special Community Christmas Day celebration as part of the Project Believe tour stop. Photographs captured the festive gathering following the visit.",
+      "localAngle": "The event took place locally on Hyde Road in Limerick.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Festive fun as Project Believe visits Limerick community",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-festive-fun-as-project-believe-visits-limerick-community-9503584",
+      "publishedAt": "Fri, 18 Dec 2026 18:00:20 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/9/21/Project-Believe-on-tour-for-Community-Christmas-Day-1-8d21677a.jpeg?width=1200&auto=webp&trim=37%2C0%2C165%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-12-18T18:04:35.182Z"
+    },
     "9503632": {
       "headline": "St Munchin's Community Enterprise Centre Hosts Festive Christmas Dinner",
       "summary": "Guests recently gathered at St Munchin's Community Enterprise Centre to enjoy a special community Christmas dinner.",
@@ -17326,6 +17211,23 @@
       "imageCredit": "File Photo",
       "rewrittenAt": "2026-12-17T18:20:16.779Z"
     },
+    "9514874": {
+      "headline": "Limerick Golf Club Chosen to Host 2027 OFX Irish Legends",
+      "summary": "Limerick Golf Club is set to host the OFX Irish Legends tournament in June 2027.",
+      "story": "Limerick City and County Council has welcomed the announcement that the club will host the event in June 2027. The Limerick Leader originally reported the news on December 18, 2026.",
+      "localAngle": "The tournament will bring a major sporting event to Limerick Golf Club, welcoming the OFX Irish Legends to the city in June 2027.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "OFX Irish Legends announced for Limerick Golf Club in 2027 ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/golf/ofx-irish-legends-announced-for-limerick-golf-club-in-2027-9514874",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:53 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/11/44/KRB-23-04-2026-LCCC-Limerick-Golf-Club-129.jpeg?width=1200&auto=webp&trim=0%2C48%2C1%2C421",
+      "imageCredit": "KIERAN RYAN BENSON",
+      "rewrittenAt": "2026-12-18T18:06:00.010Z"
+    },
     "9515367": {
       "headline": "Gardaí Catch Over 50 Drivers in Christmas Intoxicant Crackdown",
       "summary": "An Garda Síochána has detected more than 50 motorists driving under the influence during a Christmas crackdown as national figures surpass 8,400 for the year.",
@@ -17376,69 +17278,38 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/14/cs-a6fddcd0-637a-48d8-b868-bf305e6b37f9.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-18T15:44:01.846Z"
     },
-    "https://www.limerickpost.ie/?p=363661": {
-      "skipped": true,
-      "duplicateOf": "9354198",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
+    "9515979": {
+      "headline": "Bill Chawke Freed Early Following 2023 Adare Hotel Assault Sentence",
+      "summary": "Bill Chawke, the son of a publican, has received an early release from prison after being sentenced at Limerick Circuit Court for an unprovoked attack at the Dunraven Arms Hotel in Adare.",
+      "story": "Bill Chawke, whose father is a publican, was originally sentenced in Limerick Circuit Court for his involvement in a vicious and unprovoked assault at the Dunraven Arms Hotel in Adare in 2023, and has now been released early from prison.",
+      "localAngle": "The case involves a prominent local incident that took place at the Dunraven Arms Hotel in Adare, Limerick, and was processed through the Limerick Circuit Court.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Early release for son of publican sentenced for ‘vicious’ Limerick assault",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/early-release-for-son-of-publican-sentenced-for-vicious-limerick-assault-9515979",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:55 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/18/01/iconic-upload-2026_02_24-MixCollage-24-Feb-2026-11-59-AM-7303-1771934456555.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-18T18:05:48.176Z"
     },
-    "https://www.limerickpost.ie/?p=363642": {
-      "skipped": true,
-      "duplicateOf": "9359984",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
-    },
-    "https://www.limerickpost.ie/?p=363639": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=363492",
-      "rewrittenAt": "2026-11-18T17:57:54.698Z"
-    },
-    "https://www.limerickpost.ie/?p=363537": {
-      "headline": "Gardaí issue security warning following recent tool thefts in Limerick",
-      "summary": "Limerick Gardaí are investigating a series of tool thefts from a van in Adare and a construction site on the Dock Road. Officers have urged local tradespeople to secure their vehicles and avoid leaving valuables in plain sight.",
-      "story": "Gardaí in Limerick are investigating a number of tool thefts across the county following separate incidents reported in recent weeks. \n\nTools were stolen from a van parked at a hotel in Adare on October 30 between 3.15pm and 3.30pm. In a separate incident between October 24 and 27, power tools were taken from a construction site on the Dock Road in Limerick City, according to Sergeant Michelle O’Halloran.\n\nFollowing the incidents, Sergeant O’Halloran has urged tradespeople across the county to always lock their vehicles and avoid leaving spare keys or valuables in obvious locations. She also advised workers to choose well-lit areas covered by CCTV where possible when parking near jobs or work sites.",
-      "localAngle": "The thefts and subsequent Garda warnings directly impact tradespeople and construction workers operating across Limerick city and county.",
+    "9516235": {
+      "headline": "Limerick Resident Secures Record-Breaking Cash Machine Prize",
+      "summary": "A local woman has claimed the largest-ever Cash Machine prize after a fortunate twist of fate during the phone call.",
+      "story": "The Limerick winner secured the record-breaking prize as the second person called by the team after the initial recipient failed to answer within five rings. She described the windfall as her best Christmas ever.",
+      "localAngle": "The winner is a Limerick woman who scooped the largest prize in the competition's history.",
       "section": "News",
       "importance": 3,
-      "positivity": 2,
-      "originalTitle": "Gardaí investigating tool thefts in Limerick",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/18/gardai-investigating-tool-thefts-in-limerick/",
-      "publishedAt": "Wed, 18 Nov 2026 16:30:45 +0000",
-      "rewrittenAt": "2026-11-18T17:58:44.062Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/07/Garda.jpg",
-      "imageCheckedAt": "2026-11-18T17:59:19.508Z"
-    },
-    "https://limerickvoice.com/?p=53861": {
-      "headline": "Granagh Community Centre to Host Floral Painting Workshop with Carol Ahern and Aly Harte",
-      "summary": "Limerick artist Carol Ahern and Belfast painter Aly Harte are hosting their 'Loosen Up Your Floral Painting' day-long workshop at Granagh Community Centre on November 29.",
-      "story": "Paintbrushes, colour palettes and creative conversations will fill the rural community centre for the upcoming event led by the two artists. Readers can view the full story on Limerick Voice.",
-      "localAngle": "The workshop takes place at Granagh Community Centre and is co-hosted by Limerick artist Carol Ahern.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
+      "positivity": 5,
       "brief": true,
-      "originalTitle": "Artists Carol Ahern and Aly Harte bring floral painting workshop to Granagh Community Centre",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/arts-and-culture/artists-carol-ahern-and-aly-harte-bring-floral-painting-workshop-to-granagh-community-centre/",
-      "publishedAt": "Wed, 18 Nov 2026 16:00:21 +0000",
-      "rewrittenAt": "2026-11-18T17:58:56.908Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/IMG_6765_ULStudentKAYLEIGH.DO_.jpeg",
-      "imageCheckedAt": "2026-11-18T17:59:20.193Z"
-    },
-    "https://www.limerickpost.ie/?p=363535": {
-      "headline": "Mid West homeless children figures surge to 435 in emergency accommodation",
-      "summary": "The number of homeless children across Limerick and Clare rose to 435 in September, while overall regional homelessness climbed to 809. Limerick alone accounted for 702 people in emergency accommodation.",
-      "story": "The number of children experiencing homelessness in Limerick and Clare has increased significantly over the past year, with 435 children recorded in emergency accommodation in September 2026. This compares to 269 children recorded in emergency accommodation during the same month in 2025.\n\nAcross the Mid West region, the total number of homeless people reached 809 in September, up from 619 in September 2025. In Limerick specifically, the number of people in emergency accommodation rose to 702 from 543 the previous year, while the number of homeless families in the region climbed from 163 to 233.\n\nNationally, Department of Housing figures showed the total number of homeless people topped 18,000 for the first time, reaching 18,065 in September. These figures include nearly 6,000 children across the country, though they exclude rough sleepers and individuals accessing domestic violence refuges.\n\nFocus Ireland Director of Advocacy Mike Allen attributed the ongoing rise to difficulties people face in exiting homelessness. Speaking on RTÉ’s Morning Ireland, Mr Allen said the capacity for people to leave homelessness has declined because individuals are less able to transition to the private rented sector without increased government subsidies.",
-      "localAngle": "The figures highlight a sharp rise in family and child homelessness specifically impacting Limerick and Clare.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "originalTitle": "435 children homeless in the Mid West",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/18/435-children-homeless-in-the-mid-west/",
-      "publishedAt": "Wed, 18 Nov 2026 15:00:27 +0000",
-      "rewrittenAt": "2026-11-18T17:59:12.368Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/09/homeless-isolation-bench-pexels-vitalyagorbachev-10821849.jpg",
-      "imageCheckedAt": "2026-11-18T17:59:20.700Z"
+      "originalTitle": "‘Best Christmas ever’: Limerick woman wins ‘biggest ever’ Cash Machine prize",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/best-christmas-ever-limerick-woman-wins-biggest-ever-cash-machine-prize-9516235",
+      "publishedAt": "Fri, 18 Dec 2026 16:46:43 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/16/48/fotoblend-banknotes-7850299_1920.jpeg?width=1200&auto=webp&trim=0%2C5%2C0%2C0",
+      "imageCredit": "PICTURE: PIXABAY",
+      "rewrittenAt": "2026-12-18T18:05:07.992Z"
     },
     "https://www.limerickpost.ie/?p=363423": {
       "skipped": true,
@@ -23117,6 +22988,102 @@
       "rewrittenAt": "2026-12-18T15:45:59.030Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/img8-696x389-1.jpg",
       "imageCheckedAt": "2026-12-18T15:46:00.855Z"
+    },
+    "https://www.limerickpost.ie/?p=365518": {
+      "headline": "Cllr Maria Donoghue Demands Strict Enforcement of Limerick Bin Removal Times",
+      "summary": "Independent Councillor Maria Donoghue has sought clarification from Limerick City and County Council on measures to ensure domestic and commercial waste bins are removed promptly after collection. Local bye-laws mandate that bins in the city centre must be cleared by 9.30am, with a 9pm deadline for the wider Metropolitan District.",
+      "story": "Independent Councillor Maria Donoghue has pressed the local authority on the enforcement of waste management rules regarding how quickly bins must be removed from streets following collection. \n\nRaising the issue at the November Metropolitan District meeting, Cllr Donoghue asked what specific measures are in place to ensure both domestic and commercial waste containers are taken away in a timely manner. \n\nIn response, Limerick City and County Council pointed to Section 6 of the local authority's Segregation, Storage and Presentation of Household and Commercial Waste Bye-Laws 2019. The regulations state that all containers used for kerbside waste presentation must be removed immediately after collection.\n\nUnder these rules, bins located within Limerick City Centre must be taken in by 9.30am on the designated collection day. For the wider Metropolitan District, the deadline for removal is set for 9pm on the same day.",
+      "localAngle": "The council bye-laws directly govern street clutter and waste presentation rules for residents and businesses across Limerick City and the Metropolitan District.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Cllr Donoghue calls for bins to be collected in timely manner",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/18/cllr-donoghue-calls-for-bins-to-be-collected-in-timely-manner/",
+      "publishedAt": "Fri, 18 Dec 2026 18:00:43 +0000",
+      "rewrittenAt": "2026-12-18T18:04:22.643Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/03/Community-Centre-120-word-brief.jpg",
+      "imageCheckedAt": "2026-12-18T18:06:12.039Z"
+    },
+    "https://www.limerickpost.ie/?p=365685": {
+      "headline": "American Airlines returns to Shannon for Adare Manor Ryder Cup",
+      "summary": "American Airlines will operate a temporary daily service between Philadelphia and Shannon in September 2027 to support the Ryder Cup at Adare Manor. The route will add over 8,500 transatlantic seats to the airport during the tournament.",
+      "story": "American Airlines is returning to Shannon Airport with a daily, non-stop service from Philadelphia ahead of the Ryder Cup at Adare Manor in County Limerick. Running for a month from September 9 to October 6, 2027, the route will add more than 8,500 seats to the airport's transatlantic capacity as the Mid West prepares to host the golf tournament from September 13 to 19.\n\nRay O’Driscoll, CEO of The Shannon Airport Group, welcomed the announcement, noting that the carrier's return ties in with the tournament. \"The 8,500 seats on this Philadelphia service will make it even easier for US visitors and golf fans to fly directly to Shannon Airport, Ireland’s gateway to golf, on the doorstep of the action,\" he said.\n\nJosé Freig, vice president of international operations for American Airlines, added that the service provides customers with an opportunity to witness the event while also offering Irish travellers a new connection to the United States. The airline's history with Shannon dates back to October 1945, when American Overseas Airlines operated the first scheduled commercial transatlantic passenger service to land at the airport.\n\nThe new Philadelphia route will operate alongside Shannon's existing transatlantic network, which includes Aer Lingus services to New York-JFK and Boston, United Airlines flights to Newark and Chicago, and Delta Air Lines routes to New York-JFK. Together, these services will provide over 65,000 transatlantic seats across September 2027.",
+      "localAngle": "The direct Philadelphia service brings US golf fans straight to the doorstep of the Ryder Cup at Adare Manor in County Limerick.",
+      "section": "Business",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "Ryder Cup airline partner returning to Shannon",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/18/ryder-cup-airline-partner-returning-to-shannon/",
+      "publishedAt": "Fri, 18 Dec 2026 17:30:14 +0000",
+      "rewrittenAt": "2026-12-18T18:04:41.970Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/03/SnnAirport_St-Patricks-Day.jpg",
+      "imageCheckedAt": "2026-12-18T18:06:12.676Z"
+    },
+    "https://www.limerickpost.ie/?p=365520": {
+      "headline": "LauraLynn Children's Hospice launches Christmas appeal to support families across Ireland",
+      "summary": "Ireland's only children's hospice has launched its Christmas appeal, asking the public for support to help families of children with complex medical needs create memories.",
+      "story": "LauraLynn, Ireland’s Children’s Hospice, is appealing for public support this Christmas to help more families access the specialist care that supported seven-year-old Maia and her family before her passing in December 2022.\n\nMaia lived with complex medical conditions, including Down syndrome, infantile spasms, Lennox-Gastaut syndrome, and leukaemia. Her parents, Sinéad and Noel, recalled how the hospice provided vital relief by allowing them to simply be a family without worrying about medication or specialised feeds.\n\nSo far this year, the charity has supported 620 families nationwide through its in-house hospice in Dublin and three community teams working in family homes. CEO Kerry McLaverty stated that the organisation still needs to raise €2 million before the end of the year.\n\nDonations to the Christmas appeal can be made via the LauraLynn website at lauralynn.ie.",
+      "localAngle": "The national children's hospice provides care to families nationwide, including those in Limerick, through its community teams and Dublin-based facility.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Appeal to give families of sick children a Christmas gift of memories",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/18/appeal-to-give-families-of-sick-children-a-christmas-gift-of-memories/",
+      "publishedAt": "Fri, 18 Dec 2026 17:00:25 +0000",
+      "rewrittenAt": "2026-12-18T18:04:56.329Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2020/04/LauraLynn_House.jpg",
+      "imageCheckedAt": "2026-12-18T18:06:13.090Z"
+    },
+    "https://www.limerickpost.ie/?p=365668": {
+      "headline": "HSE pays €2million settlement to husband of Limerick woman who died after home birth",
+      "summary": "The husband of 36-year-old Laura Liston has secured a €2million settlement from the HSE following her tragic death from a haemorrhage after giving birth in Croom in June 2022. An inquest previously returned a finding of medical misadventure.",
+      "story": "The husband of a Limerick woman who died following a home birth has secured a €2million settlement from the HSE. Laura Liston, 36, passed away on June 5, 2022, after giving birth to her first child—a healthy baby boy—under HSE home birth services in Croom, County Limerick. Ms Liston developed complications delivering the afterbirth and was transferred to hospital, where she subsequently died from haemorrhage and shock. An inquest held last January recorded a finding of medical misadventure.\n\nDuring a High Court hearing, an apology was read on behalf of the HSE and Ian Carter, chief executive of HSE Midwest Acute. \"We are truly sorry for the part these failings played in such a devastating outcome. You trusted that Laura would be safe and cared for at one of the most important moments of your lives, and that trust was broken,\" the statement read. The HSE acknowledged the lifelong impact of the loss, while noting that learnings and improvements have since been implemented.\n\nSpeaking after the settlement, solicitor Scarlett Griffin O’Sullivan read a statement on behalf of Mr Mannion and the Liston family. \"It has been four and a half long years since Laura died,\" she said. Mr Mannion called on the Government to urgently implement outstanding recommendations from the investigation into her death to ensure HSE-led home births are a safe alternative for mothers. The family's legal representative emphasized that the case was focused on finding the truth and ensuring basic clinical standards and protocols are strictly followed in maternity care.\n\nIn the immediate aftermath of Ms Liston's death in 2022, the HSE suspended home birth services across the Mid West pending an external review into her care. The settlement figure includes the €2million payout alongside legal costs.",
+      "localAngle": "The tragedy and subsequent legal proceedings directly involve HSE home birth services and hospital care within County Limerick and the Mid West region.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "originalTitle": "€2million settlement in case of Limerick woman who died after home birth",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/18/e2million-settlement-in-case-of-limerick-woman-who-died-after-home-birth/",
+      "publishedAt": "Fri, 18 Dec 2026 16:37:12 +0000",
+      "rewrittenAt": "2026-12-18T18:05:24.313Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/06/Laura-Liston.jpg",
+      "imageCheckedAt": "2026-12-18T18:06:13.353Z"
+    },
+    "https://www.limerickpost.ie/?p=365513": {
+      "headline": "Mary Immaculate College launches new Doctorate of Education programme in Limerick",
+      "summary": "Mary Immaculate College has introduced a new Doctorate of Education to help local, national, and international educators lead positive system change. Expressions of interest are open until February 22, 2027.",
+      "story": "Mary Immaculate College (MIC) has launched a new Doctorate of Education programme aimed at supporting education professionals in driving positive system changes across settings both locally and internationally.\n\nThe programme will be delivered through a blend of online and in-person learning. Students will engage in a combination of mentoring, peer learning, evidence-based practice, and research to develop their leadership capabilities in the educational sector.\n\nExpressions of interest for the new course are currently open and will run until February 22, 2027. The application process involves a two-stage procedure, requiring candidates to submit a research proposal followed by an interview.",
+      "localAngle": "The new postgraduate programme is based at Limerick's Mary Immaculate College, strengthening the city's role in shaping educational leadership both locally and globally.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "New doctorate programme at MIC",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/18/new-doctorate-programme-at-mic/",
+      "publishedAt": "Fri, 18 Dec 2026 16:30:17 +0000",
+      "rewrittenAt": "2026-12-18T18:05:36.904Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/02/Mary-immaculate-college-mic-Foundation-Building-2-BS.jpg",
+      "imageCheckedAt": "2026-12-18T18:06:13.608Z"
+    },
+    "https://www.limerickpost.ie/?p=365652": {
+      "headline": "Bluebird Care Limerick Staff Brave Lough Derg Waters for Breast Cancer Ireland",
+      "summary": "Staff from Bluebird Care Limerick recently took part in the 'Dipcember Challenge' at Lough Derg, braving icy waters to raise funds for Breast Cancer Ireland. The company matched all donations made by the public and treated participants to a sauna session and pizza afterwards.",
+      "story": "Staff members from Bluebird Care Limerick have taken the plunge into the chilly waters of Lough Derg at Youghal Quay, Co Tipperary, as part of the 'Dipcember Challenge' in aid of Breast Cancer Ireland. The team gathered to brave the icy conditions to support the ongoing cancer research and awareness charity.\n\nTo boost the fundraising efforts, Bluebird Care Limerick pledged to match every donation made, effectively doubling the total financial contribution going directly to Breast Cancer Ireland. \n\nFollowing the dip in the lake, participants were treated to a warm-up session at Lakeside Sauna, followed by pizza. The company covered all post-dip expenses as a gesture of appreciation for the staff who took part in the fundraising initiative.",
+      "localAngle": "Staff from the local Bluebird Care branch in Limerick took part in the charity swim to support Breast Cancer Ireland.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Bluebird Care Limerick Staff Take the Plunge for Breast Cancer Ireland",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/18/bluebird-care-limerick-staff-take-the-plunge-for-breast-cancer-ireland/",
+      "publishedAt": "Fri, 18 Dec 2026 15:47:26 +0000",
+      "rewrittenAt": "2026-12-18T18:06:11.680Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/11122026_Bluebird_Healthcare_Charity_Swim_0355.jpeg",
+      "imageCheckedAt": "2026-12-18T18:06:13.858Z"
     }
   }
 }
