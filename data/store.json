@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastScrape": "2026-12-18T18:03:20.346Z",
+    "lastScrape": "2026-12-19T10:41:05.504Z",
     "totalArticles": 25
   },
   "articles": {
@@ -167,18 +167,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-21T16:43:46.502Z"
     },
-    "9353909": {
-      "id": "9353909",
-      "title": "PICTURES: Templeglantine crowed Munster Junior Camogie champions",
-      "link": "https://www.limerickleader.ie/sport/camogie/pictures-templeglantine-crowed-munster-junior-camogie-champions-9353909",
-      "description": "The big-name players stood up for Templeglantine with Sarah O’Brien (2) and Michelle Curtin getting the goals and Stephanie Woulfe reliable over placed balls",
-      "pubDate": "Wed, 18 Nov 2026 20:30:10 GMT",
-      "author": "Photographer Dermot Lynch",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/13/58/MixCollage-16-Nov-2026-01-53-PM-209.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Dermot Lynch",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T21:20:09.845Z"
-    },
     "9353978": {
       "id": "9353978",
       "title": "Roadworks to be banned in Limerick city for busy festive season ",
@@ -272,18 +260,6 @@
       "imageCredit": "SPORTSFILE",
       "source": "limerickleader",
       "scrapedAt": "2026-11-25T15:29:37.940Z"
-    },
-    "9358118": {
-      "id": "9358118",
-      "title": "‘Variety of drugs interacting’ caused deaths, Limerick inquests hear",
-      "link": "https://www.limerickleader.ie/news/variety-of-drugs-interacting-caused-deaths-limerick-inquests-hear-9358118",
-      "description": "Drugs and alcohol played a part in a number of deaths, Limerick Coroner’s Court in Kilmallock heard at inquests",
-      "pubDate": "Wed, 18 Nov 2026 20:00:24 GMT",
-      "author": "Sandra Quinn",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/09/16/11/16138746-library.jpeg?width=1200&auto=webp&trim=17%2C0%2C18%2C0",
-      "imageCredit": "Iconic Media Group",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T21:20:09.845Z"
     },
     "9358175": {
       "id": "9358175",
@@ -391,30 +367,6 @@
       "imageCredit": "Viofo",
       "source": "limerickleader",
       "scrapedAt": "2026-11-24T15:44:53.385Z"
-    },
-    "9359576": {
-      "id": "9359576",
-      "title": "Four Munster Rugby players to start for Ireland U20s against Scotland",
-      "link": "https://www.limerickleader.ie/sport/rugby/four-munster-rugby-players-to-start-for-ireland-u20s-against-scotland-9359576",
-      "description": "Head Coach Cullie Tucker has named his Ireland U20s team for Friday night’s challenge match against Scotland U20s at Virgin Media Park (Kick-off 5pm).",
-      "pubDate": "Wed, 18 Nov 2026 18:59:54 GMT",
-      "author": "Leader Reporter",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/15/43/3504496.jpeg?width=1200&auto=webp&trim=163%2C0%2C950%2C9",
-      "imageCredit": "SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T21:20:09.845Z"
-    },
-    "9359708": {
-      "id": "9359708",
-      "title": "Four Munster Rugby players to start for Ireland XV in Fiji clash",
-      "link": "https://www.limerickleader.ie/sport/rugby/munster-rugby/four-munster-rugby-players-to-start-for-ireland-xv-in-fiji-clash-9359708",
-      "description": "The Ireland XV Match Day Squad has been named for Friday night’s clash against Fijian Latui at Virgin Media Park (Kick-off 7.45pm).",
-      "pubDate": "Wed, 18 Nov 2026 18:30:15 GMT",
-      "author": "Leader Reporter",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/16/44/3398376.jpeg?width=1200&auto=webp&trim=187%2C0%2C1708%2C0",
-      "imageCredit": "SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-18T21:20:09.845Z"
     },
     "9359786": {
       "id": "9359786",
@@ -5248,6 +5200,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T00:44:44.431Z"
     },
+    "9503546": {
+      "id": "9503546",
+      "title": "PICTURES: Festive cheer in Limerick as vehicle run lights up town",
+      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-festive-cheer-in-limerick-as-vehicle-run-lights-up-town-9503546",
+      "description": "Abbeyfeale was lit up with festive spirit as locals gathered to support the annual Christmas vehicle run",
+      "pubDate": "Fri, 18 Dec 2026 21:00:44 GMT",
+      "author": "Photographer Brendan Gleeson",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/8/19/Abbeyfeale-Festive-Vehicle-Run-1-4755f441.jpeg?width=1200&auto=webp&trim=0%2C0%2C202%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-19T10:40:49.991Z"
+    },
     "9503584": {
       "id": "9503584",
       "title": "PICTURES: Festive fun as Project Believe visits Limerick community",
@@ -5688,6 +5652,30 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
+    "9509387": {
+      "id": "9509387",
+      "title": "Limerick community rallies funding to challenge wind farm decision",
+      "link": "https://www.limerickleader.ie/news/limerick-community-rallies-funding-to-challenge-wind-farm-decision-9509387",
+      "description": "The community in Bruff and Dromin/Athlacca have raised more than €60,000 for a judicial review to challenge planning approval for Ballinlee Wind Farm",
+      "pubDate": "Fri, 18 Dec 2026 20:00:37 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/17/16/15/Wind-Farm-Planning-Decision-Response-9-61390b92.jpeg?width=1200&auto=webp&trim=187%2C0%2C15%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-19T10:40:49.991Z"
+    },
+    "9509417": {
+      "id": "9509417",
+      "title": "Stunning ensemble bring iconic film scores to life with Limerick show",
+      "link": "https://www.limerickleader.ie/news/stunning-ensemble-bring-iconic-film-scores-to-life-with-limerick-show-9509417",
+      "description": "The Hans Zimmer Experience ensemble will perform iconic film scores at Dolan’s Warehouse, Limerick on January 17, 2027",
+      "pubDate": "Sat, 19 Dec 2026 10:00:19 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/10/39/Hans-Zimmer-JPG.jpeg?width=1200&auto=webp&trim=0%2C142%2C0%2C275",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-19T10:40:49.991Z"
+    },
     "9509548": {
       "id": "9509548",
       "title": "Christmastime at the Redemptorists Limerick: Hamper appeal and Christmas concert mark festive celebrations",
@@ -5942,6 +5930,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T15:41:36.731Z"
     },
+    "9515892": {
+      "id": "9515892",
+      "title": "Nebula X1S review: The remarkable portable 4K projector that actually works in daylight",
+      "link": "https://www.limerickleader.ie/recommended/nebula-projector-x1s-4k-google-tv-review-9515953",
+      "description": "With 6,000 ANSI lumens, liquid cooling and built-in Google TV, Anker’s £2,999 Nebula X1S delivers daylight-friendly 4K cinema—and you can even carry it into the garden.",
+      "pubDate": "Fri, 18 Dec 2026 21:00:43 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/15/28/Gemini_Generated_Image_793a0740c5bd7d7a.jpeg?width=1200&auto=webp&trim=0%2C387%2C6%2C47",
+      "imageCredit": "Anker",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-19T10:40:49.991Z"
+    },
     "9515979": {
       "id": "9515979",
       "title": "Early release for son of publican sentenced for ‘vicious’ Limerick assault",
@@ -5965,35 +5965,16 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T18:03:11.360Z"
     },
-    "https://www.limerickpost.ie/?p=363423": {
-      "id": "https://www.limerickpost.ie/?p=363423",
-      "title": "LIMERICK IN PHOTOS: St Leger semi finals",
-      "link": "https://www.limerickpost.ie/2026/11/18/limerick-in-photos-st-leger-semi-finals/",
-      "description": "LIMERICK Greyhound Stadium hosted the semi finals of the 1X Bet Irish St Leger 550 at the weekend. Do you know someone spotted enjoying the fun? Share and let them know.\nThe post LIMERICK IN PHOTOS: St Leger semi finals appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 21:00:45 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T21:20:09.444Z"
-    },
-    "https://www.limerickpost.ie/?p=363618": {
-      "id": "https://www.limerickpost.ie/?p=363618",
-      "title": "All-Star Awards for Limerick",
-      "link": "https://www.limerickpost.ie/2026/11/18/all-star-awards-for-limerick/",
-      "description": "LIMERICK pair Maurice Noonan (Granagh/Ballingarry) and Ellie Sheehy (Newcastle West) have collected deserved Wheelchair Hurling/Camogie All-Star Awards at Croke Park. David Fitzgerald (Limerick, Munster and Kildimo/Pallaskenry) was named Coach of the Year at the ceremony. Speaking ahead of the event, GAA President Jarlath Burns said: “The Wheelchair Hurling and Camogie community represents the very best [&#8230;]\nThe post All-Star Awards for Limerick appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 19:30:17 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T21:20:09.445Z"
-    },
-    "https://www.limerickpost.ie/?p=363538": {
-      "id": "https://www.limerickpost.ie/?p=363538",
-      "title": "Limerick TD calls for Government to publish HAP rent limit review",
-      "link": "https://www.limerickpost.ie/2026/11/18/limerick-td-calls-for-government-to-publish-hap-rent-limit-review/",
-      "description": "THE Housing Minister must publish a Housing Assistance Payment rent limits review and set a date to raise them. That’s according to Limerick Labour TD Conor Sheehan following correspondence revealing 72.4 per cent of HAP tenancies nationwide receive a discretionary top-up. “When almost three in four HAP tenancies need a discretionary top-up, the HAP limits [&#8230;]\nThe post Limerick TD calls for Government to publish HAP rent limit review appeared first on Limerick Post.",
-      "pubDate": "Wed, 18 Nov 2026 18:00:46 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-18T21:20:09.445Z"
+    "9516618": {
+      "id": "9516618",
+      "title": "Emergency services respond to collision in County Limerick",
+      "link": "https://www.limerickleader.ie/news/emergency-services-respond-to-collision-in-county-limerick-9516618",
+      "description": "Two fire crews - from Kilmallock and Charleville - attended the scene of the collision near Glenosheen close to the Ballyhoura forest",
+      "pubDate": "Fri, 18 Dec 2026 21:00:32 GMT",
+      "author": "Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/30/23/iconic-upload-GN4_DAT_8453262.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-19T10:40:49.991Z"
     },
     "https://www.limerickpost.ie/?p=363542": {
       "id": "https://www.limerickpost.ie/?p=363542",
@@ -10074,6 +10055,66 @@
       "author": "Staff Reporter",
       "source": "limerickpost",
       "scrapedAt": "2026-12-18T18:03:10.905Z"
+    },
+    "https://www.limerickpost.ie/?p=365623": {
+      "id": "https://www.limerickpost.ie/?p=365623",
+      "title": "Limerick greetings given to Pope Leo",
+      "link": "https://www.limerickpost.ie/2026/12/19/limerick-greetings-given-to-pope-leo/",
+      "description": "THE thoughts, prayers, and well wishes of the people of Limerick were warmly received by Pope Leo XIV in Rome at a recent meeting with the Bishop of Limerick, Brendan Leahy. The meeting took place while Bishop Leahy was in Rome attending an international gathering focused on the role of religion and interreligious dialogue in [&#8230;]\nThe post Limerick greetings given to Pope Leo appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 10:30:33 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T10:40:49.847Z"
+    },
+    "https://www.limerickpost.ie/?p=365361": {
+      "id": "https://www.limerickpost.ie/?p=365361",
+      "title": "Foster families light up Christmas Wishing Tree at Parkway Shopping Centre",
+      "link": "https://www.limerickpost.ie/2026/12/19/foster-families-light-up-christmas-wishing-tree-at-parkway-shopping-centre/",
+      "description": "CHILDREN in foster care and the families who support them launched a very special Christmas Wishing Tree at the Parkway Shopping Centre on Saturday December 5 to shine a light on the transformative power of fostering. The  “Wishing Tree”  decorated with messages and reflections from children in foster care, their foster families and care-experienced young [&#8230;]\nThe post Foster families light up Christmas Wishing Tree at Parkway Shopping Centre appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 09:16:52 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T10:40:49.847Z"
+    },
+    "https://www.limerickpost.ie/?p=365620": {
+      "id": "https://www.limerickpost.ie/?p=365620",
+      "title": "Increasing demands on Cliona’s for help for sick children",
+      "link": "https://www.limerickpost.ie/2026/12/19/increasing-demands-on-clionas-for-help-for-sick-children/",
+      "description": "AS Cliona’s Foundation marks the 20th anniversary of 16-year-old Cliona’s death, its Christmas appeal and newly launched annual report highlight the growing financial and emotional pressures facing families caring for a seriously sick child. Applications for assistance from the Limerick-based charity have increased by 20 per cent overall so far in 2026. Cliona’s believe that [&#8230;]\nThe post Increasing demands on Cliona&#8217;s for help for sick children appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 09:00:33 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T10:40:49.847Z"
+    },
+    "https://www.limerickpost.ie/?p=365467": {
+      "id": "https://www.limerickpost.ie/?p=365467",
+      "title": "More than 8,000 gift boxes sent from Limerick to Kosovo and still time for more",
+      "link": "https://www.limerickpost.ie/2026/12/19/more-than-8000-gift-boxes-sent-from-limerick-to-kosovo-and-still-time-for-more/",
+      "description": "BIG HEARTED Limerick people have donated 8,301 gift-packed shoeboxes to Team Hope – which are now on their way to children in Kosovo for Christmas. Individuals, schools, community organisations and sporting groups throughout the county came together to bring what the charity called a &#8220;tremendous message of hope&#8221; to kids affected by poverty overseas. Now, [&#8230;]\nThe post More than 8,000 gift boxes sent from Limerick to Kosovo and still time for more appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 07:30:42 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T10:40:49.847Z"
+    },
+    "https://www.limerickpost.ie/?p=365143": {
+      "id": "https://www.limerickpost.ie/?p=365143",
+      "title": "LIMERICK IN PHOTOS: Winners all round for Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/18/limerick-in-photos-winners-all-round-for-limerick/",
+      "description": "THERE was no shortage of Limerick-trained winners at the weekend. The likes of Richard O&#8217;Brien (Ballingarry), Enda Bolger (Bruree) and Colm Ryan (Askeaton) were all in the winners&#8217; enclosure. All will be well represented over the festive period too, most especially at the Mr Binman Christmas Racing Festival at Greenmount Park, Patrickswell.\nThe post LIMERICK IN PHOTOS: Winners all round for Limerick appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 21:00:35 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T10:40:49.847Z"
+    },
+    "https://www.limerickpost.ie/?p=365147": {
+      "id": "https://www.limerickpost.ie/?p=365147",
+      "title": "Festive spring in the step of Munster",
+      "link": "https://www.limerickpost.ie/2026/12/18/festive-spring-in-the-step-of-munster/",
+      "description": "IT is with a serious spring in their step that Munster (9th place) face into a busy festive period, beginning with a URC contest against Scarlets (15th) at Cork’s Virgin Media Park on Friday, 7.45pm. This outing comes nine days before the massive floodlit contest with Leinster in the same competition at Thomond Park on [&#8230;]\nThe post Festive spring in the step of Munster appeared first on Limerick Post.",
+      "pubDate": "Fri, 18 Dec 2026 19:30:40 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T10:40:49.847Z"
     }
   },
   "rewritten": {
@@ -10310,23 +10351,6 @@
       "imageCredit": "Limerick City and Count Council",
       "rewrittenAt": "2026-11-21T16:44:35.033Z"
     },
-    "9353909": {
-      "headline": "Templeglantine Clinches Munster Junior Camogie Title",
-      "summary": "Templeglantine secured the Munster Junior Camogie championship following strong performances from key players.",
-      "story": "Sarah O’Brien scored two goals alongside a goal from Michelle Curtin, while Stephanie Woulfe proved reliable over placed balls to help secure the championship win.",
-      "localAngle": "This victory marks a major sports success for the West Limerick club in provincial competition.",
-      "section": "Sport",
-      "importance": 4,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: Templeglantine crowed Munster Junior Camogie champions",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/camogie/pictures-templeglantine-crowed-munster-junior-camogie-champions-9353909",
-      "publishedAt": "Wed, 18 Nov 2026 20:30:10 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/13/58/MixCollage-16-Nov-2026-01-53-PM-209.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Dermot Lynch",
-      "rewrittenAt": "2026-11-18T21:20:56.244Z"
-    },
     "9353978": {
       "headline": "Limerick City Set to Halt Roadworks for Christmas Period",
       "summary": "Limerick City and County Council has announced that a ban on roadworks will begin on Monday, November 30, for the festive season.",
@@ -10436,23 +10460,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/17/13/45/569534.jpeg?width=1200&auto=webp&trim=57%2C6%2C154%2C0",
       "imageCredit": "SPORTSFILE",
       "rewrittenAt": "2026-11-25T15:45:57.970Z"
-    },
-    "9358118": {
-      "headline": "Limerick Inquests Attribute Deaths to Multiple Drug Interactions and Alcohol",
-      "summary": "Limerick Coroner’s Court in Kilmallock was told that a variety of drugs interacting alongside alcohol played a role in multiple deaths.",
-      "story": "Recent inquests held at Limerick Coroner’s Court in Kilmallock heard evidence that a variety of drugs interacting together, as well as alcohol, played a part in a number of deaths.",
-      "localAngle": "The inquests took place at the Limerick Coroner’s Court located in Kilmallock.",
-      "section": "Courts",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "‘Variety of drugs interacting’ caused deaths, Limerick inquests hear",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/variety-of-drugs-interacting-caused-deaths-limerick-inquests-hear-9358118",
-      "publishedAt": "Wed, 18 Nov 2026 20:00:24 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/09/16/11/16138746-library.jpeg?width=1200&auto=webp&trim=17%2C0%2C18%2C0",
-      "imageCredit": "Iconic Media Group",
-      "rewrittenAt": "2026-11-18T21:21:06.198Z"
     },
     "9358175": {
       "headline": "Limerick Coroner's Court hears lit cigarettes may have sparked two house fires",
@@ -10593,40 +10600,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/15/34/T330-3CH-(3).jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "imageCredit": "Viofo",
       "rewrittenAt": "2026-11-24T16:07:53.548Z"
-    },
-    "9359576": {
-      "headline": "Four Munster players selected for Ireland U20s to face Scotland",
-      "summary": "Head Coach Cullie Tucker has named four Munster Rugby players in the starting XV to face Scotland U20s this Friday.",
-      "story": "The Ireland U20s team will play a challenge match against Scotland U20s at Virgin Media Park with kick-off scheduled for 5pm.",
-      "localAngle": "Four Munster Rugby players have been named in the starting lineup for the upcoming international fixture.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Four Munster Rugby players to start for Ireland U20s against Scotland",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/rugby/four-munster-rugby-players-to-start-for-ireland-u20s-against-scotland-9359576",
-      "publishedAt": "Wed, 18 Nov 2026 18:59:54 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/15/43/3504496.jpeg?width=1200&auto=webp&trim=163%2C0%2C950%2C9",
-      "imageCredit": "SPORTSFILE",
-      "rewrittenAt": "2026-11-18T21:21:14.383Z"
-    },
-    "9359708": {
-      "headline": "Four Munster players named in Ireland XV to face Fiji",
-      "summary": "Four Munster Rugby players have been selected to start for the Ireland XV against the Fijian Latui at Virgin Media Park this Friday night.",
-      "story": "The Ireland XV Match Day Squad has been named ahead of Friday's clash against the Fijian Latui, with kick-off scheduled for 7.45pm at Virgin Media Park.",
-      "localAngle": "Four Munster Rugby players have been selected to start in the fixture.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Four Munster Rugby players to start for Ireland XV in Fiji clash",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/rugby/munster-rugby/four-munster-rugby-players-to-start-for-ireland-xv-in-fiji-clash-9359708",
-      "publishedAt": "Wed, 18 Nov 2026 18:30:15 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/16/44/3398376.jpeg?width=1200&auto=webp&trim=187%2C0%2C1708%2C0",
-      "imageCredit": "SPORTSFILE",
-      "rewrittenAt": "2026-11-18T21:21:22.814Z"
     },
     "9359786": {
       "skipped": true,
@@ -16369,6 +16342,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/13/19/45/WhatsApp-Image-2026-12-13-at-19-27-45.jpeg?width=1200&auto=webp&trim=37%2C2%2C97%2C0",
       "rewrittenAt": "2026-12-14T00:45:04.986Z"
     },
+    "9503546": {
+      "headline": "Abbeyfeale Light Up for Annual Christmas Vehicle Run",
+      "summary": "Locals gathered in Abbeyfeale as the annual Christmas vehicle run brought festive spirit to the town.",
+      "story": "Abbeyfeale was lit up with festive spirit as locals gathered to support the annual Christmas vehicle run.",
+      "localAngle": "The festive community event took place in the Limerick town of Abbeyfeale.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Festive cheer in Limerick as vehicle run lights up town",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-festive-cheer-in-limerick-as-vehicle-run-lights-up-town-9503546",
+      "publishedAt": "Fri, 18 Dec 2026 21:00:44 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/8/19/Abbeyfeale-Festive-Vehicle-Run-1-4755f441.jpeg?width=1200&auto=webp&trim=0%2C0%2C202%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-12-19T10:42:33.274Z"
+    },
     "9503584": {
       "headline": "Project Believe Brings Christmas Celebrations to Hyde Road",
       "summary": "Locals gathered on Hyde Road as the Project Believe tour stopped off for a special Community Christmas Day celebration.",
@@ -16958,6 +16948,28 @@
       "imageCredit": "File Photo",
       "rewrittenAt": "2026-12-16T16:03:23.908Z"
     },
+    "9509387": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365512",
+      "rewrittenAt": "2026-12-19T10:41:51.344Z"
+    },
+    "9509417": {
+      "headline": "Hans Zimmer Experience to Perform Film Scores at Dolan's Warehouse",
+      "summary": "The Hans Zimmer Experience ensemble is scheduled to perform iconic film scores at Dolan’s Warehouse in Limerick on January 17, 2027.",
+      "story": "The ensemble will bring iconic film scores to life during their upcoming performance at the Limerick venue early next year.",
+      "localAngle": "The event is set to take place at Dolan's Warehouse in Limerick.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Stunning ensemble bring iconic film scores to life with Limerick show",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/stunning-ensemble-bring-iconic-film-scores-to-life-with-limerick-show-9509417",
+      "publishedAt": "Sat, 19 Dec 2026 10:00:19 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/10/39/Hans-Zimmer-JPG.jpeg?width=1200&auto=webp&trim=0%2C142%2C0%2C275",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-12-19T10:42:06.893Z"
+    },
     "9509548": {
       "headline": "Limerick Redemptorists Launch Annual Christmas Hamper Appeal and Concert",
       "summary": "The Redemptorists in Limerick have launched their Christmas hamper appeal and festive concert celebrations.",
@@ -17278,6 +17290,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/14/cs-a6fddcd0-637a-48d8-b868-bf305e6b37f9.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-18T15:44:01.846Z"
     },
+    "9515892": {
+      "headline": "Anker Launches Nebula X1S Portable 4K Projector Priced at £2,999",
+      "summary": "Anker has released the Nebula X1S, a portable 4K projector featuring 6,000 ANSI lumens, liquid cooling, and built-in Google TV.",
+      "story": "The £2,999 device is designed for daylight-friendly viewing and can be carried outdoors. The original report was published by the Limerick Leader.",
+      "localAngle": "This technology product review was originally reported by regional outlet Limerick Leader.",
+      "section": "Arts & Culture",
+      "importance": 1,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Nebula X1S review: The remarkable portable 4K projector that actually works in daylight",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/nebula-projector-x1s-4k-google-tv-review-9515953",
+      "publishedAt": "Fri, 18 Dec 2026 21:00:43 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/15/28/Gemini_Generated_Image_793a0740c5bd7d7a.jpeg?width=1200&auto=webp&trim=0%2C387%2C6%2C47",
+      "imageCredit": "Anker",
+      "rewrittenAt": "2026-12-19T10:42:42.452Z"
+    },
     "9515979": {
       "headline": "Bill Chawke Freed Early Following 2023 Adare Hotel Assault Sentence",
       "summary": "Bill Chawke, the son of a publican, has received an early release from prison after being sentenced at Limerick Circuit Court for an unprovoked attack at the Dunraven Arms Hotel in Adare.",
@@ -17311,31 +17340,21 @@
       "imageCredit": "PICTURE: PIXABAY",
       "rewrittenAt": "2026-12-18T18:05:07.992Z"
     },
-    "https://www.limerickpost.ie/?p=363423": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=363437",
-      "rewrittenAt": "2026-11-18T21:20:49.948Z"
-    },
-    "https://www.limerickpost.ie/?p=363618": {
-      "skipped": true,
-      "duplicateOf": "9355643",
-      "rewrittenAt": "2026-11-18T21:20:49.948Z"
-    },
-    "https://www.limerickpost.ie/?p=363538": {
-      "headline": "Limerick TD Conor Sheehan demands immediate publication of HAP rent limit review",
-      "summary": "Labour TD Conor Sheehan is calling on the Housing Minister to publish a delayed review of Housing Assistance Payment limits and set a date for increases. The demand follows new figures showing that nearly three-quarters of HAP tenancies nationwide rely on discretionary top-ups.",
-      "story": "Labour TD for Limerick City Conor Sheehan has called on the Housing Minister to immediately publish the Housing Assistance Payment (HAP) rent limits review and establish a firm date for increases. \n\nThe demand follows newly revealed figures showing that 72.4 per cent of HAP tenancies across the country currently receive a discretionary top-up. \n\n\"When almost three in four HAP tenancies need a discretionary top-up, the HAP limits must be urgently reviewed. What was meant to give councils some flexibility has become the way they keep most HAP tenancies within reach,\" Deputy Sheehan said.\n\nThe Limerick TD added that the Government has failed to deliver an adequate supply of social and affordable homes. He noted that while HAP was originally introduced as a temporary measure, a persistent lack of State housing investment has turned it into the default system rather than an exception.",
-      "localAngle": "Limerick Labour TD Conor Sheehan is demanding national housing policy changes to address how the HAP system impacts renters locally and nationwide.",
-      "section": "Council",
-      "importance": 4,
+    "9516618": {
+      "headline": "Emergency crews attend collision near Glenosheen in County Limerick",
+      "summary": "Fire crews from Kilmallock and Charleville responded to a road collision near the Ballyhoura forest.",
+      "story": "Two fire crews from Kilmallock and Charleville attended the scene of a collision near Glenosheen close to the Ballyhoura forest on Friday evening.",
+      "localAngle": "The collision occurred near Glenosheen in County Limerick, with local emergency services responding to the scene.",
+      "section": "News",
+      "importance": 3,
       "positivity": 2,
-      "originalTitle": "Limerick TD calls for Government to publish HAP rent limit review",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/18/limerick-td-calls-for-government-to-publish-hap-rent-limit-review/",
-      "publishedAt": "Wed, 18 Nov 2026 18:00:46 +0000",
-      "rewrittenAt": "2026-11-18T21:21:33.290Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/11/Kings-Island-conor-sheehan.webp",
-      "imageCheckedAt": "2026-11-18T21:21:33.863Z"
+      "brief": true,
+      "originalTitle": "Emergency services respond to collision in County Limerick",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/emergency-services-respond-to-collision-in-county-limerick-9516618",
+      "publishedAt": "Fri, 18 Dec 2026 21:00:32 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/30/23/iconic-upload-GN4_DAT_8453262.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-19T10:42:51.690Z"
     },
     "https://www.limerickpost.ie/?p=363670": {
       "skipped": true,
@@ -23084,6 +23103,69 @@
       "rewrittenAt": "2026-12-18T18:06:11.680Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/11122026_Bluebird_Healthcare_Charity_Swim_0355.jpeg",
       "imageCheckedAt": "2026-12-18T18:06:13.858Z"
+    },
+    "https://www.limerickpost.ie/?p=365361": {
+      "skipped": true,
+      "duplicateOf": "9510548",
+      "rewrittenAt": "2026-12-19T10:41:51.343Z"
+    },
+    "https://www.limerickpost.ie/?p=365143": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365145",
+      "rewrittenAt": "2026-12-19T10:41:51.344Z"
+    },
+    "https://www.limerickpost.ie/?p=365147": {
+      "skipped": true,
+      "duplicateOf": "9505757",
+      "rewrittenAt": "2026-12-19T10:41:51.344Z"
+    },
+    "https://www.limerickpost.ie/?p=365623": {
+      "headline": "Bishop Brendan Leahy Delivers Limerick Greetings to Pope Leo XIV in Rome",
+      "summary": "Bishop Brendan Leahy met with Pope Leo XIV in Rome to pass on the prayers and well wishes of the people of Limerick. The Pope expressed his gratitude, recalling his past visits to the city and his ties to the local Augustinian community.",
+      "story": "The thoughts, prayers, and well wishes of the people of Limerick were warmly received by Pope Leo XIV during a recent meeting in Rome with the Bishop of Limerick, Brendan Leahy.\n\nBishop Leahy was in the Italian capital to attend an international gathering of the Vatican’s Dicastery for Interreligious Dialogue, which focused on the role of religion in promoting peace. Speaking after the encounter, the Bishop said the Pontiff was grateful for the greetings from a city he knows well from previous visits and his longstanding association with the Augustinian Order.\n\nRecalling previous interactions before his election, Bishop Leahy shared how the then-future Pope had spontaneously asked him about the Augustinian community on O’Connell Street. “It was a lovely moment and a reminder of his familiarity with Limerick and, in particular, the Augustinian community there,” the Bishop said.\n\nThe plenary assembly attended by Bishop Leahy brought together members to examine how interreligious dialogue can contribute to peace, reconciliation, and mutual understanding in an increasingly divided world.",
+      "localAngle": "The Bishop of Limerick personally delivered greetings from local residents to Pope Leo XIV, who holds fond memories of Limerick and its Augustinian community.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Limerick greetings given to Pope Leo",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/19/limerick-greetings-given-to-pope-leo/",
+      "publishedAt": "Sat, 19 Dec 2026 10:30:33 +0000",
+      "rewrittenAt": "2026-12-19T10:41:57.814Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Untitled-Design-2.jpg",
+      "imageCheckedAt": "2026-12-19T10:42:52.064Z"
+    },
+    "https://www.limerickpost.ie/?p=365620": {
+      "headline": "Limerick-based Cliona’s Foundation sees 20 per cent surge in family support applications",
+      "summary": "Applications for financial assistance from the Limerick charity have risen by 20 per cent this year as families face mounting costs while caring for seriously sick children. The increase coincides with the foundation's Christmas appeal and a new report revealing widespread financial distress and caregiver burnout.",
+      "story": "Applications for financial assistance from Limerick-based Cliona’s Foundation have increased by 20 per cent overall so far in 2026, driven by the ongoing cost of living crisis. The surge in demand coincides with the charity's Christmas appeal and the release of its new annual report, which marks the 20th anniversary of the death of 16-year-old Cliona Ring, whose parents Brendan and Terry established the organisation.\n\nThe annual report, which incorporates findings from a 2025 impact study, highlights the severe financial and emotional toll placed on families caring for a seriously sick child. According to the findings, 59.5 per cent of supported families struggle to pay household bills, 84 per cent experience caregiving burnout, and 83 per cent of parents have reduced their working hours. Furthermore, 88.5 per cent believe existing State support is insufficient, while 100 per cent feel the Government should do more.\n\nSince its foundation in 2008, the charity has distributed more than €4 million to support over 1,985 families across all 31 counties, covering non-medical costs such as travel, accommodation, and everyday bills. Voluntary CEO Brendan Ring emphasized the mounting pressures on parents, stating that no family should have to choose between caring for their sick child and keeping their household afloat.\n\n“20 years on, Cliona’s legacy continues through every family we support and every bit of pressure we can take away from parents who are already carrying so much,” Mr Ring said. The foundation's Christmas appeal is now calling on individuals, businesses, and communities to support families facing hospital stays, long journeys, and reduced household incomes over the festive period.",
+      "localAngle": "Cliona's Foundation is a Limerick-based charity providing financial relief to families across Ireland caring for seriously ill children.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "originalTitle": "Increasing demands on Cliona’s for help for sick children",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/19/increasing-demands-on-clionas-for-help-for-sick-children/",
+      "publishedAt": "Sat, 19 Dec 2026 09:00:33 +0000",
+      "rewrittenAt": "2026-12-19T10:42:16.934Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Peggy-Darcey-and-Oliver-Smith-who-feature-in-Clionas-Annual-Report.jpeg",
+      "imageCheckedAt": "2026-12-19T10:42:52.496Z"
+    },
+    "https://www.limerickpost.ie/?p=365467": {
+      "headline": "Limerick Donates Over 8,300 Shoeboxes to Children in Kosovo",
+      "summary": "People across Limerick have donated 8,301 gift-packed shoeboxes for children affected by poverty overseas. The boxes are now on their way to Kosovo in time for Christmas.",
+      "story": "Generous donors across Limerick have contributed 8,301 gift-packed shoeboxes to Team Hope, with the packages now on their way to children in Kosovo for Christmas.\n\nIndividuals, schools, community organisations, and sporting groups throughout the county came together to support the annual charity initiative, which delivers gifts to children affected by poverty overseas.\n\nTeam Hope CEO Deborah Lowry, who recently travelled to Kosovo to deliver shoeboxes and visited centres across Ireland to thank volunteers, praised the response from the region. “It’s lovely to be able to celebrate the generosity of people across Limerick and recognise the incredible efforts of our volunteers in each county,” she said.\n\nWhile physical collection deadlines have passed, the charity is still encouraging people to contribute online to help reach a wider target of 200,000 children in Eastern Europe and Africa. Donors can visit the Team Hope website where a box can be created and delivered for €25.",
+      "localAngle": "Limerick residents, schools, and community groups donated over 8,300 shoeboxes as part of the international charity appeal.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "More than 8,000 gift boxes sent from Limerick to Kosovo and still time for more",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/19/more-than-8000-gift-boxes-sent-from-limerick-to-kosovo-and-still-time-for-more/",
+      "publishedAt": "Sat, 19 Dec 2026 07:30:42 +0000",
+      "rewrittenAt": "2026-12-19T10:42:24.743Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/TeamHopeShoeBox070.-Deborah-Lowryjpg.jpg",
+      "imageCheckedAt": "2026-12-19T10:42:52.683Z"
     }
   }
 }
