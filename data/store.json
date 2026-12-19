@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-19T14:56:43.633Z",
-    "totalArticles": 30
+    "lastScrape": "2026-12-19T17:31:45.332Z",
+    "totalArticles": 26
   },
   "articles": {
     "6672916": {
@@ -5360,6 +5360,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T11:11:31.697Z"
     },
+    "9507568": {
+      "id": "9507568",
+      "title": "‘School’s Out!’: How to make the most of the Christmas Holidays in Limerick ",
+      "link": "https://www.limerickleader.ie/news/christmas/schools-out-how-to-make-the-most-of-the-christmas-holidays-in-limerick-9507568",
+      "description": "A Georgian Christmas Fayre, a park transformed with ice skating, free festive entertainment and a panoramic wheel are just a small part of the extensive Christmas in Limerick 2026 programme",
+      "pubDate": "Sat, 19 Dec 2026 16:00:21 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/12/32/Limerick-Christmas-Shoot-133.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "PICTURE: Brian Arthur",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-19T17:31:35.087Z"
+    },
     "9507834": {
       "id": "9507834",
       "title": "Cycling gifts and gear reviewed: from a Brompton musette & Wahoo radar to Proviz winter kit & Van Rysel helmet",
@@ -9946,6 +9958,46 @@
       "author": "Staff Reporter",
       "source": "limerickpost",
       "scrapedAt": "2026-12-19T14:56:34.522Z"
+    },
+    "https://www.limerickpost.ie/?p=365690": {
+      "id": "https://www.limerickpost.ie/?p=365690",
+      "title": "A Little Christmas Magic for a Great Cause: Shaws Launches €5 Charity Bauble",
+      "link": "https://www.limerickpost.ie/2026/12/19/a-little-christmas-magic-for-a-great-cause-shaws-launches-e5-charity-bauble/",
+      "description": "Limited-edition Christmas decoration available in all 17 Shaws stores and online, with all profits supporting Special Olympics Ireland. Shaws is adding a little extra meaning to Christmas with the launch of a limited-edition Christmas bauble in support of its charity partner, Special Olympics Ireland. Priced at just €5, with all profits going directly to Special [&#8230;]\nThe post A Little Christmas Magic for a Great Cause: Shaws Launches €5 Charity Bauble appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 16:42:55 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T17:31:34.599Z"
+    },
+    "https://www.limerickpost.ie/?p=365653": {
+      "id": "https://www.limerickpost.ie/?p=365653",
+      "title": "Woman jailed for three years after 121st burglary conviction",
+      "link": "https://www.limerickpost.ie/2026/12/19/woman-jailed-for-three-years-after-121st-burglary-conviction/",
+      "description": "A WOMAN was jailed for three years after receiving her 121st conviction for burglary. Judge Colin Daly, Limerick Circuit Criminal Court, told Bridget O’Sullivan he had not come across as many burglary convictions alone for one person. Ms O’Sullivan (49), originally from The Glen, Cork City, and with an address at Laurel Lodge, Ennis, County [&#8230;]\nThe post Woman jailed for three years after 121st burglary conviction appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 16:30:55 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T17:31:34.599Z"
+    },
+    "https://www.limerickpost.ie/?p=365629": {
+      "id": "https://www.limerickpost.ie/?p=365629",
+      "title": "Government fails to tackle ongoing issue of stray horses in Limerick City, Limerick TD claims",
+      "link": "https://www.limerickpost.ie/2026/12/19/government-fails-to-tackle-ongoing-issue-of-stray-horses-in-limerick-city-limerick-td-claims/",
+      "description": "SINN Féin TD Maurice Quinlivan raised in the Dáil what he considers the ongoing and unacceptable issue of stray and wandering horses in Limerick City. Deputy Quinlivan took the view that successive governments have failed to tackle this issue, which goes back to the 1970s. The Limerick TD welcomed last month&#8217;s Animal Welfare Strategy 2026-2030, [&#8230;]\nThe post Government fails to tackle ongoing issue of stray horses in Limerick City, Limerick TD claims appeared first on Limerick Post.",
+      "pubDate": "Sat, 19 Dec 2026 15:00:48 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-19T17:31:34.599Z"
+    },
+    "https://limerickvoice.com/?p=54353": {
+      "id": "https://limerickvoice.com/?p=54353",
+      "title": "Mixing business and friendship: A recipe for success",
+      "link": "https://limerickvoice.com/features/mixing-business-and-friendship-a-recipe-for-success/",
+      "description": "Blonde Canvas Co continue to bring communities together and create everlasting friendships with their creative experiences   THE events business was created by two best friends, Áine and Karina, in an attempt to get people to connect face-to-face.   The two recently celebrated their second birthday after running their first event at the end of [&#8230;]\nThe post Mixing business and friendship: A recipe for success appeared first on .",
+      "pubDate": "Sat, 19 Dec 2026 17:00:42 +0000",
+      "author": "Aaliyah Popoola",
+      "source": "limerickvoice",
+      "scrapedAt": "2026-12-19T17:31:36.091Z"
     }
   },
   "rewritten": {
@@ -16420,6 +16472,11 @@
       "imageCredit": "File pic",
       "rewrittenAt": "2026-12-18T11:13:41.590Z"
     },
+    "9507568": {
+      "skipped": true,
+      "duplicateOf": "9510548",
+      "rewrittenAt": "2026-12-19T17:32:04.009Z"
+    },
     "9507834": {
       "headline": "New Review Covers Cycling Gifts, Gear, and Gadgets",
       "summary": "A recent review highlights various cycling gifts and gear, noting that cyclists can always use more equipment.",
@@ -22795,6 +22852,59 @@
       "rewrittenAt": "2026-12-19T14:58:11.885Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/SOLAS-Apprentice-Employer-Awards-Photo-2.jpeg",
       "imageCheckedAt": "2026-12-19T14:58:22.107Z"
+    },
+    "https://www.limerickpost.ie/?p=365653": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365389",
+      "rewrittenAt": "2026-12-19T17:32:04.009Z"
+    },
+    "https://limerickvoice.com/?p=54353": {
+      "headline": "Limerick events business Blonde Canvas Co celebrates two years of creative workshops",
+      "summary": "Founded by best friends Áine and Karina, local events company Blonde Canvas Co has marked its second anniversary of hosting face-to-face creative workshops in Limerick.",
+      "story": "Limerick events business Blonde Canvas Co has celebrated its second anniversary, marking two years since best friends Áine and Karina hosted their first workshop in November 2024. \n\nCreated to help people connect face-to-face following the isolating effects of Covid-19, the business hosts a range of creative events from candle painting to charm-making. The founders juggle the enterprise alongside full-time marketing careers, drawing on their respective educational backgrounds in art, design, business, and digital marketing from LSAD, TUS, and the University of Limerick. \n\n”We wanted to create an environment where people could come on their own, meet others and potentially make new friendships,” Áine and Karina said. Their partnership stems from a friendship forged working in Penneys, intersecting again through a marketing internship, and solidified while travelling along nearly identical routes in Southeast Asia. \n\n”We’re very lucky to have each other as cheerleaders. We’re constantly encouraging one another, celebrating the little wins and pushing each other to think bigger,” the duo added. Event concepts are drawn from everyday life, conversations, and personal interests, with the pair aiming to continue growing the community-focused business in Limerick.",
+      "localAngle": "Blonde Canvas Co was established in Limerick to help locals connect face-to-face through creative events and workshops.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Mixing business and friendship: A recipe for success",
+      "originalSource": "limerickvoice",
+      "originalLink": "https://limerickvoice.com/features/mixing-business-and-friendship-a-recipe-for-success/",
+      "publishedAt": "Sat, 19 Dec 2026 17:00:42 +0000",
+      "rewrittenAt": "2026-12-19T17:32:11.570Z",
+      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/efe48197-b758-4f6b-ac15-293468bbcb7a.jpg",
+      "imageCheckedAt": "2026-12-19T17:32:30.617Z"
+    },
+    "https://www.limerickpost.ie/?p=365690": {
+      "headline": "Shaws Launches €5 Christmas Bauble to Support Special Olympics Ireland",
+      "summary": "Shaws has released a limited-edition €5 Christmas bauble across all 17 of its stores and online, with all profits going directly to Special Olympics Ireland.",
+      "story": "Shaws has introduced a limited-edition €5 Christmas bauble in support of its charity partner, Special Olympics Ireland. The white bauble features the charity's logo and comes in a specially designed gift box, with all profits going directly to the organisation.\n\nThe initiative forms part of an ongoing partnership between Shaws and Special Olympics Ireland that began in 2023, which supports sporting, health, and leadership opportunities for people with intellectual disabilities. Local athletes from the Scoil Aonghusa Special Olympics club are among those supported by the partnership.\n\nConrad Digan, CEO of Shaws, said the company wanted to create something special for customers to enjoy while supporting a meaningful cause. Karen Coventry, CEO of Special Olympics Ireland, expressed gratitude to Shaws, its staff, and customers for supporting the charity's athletes.\n\nThe baubles are available across all 17 Shaws stores and online at www.shaws.ie while stocks last.",
+      "localAngle": "The initiative benefits local athletes involved with the Scoil Aonghusa Special Olympics club.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "A Little Christmas Magic for a Great Cause: Shaws Launches €5 Charity Bauble",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/19/a-little-christmas-magic-for-a-great-cause-shaws-launches-e5-charity-bauble/",
+      "publishedAt": "Sat, 19 Dec 2026 16:42:55 +0000",
+      "rewrittenAt": "2026-12-19T17:32:20.402Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Press-Release-landscape.png",
+      "imageCheckedAt": "2026-12-19T17:32:31.656Z"
+    },
+    "https://www.limerickpost.ie/?p=365629": {
+      "headline": "Maurice Quinlivan TD Slams Government Over Unaddressed Stray Horses in Limerick",
+      "summary": "Sinn Féin TD Maurice Quinlivan has criticised successive governments in the Dáil for failing to tackle the decades-long issue of stray and wandering horses in Limerick City, citing a sharp drop in council seizures and zero prosecutions for microchipping failures.",
+      "story": "Sinn Féin TD Maurice Quinlivan has brought the ongoing issue of stray and wandering horses in Limerick City to the Dáil, stating that successive governments have failed to tackle a problem dating back to the 1970s. While welcoming last month's Animal Welfare Strategy 2026–2030, Deputy Quinlivan insisted that the priority must be enforcing existing legislation rather than issuing new promises.\n\nHighlighting a lack of accountability, the Limerick TD pointed out that the Department previously confirmed zero prosecutions for failing to microchip horses. He also noted that Limerick City and County Council figures show horse seizures dropped from 206 in 2016 to just 26 in the first half of 2026, despite residents continuing to face daily issues in urban estates.\n\nDeputy Quinlivan described seeing green spaces used for grazing, derelict council properties utilised as stables, and footpaths blocked by manure, forcing families, elderly residents, and wheelchair users onto local roads. He also raised serious animal welfare and public safety concerns regarding neglected horses tied to lampposts and inexperienced riders on residential roads, inviting the Minister to visit Limerick to witness the conditions firsthand.\n\nIn response, Minister of State Christopher O’Sullivan stated that the programme for Government prioritises equine welfare, aiming to build on existing inspectorate supports and ensure a consistent approach nationwide.",
+      "localAngle": "The story directly impacts Limerick City residents dealing with stray horses, blocked footpaths, and animal welfare issues in local housing estates.",
+      "section": "Council",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "Government fails to tackle ongoing issue of stray horses in Limerick City, Limerick TD claims",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/19/government-fails-to-tackle-ongoing-issue-of-stray-horses-in-limerick-city-limerick-td-claims/",
+      "publishedAt": "Sat, 19 Dec 2026 15:00:48 +0000",
+      "rewrittenAt": "2026-12-19T17:32:30.057Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/08/Maurice-Quinlivan-DEM-6.jpg",
+      "imageCheckedAt": "2026-12-19T17:32:32.236Z"
     }
   }
 }
