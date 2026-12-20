@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastScrape": "2026-12-20T15:11:24.837Z",
+    "lastScrape": "2026-12-20T17:40:35.695Z",
     "totalArticles": 21
   },
   "articles": {
@@ -5091,6 +5091,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-15T10:44:26.472Z"
     },
+    "9506664": {
+      "id": "9506664",
+      "title": "HSE Mid West Pathfinder service helps two thirds of elderly 999 callers avoid UHL",
+      "link": "https://www.limerickleader.ie/news/health/hse-mid-west-pathfinder-service-helps-two-thirds-of-elderly-999-callers-avoid-hospital-9506664",
+      "description": "Regional executive officer for HSE Mid West, Sandra Broderick said:  “By helping suitable patients avoid an unnecessary visit to the Emergency Department, Pathfinder delivers a better experience for patients and their families in Limerick, North Tipperary and across the Mid West, while ensuring hospital resources are available for those who need them most. “",
+      "pubDate": "Sun, 20 Dec 2026 16:00:13 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/9/30/pic-1-Pathfinder-team.jpg?width=1200&auto=webp&trim=48%2C2%2C124%2C0",
+      "imageCredit": "PICTURE: HSE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-20T17:40:25.384Z"
+    },
     "9506761": {
       "id": "9506761",
       "title": "The 45-minute London outing to fit around a family lunch",
@@ -9738,6 +9750,26 @@
       "author": "Alex O'Neill",
       "source": "limerickpost",
       "scrapedAt": "2026-12-20T15:11:13.611Z"
+    },
+    "https://www.limerickpost.ie/?p=365666": {
+      "id": "https://www.limerickpost.ie/?p=365666",
+      "title": "Mixed views on approval for multi-million euro Savoy Hotel expansion as Limerick Chamber speaks out",
+      "link": "https://www.limerickpost.ie/2026/12/20/mixed-views-on-approval-for-multi-million-euro-savoy-hotel-expansion-as-limerick-chamber-speaks-out/",
+      "description": "A DECISION to approve plans for a multi-million euro expansion of The Savoy Hotel in Limerick City has been met with mixed reviews. Planning permission was submitted to Limerick City and County Council in September by Kirkland Investments Ltd for development to bring a number of vacant adjoining retail premises on Henry Street and Bedford [&#8230;]\nThe post Mixed views on approval for multi-million euro Savoy Hotel expansion as Limerick Chamber speaks out appeared first on Limerick Post.",
+      "pubDate": "Sun, 20 Dec 2026 16:30:17 +0000",
+      "author": "Sarah Coleman",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-20T17:40:24.992Z"
+    },
+    "https://www.limerickpost.ie/?p=365641": {
+      "id": "https://www.limerickpost.ie/?p=365641",
+      "title": "Travel from Shannon made easy for people in difficulty",
+      "link": "https://www.limerickpost.ie/2026/12/20/travel-from-shannon-made-easy-for-people-in-difficulty/",
+      "description": "MORE than 30,000 passengers had their journey through Shannon Airport made easier and many families have been able to holiday together for the first time thanks to the airport&#8217;s passenger assistance programme. Demand for passenger assistance at Shannon Airport increased nine per cent to date in 2026 compared to the same period last year, with [&#8230;]\nThe post Travel from Shannon made easy for people in difficulty appeared first on Limerick Post.",
+      "pubDate": "Sun, 20 Dec 2026 13:30:10 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-20T17:40:24.993Z"
     }
   },
   "rewritten": {
@@ -15907,6 +15939,11 @@
       "publishedAt": "Tue, 15 Dec 2026 10:07:49 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/15/10/cs-8a2355c5-e090-4d0a-9c41-c8c264ddac1c.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-15T10:45:27.064Z"
+    },
+    "9506664": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365647",
+      "rewrittenAt": "2026-12-20T17:40:46.851Z"
     },
     "9506761": {
       "headline": "Planning a brief family-friendly London day out starting in the West End",
@@ -22360,6 +22397,38 @@
       "rewrittenAt": "2026-12-20T15:12:07.192Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/christmas-tree-freestocks-Qf9JKLysUg-unsplash.jpg",
       "imageCheckedAt": "2026-12-20T15:12:15.734Z"
+    },
+    "https://www.limerickpost.ie/?p=365666": {
+      "headline": "Planning Approval Granted for €20m Savoy Hotel Expansion in Limerick City",
+      "summary": "Limerick City and County Council has approved a €20 million expansion of The Savoy Hotel, adding 28 rooms and retail conversions, though the decision faces an appeal.",
+      "story": "Plans for a multi-million euro expansion of The Savoy Hotel in Limerick City have been approved by the local authority, bringing fresh investment to Henry Street and Bedford Row. Submitted in September by Kirkland Investments Ltd, the €20 million project will incorporate vacant adjoining retail premises into the five-star hotel.\n\nThe development will deliver 28 additional rooms, a new bar and café, and an extension to the hotel’s winter garden. Limerick Chamber strongly backed the proposals in a submission to An Coimisiún Pleanála, with chief economist and director of policy Sean Golden describing the project as the type of private-sector investment the city centre needs to tackle commercial vacancy and boost footfall.\n\nHowever, the council's decision has met with resistance from local hotelier Peter Brazil, co-proprietor of the nearby Bedford Townhouse on Bedford Row. Mr Brazil has lodged an appeal against the approval, clarifying that while he does not oppose hotel development in principle, he has concerns regarding the extent of the retail conversion and physical consolidation in the city centre.\n\nWhile the upcoming 2027 Ryder Cup at Adare Manor was noted as a major tourism boost for the region, the Chamber acknowledged that planning timelines may mean the expansion will not be completed in time for the event. The appeal is now awaiting review by An Coimisiún Pleanála.",
+      "localAngle": "The development directly impacts the streetscape and economic landscape of Limerick city centre, involving prominent sites on Henry Street and Bedford Row.",
+      "section": "Council",
+      "importance": 4,
+      "positivity": 3,
+      "originalTitle": "Mixed views on approval for multi-million euro Savoy Hotel expansion as Limerick Chamber speaks out",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/20/mixed-views-on-approval-for-multi-million-euro-savoy-hotel-expansion-as-limerick-chamber-speaks-out/",
+      "publishedAt": "Sun, 20 Dec 2026 16:30:17 +0000",
+      "rewrittenAt": "2026-12-20T17:40:56.789Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-17.38.37.png",
+      "imageCheckedAt": "2026-12-20T17:41:05.442Z"
+    },
+    "https://www.limerickpost.ie/?p=365641": {
+      "headline": "Over 30,000 Passengers Use Shannon Airport Assistance Programme in 2026",
+      "summary": "Demand for passenger assistance at Shannon Airport increased by nine per cent between January and November, helping more than 30,000 travellers navigate the terminal.",
+      "story": "More than 30,000 passengers have used Shannon Airport’s passenger assistance programme between January and November of this year. Demand for the service saw a nine per cent increase compared to the same period in 2025, with thousands of families able to holiday together for the first time.\n\nAs passenger numbers rise over the Christmas period, the airport is reminding travellers that tailored accessibility supports are available. The service assists older people travelling alone, passengers with reduced mobility, autistic individuals, and those with hidden disabilities.\n\nJessica Reddan, contract services manager with Bidvest Noonan, which operates the service, noted that passengers do not need to show documentation or proof of a diagnosis. Fiona Ferris, deputy CEO of AsIAm, added that knowing support is available often makes the difference between travelling and staying at home.\n\nPassengers can request assistance when booking flights through airline online systems, via the PRM Assist app, by calling the airport desk on 087 337 3401, or by emailing assistance@shannonairport.ie.",
+      "localAngle": "Shannon Airport provides vital travel accessibility supports for passengers from Limerick and across the Midwest region.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Travel from Shannon made easy for people in difficulty",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/20/travel-from-shannon-made-easy-for-people-in-difficulty/",
+      "publishedAt": "Sun, 20 Dec 2026 13:30:10 +0000",
+      "rewrittenAt": "2026-12-20T17:41:05.027Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/11/Shannon-Airport-Exterior.jpg",
+      "imageCheckedAt": "2026-12-20T17:41:06.217Z"
     }
   }
 }
