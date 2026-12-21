@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-21T18:49:46.909Z",
-    "totalArticles": 29
+    "lastScrape": "2026-12-21T21:38:05.373Z",
+    "totalArticles": 27
   },
   "articles": {
     "6672916": {
@@ -5718,16 +5718,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
     },
-    "https://www.limerickpost.ie/?p=363756": {
-      "id": "https://www.limerickpost.ie/?p=363756",
-      "title": "Senator Collins backs Kostal workers as SIPTU announces further industrial action",
-      "link": "https://www.limerickpost.ie/2026/11/21/senator-collins-backs-kostal-workers-as-siptu-announces-further-industrial-action/",
-      "description": "SINN Féin Senator Joanne Collins has pledged her full support for SIPTU members at Kostal in Abbeyfeale and called on management to enter talks with the union to agree fair redundancy terms and give workers clarity about the future of the plant. Senator Collins, who met workers on the picket line at their most recent [&#8230;]\nThe post Senator Collins backs Kostal workers as SIPTU announces further industrial action appeared first on Limerick Post.",
-      "pubDate": "Sat, 21 Nov 2026 18:00:29 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-21T20:01:30.281Z"
-    },
     "https://www.limerickpost.ie/?p=363676": {
       "id": "https://www.limerickpost.ie/?p=363676",
       "title": "Film Column – Bampire",
@@ -9677,6 +9667,26 @@
       "author": "Mya-Rose O&#039;Shea and Melanie Moran",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-21T18:49:37.295Z"
+    },
+    "https://www.limerickpost.ie/?p=365683": {
+      "id": "https://www.limerickpost.ie/?p=365683",
+      "title": "LIMERICK IN PHOTOS: Crowds turn out for UCH Panto opening night",
+      "link": "https://www.limerickpost.ie/2026/12/21/limerick-in-photos-crowds-turn-out-for-uch-panto-opening-night/",
+      "description": "THERE was excitement in the air as crowds gathered for the opening night of the Specsavers Limerick Panto at the University Concert Hall. The show, Jack and the Beanstalk, runs until January 10.\nThe post LIMERICK IN PHOTOS: Crowds turn out for UCH Panto opening night appeared first on Limerick Post.",
+      "pubDate": "Mon, 21 Dec 2026 21:00:49 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-21T21:37:53.163Z"
+    },
+    "https://www.limerickpost.ie/?p=365712": {
+      "id": "https://www.limerickpost.ie/?p=365712",
+      "title": "Christmas celebrations continue across Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/21/christmas-celebrations-continue-across-limerick/",
+      "description": "IT&#8217;S the most wonderful time of the year, and there&#8217;s certainly plenty to be cheerful about in Limerick over the festive season. So much so that Limerick Council is encouraging revellers to make the most of the remaining Christmas shopping days, while continuing to support local shops, restaurants, cafés, and businesses across the city and [&#8230;]\nThe post Christmas celebrations continue across Limerick appeared first on Limerick Post.",
+      "pubDate": "Mon, 21 Dec 2026 19:30:51 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-21T21:37:53.163Z"
     }
   },
   "rewritten": {
@@ -16597,22 +16607,6 @@
       "duplicateOf": "https://www.limerickpost.ie/?p=365142",
       "rewrittenAt": "2026-12-21T18:51:37.746Z"
     },
-    "https://www.limerickpost.ie/?p=363756": {
-      "headline": "SIPTU Announces New Strikes at Abbeyfeale Kostal Plant Amid 140 Job Cuts",
-      "summary": "SIPTU members at Kostal in Abbeyfeale will stage a 24-hour stoppage, work-to-rule, and overtime ban from December 1. The escalation follows management's plan to cut 140 jobs by March 2027.",
-      "story": "Industrial unrest at the Kostal plant in Abbeyfeale is set to escalate next month after SIPTU announced a series of fresh actions, including a 24-hour stoppage, a work-to-rule, and an overtime ban starting on December 1. The dispute centres on planned redundancies that will see 140 workers lose their jobs by the end of March 2027. Workers previously held demonstrations outside the plant from Monday to Wednesday last week.\n\nSinn Féin Senator Joanne Collins has stepped into the fray, pledging her full backing to the workforce after meeting them on the picket line. She called on plant management to immediately enter negotiations with SIPTU to secure fair redundancy terms and provide clarity for employees whose jobs remain under threat.\n\nResponding to company assertions that the union's industrial action is unhelpful, Senator Collins argued that direct talks are the only way forward. She noted that the union is prepared to engage either directly or through the Workplace Relations Commission, emphasizing that West Limerick can ill afford further major job losses following a decade of economic challenges in the region.",
-      "localAngle": "The dispute directly impacts 140 jobs and the wider local economy in Abbeyfeale and West Limerick.",
-      "section": "Business",
-      "importance": 5,
-      "positivity": 2,
-      "originalTitle": "Senator Collins backs Kostal workers as SIPTU announces further industrial action",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/21/senator-collins-backs-kostal-workers-as-siptu-announces-further-industrial-action/",
-      "publishedAt": "Sat, 21 Nov 2026 18:00:29 +0000",
-      "rewrittenAt": "2026-11-21T20:01:47.862Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/kostal-strike.jpg",
-      "imageCheckedAt": "2026-11-21T20:01:48.231Z"
-    },
     "https://limerickvoice.com/?p=53964": {
       "headline": "Free sporting equipment lockers launched at Mungret Park",
       "summary": "Visitors to Mungret Park can now borrow rugby balls, soccer balls, and other gear free of charge using a smartphone app, following the rollout of the BoxUp initiative.",
@@ -22218,6 +22212,38 @@
       "publishedAt": "Mon, 21 Dec 2026 13:30:55 +0000",
       "rewrittenAt": "2026-12-21T18:55:09.440Z",
       "imageCheckedAt": "2026-12-21T18:55:10.707Z"
+    },
+    "https://www.limerickpost.ie/?p=365683": {
+      "headline": "Large crowds attend opening night of UCH panto",
+      "summary": "Crowds gathered at the University Concert Hall for the opening night of Jack and the Beanstalk.",
+      "story": "The Specsavers Limerick Panto opened at the University Concert Hall with crowds in attendance, and the show will run until January 10.",
+      "localAngle": "The panto is taking place at the University Concert Hall in Limerick.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "LIMERICK IN PHOTOS: Crowds turn out for UCH Panto opening night",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/21/limerick-in-photos-crowds-turn-out-for-uch-panto-opening-night/",
+      "publishedAt": "Mon, 21 Dec 2026 21:00:49 +0000",
+      "rewrittenAt": "2026-12-21T21:38:23.360Z",
+      "imageCheckedAt": "2026-12-21T21:38:39.028Z"
+    },
+    "https://www.limerickpost.ie/?p=365712": {
+      "headline": "Limerick Council Urges Support for Local Businesses This Christmas",
+      "summary": "Limerick Council is encouraging people to make the most of the remaining Christmas shopping days by supporting local businesses.",
+      "story": "As Christmas celebrations continue across Limerick, the council has urged revellers to support local shops, restaurants, cafés, and businesses during the festive season.",
+      "localAngle": "The appeal focuses specifically on supporting local businesses, shops, restaurants, and cafés across Limerick city and county during the Christmas period.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Christmas celebrations continue across Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/21/christmas-celebrations-continue-across-limerick/",
+      "publishedAt": "Mon, 21 Dec 2026 19:30:51 +0000",
+      "rewrittenAt": "2026-12-21T21:38:38.453Z",
+      "imageCheckedAt": "2026-12-21T21:38:39.105Z"
     }
   }
 }
