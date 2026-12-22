@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-21T21:38:05.373Z",
-    "totalArticles": 27
+    "lastScrape": "2026-12-22T12:36:12.519Z",
+    "totalArticles": 34
   },
   "articles": {
     "6672916": {
@@ -5387,6 +5387,29 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T18:03:11.361Z"
     },
+    "9515037": {
+      "id": "9515037",
+      "title": "Proceedings initiated under the Wildlife Act after County Limerick incident ",
+      "link": "https://www.limerickleader.ie/news/crime-courts/proceedings-initiated-under-the-wildlife-act-after-county-limerick-incident-9515037",
+      "description": "Sergeant Michelle O’Halloran gave advice on what to do should you encounter people trespassing or hunting illegally on your property",
+      "pubDate": "Tue, 22 Dec 2026 11:00:39 GMT",
+      "author": "Ellie McCarthy",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOmZiNzY5YTlhLWI5MjQtNGUxNC1iZTIyLTZhOWEyY2IzYmJlOTo0MjdjZDZjZi03NzI3LTQxNmMtOTBiNS00NDE1ZjA1ODhhM2E=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
+    "9515119": {
+      "id": "9515119",
+      "title": "Limerick music festival raises €18,000 for Children’s Health Foundation in memory of Waterford teenager",
+      "link": "https://www.limerickleader.ie/news/limerick-music-festival-raises-eur18000-for-childrens-health-foundation-in-memory-of-waterford-teenager-9515119",
+      "description": "A LIMERICK music festival held to honor the memory of a  Waterford teenager who died following a road accident has raised over €18,000 for the Children’s Health Foundation.",
+      "pubDate": "Tue, 22 Dec 2026 07:00:39 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/11/27/Rodger-photographed-playing-in-his-band-by-mistazodd.jpg?width=1200&auto=webp&trim=295%2C7%2C310%2C0",
+      "imageCredit": "PICTURE: MISTAZODD",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
     "9515367": {
       "id": "9515367",
       "title": "Over 50 motorists caught drink or drug driving in Christmas Garda crackdown",
@@ -5445,6 +5468,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/14/cs-a6fddcd0-637a-48d8-b868-bf305e6b37f9.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T15:41:36.731Z"
+    },
+    "9515784": {
+      "id": "9515784",
+      "title": "From £8 bargains to luxury faux fur: Debenhams has winter coats and jackets for every style and budget",
+      "link": "https://www.limerickleader.ie/recommended/debenhams-winter-coats-and-jackets-womens-winter-coats-affordable-winter-coats-faux-fur-coats-best-winter-coats-for-women-9515784",
+      "description": "With thousands of styles spanning high street favourites and premium fashion brands, Debenhams has winter coats and jackets to suit virtually every taste, occasion and budget. Here are my top picks.",
+      "pubDate": "Tue, 22 Dec 2026 08:00:33 GMT",
+      "author": "Julie Bayley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/19/12/04/Cozy-Layered-Winter-Fashion-Collage.png?width=1200&auto=webp&trim=0%2C130%2C0%2C130",
+      "imageCredit": "Debenhams",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
     },
     "9515892": {
       "id": "9515892",
@@ -5706,6 +5741,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
     },
+    "9520654": {
+      "id": "9520654",
+      "title": "Limerick gardai issue warning as ‘dangerous’ e-bike and e-scooter are seized",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-gardai-issue-warning-as-dangerous-e-bike-and-e-scooter-are-seized-9520654",
+      "description": "Drivers of seized vehicles are facing prosecution before the courts following detection in Limerick city’s Historical Quarter",
+      "pubDate": "Tue, 22 Dec 2026 08:00:10 GMT",
+      "author": "David Hurley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/18/51/Threebytwo-for-Flow-(10).png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
     "9520657": {
       "id": "9520657",
       "title": "PICTURES: More glitz and glam at Limerick hurlers’ evening in Adare Manor",
@@ -5717,6 +5763,75 @@
       "imageCredit": "INSTAGRAM",
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
+    },
+    "9520911": {
+      "id": "9520911",
+      "title": "Kilmallock county winning star set to transfer to London club",
+      "link": "https://www.limerickleader.ie/sport/hurling/kilmallock-county-winning-star-set-to-transfer-to-london-club-9520911",
+      "description": "According to the GAA’s Inter-County Transfer List, the Association has approved the move of Kilmallock’s Phelim O’Reilly to London’s Brothers Pierce",
+      "pubDate": "Tue, 22 Dec 2026 08:30:57 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/8/42/3602444-(1).jpeg?width=1200&auto=webp&trim=0%2C15%2C0%2C227",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
+    "9520971": {
+      "id": "9520971",
+      "title": "Christmas Clubcard offer at Tesco gives shoppers a festive upgrade on the Irish cream rated above Baileys",
+      "link": "https://www.limerickleader.ie/recommended/coole-swan-irish-cream-tesco-clubcard-offer-christmas-liqueur-espresso-martini-silentmode-9520971",
+      "description": "Blended in Co. Meath with single malt Irish whiskey, fresh farm cream and real Belgian white chocolate, this award-winning bottle doubles up as a festive gift or Espresso Martini upgrade until December 31",
+      "pubDate": "Tue, 22 Dec 2026 09:03:07 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/26/05/iconic-upload-pa-2022_12_08-1670486706882_2.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
+    "9521027": {
+      "id": "9521027",
+      "title": "EuroMillions jackpot hits £32m tonight and this £9 deal gets you 500 syndicate entries",
+      "link": "https://www.limerickleader.ie/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-online-lottery-syndicate-silentmode-9521027",
+      "description": "Rather than relying on a single line ahead of Tuesday's £32m rollover draw, new customers can join a 50-person online syndicate for £9 and share the excitement of 500 entries and 500 raffle tickets",
+      "pubDate": "Tue, 22 Dec 2026 09:21:35 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/24/16/v2-image-production-60b4843ecaf6c48b67c243ecfea16712Y29udGVudHNlYXJjaGFwaSwxNzM4NDA1NDEx-2.11157439.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
+    "9521151": {
+      "id": "9521151",
+      "title": "Guinness Nitrosurge drops from £30 to £19.99 ahead of Christmas",
+      "link": "https://www.limerickleader.ie/recommended/guinness-nitrosurge-nitrosurge-deal-guinness-gadget-christmas-beer-gift-home-pint-pourer-silentmode-9521151",
+      "description": "Clipping onto special £5.99 four-packs, the ultrasonic gadget normally costs £30 but is currently down to £19.99 for anyone wanting a two-part pub pour over the festive break",
+      "pubDate": "Tue, 22 Dec 2026 10:02:14 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2024/11/25/10/20/videoframe_4671.png?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Guinness",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
+    "9521381": {
+      "id": "9521381",
+      "title": "Irish Olympic cyclist ‘heartbroken’ after medals stolen from parked car",
+      "link": "https://www.limerickleader.ie/national/irish-olympic-cyclist-heartbroken-after-medals-stolen-from-parked-car-9521381",
+      "description": "Alice Sharpe, 32, who represented Ireland at the 2024 Paris Olympics, said she loves taking her medals into primary schools to show them to children.",
+      "pubDate": "Tue, 22 Dec 2026 10:47:51 GMT",
+      "author": "Sam Russell and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/10/cs-c4d934a7-af35-4a1e-8928-abb470f77100.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
+    },
+    "9521627": {
+      "id": "9521627",
+      "title": "Three in four drivers killed on Irish roads were male as RSA reveal eye-opening statistics",
+      "link": "https://www.limerickleader.ie/national/three-in-four-drivers-killed-on-roads-were-male-as-rsa-reveal-eye-opening-statistics-9521627",
+      "description": "The RSA reports says 333 drivers were killed and 2,774 drivers were seriously injured between 2021 and 2025",
+      "pubDate": "Tue, 22 Dec 2026 11:41:59 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/11/02/art-markiv-zAm1sdicGXc-unsplash-(1).jpeg?width=1200&auto=webp&trim=0%2C7%2C9%2C0",
+      "imageCredit": "Stock",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T12:36:05.033Z"
     },
     "https://www.limerickpost.ie/?p=363676": {
       "id": "https://www.limerickpost.ie/?p=363676",
@@ -9687,6 +9802,56 @@
       "author": "Alan Jacques",
       "source": "limerickpost",
       "scrapedAt": "2026-12-21T21:37:53.163Z"
+    },
+    "https://www.limerickpost.ie/?p=365572": {
+      "id": "https://www.limerickpost.ie/?p=365572",
+      "title": "Plans progressing for Patrickswell pocket park",
+      "link": "https://www.limerickpost.ie/2026/12/22/plans-progressing-for-patrickswell-pocket-park/",
+      "description": "PATRICKSWELL-based Fine Gael councillor Dan McSweeney welcomed progress on developing a new pocket park at the entrance to the commuter village. Since 2025, Cllr McSweeney has been working with members of Patrickswell Tidy Towns and staff from Limerick Council to transform the underutilised green area into a welcoming public space at a key entrance to [&#8230;]\nThe post Plans progressing for Patrickswell pocket park appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 12:00:33 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T12:36:04.605Z"
+    },
+    "https://www.limerickpost.ie/?p=365768": {
+      "id": "https://www.limerickpost.ie/?p=365768",
+      "title": "Limerick writer Eoin Devereux to judge David Bowie writing competition",
+      "link": "https://www.limerickpost.ie/2026/12/22/limerick-writer-eoin-devereux-to-judge-david-bowie-writing-competition/",
+      "description": "Poets and storytellers inspired by David Bowie are being invited to enter Starman Stories, the Dublin Bowie Festival 2027 creative writing competition, which will be judged by Limerick writer and Bowie scholar Eoin Devereux. Devereux published his debut poetry collection, Gardening Leave, in 2025 and also co-edited the book David Bowie: Critical Perspectives. The competition [&#8230;]\nThe post Limerick writer Eoin Devereux to judge David Bowie writing competition appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 10:35:14 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T12:36:04.605Z"
+    },
+    "https://www.limerickpost.ie/?p=365558": {
+      "id": "https://www.limerickpost.ie/?p=365558",
+      "title": "Search is on for the next Limerick rose",
+      "link": "https://www.limerickpost.ie/2026/12/22/search-is-on-for-the-next-limerick-rose/",
+      "description": "THE 2027 search for the Limerick Roses was launched by 2025 Limerick Rose Leah McMahon and 2026 International Rose of Tralee Caoilfhinn Ní Choiligh and some early Rose applicants at the Limerick Rose Centre&#8217;s newly announced sponsor hotel &#8211; the Castletroy Park Hotel. The 2027 Limerick Rose selection will take place in the Castletroy Park [&#8230;]\nThe post Search is on for the next Limerick rose appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 10:30:24 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T12:36:04.606Z"
+    },
+    "https://www.limerickpost.ie/?p=365571": {
+      "id": "https://www.limerickpost.ie/?p=365571",
+      "title": "PSC Limerick acquired by global accounting giant",
+      "link": "https://www.limerickpost.ie/2026/12/22/psc-limerick-acquired-by-global-accounting-giant/",
+      "description": "A LIMERICK-based accounting and advisory firm has been acquired by the Irish branch of the eighth largest global accounting network. Baker Tilly Ireland announced the acquisition of the Limerick office of PSC, with the company hoping to extend into the local market “through the acquisition of an established operation with a strong local client base”. [&#8230;]\nThe post PSC Limerick acquired by global accounting giant appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 09:00:32 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T12:36:04.606Z"
+    },
+    "https://www.limerickpost.ie/?p=365738": {
+      "id": "https://www.limerickpost.ie/?p=365738",
+      "title": "Celtics continue to lead Super League",
+      "link": "https://www.limerickpost.ie/2026/12/22/celtics-continue-to-lead-super-league/",
+      "description": "LIMERICK Celtics brought their season record to 9-2 with a dominant 100-81 Men’s Super League home victory over bottom-of-the-table St Vincent’s, putting them two wins clear before Christmas. Celtics’ Tiras Morton and Vincents’ Kyle Carlesimo produced a first-quarter shootout, with Morton tallying ten as Carlesimo clocked up 14; however, it was Celtics who went into the [&#8230;]\nThe post Celtics continue to lead Super League appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 07:30:44 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T12:36:04.606Z"
     }
   },
   "rewritten": {
@@ -16220,6 +16385,16 @@
       "imageCredit": "KIERAN RYAN BENSON",
       "rewrittenAt": "2026-12-18T18:06:00.010Z"
     },
+    "9515037": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365754",
+      "rewrittenAt": "2026-12-22T12:38:06.069Z"
+    },
+    "9515119": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365588",
+      "rewrittenAt": "2026-12-22T12:38:06.069Z"
+    },
     "9515367": {
       "headline": "Gardaí Catch Over 50 Drivers in Christmas Intoxicant Crackdown",
       "summary": "An Garda Síochána has detected more than 50 motorists driving under the influence during a Christmas crackdown as national figures surpass 8,400 for the year.",
@@ -16291,6 +16466,23 @@
       "publishedAt": "Fri, 18 Dec 2026 14:53:37 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/14/cs-a6fddcd0-637a-48d8-b868-bf305e6b37f9.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-18T15:44:01.846Z"
+    },
+    "9515784": {
+      "headline": "Debenhams highlights winter coat and jacket options across various budgets",
+      "summary": "Debenhams offers a range of winter coats and jackets spanning multiple styles and price points.",
+      "story": "The selection includes thousands of styles ranging from high street favourites to premium fashion brands. A selection of top picks features items starting from £8 alongside luxury faux fur options.",
+      "localAngle": "This fashion feature from the Limerick Leader provides shoppers in the 061 area with an overview of available winter outerwear options.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "From £8 bargains to luxury faux fur: Debenhams has winter coats and jackets for every style and budget",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/debenhams-winter-coats-and-jackets-womens-winter-coats-affordable-winter-coats-faux-fur-coats-best-winter-coats-for-women-9515784",
+      "publishedAt": "Tue, 22 Dec 2026 08:00:33 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/19/12/04/Cozy-Layered-Winter-Fashion-Collage.png?width=1200&auto=webp&trim=0%2C130%2C0%2C130",
+      "imageCredit": "Debenhams",
+      "rewrittenAt": "2026-12-22T12:41:20.658Z"
     },
     "9515892": {
       "headline": "Anker Launches Nebula X1S Portable 4K Projector Priced at £2,999",
@@ -16602,10 +16794,125 @@
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-12-21T18:52:44.764Z"
     },
+    "9520654": {
+      "headline": "Gardaí Seize Dangerous E-Bikes and E-Scooters in Limerick City",
+      "summary": "Limerick gardaí have seized dangerous e-bikes and e-scooters in the city's Historical Quarter, with drivers now facing prosecution.",
+      "story": "Drivers of the seized vehicles are facing prosecution before the courts following the detection in Limerick city's Historical Quarter.",
+      "localAngle": "The incident occurred within Limerick city's Historical Quarter and involves local Garda enforcement.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Limerick gardai issue warning as ‘dangerous’ e-bike and e-scooter are seized",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/limerick-gardai-issue-warning-as-dangerous-e-bike-and-e-scooter-are-seized-9520654",
+      "publishedAt": "Tue, 22 Dec 2026 08:00:10 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/18/51/Threebytwo-for-Flow-(10).png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "rewrittenAt": "2026-12-22T12:41:30.084Z"
+    },
     "9520657": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=365142",
       "rewrittenAt": "2026-12-21T18:51:37.746Z"
+    },
+    "9520911": {
+      "headline": "Kilmallock GAA star Phelim O'Reilly approved for London transfer",
+      "summary": "Kilmallock's Phelim O'Reilly is set to join London club Brothers Pierce following approval on the GAA's Inter-County Transfer List.",
+      "story": "The GAA's Inter-County Transfer List has approved the move of Kilmallock county winning star Phelim O'Reilly to London's Brothers Pierce.",
+      "localAngle": "The player is moving from Limerick club Kilmallock to a club in London.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Kilmallock county winning star set to transfer to London club",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/kilmallock-county-winning-star-set-to-transfer-to-london-club-9520911",
+      "publishedAt": "Tue, 22 Dec 2026 08:30:57 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/8/42/3602444-(1).jpeg?width=1200&auto=webp&trim=0%2C15%2C0%2C227",
+      "imageCredit": "©SPORTSFILE",
+      "rewrittenAt": "2026-12-22T12:41:13.838Z"
+    },
+    "9520971": {
+      "headline": "Tesco Clubcard Deal Features Award-Winning Irish Cream",
+      "summary": "Tesco is offering a Christmas Clubcard promotion on an award-winning Irish cream blended in Co. Meath until December 31.",
+      "story": "The festive offer highlights a bottle blended with single malt Irish whiskey, fresh farm cream, and real Belgian white chocolate. The product is rated above Baileys and can be used as a festive gift or an Espresso Martini upgrade.",
+      "localAngle": "Limerick shoppers with a Tesco Clubcard can access this festive Irish cream offer before it ends on December 31.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Christmas Clubcard offer at Tesco gives shoppers a festive upgrade on the Irish cream rated above Baileys",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/coole-swan-irish-cream-tesco-clubcard-offer-christmas-liqueur-espresso-martini-silentmode-9520971",
+      "publishedAt": "Tue, 22 Dec 2026 09:03:07 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/26/05/iconic-upload-pa-2022_12_08-1670486706882_2.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-22T12:40:22.678Z"
+    },
+    "9521027": {
+      "headline": "Online Syndicate Deal Offers 500 Entries for £32m EuroMillions Draw",
+      "summary": "New customers can join a £9 online syndicate for Tuesday's £32m EuroMillions rollover draw to secure 500 entries and raffle tickets.",
+      "story": "Instead of playing a single line, new customers can pay £9 to join a 50-person online syndicate for the £32m rollover draw on Tuesday. This grants them a share in 500 entries and 500 raffle tickets.",
+      "localAngle": "Limerick residents looking to take part in tonight's EuroMillions draw can access this £9 online syndicate offer.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "EuroMillions jackpot hits £32m tonight and this £9 deal gets you 500 syndicate entries",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-online-lottery-syndicate-silentmode-9521027",
+      "publishedAt": "Tue, 22 Dec 2026 09:21:35 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/24/16/v2-image-production-60b4843ecaf6c48b67c243ecfea16712Y29udGVudHNlYXJjaGFwaSwxNzM4NDA1NDEx-2.11157439.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-22T12:40:12.736Z"
+    },
+    "9521151": {
+      "headline": "Guinness Nitrosurge Price Slashed to £19.99 for Christmas",
+      "summary": "The ultrasonic Guinness Nitrosurge device has been discounted from £30 to £19.99 ahead of the festive season.",
+      "story": "The ultrasonic gadget, which clips onto special £5.99 four-packs, is currently on sale for £19.99 to help people achieve a pub-style pour over Christmas.",
+      "localAngle": "Local shoppers looking for festive drink gadgets may be interested in this pre-Christmas price drop.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Guinness Nitrosurge drops from £30 to £19.99 ahead of Christmas",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/guinness-nitrosurge-nitrosurge-deal-guinness-gadget-christmas-beer-gift-home-pint-pourer-silentmode-9521151",
+      "publishedAt": "Tue, 22 Dec 2026 10:02:14 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2024/11/25/10/20/videoframe_4671.png?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Guinness",
+      "rewrittenAt": "2026-12-22T12:40:07.360Z"
+    },
+    "9521381": {
+      "headline": "Olympian Alice Sharpe heartbroken after medals stolen from vehicle",
+      "summary": "Irish Olympic cyclist Alice Sharpe has expressed heartbreak after her medals were stolen from a parked car.",
+      "story": "The 32-year-old athlete, who represented Ireland at the 2024 Paris Olympics, stated that she loves taking her medals into primary schools to show them to children.",
+      "localAngle": "The incident involving the Olympian impacts communities and schools where she shares her achievements with children.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Irish Olympic cyclist ‘heartbroken’ after medals stolen from parked car",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/irish-olympic-cyclist-heartbroken-after-medals-stolen-from-parked-car-9521381",
+      "publishedAt": "Tue, 22 Dec 2026 10:47:51 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/10/cs-c4d934a7-af35-4a1e-8928-abb470f77100.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-22T12:39:38.977Z"
+    },
+    "9521627": {
+      "headline": "RSA reveals 333 driver deaths and 2,774 serious injuries between 2021 and 2025",
+      "summary": "Figures from the Road Safety Authority show that three in four drivers killed on Irish roads over a four-year period were male.",
+      "story": "The RSA report reveals that 333 drivers were killed and 2,774 drivers were seriously injured between 2021 and 2025, with males accounting for three out of every four fatalities.",
+      "localAngle": "This national road safety report contains statistics that impact motorists across Limerick and the rest of the country.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Three in four drivers killed on Irish roads were male as RSA reveal eye-opening statistics",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/three-in-four-drivers-killed-on-roads-were-male-as-rsa-reveal-eye-opening-statistics-9521627",
+      "publishedAt": "Tue, 22 Dec 2026 11:41:59 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/11/02/art-markiv-zAm1sdicGXc-unsplash-(1).jpeg?width=1200&auto=webp&trim=0%2C7%2C9%2C0",
+      "imageCredit": "Stock",
+      "rewrittenAt": "2026-12-22T12:39:27.062Z"
     },
     "https://limerickvoice.com/?p=53964": {
       "headline": "Free sporting equipment lockers launched at Mungret Park",
@@ -22244,6 +22551,86 @@
       "publishedAt": "Mon, 21 Dec 2026 19:30:51 +0000",
       "rewrittenAt": "2026-12-21T21:38:38.453Z",
       "imageCheckedAt": "2026-12-21T21:38:39.105Z"
+    },
+    "https://www.limerickpost.ie/?p=365572": {
+      "headline": "Draft proposals unveiled for new pocket park at Patrickswell entrance",
+      "summary": "Draft plans have been released for a new pocket park featuring walking paths, wildflower meadows, and biodiversity planting at a key entrance to Patrickswell, with construction slated for early 2027.",
+      "story": "Plans to transform an underutilised green area at the entrance to Patrickswell into a new pocket park have taken a step forward. Fine Gael Councillor Dan McSweeney has welcomed the development of draft proposals for the commuter village, which have been drawn up in partnership with Limerick City and County Council following collaborative work with Patrickswell Tidy Towns since 2025.\n\nThe draft design for the site includes enhanced landscaped green spaces, walking paths, tree planting, wildflower meadows, biodiversity planting, and raised planters. Cllr McSweeney said the project aims to turn a neglected site at a main entrance into an attractive public space for both residents and visitors.\n\n\"Since 2025, I have been working with members of Patrickswell Tidy Towns to progress improvements to this area, and I am delighted that draft proposals have now been developed in partnership with Limerick City and County Council,\" Cllr McSweeney said.\n\nWith Patrickswell positioned as the nearest village to Adare Manor, the area is anticipating increased footfall as it prepares for the Ryder Cup in 2027. Work on the pocket park is expected to commence in early 2027 following the finalisation of the proposals over the coming weeks.",
+      "localAngle": "The development will transform a key gateway into the Limerick commuter village of Patrickswell ahead of the 2027 Ryder Cup.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Plans progressing for Patrickswell pocket park",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/plans-progressing-for-patrickswell-pocket-park/",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:33 +0000",
+      "rewrittenAt": "2026-12-22T12:39:20.550Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/09/Dan-McSweeney.jpg",
+      "imageCheckedAt": "2026-12-22T12:41:40.265Z"
+    },
+    "https://www.limerickpost.ie/?p=365768": {
+      "headline": "Limerick writer Eoin Devereux named judge for Dublin Bowie Festival writing competition",
+      "summary": "Limerick author and David Bowie scholar Eoin Devereux has been announced as the judge for the upcoming Starman Stories creative writing competition at the Dublin Bowie Festival 2027.",
+      "story": "Limerick writer and academic Eoin Devereux has been tapped to judge the Starman Stories creative writing competition for the Dublin Bowie Festival 2027.\n\nOpen to poets and flash fiction writers, the competition invites original, unpublished work inspired by David Bowie. Entrants are not bound by a set theme, reflecting the late musician's wide-ranging appreciation for literature, poetry, drama, and cinema. Devereux brings significant expertise to the role as a Bowie scholar who co-edited the book *David Bowie: Critical Perspectives* and released his debut poetry collection, *Gardening Leave*, in 2025.\n\nSubmissions are open for poems of up to 40 lines and flash fiction pieces under 500 words. The overall winner will take home €200 alongside entry to three festival events, while second and third-place finishers will receive tickets to two events. Additionally, the top 10 submissions will be displayed during the festival in February 2027.\n\nThe closing date for entries is Sunday, January 31, 2027. Participants can submit multiple entries as separate PDF attachments, and further queries can be directed to the festival organisers.",
+      "localAngle": "Limerick writer and Bowie scholar Eoin Devereux has been chosen to judge a national creative writing competition for the Dublin Bowie Festival 2027.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick writer Eoin Devereux to judge David Bowie writing competition",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/limerick-writer-eoin-devereux-to-judge-david-bowie-writing-competition/",
+      "publishedAt": "Tue, 22 Dec 2026 10:35:14 +0000",
+      "rewrittenAt": "2026-12-22T12:39:48.626Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2022/05/EOIN-BIO-PIC-1-1-scaled.jpg",
+      "imageCheckedAt": "2026-12-22T12:41:40.763Z"
+    },
+    "https://www.limerickpost.ie/?p=365558": {
+      "headline": "Castletroy Park Hotel named host venue for 2027 Limerick Rose selection",
+      "summary": "The 2027 Limerick Rose search is officially underway, with the selection night scheduled for April 3 at the newly announced sponsor hotel. Young women across the county are now invited to apply.",
+      "story": "The search to find the next Limerick Rose has officially begun following a launch event at the Castletroy Park Hotel. \n\nThe upcoming 2027 selection night will take place at the newly announced sponsor hotel on Saturday, April 3. Early applicants were joined at the launch by 2025 Limerick Rose Leah McMahon and reigning International Rose of Tralee Caoilfhinn Ní Choiligh.\n\nOrganisers are calling on eligible young women from across the county aged between 18 and 29 to put their names forward. Anyone interested in taking part can submit their application online through the official Rose of Tralee website at RoseOfTralee.ie.",
+      "localAngle": "The search gives young Limerick women the opportunity to represent their county on the national and international stage at the Rose of Tralee festival.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Search is on for the next Limerick rose",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/search-is-on-for-the-next-limerick-rose/",
+      "publishedAt": "Tue, 22 Dec 2026 10:30:24 +0000",
+      "rewrittenAt": "2026-12-22T12:39:56.744Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Rose-search.jpg",
+      "imageCheckedAt": "2026-12-22T12:41:41.065Z"
+    },
+    "https://www.limerickpost.ie/?p=365571": {
+      "headline": "Global Accounting Giant Baker Tilly Acquires PSC Limerick Office",
+      "summary": "Baker Tilly Ireland has acquired the Limerick office of accounting and advisory firm PSC, bringing all 13 local staff under the global network's umbrella.",
+      "story": "Global accounting network Baker Tilly has expanded its footprint in the Mid West with the acquisition of the Limerick office of PSC. The deal sees Managing Partner Michael Daly and all 13 staff members join Baker Tilly Ireland, operating alongside the firm's existing offices in Dublin and Cork.\n\nLed by Mr Daly, PSC Limerick has built a strong local client base, providing accounts, audit, taxation, bookkeeping, corporate finance, and insolvency services to small and medium-sized enterprises (SMEs) and owner-managed businesses across the region. Baker Tilly confirmed that the acquisition relates solely to the Limerick office, leaving PSC operations outside the city unaffected.\n\nRakesh Shaunak, CEO of Baker Tilly Ireland, said the move aligns with the firm's strategy to grow its geographical footprint through established local operations. \"This acquisition is an earnings-enhancing transaction that gives us an established presence in Limerick and the Mid West,\" he said.\n\nMr Daly described the agreement as the right next step for the practice's clients and personnel. \"Becoming part of a leading international firm gives us the scale and resources to take that further, enabling us to offer more to our clients while strengthening the local relationships that have always been at the heart of our business,\" he stated.",
+      "localAngle": "The acquisition establishes a direct presence for a global accounting giant in Limerick, integrating a local firm and its 13 staff into an international network.",
+      "section": "Business",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "PSC Limerick acquired by global accounting giant",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/psc-limerick-acquired-by-global-accounting-giant/",
+      "publishedAt": "Tue, 22 Dec 2026 09:00:32 +0000",
+      "rewrittenAt": "2026-12-22T12:40:32.298Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Baker-Tilly-Ireland-acquires-PSC-Limerick.png",
+      "imageCheckedAt": "2026-12-22T12:41:41.263Z"
+    },
+    "https://www.limerickpost.ie/?p=365738": {
+      "headline": "Limerick Celtics cruise to 100-81 victory over St Vincent's to claim top spot",
+      "summary": "Limerick Celtics defeated St Vincent's 100-81 at home to bring their Men's Super League record to 9-2 ahead of Christmas. Meanwhile, Limerick Eagles suffered a defeat away to Belfast Star.",
+      "story": "Limerick Celtics secured a dominant 100-81 Men's Super League home victory over bottom-of-the-table St Vincent's, bringing their season record to 9-2 and moving two wins clear at the top of the table before Christmas.\n\nAn energetic first quarter saw Celtics' Tiras Morton and St Vincent's Kyle Carlesimo engage in a scoring shootout, with Morton tallying ten points and Carlesimo putting up 14. However, the home side edged ahead 27-18 by the end of the first and extended their advantage to 53-35 at half-time. The Celtics maintained their momentum in the second half, with seven different scorers contributing in the third period to leave the hosts 28 points ahead entering the final quarter. Despite a 12-point fourth-quarter effort from Adam Mullaly for the visitors, the deficit proved too large to overcome. Tiras Morton led the scoring for Limerick with 26 points and added 13 rebounds.\n\nElsewhere in the Men's Super League, Limerick Eagles fell to an unexpected defeat away to Belfast Star, despite five players reaching double digits in scoring: Tobias Christensen (17), Aleksander Kovacevic (16), Darragh Horkan (14), Aaron Rhooms (13), and Ryan Leonard (11). The visitors were undone by their three-point shooting, finishing at 23% compared to Belfast's 41%.\n\nIn the Women's Super League, Limerick Celtics suffered a narrow home defeat against Liffey Celtics, despite 19 points and ten rebounds from Katie Black, alongside 13 points from Laura Buckley and ten from Robyn Walsh. In Division One, Limerick Sport Huskies secured a 67-54 victory over Fr Matthews.",
+      "localAngle": "The weekend fixtures saw Limerick basketball clubs in action across the Men's and Women's Super Leagues as well as Division One.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 3,
+      "originalTitle": "Celtics continue to lead Super League",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/celtics-continue-to-lead-super-league/",
+      "publishedAt": "Tue, 22 Dec 2026 07:30:44 +0000",
+      "rewrittenAt": "2026-12-22T12:41:39.714Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Celtics-.jpg",
+      "imageCheckedAt": "2026-12-22T12:41:41.470Z"
     }
   }
 }

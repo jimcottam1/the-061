@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:55:12.057Z",
+  "updatedAt": "2026-12-22T12:41:44.356Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -248,7 +248,7 @@
       "end": "2026-12-22T22:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€30",
-      "checkedAt": "2026-12-21T18:55:12.057Z"
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
       "id": "111225",
@@ -259,7 +259,7 @@
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-21T18:55:12.057Z"
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
       "id": "112482",
@@ -269,7 +269,7 @@
       "end": "2026-12-22T19:00:00.000Z",
       "place": "The People's Museum of Limerick, Limerick City",
       "price": "€6.34",
-      "checkedAt": "2026-12-21T18:55:12.057Z"
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
       "id": "112664",
@@ -280,7 +280,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-21T18:55:12.057Z"
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
       "id": "109322",
@@ -291,7 +291,7 @@
       "place": "Limerick City Library",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-21T18:55:12.057Z"
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
       "id": "112400",
@@ -301,17 +301,17 @@
       "end": "2026-12-23T19:00:00.000Z",
       "place": "The People's Museum of Limerick, Limerick City",
       "price": "€6.34",
-      "checkedAt": "2026-12-21T18:55:12.057Z"
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
-      "checkedAt": "2026-12-19T17:32:33.981Z",
       "id": "111842",
       "title": "Bobby Fingers, Live and in Love",
       "url": "https://www.limerick.ie/discover/whats-on/music/bobby-fingers-live-and-in-love",
       "start": "2026-12-23T20:00:00.000Z",
       "end": "2026-12-23T23:00:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€25"
+      "price": "€25",
+      "checkedAt": "2026-12-22T12:41:44.356Z"
     },
     {
       "checkedAt": "2026-12-19T17:32:33.981Z",
