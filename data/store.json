@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-22T16:37:40.213Z",
-    "totalArticles": 34
+    "lastScrape": "2026-12-22T19:53:01.285Z",
+    "totalArticles": 35
   },
   "articles": {
     "6672916": {
@@ -225,18 +225,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-23T15:53:27.126Z"
     },
-    "9362428": {
-      "id": "9362428",
-      "title": "Extra jail time for Limerick man convicted of sexually abusing his daughter and sister-in-law",
-      "link": "https://www.limerickleader.ie/news/crime-courts/extra-jail-time-for-limerick-man-convicted-of-sexually-abusing-his-daughter-9362428",
-      "description": "Christopher O’Mahony received more time in prison after a third victim recently came forward and reported what happened to her in the 1970s",
-      "pubDate": "Sun, 22 Nov 2026 14:15:11 GMT",
-      "author": "Ellie McCarthy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/18/17/56/17181622-library.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageCredit": "Adrian Butler",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-22T17:02:41.673Z"
-    },
     "9363702": {
       "id": "9363702",
       "title": "Cavanaghs launches 10 Days of Giftmas from November 20th to 30th  ",
@@ -344,17 +332,6 @@
       "imageCredit": "FILE PICTURE",
       "source": "limerickleader",
       "scrapedAt": "2026-12-02T11:43:52.434Z"
-    },
-    "9366492": {
-      "id": "9366492",
-      "title": "Health Committee chairman condemns bid to ‘discredit’ Cork hospital chief",
-      "link": "https://www.limerickleader.ie/national/health-committee-chairman-condemns-bid-to-discredit-cork-hospital-chief-9366492",
-      "description": "Taoiseach Micheál Martin is due to meet with the chief executive of the hospital, which is in his Dáil constituency of Cork South-Central.",
-      "pubDate": "Sun, 22 Nov 2026 14:32:36 GMT",
-      "author": "Claudia Savage and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/22/14/cs-d31ce608-639b-4472-87c1-f696f134db3a.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-22T17:02:41.673Z"
     },
     "9366653": {
       "id": "9366653",
@@ -5304,6 +5281,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-17T15:43:51.715Z"
     },
+    "9513496": {
+      "id": "9513496",
+      "title": "The £3 bath time buy that could transform your evening wind-down routine",
+      "link": "https://www.limerickleader.ie/recommended/westlab-bath-salts-magnesium-bath-salts-best-bath-salts-for-relaxation-lavender-sleep-bath-salts-affordable-self-care-products-9513496",
+      "description": "Give your January wellbeing routine a luxurious upgrade without breaking the bank, thanks to these affordable mineral bath salts.",
+      "pubDate": "Tue, 22 Dec 2026 17:00:37 GMT",
+      "author": "Julie Bayley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/14/31/Relaxing-Chamomile-Bergamot-Bath-Salt-Spa.png?width=1200&auto=webp&trim=0%2C346%2C0%2C28",
+      "imageCredit": "Westlab",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T19:52:53.506Z"
+    },
     "9513501": {
       "id": "9513501",
       "title": "Only lifting job cuts threat will halt planned strikes, union tells Aer Lingus",
@@ -5856,45 +5845,50 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-22T16:37:29.246Z"
     },
-    "https://www.limerickpost.ie/?p=363683": {
-      "id": "https://www.limerickpost.ie/?p=363683",
-      "title": "Remembrance Mass to be held for residents and families of St Munchin’s Parish",
-      "link": "https://www.limerickpost.ie/2026/11/22/remembrance-mass-to-be-held-for-residents-and-families-of-st-munchins-parish/",
-      "description": "A SPECIAL remembrance mass will be held this coming Wednesday for late residents and bereaved families of St Munchin’s Parish. The mass will be held from 7pm on the evening of Wednesday November 25 at St Munchin’s Church on Clancy’s Strand in Limerick City. A representative has said that all are welcome to attend. The [&#8230;]\nThe post Remembrance Mass to be held for residents and families of St Munchin&#8217;s Parish appeared first on Limerick Post.",
-      "pubDate": "Sun, 22 Nov 2026 16:30:42 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-22T17:02:41.358Z"
+    "9522807": {
+      "id": "9522807",
+      "title": "Former Limerick football manager takes new hurling role for 2027",
+      "link": "https://www.limerickleader.ie/sport/hurling/former-limerick-football-manager-takes-new-hurling-role-for-2027-9522807",
+      "description": "It is a move to the club game - and a change of code - for the outgoing Limerick senior football manager",
+      "pubDate": "Tue, 22 Dec 2026 17:30:41 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/32/3424624-(3).jpeg?width=1200&auto=webp&trim=0%2C5%2C174%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T19:52:53.506Z"
     },
-    "https://www.limerickpost.ie/?p=363682": {
-      "id": "https://www.limerickpost.ie/?p=363682",
-      "title": "Patchwork paradise coming to Limerick",
-      "link": "https://www.limerickpost.ie/2026/11/22/patchwork-paradise-coming-to-limerick/",
-      "description": "A PRE-Christmas exhibition celebrating patchwork, embroidery, and traditional stitching will take place this coming week, with all of Limerick invited to take part. Supported by the Limerick Creative Ireland Creative Communities Programme, and led by artist Gerardine Cahil, the Giddygoat Patchwork project aims to showcase local makers and Limerick’s rich textile heritage. Gerardine said: &#8220;This [&#8230;]\nThe post Patchwork paradise coming to Limerick appeared first on Limerick Post.",
-      "pubDate": "Sun, 22 Nov 2026 15:00:41 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-22T17:02:41.359Z"
+    "9522969": {
+      "id": "9522969",
+      "title": "‘Extraordinarily positive’ response to Rape Crisis Centre’s WhatsApp service",
+      "link": "https://www.limerickleader.ie/national/extraordinarily-positive-response-to-rape-crisis-centres-whatsapp-service-9522969",
+      "description": "The WhatsApp text support service, launched on Tuesday, is designed to make it easier for people affected by sexual violence to seek help discreetly.",
+      "pubDate": "Tue, 22 Dec 2026 16:40:45 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/cs-c45cfb8b-8406-4729-8fa7-74ae4dd638ce.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T19:52:53.506Z"
     },
-    "https://www.limerickpost.ie/?p=363858": {
-      "id": "https://www.limerickpost.ie/?p=363858",
-      "title": "LIMERICK IN PHOTOS: Christmas crackers as crowds turn out for light ceremony in city",
-      "link": "https://www.limerickpost.ie/2026/11/22/limerick-in-photos-christmas-crackers-as-crowds-turn-out-for-light-ceremony-in-city/",
-      "description": "THOUSANDS gathered in Limerick City on a chilly Saturday evening to see Light Up Limerick 2026 officially launch the Christmas season in spectacular fashion, transforming the city into a vibrant festive destination and marking the beginning of a packed programme of Christmas events. Families, friends, and visitors lined O&#8217;Connell Street to enjoy a magical celebration [&#8230;]\nThe post LIMERICK IN PHOTOS: Christmas crackers as crowds turn out for light ceremony in city appeared first on Limerick Post.",
-      "pubDate": "Sun, 22 Nov 2026 14:15:52 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-22T17:02:41.359Z"
+    "9523046": {
+      "id": "9523046",
+      "title": "PICTURES: Community Safety Day in Limerick town",
+      "link": "https://www.limerickleader.ie/community/pictures-community-safety-day-in-limerick-town-9523046",
+      "description": "Gardai, firefighters, schools and many organisations attend the day in West Limerick organised by Foróige",
+      "pubDate": "Tue, 22 Dec 2026 18:00:19 GMT",
+      "author": "Donal O'Regan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/17/-cd6f2864.jpeg?width=1200&auto=webp&trim=0%2C391%2C0%2C390",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T19:52:53.506Z"
     },
-    "https://www.limerickpost.ie/?p=363680": {
-      "id": "https://www.limerickpost.ie/?p=363680",
-      "title": "Lawlink – Shop’s wheelie bin hit my car during a big storm, can I make a claim?",
-      "link": "https://www.limerickpost.ie/2026/11/22/lawlink-shops-wheelie-bin-hit-my-car-during-a-big-storm-can-i-make-a-claim/",
-      "description": "Q. I travel to work early every morning. Recently, during a particularly windy spell, I was coming down a street when a wheelie bin rolled into the road. There was a big collision, but to be honest I was just anxious to get to work – so I pushed the bin back and went on [&#8230;]\nThe post Lawlink – Shop’s wheelie bin hit my car during a big storm, can I make a claim? appeared first on Limerick Post.",
-      "pubDate": "Sun, 22 Nov 2026 13:30:48 +0000",
-      "author": "Alex O'Neill",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-22T17:02:41.359Z"
+    "9523234": {
+      "id": "9523234",
+      "title": "President to ‘consider the views’ of Council of State",
+      "link": "https://www.limerickleader.ie/national/president-to-consider-the-views-of-council-of-state-9523234",
+      "description": "Catherine Connolly convened the Council of State on Tuesday to examine the constitutionality of the Defence (Amendment) Bill 2026.",
+      "pubDate": "Tue, 22 Dec 2026 19:26:19 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/19/cs-ceb50935-0ba1-4203-b6a0-5e94869d7227.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-22T19:52:53.506Z"
     },
     "https://www.limerickpost.ie/?p=363701": {
       "id": "https://www.limerickpost.ie/?p=363701",
@@ -9825,6 +9819,36 @@
       "author": "Bernie English",
       "source": "limerickpost",
       "scrapedAt": "2026-12-22T16:37:28.674Z"
+    },
+    "https://www.limerickpost.ie/?p=365868": {
+      "id": "https://www.limerickpost.ie/?p=365868",
+      "title": "Man with ‘history of violence’ jailed for hijacking and attack of elderly man",
+      "link": "https://www.limerickpost.ie/2026/12/22/man-with-history-of-violence-jailed-for-hijacking-and-attack-of-elderly-man/",
+      "description": "A MAN who helped a woman beat and rob an elderly man while they hijacked his jeep was jailed for five years with the final 12 months suspended. Michael Kirby (42), of Hyde Road, Limerick, pleaded guilty before Limerick Circuit Criminal Court to stealing the 77-year old man’s vehicle. The hijacking occurred as the victim’s [&#8230;]\nThe post Man with ‘history of violence’ jailed for hijacking and attack of elderly man appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 19:30:28 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T19:52:53.133Z"
+    },
+    "https://www.limerickpost.ie/?p=365760": {
+      "id": "https://www.limerickpost.ie/?p=365760",
+      "title": "Limerick short film ‘The Debt Collector’s Son’ selected for Irish Online Film Festival",
+      "link": "https://www.limerickpost.ie/2026/12/22/limerick-short-film-the-debt-collectors-son-selected-for-irish-online-film-festival/",
+      "description": "A Limerick short film with an entirely local cast and crew will be available to stream as part of the first Irish Online Film Festival. ‘The Debt Collector’s Son’ follows a hardened debt collector who brings his son on a collection run in the hope of making a man of him. Writer and director Jonty [&#8230;]\nThe post Limerick short film ‘The Debt Collector’s Son’ selected for Irish Online Film Festival appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 18:20:02 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T19:52:53.134Z"
+    },
+    "https://www.limerickpost.ie/?p=365745": {
+      "id": "https://www.limerickpost.ie/?p=365745",
+      "title": "Pat’s plan to attempt gruelling world yacht race again after boat struck by mechanical failure",
+      "link": "https://www.limerickpost.ie/2026/12/22/pats-plan-to-attempt-gruelling-world-yacht-race-again-after-boat-struck-by-mechanical-failure/",
+      "description": "A LIMERICK grandfather forced to retire from a gruelling solo global ocean race said he will attempt it again when it is scheduled in 2030. 70-year-old Pat Lawless has just returned home after his second attempt to sail unassisted around the world abruptly ended when his boat experienced a mechanical failure in the south Atlantic [&#8230;]\nThe post Pat’s plan to attempt gruelling world yacht race again after boat struck by mechanical failure appeared first on Limerick Post.",
+      "pubDate": "Tue, 22 Dec 2026 18:00:01 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-22T19:52:53.134Z"
     }
   },
   "rewritten": {
@@ -10120,11 +10144,6 @@
       "duplicateOf": "9350226",
       "rewrittenAt": "2026-11-23T16:04:41.147Z"
     },
-    "9362428": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=363716",
-      "rewrittenAt": "2026-11-22T17:03:22.444Z"
-    },
     "9363702": {
       "headline": "Cavanaghs Introduces Ten Days of Giftmas Promotions for 271 Vehicles",
       "summary": "Cavanaghs is running its 10 Days of Giftmas promotion from November 20th to 30th with offers on Ford and BYD in Charleville and Suzuki in Mallow for customers planning a move to a new 271 vehicle.",
@@ -10277,11 +10296,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/02/12/35/Screenshot-2026-09-02-133936.png?width=1200&auto=webp&trim=0%2C0%2C0%2C109",
       "imageCredit": "FILE PICTURE",
       "rewrittenAt": "2026-12-02T11:46:31.538Z"
-    },
-    "9366492": {
-      "skipped": true,
-      "duplicateOf": "9362315",
-      "rewrittenAt": "2026-11-22T17:03:22.444Z"
     },
     "9366653": {
       "headline": "West Limerick Farmers Face Emotional and Financial Toll From Bovine TB Rise",
@@ -16275,6 +16289,23 @@
       "duplicateOf": "9511314",
       "rewrittenAt": "2026-12-17T15:44:54.899Z"
     },
+    "9513496": {
+      "headline": "Affordable Mineral Bath Salts Offered as January Wellbeing Upgrade",
+      "summary": "A £3 mineral bath salt product has been highlighted as an affordable way to upgrade January wellbeing routines.",
+      "story": "Published by the Limerick Leader on December 22, 2026, the article outlines how these inexpensive bath salts can enhance an evening wind-down routine without a high cost.",
+      "localAngle": "The Limerick Leader reported on the £3 bath product for readers looking to upgrade their January wellbeing routine.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "The £3 bath time buy that could transform your evening wind-down routine",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/westlab-bath-salts-magnesium-bath-salts-best-bath-salts-for-relaxation-lavender-sleep-bath-salts-affordable-self-care-products-9513496",
+      "publishedAt": "Tue, 22 Dec 2026 17:00:37 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/14/31/Relaxing-Chamomile-Bergamot-Bath-Salt-Spa.png?width=1200&auto=webp&trim=0%2C346%2C0%2C28",
+      "imageCredit": "Westlab",
+      "rewrittenAt": "2026-12-22T19:55:03.447Z"
+    },
     "9513501": {
       "skipped": true,
       "duplicateOf": "9512445",
@@ -16921,58 +16952,59 @@
       "duplicateOf": "9520105",
       "rewrittenAt": "2026-12-22T16:38:16.991Z"
     },
-    "https://www.limerickpost.ie/?p=363858": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=363774",
-      "rewrittenAt": "2026-11-22T17:03:22.444Z"
-    },
-    "https://www.limerickpost.ie/?p=363683": {
-      "headline": "St Munchin’s Church to host remembrance mass for local families",
-      "summary": "A special service will take place at St Munchin’s Church on Clancy’s Strand this Wednesday, November 25, at 7pm to remember late residents and support bereaved families in the parish.",
-      "story": "St Munchin’s Church on Clancy’s Strand will host a special remembrance mass this coming Wednesday, November 25, starting at 7pm.\n\nThe service is dedicated to honoring beloved late members of St Munchin’s Parish and local residents who have passed away. Organisers have designed the evening to provide a welcoming space for bereaved families to unite in commemoration and shared bereavement.\n\nA representative for the parish has confirmed that all members of the public are welcome to attend the Wednesday evening service in Limerick City.",
-      "localAngle": "The remembrance mass provides a local gathering space for families in St Munchin’s Parish and Limerick City to commemorate deceased loved ones.",
-      "section": "News",
-      "importance": 2,
+    "9522807": {
+      "headline": "Ex-Limerick football boss switches to club hurling for 2027",
+      "summary": "The outgoing Limerick senior football manager is moving to a club hurling role for the 2027 season.",
+      "story": "The former Limerick senior football manager is making a change of code by moving to the club game for a new hurling role in 2027.",
+      "localAngle": "The story involves the outgoing senior football manager of the Limerick county team.",
+      "section": "Sport",
+      "importance": 3,
       "positivity": 3,
-      "originalTitle": "Remembrance Mass to be held for residents and families of St Munchin’s Parish",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/22/remembrance-mass-to-be-held-for-residents-and-families-of-st-munchins-parish/",
-      "publishedAt": "Sun, 22 Nov 2026 16:30:42 +0000",
-      "rewrittenAt": "2026-11-22T17:03:30.271Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/04/candle-rip-death-stock-paolo-nicolello-KY6NHtBWJB8-unsplash.jpg",
-      "imageCheckedAt": "2026-11-22T17:03:55.821Z"
+      "brief": true,
+      "originalTitle": "Former Limerick football manager takes new hurling role for 2027",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/former-limerick-football-manager-takes-new-hurling-role-for-2027-9522807",
+      "publishedAt": "Tue, 22 Dec 2026 17:30:41 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/32/3424624-(3).jpeg?width=1200&auto=webp&trim=0%2C5%2C174%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "rewrittenAt": "2026-12-22T19:54:49.178Z"
     },
-    "https://www.limerickpost.ie/?p=363682": {
-      "headline": "Giddygoat Patchwork exhibition and free workshops open at Ellen Street",
-      "summary": "A pre-Christmas exhibition celebrating Limerick's textile heritage opens at 14 Ellen Street this week, accompanied by free workshops led by artist Gerardine Cahil.",
-      "story": "A new pre-Christmas exhibition celebrating patchwork, embroidery, and traditional stitching opens this week at 14 Ellen Street in Limerick City, running from November 24 to 28. \n\nLed by artist Gerardine Cahil and supported by the Limerick Creative Ireland Creative Communities Programme, the Giddygoat Patchwork project showcases local makers and the city's textile heritage. \"This project celebrates the creativity of participants while helping to preserve traditional skills that have been passed from generation to generation,\" Ms Cahil said.\n\nIn addition to the exhibition, a series of free workshops will take place on November 24, 25, 26, and 28. Participants can learn to make mini Christmas tree wallhangings, baubles, table runners, and bobbin rolls. \n\nPlaces for the workshops are limited, and booking is recommended through limerick.ie.",
-      "localAngle": "The exhibition at Ellen Street celebrates Limerick's rich textile heritage and showcases local makers with support from the local Creative Ireland programme.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Patchwork paradise coming to Limerick",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/22/patchwork-paradise-coming-to-limerick/",
-      "publishedAt": "Sun, 22 Nov 2026 15:00:41 +0000",
-      "rewrittenAt": "2026-11-22T17:03:40.970Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Patchwork-paradise.jpg",
-      "imageCheckedAt": "2026-11-22T17:03:56.278Z"
-    },
-    "https://www.limerickpost.ie/?p=363680": {
-      "headline": "Limerick motorist facing car repairs after collision with runaway shop bin",
-      "summary": "A Limerick commuter whose car was severely damaged by a runaway wheelie bin during a recent windstorm has been advised on how to pursue compensation from the local business.",
-      "story": "A local commuter traveling to work early one morning during a recent high-wind spell collided with a wheelie bin that had rolled into the street. In a hurry to reach work, the driver simply pushed the bin back and continued on their journey, only for the car to break down later that day and require towing due to substantial suspension and bodywork damage.\n\nWith the car off the road and subsequent unpaid days off work, the motorist identified the local shop whose name was on the bin. Legal guidance indicates that property owners have a positive duty to ensure items on their land do not encroach on the public roadway, and can be strictly liable for resulting damage if the bin came directly from their property rather than a refuse company.\n\nAffected drivers are advised to retain photographs of the bin and vehicle, secure a formal written repair estimate, and check the area for CCTV footage. While some parties may attempt to defend such claims using an \"act of god\" argument due to the weather, legal experts note that this defense typically requires a once-in-a-generation storm rather than merely exceptionally bad weather.",
-      "localAngle": "The advice addresses local commuter liabilities following stormy weather on Limerick streets.",
+    "9522969": {
+      "headline": "Rape Crisis Centre WhatsApp service receives major positive response",
+      "summary": "A newly launched WhatsApp text support service aims to help those affected by sexual violence seek help discreetly.",
+      "story": "The WhatsApp text support service was launched on Tuesday to make it easier for people affected by sexual violence to seek help discreetly, receiving an extraordinarily positive response.",
+      "localAngle": "This service directly impacts people in the 061 area affected by sexual violence.",
       "section": "News",
       "importance": 3,
-      "positivity": 2,
-      "originalTitle": "Lawlink – Shop’s wheelie bin hit my car during a big storm, can I make a claim?",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/22/lawlink-shops-wheelie-bin-hit-my-car-during-a-big-storm-can-i-make-a-claim/",
-      "publishedAt": "Sun, 22 Nov 2026 13:30:48 +0000",
-      "rewrittenAt": "2026-11-22T17:03:55.399Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2020/08/390390-PCBKBA-658-scaled.jpg",
-      "imageCheckedAt": "2026-11-22T17:03:56.494Z"
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "‘Extraordinarily positive’ response to Rape Crisis Centre’s WhatsApp service",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/extraordinarily-positive-response-to-rape-crisis-centres-whatsapp-service-9522969",
+      "publishedAt": "Tue, 22 Dec 2026 16:40:45 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/cs-c45cfb8b-8406-4729-8fa7-74ae4dd638ce.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-22T19:55:40.098Z"
+    },
+    "9523046": {
+      "headline": "West Limerick Community Safety Day Brings Together Local Groups",
+      "summary": "Foróige recently organized a community safety event in a West Limerick town, attended by local schools, Gardaí, firefighters, and numerous organizations.",
+      "story": "Gardai, firefighters, schools, and various organizations attended the West Limerick event organized by Foróige. Photographs from the gathering have been published by the Limerick Leader.",
+      "localAngle": "The event took place in a West Limerick town and involved local emergency services, schools, and community organizations.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Community Safety Day in Limerick town",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/pictures-community-safety-day-in-limerick-town-9523046",
+      "publishedAt": "Tue, 22 Dec 2026 18:00:19 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/17/-cd6f2864.jpeg?width=1200&auto=webp&trim=0%2C391%2C0%2C390",
+      "rewrittenAt": "2026-12-22T19:54:02.730Z"
+    },
+    "9523234": {
+      "skipped": true,
+      "duplicateOf": "9520105",
+      "rewrittenAt": "2026-12-22T19:53:33.557Z"
     },
     "https://limerickvoice.com/?p=53968": {
       "skipped": true,
@@ -22558,6 +22590,54 @@
       "rewrittenAt": "2026-12-22T16:40:21.081Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/06/SNNGroup_Sustainability-Report-2025.jpg",
       "imageCheckedAt": "2026-12-22T16:40:22.548Z"
+    },
+    "https://www.limerickpost.ie/?p=365868": {
+      "headline": "Hyde Road Man Jailed for Four Years Over St Alphonsus Street Jeep Hijacking",
+      "summary": "Michael Kirby has been sentenced to five years with the final 12 months suspended for his role in a violent hijacking and robbery of a 77-year-old man on St Alphonsus Street in Limerick City.",
+      "story": "A 42-year-old Limerick man with a significant history of violence has been jailed for his part in the terrifying hijacking and beating of an elderly driver in the city centre. Michael Kirby, of Hyde Road, pleaded guilty at Limerick Circuit Criminal Court to stealing the 77-year-old victim's jeep on March 9, 2025.\n\nThe incident unfolded when the victim's vehicle slowed in traffic at St Alphonsus Street. Kirby opened the rear passenger door and sat inside, while his accomplice, Mandy Milstein, jumped into the front passenger seat, put the driver in a headlock, and attacked him. Both assailants struck the victim as Ms Milstein stole his phone. When the driver escaped onto the street with his keys, he was pursued, knocked to the ground, and attacked again before Ms Milstein drove off in the jeep.\n\nJudge Colin Daly described the incident as a \"shameful and disgusting\" crime that left the victim with lasting psychological trauma. The judge noted Kirby's extensive criminal history—which includes convictions for assault causing serious harm, robbery, and burglary—and described him as a recidivist offender who had been in trouble since the age of 15. \n\nTaking into account Kirby's guilty plea, expressions of remorse, claims of being drug-free, and the fact that he was in a toxic relationship with Milstein at the time, Judge Daly sentenced him to five years in prison with the final 12 months suspended. The sentence was back-dated to March 9, 2025, and includes a 12-month post-release probation supervision order and a seven-year driving ban. Ms Milstein was previously sentenced to five years with the final 12 months suspended last Christmas.",
+      "localAngle": "The violent hijacking took place in broad daylight on St Alphonsus Street in Limerick City, involving local defendants.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "Man with ‘history of violence’ jailed for hijacking and attack of elderly man",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/man-with-history-of-violence-jailed-for-hijacking-and-attack-of-elderly-man/",
+      "publishedAt": "Tue, 22 Dec 2026 19:30:28 +0000",
+      "rewrittenAt": "2026-12-22T19:53:40.821Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2017/04/michael-kirby.jpg",
+      "imageCheckedAt": "2026-12-22T19:55:40.649Z"
+    },
+    "https://www.limerickpost.ie/?p=365760": {
+      "headline": "Limerick short film 'The Debt Collector's Son' selected for Irish Online Film Festival",
+      "summary": "A locally-made short film featuring an all-Limerick cast and crew is now available to stream as part of the inaugural Irish Online Film Festival. Written and directed by Jonty Ross, the production was originally created during his studies at the College of FET, Mulgrave Street Campus.",
+      "story": "A Limerick-made short film featuring an entirely local cast and crew has been selected for the inaugural Irish Online Film Festival, where it is now available to stream.\n\n'The Debt Collector's Son' follows a hardened debt collector who takes his son along on a collection run in an attempt to make a man of him. Writer and director Jonty Ross produced the project last year as part of his coursework at the College of FET, Mulgrave Street Campus. The local production features performances from actors Dean Panter, Lonan Ross, Mary T Lynch, Philip Wright, Kevin Darcy, and Glenn Keating.\n\nMr Ross, who is now studying Film and Digital Design at the University of Galway, admitted he had to double-check the acceptance email when it arrived. \"When we first made the film last year, I never could have predicted anything like this,\" he said. \"The film has done so much better than I expected it would, and we even managed to get an award or two on the festival circuit.\"\n\nCrediting the collaborative effort behind the project, Mr Ross added: \"None of this would have been possible without the incredible cast and crew we had and without the College of FET supporting the production from the beginning till the very end.\" The short film can now be viewed on the official festival page.",
+      "localAngle": "The short film was made entirely by a Limerick cast and crew and originated from a local education campus.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick short film ‘The Debt Collector’s Son’ selected for Irish Online Film Festival",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/limerick-short-film-the-debt-collectors-son-selected-for-irish-online-film-festival/",
+      "publishedAt": "Tue, 22 Dec 2026 18:20:02 +0000",
+      "rewrittenAt": "2026-12-22T19:53:50.531Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/debt-collectors-IMG_2105.jpeg",
+      "imageCheckedAt": "2026-12-22T19:55:41.294Z"
+    },
+    "https://www.limerickpost.ie/?p=365745": {
+      "headline": "Limerick sailor Pat Lawless vows to race around the world again in 2030",
+      "summary": "Corbally native Pat Lawless has returned home after mechanical failure forced him to retire from the Golden Globe Race in the south Atlantic. Despite the setback, the 70-year-old plans to attempt the unassisted solo global voyage again when it runs in 2030.",
+      "story": "Limerick sailor Pat Lawless has confirmed he will attempt the gruelling Golden Globe Race again in 2030, following the premature end of his second global voyage due to mechanical failure.\n\nThe 70-year-old Corbally man, who lives in Ballyferriter, County Kerry, was sailing in second place roughly 2,000 nautical miles west of Cape Town when issues struck his yacht, Silvermines Hydro. Operating without modern technology, Lawless made the decision to turn north to save his mast, ultimately docking in Fuerteventura in late November before returning to Ireland.\n\n\"The fact that I was doing so well has made it harder, because my aim was to sail around the world, I wasn’t racing so I was very surprised to find out I was in second place,\" Lawless said. His previous attempt in 2022 was similarly halted by self-steering failures west of Cape Town.\n\nAlongside his sailing campaign, Lawless has been raising funds for Parkinson’s Ireland following his wife Rita’s diagnosis in 2022. He plans to sail back to the Canary Islands in the spring to retrieve his boat once repairs are completed.",
+      "localAngle": "Pat Lawless is a native of Corbally in Limerick, where his campaign has drawn strong local support including sponsorship from Silvermines Hydro.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Pat’s plan to attempt gruelling world yacht race again after boat struck by mechanical failure",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/22/pats-plan-to-attempt-gruelling-world-yacht-race-again-after-boat-struck-by-mechanical-failure/",
+      "publishedAt": "Tue, 22 Dec 2026 18:00:01 +0000",
+      "rewrittenAt": "2026-12-22T19:54:42.696Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/09/KRB-03-08-2026-Pat-Lawless-GGR-1057.jpg",
+      "imageCheckedAt": "2026-12-22T19:55:41.683Z"
     }
   }
 }
