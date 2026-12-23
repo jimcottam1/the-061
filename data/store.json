@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-23T16:28:25.490Z",
-    "totalArticles": 41
+    "lastScrape": "2026-12-23T19:31:46.222Z",
+    "totalArticles": 39
   },
   "articles": {
     "6672916": {
@@ -95,6 +95,18 @@
       "imageCredit": "Adrian Butler",
       "source": "limerickleader",
       "scrapedAt": "2026-11-25T19:06:52.302Z"
+    },
+    "9351299": {
+      "id": "9351299",
+      "title": "Shark CryoGlow Clinic review: LED face mask introduces first-of-its-kind therapy for tired eyes ",
+      "link": "https://www.limerickleader.ie/recommended/shark-cryoglow-clinic-shark-led-face-mask-review-shark-cryoglow-face-mask-hot-and-cold-eye-therapy-anti-ageing-led-face-mask-review-9524016",
+      "description": "It looks like something from a sci-fi film, but Shark's £380 LED face mask has some seriously clever technology behind it, including an innovative hot and cold treatment designed to give tired-looking eyes a new lease of life.",
+      "pubDate": "Wed, 23 Dec 2026 19:00:01 GMT",
+      "author": "Julie Bayley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/15/31/Shark-CryoGlow-Face-and-Body-Set-2.png?width=1200&auto=webp&trim=0%2C232%2C0%2C29",
+      "imageCredit": "Shark Beauty",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-23T19:31:34.582Z"
     },
     "9354120": {
       "id": "9354120",
@@ -5868,6 +5880,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-23T16:28:14.298Z"
     },
+    "9524349": {
+      "id": "9524349",
+      "title": "Oh no! You won’t like the UCH panto in Limerick - oh yes, you will!!",
+      "link": "https://www.limerickleader.ie/news/oh-no-you-wont-like-the-uch-panto-in-limerick-oh-yes-you-will-9524349",
+      "description": "The Specsavers University Concert Hall panto in Limerick is Jack and the Beanstalk and it brings hilarity, family entertainment and fun for people of all ages. It runs until January 10, 2027.",
+      "pubDate": "Wed, 23 Dec 2026 17:00:20 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/14/13/UCH-Panto-26-2.jpeg?width=1200&auto=webp&trim=0%2C6%2C125%2C0",
+      "imageCredit": "ARTHUR ELLIS",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-23T19:31:34.582Z"
+    },
     "9524501": {
       "id": "9524501",
       "title": "Munster Hurling Championship fixture details confirmed for Limerick",
@@ -5914,6 +5938,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/16/cs-c155f078-4d4c-4ee5-9660-403f3ca33321.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-23T16:28:14.298Z"
+    },
+    "9525668": {
+      "id": "9525668",
+      "title": "Cash, drugs and weapons seized in Limerick as part of a major garda operation",
+      "link": "https://www.limerickleader.ie/news/crime-courts/cash-drugs-and-weapons-seized-in-limerick-as-part-of-a-major-garda-operation-9525668",
+      "description": "Large quantities of cash, drugs, a replica firearm and weapons all seized as part of a major garda operation in Rathkeale, Newcastle West and Dromcollogher in Limerick",
+      "pubDate": "Wed, 23 Dec 2026 19:09:43 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/19/00/Image-of-the-Seizure.jpeg?width=1200&auto=webp&trim=804%2C6%2C0%2C0",
+      "imageCredit": "An Garda Síochána",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-23T19:31:34.582Z"
     },
     "https://www.limerickpost.ie/?p=363736": {
       "id": "https://www.limerickpost.ie/?p=363736",
@@ -9904,6 +9940,36 @@
       "author": "Eric Fitzgerald",
       "source": "limerickpost",
       "scrapedAt": "2026-12-23T16:28:13.599Z"
+    },
+    "https://www.limerickpost.ie/?p=365812": {
+      "id": "https://www.limerickpost.ie/?p=365812",
+      "title": "Questions raised about environmental and health impacts of industrial blaze",
+      "link": "https://www.limerickpost.ie/2026/12/23/questions-raised-about-environmental-and-health-impacts-of-industrial-blaze/",
+      "description": "GREEN Party councillor Seán Hartigan called on Limerick Council to commission a full investigation into the recent fire at United Metals Recycling at Eastway Business Park. Cllr Hartigan demanded answers on the environmental and health impacts of the blaze at the metal recycling facility and for all relevant monitoring data to be published. He also [&#8230;]\nThe post Questions raised about environmental and health impacts of industrial blaze appeared first on Limerick Post.",
+      "pubDate": "Wed, 23 Dec 2026 19:30:20 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-23T19:31:34.118Z"
+    },
+    "https://www.limerickpost.ie/?p=365803": {
+      "id": "https://www.limerickpost.ie/?p=365803",
+      "title": "Communities honoured at burial grounds awards",
+      "link": "https://www.limerickpost.ie/2026/12/23/communities-honoured-at-burial-grounds-awards/",
+      "description": "KNOCKLONG and Dromkeen burial grounds took top honours at the 17th annual Limerick Burial Grounds Awards, held in Dromcollogher. The annual awards recognise the efforts of volunteers and community groups in maintaining and preserving burial grounds across Limerick, with this year’s winners sharing a prize fund of €21,000. Knocklong was named overall winner in the [&#8230;]\nThe post Communities honoured at burial grounds awards appeared first on Limerick Post.",
+      "pubDate": "Wed, 23 Dec 2026 18:00:55 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-23T19:31:34.118Z"
+    },
+    "https://www.limerickpost.ie/?p=365801": {
+      "id": "https://www.limerickpost.ie/?p=365801",
+      "title": "€16million research funding for Limerick third-level",
+      "link": "https://www.limerickpost.ie/2026/12/23/e16million-research-funding-for-limerick-third-level/",
+      "description": "MORE than €16m in research funding for University of Limerick, Technological University of the Shannon, and Mary Immaculate College was announced by Further and Higher Education Minister James Lawless. UL was awarded almost €9.5m which, subject to contract finalisation between the Higher Education Authority and the university, will be used to upgrade a range of [&#8230;]\nThe post €16million research funding for Limerick third-level appeared first on Limerick Post.",
+      "pubDate": "Wed, 23 Dec 2026 16:30:02 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-23T19:31:34.118Z"
     }
   },
   "rewritten": {
@@ -10038,6 +10104,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/06/12/23/Limerick-Courthouse-Mulgrave-Street.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageCredit": "Adrian Butler",
       "rewrittenAt": "2026-11-25T19:08:24.884Z"
+    },
+    "9351299": {
+      "headline": "Shark Releases £380 LED Face Mask Featuring New Eye Treatment Technology",
+      "summary": "Shark has introduced a £380 LED face mask featuring an innovative hot and cold treatment designed for tired-looking eyes.",
+      "story": "Resembling something from a sci-fi film, the device utilizes clever technology alongside its unique hot and cold treatment to give tired eyes a new lease of life.",
+      "localAngle": "Local readers can find the full review of the new tech product via the Limerick Leader.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Shark CryoGlow Clinic review: LED face mask introduces first-of-its-kind therapy for tired eyes ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/shark-cryoglow-clinic-shark-led-face-mask-review-shark-cryoglow-face-mask-hot-and-cold-eye-therapy-anti-ageing-led-face-mask-review-9524016",
+      "publishedAt": "Wed, 23 Dec 2026 19:00:01 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/15/31/Shark-CryoGlow-Face-and-Body-Set-2.png?width=1200&auto=webp&trim=0%2C232%2C0%2C29",
+      "imageCredit": "Shark Beauty",
+      "rewrittenAt": "2026-12-23T19:32:42.779Z"
     },
     "9354120": {
       "headline": "Limerick Mental Health Service Reaches 1,000 Incidents Milestone",
@@ -17079,6 +17162,11 @@
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-12-23T16:30:51.968Z"
     },
+    "9524349": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365683",
+      "rewrittenAt": "2026-12-23T19:32:13.270Z"
+    },
     "9524501": {
       "headline": "Limerick to face Cork at home in Munster hurling opener",
       "summary": "Munster Hurling Championship fixture details have been confirmed, with John Kiely's side starting their title defence at the TUS Gaelic Grounds.",
@@ -17134,6 +17222,23 @@
       "skipped": true,
       "duplicateOf": "9520105",
       "rewrittenAt": "2026-12-23T16:29:13.286Z"
+    },
+    "9525668": {
+      "headline": "Gardaí Seize Cash, Drugs, and Weapons in Co. Limerick Operations",
+      "summary": "A major garda operation across three Limerick locations has resulted in the seizure of cash, drugs, a replica firearm, and other weapons.",
+      "story": "Large quantities of cash, drugs, a replica firearm and weapons were seized during a major garda operation in Rathkeale, Newcastle West and Dromcollogher.",
+      "localAngle": "The Garda operation took place across multiple locations within County Limerick, specifically Rathkeale, Newcastle West, and Dromcollogher.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Cash, drugs and weapons seized in Limerick as part of a major garda operation",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/cash-drugs-and-weapons-seized-in-limerick-as-part-of-a-major-garda-operation-9525668",
+      "publishedAt": "Wed, 23 Dec 2026 19:09:43 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/19/00/Image-of-the-Seizure.jpeg?width=1200&auto=webp&trim=804%2C6%2C0%2C0",
+      "imageCredit": "An Garda Síochána",
+      "rewrittenAt": "2026-12-23T19:32:30.971Z"
     },
     "https://www.limerickpost.ie/?p=364088": {
       "skipped": true,
@@ -22863,6 +22968,54 @@
       "rewrittenAt": "2026-12-23T16:30:38.851Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Best-of-Limrock-image.jpg",
       "imageCheckedAt": "2026-12-23T16:31:59.443Z"
+    },
+    "https://www.limerickpost.ie/?p=365812": {
+      "headline": "Green Party Calls for Full Investigation After Fourth Fire at United Metals Recycling",
+      "summary": "Limerick City East councillor Seán Hartigan is demanding a full investigation and the publication of monitoring data following a major fire at the Eastway Business Park facility, which marked the fourth blaze at the site in recent years.",
+      "story": "Green Party councillor Seán Hartigan has called on Limerick City and County Council to launch a full investigation into the recent industrial fire at United Metals Recycling in the Eastway Business Park. Cllr Hartigan is demanding answers regarding the health and environmental impacts of the blaze, alongside the publication of all relevant monitoring data and a long-term action plan for local communities.\n\nHighlighting that emergency services from five different Limerick fire stations were required to bring the incident under control, Cllr Hartigan questioned what impact the deployment had on fire cover across the rest of the city. He also raised concerns about Council updates noting that site restrictions made the fire difficult to tackle, asking whether these hazards were known following previous incidents at the location.\n\nResidents and workers in the surrounding area were previously advised to stay indoors and keep windows closed during the emergency. Cllr Hartigan stressed that the local community now deserves clear answers regarding smoke composition, potential soil or water contamination, and any longer-term health risks.\n\nIn response, Limerick City and County Council confirmed that ongoing investigations into the cause and circumstances of the fire are underway. The local authority stated that, as the permitting authority, it will conduct a comprehensive review examining contributing factors, site measures, and the overall emergency response before determining if additional permit conditions or operational changes are required.",
+      "localAngle": "The story directly impacts residents and businesses in Limerick's Eastway Business Park area, as well as city-wide emergency service resources.",
+      "section": "Council",
+      "importance": 4,
+      "positivity": 2,
+      "originalTitle": "Questions raised about environmental and health impacts of industrial blaze",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/23/questions-raised-about-environmental-and-health-impacts-of-industrial-blaze/",
+      "publishedAt": "Wed, 23 Dec 2026 19:30:20 +0000",
+      "rewrittenAt": "2026-12-23T19:32:21.923Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/04/Sean-Hartigan.jpg",
+      "imageCheckedAt": "2026-12-23T19:33:35.810Z"
+    },
+    "https://www.limerickpost.ie/?p=365803": {
+      "headline": "Knocklong and Dromkeen Take Top Prizes at Limerick Burial Grounds Awards",
+      "summary": "Knocklong and Dromkeen took top honours and €1,500 each at the 17th annual Limerick Burial Grounds Awards in Dromcollogher, sharing in a total prize fund of €21,000.",
+      "story": "Knocklong and Dromkeen burial grounds claimed the highest accolades at the 17th annual Limerick Burial Grounds Awards, held recently in Dromcollogher. Knocklong was named the overall winner in the modern category, while Dromkeen took the top prize in the ancient category. Each received €1,500 from a total shared prize fund of €21,000 designed to support community groups and volunteers maintaining local graveyards.\n\nIn addition to the main winners, Auglish Burial Ground in Feohanagh was awarded a special Judges’ Choice Award for its natural integration of older and modern cemetery sections. A total of 22 district winners across both modern and ancient categories were also recognised for their upkeep efforts, including sites in Mungret, Banogue, Doon, Templeglantine, Knockpatrick, and Oola.\n\nCouncil Príomh Chomhairleoir Cllr Tom Ruddle praised the volunteers at the ceremony, noting the role burial grounds play in local history and remembrance. Alongside the awards, Limerick Council allocated €198,000 this year through grant schemes for ongoing maintenance and development.\n\nNotable projects progressed across the county in 2026 include planning for a new burial ground at Knockbrack in Abbeyfeale featuring columbarium walls and parking. Additional columbarium walls were installed in Adare, Castlemungret, and Kilmurry, alongside ongoing conservation work at historic graveyards in Galbally, Ballingaddy, and Kilbreedy East.",
+      "localAngle": "The annual awards celebrate local volunteer efforts in maintaining burial grounds across communities throughout County Limerick.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Communities honoured at burial grounds awards",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/23/communities-honoured-at-burial-grounds-awards/",
+      "publishedAt": "Wed, 23 Dec 2026 18:00:55 +0000",
+      "rewrittenAt": "2026-12-23T19:33:23.923Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Chambers-Ireland-Award-Wins-1.jpeg",
+      "imageCheckedAt": "2026-12-23T19:33:36.588Z"
+    },
+    "https://www.limerickpost.ie/?p=365801": {
+      "headline": "Limerick Third-Level Institutions Secure €16 Million in Government Research Funding",
+      "summary": "University of Limerick, TUS, and Mary Immaculate College have been awarded a combined €16 million under the national INSPIRE Programme. The funding will upgrade research equipment, including water-testing technology and sustainable building labs.",
+      "story": "Three Limerick higher education institutions have secured a combined €16 million in research funding announced by Further and Higher Education Minister James Lawless.\n\nUnder the funding package, the University of Limerick has been awarded nearly €9.5 million. Subject to contract finalisation with the Higher Education Authority, UL will use the investment to upgrade core equipment, including a new research platform designed to detect harmful substances in water at very low levels.\n\nMeanwhile, the Technological University of the Shannon (TUS) has received €3.8 million to fund major infrastructure improvements, such as a sustainable building materials lab aimed at training students in green construction techniques. Mary Immaculate College (MIC) has been allocated €2.8 million to invest in essential research equipment in line with its strategic goals.\n\nThe local awards form part of a broader €150 million government investment in higher education infrastructure and talent across Ireland. The funding marks the first major rollout under the €750 million INSPIRE Programme, benefiting 18 institutions nationwide.\n\nMinister Lawless said that the investment ensures researchers and students have access to world-class facilities to tackle real-world challenges.",
+      "localAngle": "The funding directly benefits UL, TUS, and MIC, upgrading local research facilities and educational resources in Limerick.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "€16million research funding for Limerick third-level",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/23/e16million-research-funding-for-limerick-third-level/",
+      "publishedAt": "Wed, 23 Dec 2026 16:30:02 +0000",
+      "rewrittenAt": "2026-12-23T19:33:35.384Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/08/UL-aerial-Living-Bridge.jpg",
+      "imageCheckedAt": "2026-12-23T19:33:37.143Z"
     }
   }
 }
