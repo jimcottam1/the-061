@@ -1,9 +1,20 @@
 {
   "meta": {
-    "lastScrape": "2026-12-24T16:19:44.889Z",
-    "totalArticles": 26
+    "lastScrape": "2026-12-24T19:29:01.692Z",
+    "totalArticles": 21
   },
   "articles": {
+    "6672886": {
+      "id": "6672886",
+      "title": "Drink driving calculator - Exact number of drinks that will put you over the limit this Christmas",
+      "link": "https://www.limerickleader.ie/news/christmas/drink-driving-calculator-exact-number-of-drinks-that-will-put-you-over-the-limit-this-christmas-9515004",
+      "description": "Gardaí will be out in force on roads over Christmas and New Year to clamp down on drink and drug driving",
+      "pubDate": "Thu, 24 Dec 2026 18:00:28 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/18/02/iconic-upload-GN4_DAT_13503667.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-24T19:28:46.268Z"
+    },
     "6672916": {
       "id": "6672916",
       "title": "The 10 best Christmas films to watch over the festive period ",
@@ -5250,6 +5261,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
     },
+    "9520012": {
+      "id": "9520012",
+      "title": "I’ve visited some of the UK’s best spas – here are 10 you can book through Spabreaks.com",
+      "link": "https://www.limerickleader.ie/recommended/spabreakscom-best-uk-spa-hotels-luxury-spa-breaks-uk-spa-days-spa-gift-vouchers-travel-9524024",
+      "description": "From countryside retreats with spectacular outdoor pools to luxurious thermal spas, these are 10 destinations I've visited and would happily return to, all bookable through Spabreaks.com.",
+      "pubDate": "Thu, 24 Dec 2026 19:00:57 GMT",
+      "author": "Julie Bayley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/13/49/Spa-Montage-NW.jpeg?width=1200&auto=webp&trim=0%2C19%2C0%2C236",
+      "imageCredit": "Spabreaks",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-24T19:28:46.268Z"
+    },
     "9520105": {
       "id": "9520105",
       "title": "President pays tribute to peacekeepers ahead of triple lock meeting",
@@ -5796,6 +5819,17 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/13/cs-5673b70d-144c-4f34-84db-46eb3f468dae.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-24T16:19:35.777Z"
+    },
+    "9526870": {
+      "id": "9526870",
+      "title": "Arrests made and multiple vehicles seized during Limerick road safety blitz",
+      "link": "https://www.limerickleader.ie/news/crime-courts/arrests-made-and-multiple-vehicles-seized-during-limerick-road-safety-blitz-9526870",
+      "description": "The detections were made by Bruff gardaí as part of their annual Christmas and New Year’s Road Safety Campaign",
+      "pubDate": "Thu, 24 Dec 2026 18:30:33 GMT",
+      "author": "David Hurley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/18/37/Bruff-crash-FB-26-12-26.jpeg?width=1200&auto=webp&trim=75%2C2%2C59%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-24T19:28:46.268Z"
     },
     "https://www.limerickpost.ie/?p=364025": {
       "id": "https://www.limerickpost.ie/?p=364025",
@@ -9726,9 +9760,24 @@
       "author": "Bernie English",
       "source": "limerickpost",
       "scrapedAt": "2026-12-24T16:19:35.513Z"
+    },
+    "https://www.limerickpost.ie/?p=365827": {
+      "id": "https://www.limerickpost.ie/?p=365827",
+      "title": "Limerick students challenged to become Ireland’s Fittest School",
+      "link": "https://www.limerickpost.ie/2026/12/24/limerick-students-challenged-to-become-irelands-fittest-school/",
+      "description": "A CHALLENGE has gone out to schools across Limerick and the rest of the country to find Ireland’s Fittest School. The gauntlet was laid down by Irish Olympian and sprinter David Gillick, who has joined with Fyffes in the annual challenge. Aimed at promoting exercise, fitness, and healthy eating amongst young people, the programme is [&#8230;]\nThe post Limerick students challenged to become Ireland&#8217;s Fittest School appeared first on Limerick Post.",
+      "pubDate": "Thu, 24 Dec 2026 18:00:47 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-24T19:28:46.090Z"
     }
   },
   "rewritten": {
+    "6672886": {
+      "skipped": true,
+      "duplicateOf": "9524173",
+      "rewrittenAt": "2026-12-24T19:29:16.121Z"
+    },
     "6672916": {
       "headline": "Top Ten Festive Movies Recommended for the Holiday Season",
       "summary": "A newly published list highlights ten festive films to watch over Christmas, featuring Buddy the Elf.",
@@ -16118,6 +16167,23 @@
       "duplicateOf": "6672916",
       "rewrittenAt": "2026-12-21T18:51:37.746Z"
     },
+    "9520012": {
+      "headline": "Travel writer shares ten recommended UK spa destinations available to book online",
+      "summary": "A travel reviewer has shared ten UK spa destinations they have visited and would return to, which can be booked via Spabreaks.com.",
+      "story": "The selected locations include countryside retreats featuring outdoor pools alongside luxurious thermal spas. All ten destinations are currently available for booking through Spabreaks.com.",
+      "localAngle": "This lifestyle and travel feature may interest Limerick residents planning a trip to the UK.",
+      "section": "Arts & Culture",
+      "importance": 1,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "I’ve visited some of the UK’s best spas – here are 10 you can book through Spabreaks.com",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/spabreakscom-best-uk-spa-hotels-luxury-spa-breaks-uk-spa-days-spa-gift-vouchers-travel-9524024",
+      "publishedAt": "Thu, 24 Dec 2026 19:00:57 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/13/49/Spa-Montage-NW.jpeg?width=1200&auto=webp&trim=0%2C19%2C0%2C236",
+      "imageCredit": "Spabreaks",
+      "rewrittenAt": "2026-12-24T19:29:21.750Z"
+    },
     "9520105": {
       "headline": "Catherine Connolly Honours Overseas Peacekeepers in Christmas Message",
       "summary": "Catherine Connolly issued a Christmas message paying tribute to Irish peacekeepers overseas and members of the Defence Forces ahead of a triple lock meeting.",
@@ -16796,6 +16862,22 @@
       "publishedAt": "Thu, 24 Dec 2026 13:50:48 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/13/cs-5673b70d-144c-4f34-84db-46eb3f468dae.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-24T16:21:26.370Z"
+    },
+    "9526870": {
+      "headline": "Vehicles seized and arrests carried out in Bruff road safety operation",
+      "summary": "Bruff gardaí have made arrests and seized multiple vehicles as part of their annual Christmas and New Year’s Road Safety Campaign.",
+      "story": "The detections were made by Bruff gardaí during their ongoing Christmas and New Year’s Road Safety Campaign.",
+      "localAngle": "The road safety blitz and subsequent arrests and vehicle seizures took place locally in Bruff.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Arrests made and multiple vehicles seized during Limerick road safety blitz",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/arrests-made-and-multiple-vehicles-seized-during-limerick-road-safety-blitz-9526870",
+      "publishedAt": "Thu, 24 Dec 2026 18:30:33 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/18/37/Bruff-crash-FB-26-12-26.jpeg?width=1200&auto=webp&trim=75%2C2%2C59%2C0",
+      "rewrittenAt": "2026-12-24T19:29:30.548Z"
     },
     "https://www.limerickpost.ie/?p=364119": {
       "skipped": true,
@@ -22440,6 +22522,22 @@
       "rewrittenAt": "2026-12-24T16:20:26.547Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/59A2913.jpg",
       "imageCheckedAt": "2026-12-24T16:21:26.877Z"
+    },
+    "https://www.limerickpost.ie/?p=365827": {
+      "headline": "Limerick schools urged to join David Gillick's national fitness challenge",
+      "summary": "Olympian David Gillick has teamed up with Fyffes to launch a nationwide fitness and healthy eating challenge for schools across Limerick. Participating students will follow specially created exercise routines tracked online.",
+      "story": "Schools across Limerick are being challenged to claim the title of Ireland’s Fittest School in a newly launched national initiative. \n\nIrish Olympian and sprinter David Gillick has joined forces with Fyffes to spearhead the annual programme, which aims to promote exercise, physical fitness, and healthy eating among young people. \n\nAs part of the challenge, Gillick and an Irish fitness trainer have designed a series of fun and accessible exercise routines. Participating schools can integrate these routines directly into their PE curriculums, with their performance being measured and tracked online.\n\nThe programme is currently open for registration, and local schools interested in taking part can sign up via the official website at fyffesfittestschool.ie.",
+      "localAngle": "Schools throughout Limerick and across the county are being invited to participate in the national fitness and healthy eating initiative.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick students challenged to become Ireland’s Fittest School",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/24/limerick-students-challenged-to-become-irelands-fittest-school/",
+      "publishedAt": "Thu, 24 Dec 2026 18:00:47 +0000",
+      "rewrittenAt": "2026-12-24T19:29:40.077Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Bike-appeal-1.jpg",
+      "imageCheckedAt": "2026-12-24T19:29:40.458Z"
     }
   }
 }
