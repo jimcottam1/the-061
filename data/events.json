@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:08:41.604Z",
+  "updatedAt": "2026-12-25T16:28:25.842Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -158,7 +158,7 @@
       "start": "2026-12-25T09:00:00.000Z",
       "end": "2026-12-26T17:00:00.000Z",
       "price": "Adult €26",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "id": "107332",
@@ -167,7 +167,7 @@
       "start": "2026-12-26T10:30:00.000Z",
       "end": "2026-12-27T12:30:00.000Z",
       "place": "Weekend Popup Gallery, Limerick City",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "id": "112072",
@@ -176,7 +176,7 @@
       "start": "2026-12-26T12:00:00.000Z",
       "end": "2026-12-29T18:00:00.000Z",
       "place": "Limerick Racecourse",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "id": "108422",
@@ -186,7 +186,7 @@
       "end": "2026-12-26T17:00:00.000Z",
       "place": "Limerick Racecourse, Limerick City",
       "price": "Adult €25.20",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "id": "113000",
@@ -197,7 +197,7 @@
       "place": "Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "id": "111849",
@@ -207,7 +207,7 @@
       "end": "2026-12-26T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€17",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "id": "112034",
@@ -217,17 +217,17 @@
       "end": "2027-01-09T18:00:00.000Z",
       "place": "TUS Millennium Theatre, Limerick City",
       "price": "€23.50",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
-      "checkedAt": "2026-12-23T16:32:01.236Z",
       "id": "108423",
       "title": "Mr. Binman Christmas Racing Festival - Ladies Day",
       "url": "https://www.limerick.ie/discover/whats-on/mr-binman-christmas-racing-festival-ladies-day-0",
       "start": "2026-12-27T12:15:00.000Z",
       "end": "2026-12-27T14:15:00.000Z",
       "place": "Limerick Racecourse, Limerick City",
-      "price": "Adult €18"
+      "price": "Adult €18",
+      "checkedAt": "2026-12-25T16:28:25.842Z"
     },
     {
       "checkedAt": "2026-12-23T16:32:01.236Z",
@@ -777,33 +777,33 @@
       "free": true
     },
     {
+      "checkedAt": "2026-12-25T12:08:41.604Z",
       "id": "111541",
       "title": "Limerick Milk Market",
       "url": "https://www.limerick.ie/discover/whats-on/food-drink/limerick-milk-market-7",
       "start": "2027-01-22T11:00:00.000Z",
       "end": "2027-01-24T15:00:00.000Z",
-      "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "place": "Limerick Milk Market, Limerick City"
     },
     {
+      "checkedAt": "2026-12-25T12:08:41.604Z",
       "id": "110642",
       "title": "David McSavage (Comedy)",
       "url": "https://www.limerick.ie/discover/whats-on/comedy/david-mcsavage-comedy-0",
       "start": "2027-01-22T19:30:00.000Z",
       "end": "2027-01-22T22:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€27",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "price": "€27"
     },
     {
+      "checkedAt": "2026-12-25T12:08:41.604Z",
       "id": "111497",
       "title": "Bone Machine",
       "url": "https://www.limerick.ie/discover/whats-on/music/bone-machine-1",
       "start": "2027-01-22T20:00:00.000Z",
       "end": "2027-01-22T23:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
-      "price": "€27",
-      "checkedAt": "2026-12-25T12:08:41.604Z"
+      "price": "€27"
     }
   ],
   "past": [
