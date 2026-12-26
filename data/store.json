@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-26T15:37:45.889Z",
-    "totalArticles": 20
+    "lastScrape": "2026-12-26T17:59:17.156Z",
+    "totalArticles": 21
   },
   "articles": {
     "6672886": {
@@ -4461,6 +4461,17 @@
       "imageCredit": "Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-18T15:41:36.731Z"
+    },
+    "9515386": {
+      "id": "9515386",
+      "title": "Limerick-based horse trainer and big Bruce Springsteen fan has the Human Touch",
+      "link": "https://www.limerickleader.ie/news/limerick-based-horse-trainer-and-big-bruce-springsteen-fan-has-the-human-touch-9515386",
+      "description": "Enda Bolger reflects on four decades in racing, from champion point-to-point rider to leading trainer, sharing stories of winners, hard graft,",
+      "pubDate": "Sat, 26 Dec 2026 16:00:12 GMT",
+      "author": "Donal O'Regan and Pictures; Adrian Butler",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/12/38/Enda-4.jpeg?width=1200&auto=webp&trim=0%2C0%2C422%2C7",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-26T17:59:09.750Z"
     },
     "9515425": {
       "id": "9515425",
@@ -14682,6 +14693,22 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/13/27/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-18T130044-732.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageCredit": "Stock",
       "rewrittenAt": "2026-12-18T15:45:16.866Z"
+    },
+    "9515386": {
+      "headline": "Limerick trainer Enda Bolger looks back on forty years in racing",
+      "summary": "Enda Bolger shares stories from his four decades in racing, moving from champion point-to-point rider to leading trainer, alongside his love for Bruce Springsteen.",
+      "story": "The Limerick-based horse trainer and Bruce Springsteen fan reflects on four decades in racing, sharing stories of winners and hard graft from his time as both a champion point-to-point rider and a leading trainer.",
+      "localAngle": "Enda Bolger is a Limerick-based horse trainer reflecting on his extensive career in the sport.",
+      "section": "Sport",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick-based horse trainer and big Bruce Springsteen fan has the Human Touch",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/limerick-based-horse-trainer-and-big-bruce-springsteen-fan-has-the-human-touch-9515386",
+      "publishedAt": "Sat, 26 Dec 2026 16:00:12 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/18/12/38/Enda-4.jpeg?width=1200&auto=webp&trim=0%2C0%2C422%2C7",
+      "rewrittenAt": "2026-12-26T17:59:24.650Z"
     },
     "9515425": {
       "headline": "Average Christmas spending in Limerick rises to €1,203",
