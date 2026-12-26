@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-25T19:16:11.925Z",
-    "totalArticles": 25
+    "lastScrape": "2026-12-26T11:37:12.814Z",
+    "totalArticles": 24
   },
   "articles": {
     "6672886": {
@@ -188,18 +188,6 @@
       "imageCredit": "Brendan Gleeson",
       "source": "limerickleader",
       "scrapedAt": "2026-11-26T15:02:26.669Z"
-    },
-    "9368813": {
-      "id": "9368813",
-      "title": "PICTURES: Limerick stars join Ciarán Carey in ‘Restoring Hope’",
-      "link": "https://www.limerickleader.ie/sport/gaa/pictures-limerick-stars-join-ciaran-carey-in-restoring-hope-9368813",
-      "description": "Limerick stars Cian Lynch and Kyle Hayes joined Carey, as well as Munster Rugby legend Keith Earls and Olive Foley",
-      "pubDate": "Wed, 25 Nov 2026 20:29:46 GMT",
-      "author": "Photographer Dave Gaynor",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/15/11/ILIM-19-11-2026-Ciaran-Carey-talk-1-9f156220.jpeg?width=1200&auto=webp&trim=0%2C18%2C0%2C67",
-      "imageCredit": "Ben Walsh",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-25T22:24:17.325Z"
     },
     "9368927": {
       "id": "9368927",
@@ -452,18 +440,6 @@
       "imageCredit": "e.l.f",
       "source": "limerickleader",
       "scrapedAt": "2026-11-26T15:02:26.669Z"
-    },
-    "9374447": {
-      "id": "9374447",
-      "title": "‘I went skint a few times’: Limerick’s JP McManus on his sporting life and the road to Ryder Cup",
-      "link": "https://www.limerickleader.ie/news/i-went-skint-a-few-times-limericks-jp-mcmanus-on-his-sporting-life-and-the-road-to-ryder-cup-9374447",
-      "description": "From his early days as a young bookmaker, when success was far from guaranteed, to preparing to host the biggest sporting event in Limerick’s history, in this exclusive interview with the Limerick Leader, JP McManus reflects on a lifetime of sporting memories and the remarkable journey along the way, writes Áine Fitzgerald",
-      "pubDate": "Wed, 25 Nov 2026 20:02:38 GMT",
-      "author": "Áine Fitzgerald",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/16/22/JP-McManus-pictured-with-Filey-Bay-says-he-will-enjoy-every-day-between-now-and-the-Ryder-Cup-in-Sep.jpeg?width=1200&auto=webp&trim=378%2C0%2C182%2C1",
-      "imageCredit": "PICTURE: SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-25T22:24:17.325Z"
     },
     "9374459": {
       "id": "9374459",
@@ -4452,6 +4428,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-17T11:36:54.140Z"
     },
+    "9512869": {
+      "id": "9512869",
+      "title": "Half-price cookware and £50 off a coffee machine: seven bargains in Lakeland’s Boxing Day sale",
+      "link": "https://www.limerickleader.ie/recommended/lakeland-boxing-day-sale-2026-lakeland-winter-sale-lakeland-coffee-machine-deals-lakeland-air-fryer-deals-tech-9524033",
+      "description": "Whether you're planning a kitchen refresh, looking to cut your takeaway coffee habit or simply want to stay cosy this winter, there are some impressive savings to be had",
+      "pubDate": "Sat, 26 Dec 2026 11:00:00 GMT",
+      "author": "Julie Bayley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/15/54/lakeland_boxing_day_montage.jpeg?width=1200&auto=webp&trim=0%2C471%2C0%2C39",
+      "imageCredit": "Lakeland",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-26T11:37:02.261Z"
+    },
     "9513038": {
       "id": "9513038",
       "title": "Sinn Fein denies new energy affordability policy is ‘populist nonsense’",
@@ -5168,6 +5156,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-22T19:52:53.506Z"
     },
+    "9523108": {
+      "id": "9523108",
+      "title": "Why do we celebrate St Stephen’s Day and where did the tradition come from? ",
+      "link": "https://www.limerickleader.ie/national/why-do-we-celebrate-st-stephens-day-and-where-did-the-tradition-come-from-9523789",
+      "description": "From its religious origins to the centuries-old tradition of the Wren Boys, we take a look at the history behind December 26",
+      "pubDate": "Sat, 26 Dec 2026 09:16:27 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/10/34/17405626-library.jpeg?width=1200&auto=webp&trim=49%2C2%2C16%2C0",
+      "imageCredit": "Michael Murphy / Tipperary Studios",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-26T11:37:02.261Z"
+    },
     "9523234": {
       "id": "9523234",
       "title": "President to ‘consider the views’ of Council of State",
@@ -5588,55 +5588,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-25T16:26:31.797Z"
     },
-    "https://www.limerickpost.ie/?p=363818": {
-      "id": "https://www.limerickpost.ie/?p=363818",
-      "title": "LIMERICK IN PHOTOS: Christmas lights lit at the South Court Hotel",
-      "link": "https://www.limerickpost.ie/2026/11/25/limerick-in-photos-christmas-lights-lit-at-the-south-court-hotel/",
-      "description": "CHRISTMAS was in full swing at the South Court Hotel as Santa paid a special visit to turn on the Christmas lights – officially kicking off the season.\nThe post LIMERICK IN PHOTOS: Christmas lights lit at the South Court Hotel appeared first on Limerick Post.",
-      "pubDate": "Wed, 25 Nov 2026 21:00:23 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-25T22:24:17.061Z"
-    },
-    "https://www.limerickpost.ie/?p=364200": {
-      "id": "https://www.limerickpost.ie/?p=364200",
-      "title": "60 patient beds empty at Raheen facility while nearly 100 being treated on trolleys in UHL ED",
-      "link": "https://www.limerickpost.ie/2026/11/25/60-patient-beds-empty-at-raheen-facility-while-nearly-100-being-treated-on-trolleys-in-uhl-ed/",
-      "description": "AS SIXTY state-of-the-art en suite patient beds at a local healthcare facility remained empty this Wednesday (November 25), concerns around patient safety at University Hospital Limerick (UHL) grew in line with expectations of a traditional winter surge at the hospital. The 80-bed Raheen Lodge, owned by private operator Bartra Care, for the provision of intermediary/step-down [&#8230;]\nThe post 60 patient beds empty at Raheen facility while nearly 100 being treated on trolleys in UHL ED appeared first on Limerick Post.",
-      "pubDate": "Wed, 25 Nov 2026 20:15:43 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-25T22:24:17.061Z"
-    },
-    "https://www.limerickpost.ie/?p=364098": {
-      "id": "https://www.limerickpost.ie/?p=364098",
-      "title": "Junior Cup hat-trick for McNamara",
-      "link": "https://www.limerickpost.ie/2026/11/25/junior-cup-hat-trick-for-mcnamara/",
-      "description": "THOMOND easily defeated Scariff, 43-10, in the opening round of the Bank of Ireland Munster Junior Cup at Liam Fitzgerald Park. Inspirational captain Rian McNamara scored three tries for the home side, and Jack Butler, Jack Purcell and Paul Oyedeji grabbed one each. Aidan Ryan kicked three conversions, and Thomond were also awarded a penalty [&#8230;]\nThe post Junior Cup hat-trick for McNamara appeared first on Limerick Post.",
-      "pubDate": "Wed, 25 Nov 2026 19:30:27 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-25T22:24:17.062Z"
-    },
-    "https://limerickvoice.com/?p=53989": {
-      "id": "https://limerickvoice.com/?p=53989",
-      "title": "UL student named National University Athlete of the Year",
-      "link": "https://limerickvoice.com/sport/ul-student-named-national-university-athlete-of-the-year/",
-      "description": "The award recognised her achievements in throwing events and contribution to UL’s university championship success. UNIVERSITY of Limerick athlete Kotryna Pacerinskaite was named University Athlete of the Year at the National Athletics Awards following a successful season in university athletics.  Athletics Ireland announced the award on social media on November 25, recognising Pacerinskaite’s achievements in [&#8230;]\nThe post UL student named National University Athlete of the Year appeared first on .",
-      "pubDate": "Wed, 25 Nov 2026 19:46:10 +0000",
-      "author": "Leah Kirwan",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-25T22:24:18.082Z"
-    },
-    "https://limerickvoice.com/?p=53981": {
-      "id": "https://limerickvoice.com/?p=53981",
-      "title": "Limerick creatives showcase projects in aid of Limerick Animal Welfare",
-      "link": "https://limerickvoice.com/arts-and-culture/limerick-creatives-showcase-projects-in-aid-of-limerick-animal-welfare/",
-      "description": "&#8216;Lights, Camera, Fashion&#8217; will present the work of local Limerick photographers, artists, and fashion designers to fundraise for Limerick Animal Welfare. &#8216;LIGHTS, Camera, Fashion&#8217; will take place this Thursday evening at Limerick&#8217;s School of Art and Design.  The show will start at 6pm on Thursday, November 26, at LSAD&#8217;s Church Gallery. The event intends to [&#8230;]\nThe post Limerick creatives showcase projects in aid of Limerick Animal Welfare appeared first on .",
-      "pubDate": "Wed, 25 Nov 2026 19:15:10 +0000",
-      "author": "Aaliyah Popoola",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-25T22:24:18.082Z"
+    "9527082": {
+      "id": "9527082",
+      "title": "Year in review: Kilmallock back at the summit of Limerick hurling",
+      "link": "https://www.limerickleader.ie/sport/hurling/year-in-review-kilmallock-back-at-the-summit-of-limerick-hurling-9527082",
+      "description": "Second half goals from Shane O’Brien, Oisin O’Reilly and Graeme Mulcahy earned Kilmallock a county final win over Na Piarsaigh",
+      "pubDate": "Sat, 26 Dec 2026 08:30:04 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/25/22/54/3602458.jpeg?width=1200&auto=webp&trim=0%2C8%2C5%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-26T11:37:02.261Z"
     },
     "https://www.limerickpost.ie/?p=363922": {
       "id": "https://www.limerickpost.ie/?p=363922",
@@ -9437,6 +9399,56 @@
       "author": "Guest Writer",
       "source": "limerickpost",
       "scrapedAt": "2026-12-25T19:16:02.971Z"
+    },
+    "https://www.limerickpost.ie/?p=365771": {
+      "id": "https://www.limerickpost.ie/?p=365771",
+      "title": "Limerick music festival raises €18,000 for Children’s Health Foundation in memory of Waterford teenager",
+      "link": "https://www.limerickpost.ie/2026/12/26/limerick-music-festival-raises-e18000-for-childrens-health-foundation-in-memory-of-waterford-teenager/",
+      "description": "A Limerick music festival founded in memory of a 13-year-old Waterford girl has raised around €18,000 for the play therapy team at Children&#8217;s Health Ireland (CHI) at Temple Street. Monk Fest, now in its fourth year, was set up by Rodger Boyle and members of Ireland&#8217;s underground music community after the death of his niece, [&#8230;]\nThe post Limerick music festival raises €18,000 for Children&#8217;s Health Foundation in memory of Waterford teenager appeared first on Limerick Post.",
+      "pubDate": "Sat, 26 Dec 2026 10:10:54 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-26T11:37:01.798Z"
+    },
+    "https://www.limerickpost.ie/?p=365236": {
+      "id": "https://www.limerickpost.ie/?p=365236",
+      "title": "Irish welcome reflected in inclusive fab fashion collection",
+      "link": "https://www.limerickpost.ie/2026/12/26/irish-welcome-reflected-in-inclusive-fab-fashion-collection/",
+      "description": "A LIMERICK designer has joined the team who presented this year&#8217;s GOAL NextGen Céad Míle Collection. The new collection from Irish multidisciplinary artist Farouk858 celebrates the Irish flag as a symbol of welcome. Inspired by Ireland&#8217;s reputation for Céad Míle Fáilte, the collection seeks to celebrate the flag as our national symbol and the values [&#8230;]\nThe post Irish welcome reflected in inclusive fab fashion collection appeared first on Limerick Post.",
+      "pubDate": "Sat, 26 Dec 2026 09:00:30 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-26T11:37:01.798Z"
+    },
+    "https://www.limerickpost.ie/?p=365804": {
+      "id": "https://www.limerickpost.ie/?p=365804",
+      "title": "Faugheen Novice Chase at Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/26/faugheen-novice-chase-at-limerick/",
+      "description": "THE Guinness 00 Faugheen Novice Chase on Monday (December 28) is the centrepiece of the four-day Mr Binman Christmas Racing Festival, which got underway this St Stephen’s Day. The Grade 1 has become a key race in the calendar, and its recent roll of honour is right up there with any in the land. This [&#8230;]\nThe post Faugheen Novice Chase at Limerick appeared first on Limerick Post.",
+      "pubDate": "Sat, 26 Dec 2026 08:00:00 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-26T11:37:01.798Z"
+    },
+    "https://www.limerickpost.ie/?p=365462": {
+      "id": "https://www.limerickpost.ie/?p=365462",
+      "title": "LIMERICK IN PHOTOS: Festive fun at Drombana Day Care Centre Christmas party",
+      "link": "https://www.limerickpost.ie/2026/12/25/limerick-in-photos-festive-fun-at-drombana-day-care-centre-christmas-party/",
+      "description": "THERE was festive fun and games galore, along with the odd few sweet treats, at the Drombana Day Care Centre Christmas party.\nThe post LIMERICK IN PHOTOS: Festive fun at Drombana Day Care Centre Christmas party appeared first on Limerick Post.",
+      "pubDate": "Fri, 25 Dec 2026 21:00:31 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-26T11:37:01.798Z"
+    },
+    "https://www.limerickpost.ie/?p=365740": {
+      "id": "https://www.limerickpost.ie/?p=365740",
+      "title": "Spirit of community fuels Christmas at St Michael’s",
+      "link": "https://www.limerickpost.ie/2026/12/25/spirit-of-community-fuels-christmas-at-st-michaels/",
+      "description": "WHAT began as a simple idea blossomed into a celebration of community, connection, and Christmas spirit at St Michael’s Church, with more than 1,000 people turning out on the fun up to the festive season for the Community Christmas Tree Showcase. The annual showcase brought together schools, community groups, organisations, and individuals, who  decorated and [&#8230;]\nThe post Spirit of community fuels Christmas at St Michael’s appeared first on Limerick Post.",
+      "pubDate": "Fri, 25 Dec 2026 19:30:44 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-26T11:37:01.798Z"
     }
   },
   "rewritten": {
@@ -9693,23 +9705,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/12/44/MixCollage-23-Nov-2026-12-10-PM-3462-4e38f972.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "imageCredit": "Brendan Gleeson",
       "rewrittenAt": "2026-11-26T15:04:59.629Z"
-    },
-    "9368813": {
-      "headline": "Limerick and rugby stars rally around Ciarán Carey for 'Restoring Hope'",
-      "summary": "Limerick sporting figures recently gathered alongside Ciarán Carey for the 'Restoring Hope' initiative.",
-      "story": "Limerick hurlers Cian Lynch and Kyle Hayes joined Ciarán Carey, alongside Munster Rugby legend Keith Earls and Olive Foley, for the 'Restoring Hope' event. Photographs from the gathering were published by the Limerick Leader.",
-      "localAngle": "The event features prominent sporting figures from Limerick, including local hurling stars and rugby legends.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: Limerick stars join Ciarán Carey in ‘Restoring Hope’",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/gaa/pictures-limerick-stars-join-ciaran-carey-in-restoring-hope-9368813",
-      "publishedAt": "Wed, 25 Nov 2026 20:29:46 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/15/11/ILIM-19-11-2026-Ciaran-Carey-talk-1-9f156220.jpeg?width=1200&auto=webp&trim=0%2C18%2C0%2C67",
-      "imageCredit": "Ben Walsh",
-      "rewrittenAt": "2026-11-25T22:25:23.280Z"
     },
     "9368927": {
       "headline": "Ballyhoura Development Hosts EU Delegates for Limerick CITICESS Conference",
@@ -10055,23 +10050,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/15/17/e-l-f--Power-Grip-Primer-vs-Gold-Drip-Whats-the-difference-and-which-one-should-you-choose.png?width=1200&auto=webp&trim=0%2C0%2C0%2C8",
       "imageCredit": "e.l.f",
       "rewrittenAt": "2026-11-26T15:05:55.229Z"
-    },
-    "9374447": {
-      "headline": "JP McManus reflects on his life in sport and upcoming Ryder Cup",
-      "summary": "In an exclusive interview, Limerick's JP McManus looks back on his sporting life from his early days as a young bookmaker to preparing to host the Ryder Cup.",
-      "story": "Writing for the Limerick Leader, Áine Fitzgerald spoke with JP McManus about his journey from a young bookmaker to preparing to host the biggest sporting event in Limerick’s history. During the interview, McManus reflected on facing financial struggles along the way and shared a lifetime of sporting memories.",
-      "localAngle": "The interview features Limerick figure JP McManus discussing his journey and the upcoming Ryder Cup event in Limerick.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "‘I went skint a few times’: Limerick’s JP McManus on his sporting life and the road to Ryder Cup",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/i-went-skint-a-few-times-limericks-jp-mcmanus-on-his-sporting-life-and-the-road-to-ryder-cup-9374447",
-      "publishedAt": "Wed, 25 Nov 2026 20:02:38 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/16/22/JP-McManus-pictured-with-Filey-Bay-says-he-will-enjoy-every-day-between-now-and-the-Ryder-Cup-in-Sep.jpeg?width=1200&auto=webp&trim=378%2C0%2C182%2C1",
-      "imageCredit": "PICTURE: SPORTSFILE",
-      "rewrittenAt": "2026-11-25T22:25:29.598Z"
     },
     "9374459": {
       "headline": "County Limerick Homeowner Finds Thieves Targeting Vacant Property",
@@ -14853,6 +14831,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/11/cs-1b2d2505-2c75-424f-a777-850a65722f53.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-17T11:38:36.079Z"
     },
+    "9512869": {
+      "headline": "Lakeland launches Boxing Day sale with cookware and coffee machine discounts",
+      "summary": "Seven bargains have been highlighted in Lakeland's Boxing Day sale, including half-price cookware and £50 off a coffee machine.",
+      "story": "Shoppers can find savings on items aimed at a kitchen refresh, cutting out takeaway coffee, or staying cosy this winter.",
+      "localAngle": "The Limerick Leader has published details of the sale bargains for local readers.",
+      "section": "Business",
+      "importance": 1,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Half-price cookware and £50 off a coffee machine: seven bargains in Lakeland’s Boxing Day sale",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/lakeland-boxing-day-sale-2026-lakeland-winter-sale-lakeland-coffee-machine-deals-lakeland-air-fryer-deals-tech-9524033",
+      "publishedAt": "Sat, 26 Dec 2026 11:00:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/15/54/lakeland_boxing_day_montage.jpeg?width=1200&auto=webp&trim=0%2C471%2C0%2C39",
+      "imageCredit": "Lakeland",
+      "rewrittenAt": "2026-12-26T11:37:51.929Z"
+    },
     "9513038": {
       "headline": "Sinn Féin Defends Energy Affordability Policy Amid Dáil Criticism",
       "summary": "Sinn Féin has defended its new energy affordability policy in the Dáil, insisting there are ways to fund the proposed measures.",
@@ -15710,6 +15705,11 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/16/17/-cd6f2864.jpeg?width=1200&auto=webp&trim=0%2C391%2C0%2C390",
       "rewrittenAt": "2026-12-22T19:54:02.730Z"
     },
+    "9523108": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365757",
+      "rewrittenAt": "2026-12-26T11:37:45.164Z"
+    },
     "9523234": {
       "skipped": true,
       "duplicateOf": "9520105",
@@ -16231,74 +16231,22 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/25/14/cs-8d60ee56-b5a5-4713-93e9-5d3971b34cfa.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-25T16:27:34.100Z"
     },
-    "https://www.limerickpost.ie/?p=364200": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=363907",
-      "rewrittenAt": "2026-11-25T22:25:03.654Z"
-    },
-    "https://www.limerickpost.ie/?p=363818": {
-      "headline": "Santa visits South Court Hotel to switch on Christmas lights",
-      "summary": "Festive season officially begins at the South Court Hotel as Santa Claus drops by to turn on the Christmas lights. Locals and visitors gathered for the celebration, which featured musical performances and special guests.",
-      "story": "The festive season is officially underway in Limerick following a special visit from Santa Claus to the South Court Hotel to switch on the annual Christmas lights.\n\nA large crowd gathered at the hotel to witness the seasonal kickoff, which included performances by The Fame Factory. Local attendees spotted enjoying the evening festivities included Ryan O'Shaughnessy, Iwona Pietruszkiewicz, Bernie Fitzgerald, Tara Meehan, Niall McKeogh, Stefan Maidment, Louise Moriarty, Arya Clohessy, and Noreen Clohessy.\n\nPhotographer Gareth Williams was on hand to capture the moments as families and community members celebrated the start of the holiday period.",
-      "localAngle": "The Christmas season kicked off locally with a festive light-switching ceremony held at the South Court Hotel.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "LIMERICK IN PHOTOS: Christmas lights lit at the South Court Hotel",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/25/limerick-in-photos-christmas-lights-lit-at-the-south-court-hotel/",
-      "publishedAt": "Wed, 25 Nov 2026 21:00:23 +0000",
-      "rewrittenAt": "2026-11-25T22:25:14.333Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Christmas-Lights-Switch-On-South-Court-Hotel-1.jpg",
-      "imageCheckedAt": "2026-11-25T22:26:05.729Z"
-    },
-    "https://limerickvoice.com/?p=53989": {
-      "headline": "UL's Kotryna Pacerinskaite Named National University Athlete of the Year",
-      "summary": "University of Limerick student Kotryna Pacerinskaite has been named University Athlete of the Year at the National Athletics Awards following a stellar season in throwing events that included multiple titles, records, and a national record.",
-      "story": "University of Limerick athlete Kotryna Pacerinskaite has been named University Athlete of the Year at the National Athletics Awards. Athletics Ireland announced the accolade on November 25, honouring the student's exceptional performances across throwing events that helped secure historic university championship success for UL.\n\nPacerinskaite’s standout season was marked by multiple Irish Universities Athletics Association (IUAA) titles and records. The Lithuania-born athlete also claimed a national record at the Senior Outdoor Championships, throwing 8.64 metres in the Senior Women’s 28lb Weight for Distance event to finish nearly two metres ahead of the competition. Earlier in the year, she broke her own national record at the Indoor Championships in the same discipline with an 8.70-metre throw, alongside winning three gold medals at the National U23 Track and Field Championships in July.\n\nReflecting on the recognition, the ULAC women’s captain expressed her gratitude for a successful campaign both individually and as a team. \"This award is very special to me, it is always very nice to get an award, but this one in particular, as it was an acknowledgement for everything that I have done for ULAC last year,\" Pacerinskaite said. \"Last year my university season was one of my best, and as a team we did phenomenal.\"\n\nAthletics Ireland praised the athlete's dominance in the field events throughout the season, highlighting her contribution to the university's collective achievements. The award ceremony was supported by 123.ie, capping off a record-breaking year for the UL student on the national stage.",
-      "localAngle": "The award celebrates the sporting success of a standout student representing the University of Limerick on the national stage.",
+    "9527082": {
+      "headline": "Kilmallock Claims Limerick Hurling Title After Defeating Na Piarsaigh",
+      "summary": "Kilmallock won the county final against Na Piarsaigh following second half goals from Shane O’Brien, Oisin O’Reilly and Graeme Mulcahy.",
+      "story": "Second half goals scored by Shane O’Brien, Oisin O’Reilly and Graeme Mulcahy secured Kilmallock a county final victory over Na Piarsaigh, returning the club to the summit of Limerick hurling.",
+      "localAngle": "This review covers the climax of the Limerick club hurling championship.",
       "section": "Sport",
-      "importance": 2,
+      "importance": 4,
       "positivity": 4,
-      "originalTitle": "UL student named National University Athlete of the Year",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/sport/ul-student-named-national-university-athlete-of-the-year/",
-      "publishedAt": "Wed, 25 Nov 2026 19:46:10 +0000",
-      "rewrittenAt": "2026-11-25T22:25:43.521Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/UL-Arena-landscape_Mairead-Hughes-scaled.jpg",
-      "imageCheckedAt": "2026-11-25T22:26:06.616Z"
-    },
-    "https://www.limerickpost.ie/?p=364098": {
-      "headline": "Rian McNamara Scores Hat-Trick as Thomond Rout Scariff 43-10 in Munster Junior Cup",
-      "summary": "Thomond secured a comfortable 43-10 victory over Scariff in the opening round of the Bank of Ireland Munster Junior Cup at Liam Fitzgerald Park, led by a three-try performance from captain Rian McNamara.",
-      "story": "Thomond made a dominant start to their Bank of Ireland Munster Junior Cup campaign with a commanding 43-10 win over Scariff at Liam Fitzgerald Park.\n\nInspirational captain Rian McNamara led the charge for the home side, crossing the whitewash for an impressive hat-trick of tries. Further scores from Jack Butler, Jack Purcell, and Paul Oyedeji added to the tally, alongside a penalty try awarded to Thomond. Kicker Aidan Ryan contributed three conversions to round out the 43-point victory.\n\nElsewhere in the opening round, fellow Limerick side Bruff suffered a 19-7 defeat at the hands of Waterford City, while Galbally fell to a heavy home loss against Clonmel. In the remaining fixtures, Abbeyfeale are set to host Old Crescent on December 12, with the second round scheduled for the start of February.",
-      "localAngle": "The match took place at Liam Fitzgerald Park as local Limerick rugby clubs begin their campaigns in the Munster Junior Cup.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "Junior Cup hat-trick for McNamara",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/25/junior-cup-hat-trick-for-mcnamara/",
-      "publishedAt": "Wed, 25 Nov 2026 19:30:27 +0000",
-      "rewrittenAt": "2026-11-25T22:25:54.129Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2023/05/Rugby-ball.jpg",
-      "imageCheckedAt": "2026-11-25T22:26:07.313Z"
-    },
-    "https://limerickvoice.com/?p=53981": {
-      "headline": "LSAD students host 'Lights, Camera, Fashion' fundraiser for Limerick Animal Welfare",
-      "summary": "Local photographers, artists, and fashion students are showcasing their work at LSAD's Church Gallery this Thursday to raise funds for abandoned animals.",
-      "story": "Limerick creatives are joining forces this Thursday evening to host 'Lights, Camera, Fashion' at the Limerick School of Art and Design in aid of Limerick Animal Welfare. \n\nKickstarting at 6pm at LSAD's Church Gallery, the ambitious showcase brings together 15 fashion designs from students, 28 photographs from six local snappers, and an art auction featuring 12 donated pieces. Organised as part of an event planning module for creative broadcast and film production, a team of 11 students reached out across the city via Instagram, lecturers, and class reps to unite local talent.\n\n\"You’ll have a chance to mingle and chat to other creatives in the city,\" said Dara McCormack, head of communications and one of the exhibiting photographers for the event, which promises an eclectic mix of local work alongside an interactive model experience.\n\nAttendees can also use a photo prop wall in exchange for a donation to the charity, which provides homes for neglected animals across the county. All proceeds from ticket sales—available on Eventbrite—and the event will go directly to Limerick Animal Welfare, with refreshments provided on the night.",
-      "localAngle": "The event brings together local Limerick artists, fashion designers, and photographers at LSAD to raise vital funds for Limerick Animal Welfare.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Limerick creatives showcase projects in aid of Limerick Animal Welfare",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/arts-and-culture/limerick-creatives-showcase-projects-in-aid-of-limerick-animal-welfare/",
-      "publishedAt": "Wed, 25 Nov 2026 19:15:10 +0000",
-      "rewrittenAt": "2026-11-25T22:26:05.349Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/original-912B3DCB-1986-41F3-82F2-DB66AB109E84.jpeg",
-      "imageCheckedAt": "2026-11-25T22:26:07.941Z"
+      "brief": true,
+      "originalTitle": "Year in review: Kilmallock back at the summit of Limerick hurling",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/year-in-review-kilmallock-back-at-the-summit-of-limerick-hurling-9527082",
+      "publishedAt": "Sat, 26 Dec 2026 08:30:04 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/25/22/54/3602458.jpeg?width=1200&auto=webp&trim=0%2C8%2C5%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "rewrittenAt": "2026-12-26T11:38:23.276Z"
     },
     "https://www.limerickpost.ie/?p=364240": {
       "skipped": true,
@@ -21742,6 +21690,86 @@
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=365612",
       "rewrittenAt": "2026-12-25T19:16:17.228Z"
+    },
+    "https://www.limerickpost.ie/?p=365771": {
+      "headline": "Limerick Music Festival Raises €18,000 for Temple Street Children's Hospital",
+      "summary": "Now in its fourth year, Monk Fest has raised around €18,000 for the play therapy team at Children’s Health Ireland at Temple Street. The Limerick festival was founded by Rodger Boyle and the underground music community in memory of his late niece, Aisling Kennedy.",
+      "story": "A Limerick music festival has raised approximately €18,000 for the play therapy team at Children’s Health Ireland (CHI) at Temple Street. Now in its fourth year, Monk Fest was established by Rodger Boyle alongside members of Ireland’s underground music community.\n\nThe festival was founded in memory of Boyle's niece, Aisling Kennedy. The 13-year-old from Ballymacarbry, County Waterford, tragically passed away in July 2022, three months after sustaining a catastrophic brain injury in a road accident on her way home from school.\n\nRemembering his niece, Mr Boyle described her as hard-working, fearless, and possessing a wonderfully giddy sense of humour. \"She was wise beyond her years and could run rings around most people if they weren’t careful,\" he said.\n\nFunds raised by the annual event will directly support the play therapy team at the Dublin children's hospital, continuing a community-driven tribute that has grown over the past four years.",
+      "localAngle": "The annual Monk Fest music event is organised in Limerick by local underground music figures to support children's healthcare in memory of a Waterford teenager.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick music festival raises €18,000 for Children’s Health Foundation in memory of Waterford teenager",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/26/limerick-music-festival-raises-e18000-for-childrens-health-foundation-in-memory-of-waterford-teenager/",
+      "publishedAt": "Sat, 26 Dec 2026 10:10:54 +0000",
+      "rewrittenAt": "2026-12-26T11:38:04.502Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Rodger-along-side-the-organisers-of-Monk-Fest.jpg",
+      "imageCheckedAt": "2026-12-26T11:38:52.552Z"
+    },
+    "https://www.limerickpost.ie/?p=365236": {
+      "headline": "Limerick designer joins creative team behind new inclusive GOAL NextGen fashion collection",
+      "summary": "A Limerick designer has helped create the new GOAL NextGen Céad Míle Collection, a fashion line by artist Farouk858 that reimagines the Irish flag as a symbol of inclusivity. The collection was recently unveiled at the RHA in Dublin.",
+      "story": "A Limerick designer has joined the creative team behind the newly unveiled GOAL NextGen Céad Míle Collection. The fashion line, created by Nigerian-Irish multidisciplinary artist Farouk858, was presented at the RHA in Dublin and reimagines the Irish flag to celebrate themes of welcome, belonging, and global solidarity.\n\nThe collection draws inspiration from Ireland's tradition of Céad Míle Fáilte, using contemporary design to transform the colours and symbolism of the national flag into a statement on inclusion and diversity. The launch is supported by GOAL NextGen research indicating that 80 per cent of people agree that everyone calling Ireland home deserves to feel a sense of belonging.\n\nSpeaking about the project, Farouk858 said that clothing communicates identity before language, adding that the goal was to put Céad Míle Fáilte at the centre of Irish identity so that people from all backgrounds can wear the pieces with pride. The artist's previous work has been exhibited at Tate Britain, the Irish Museum of Modern Art, and Temple Bar Gallery + Studios.",
+      "localAngle": "A Limerick designer contributed to the creation and presentation of the national GOAL NextGen Céad Míle Collection.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Irish welcome reflected in inclusive fab fashion collection",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/26/irish-welcome-reflected-in-inclusive-fab-fashion-collection/",
+      "publishedAt": "Sat, 26 Dec 2026 09:00:30 +0000",
+      "rewrittenAt": "2026-12-26T11:38:13.932Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/GOAL-NextGen-Cead-Mile-Collection-013.jpg",
+      "imageCheckedAt": "2026-12-26T11:38:53.192Z"
+    },
+    "https://www.limerickpost.ie/?p=365804": {
+      "headline": "Grade 1 Faugheen Novice Chase takes centre stage at Limerick Christmas Racing Festival",
+      "summary": "The prestigious Grade 1 Guinness 00 Faugheen Novice Chase on Monday headlines the four-day Mr Binman Christmas Racing Festival at Limerick Racecourse, which kicked off on St Stephen’s Day.",
+      "story": "The four-day Mr Binman Christmas Racing Festival is underway at Limerick Racecourse, with the Grade 1 Guinness 00 Faugheen Novice Chase on Monday, December 28, serving as the centerpiece of the meeting.\n\nRegarded as a key race in the national calendar, the contest has previously been won by stars such as Gaelic Warrior in 2023, Impaire Et Passe, and 2025 winner Final Demand, who secured an eight-length victory before taking the John Durkan Memorial Punchestown Chase.\n\nSince the race achieved Grade 1 status in 2018, trainer Willie Mullins has claimed five victories and Gordon Elliott two, alongside Paddy Corkery's 2021 win with Master McShee. Colin Kenny of Athlacca will present the prize on behalf of the sponsors.\n\nPeter English, Interim Manager of Limerick Racecourse, said the entries are \"befitting a race that has become a staging post to greatness in recent times.\" The festival schedule also features a strong card, Ladies’ Day on Sunday, and a family-oriented event on Tuesday.",
+      "localAngle": "The four-day racing festival is taking place at Limerick Racecourse, hosting Munster's only Grade 1 race.",
+      "section": "Sport",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Faugheen Novice Chase at Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/26/faugheen-novice-chase-at-limerick/",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:00 +0000",
+      "rewrittenAt": "2026-12-26T11:38:29.771Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Final-Demand.jpg",
+      "imageCheckedAt": "2026-12-26T11:38:53.454Z"
+    },
+    "https://www.limerickpost.ie/?p=365462": {
+      "headline": "Festive cheer shared at Drombana Day Care Centre Christmas party",
+      "summary": "Locals gathered at the Drombana Day Care Centre for a festive Christmas party featuring games, treats, and seasonal celebrations.",
+      "story": "Locals and visitors gathered at the Drombana Day Care Centre recently to celebrate the festive season with a Christmas party filled with games and sweet treats.\n\nAttendees enjoyed a day of holiday cheer, with photography capturing moments shared by community members including Geraldine Hayes, Aileen Doyle, Audrey Brosnahan, Helen Grimes, Nancy Daly, Anne Nevin, Paul Fitzgerald, Rita Halpin, Maeve Martin, Bernie Kett, Susan Walsh, and Mary Kennedy.\n\nFurther festivities were enjoyed by Kay Kenny, Peggy Clancy, Nou O'Donnell, and Violet Flynn, who were also in attendance for the seasonal celebration captured by photographer Brendan Gleeson.",
+      "localAngle": "The event brought together local residents at the Drombana Day Care Centre in Limerick for Christmas celebrations.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Festive fun at Drombana Day Care Centre Christmas party",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/25/limerick-in-photos-festive-fun-at-drombana-day-care-centre-christmas-party/",
+      "publishedAt": "Fri, 25 Dec 2026 21:00:31 +0000",
+      "rewrittenAt": "2026-12-26T11:38:42.340Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Drombanna-Day-Care-Centre-Christmas-Party-15.jpg",
+      "imageCheckedAt": "2026-12-26T11:38:53.683Z"
+    },
+    "https://www.limerickpost.ie/?p=365740": {
+      "headline": "Over 1,000 People Attend Community Christmas Tree Showcase at St Michael’s Church",
+      "summary": "More than 1,000 visitors turned out for the annual Community Christmas Tree Showcase at St Michael’s Church in Limerick, bringing together local schools, groups, and individuals.",
+      "story": "More than 1,000 people turned out in the lead-up to Christmas for the annual Community Christmas Tree Showcase at St Michael’s Church.\n\nThe event brought together schools, community groups, organisations, and individuals who contributed decorated Christmas trees to the display. The initiative aimed to connect people from various backgrounds and beliefs within the church setting.\n\n“Perhaps the greatest success has been the way the showcase has brought people together. People from all walks of life, from different backgrounds and with different beliefs, came through the doors, all made equally welcome and united by a shared sense of community,” said The Rev’d Scott Elliot.\n\nRevd Elliot thanked the Dean of Limerick for supporting the initial idea and praised the volunteers, schools, and groups who participated in making the event a success.",
+      "localAngle": "The annual community showcase at St Michael's Church brought together over 1,000 Limerick residents and local groups ahead of the festive season.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Spirit of community fuels Christmas at St Michael’s",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/25/spirit-of-community-fuels-christmas-at-st-michaels/",
+      "publishedAt": "Fri, 25 Dec 2026 19:30:44 +0000",
+      "rewrittenAt": "2026-12-26T11:38:52.029Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Rev-Scott-Elliot_Christmas-Tree-2026.jpg",
+      "imageCheckedAt": "2026-12-26T11:38:53.931Z"
     }
   }
 }
