@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastScrape": "2026-12-27T16:00:01.846Z",
+    "lastScrape": "2026-12-27T18:25:45.164Z",
     "totalArticles": 24
   },
   "articles": {
@@ -4583,6 +4583,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
     },
+    "9519183": {
+      "id": "9519183",
+      "title": "‘Be fearless, just wear what you love’: Limerick influencer and GP Dr Sinéad Ryan shares fashion advice",
+      "link": "https://www.limerickleader.ie/news/lifestyle/be-fearless-just-wear-what-you-love-limerick-influencer-and-gp-dr-sinead-ryan-shares-fashion-advice-9519183",
+      "description": "A chance post about Ballymaloe relish led to 45,000 followers and a surprising new chapter for Limerick GP Sinéad Ryan",
+      "pubDate": "Sun, 27 Dec 2026 16:00:36 GMT",
+      "author": "Abigail Hayden",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/11/11/ilim-Dr-Sinead-Ryan-17-8-26-2.jpeg?width=1200&auto=webp&trim=0%2C10%2C525%2C0",
+      "imageCredit": "PICTURE: ADRIAN BUTLER",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-27T18:25:37.732Z"
+    },
     "9520008": {
       "id": "9520008",
       "title": "Top Christmas classics available on Disney Plus (aff)",
@@ -4629,6 +4641,17 @@
       "imageCredit": "Iconic Media Group",
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
+    },
+    "9520213": {
+      "id": "9520213",
+      "title": "Prison sentence for Limerick man over ‘highly reckless and dangerous act’",
+      "link": "https://www.limerickleader.ie/news/crime-courts/prison-sentence-for-limerick-man-over-highly-reckless-and-dangerous-act-9520213",
+      "description": "‘Serial offender’ Patrick Byrnes had pleaded guilty to multiple charges arising from an incident in Thomondgate",
+      "pubDate": "Sun, 27 Dec 2026 18:00:08 GMT",
+      "author": "Olivia O’Dwyer",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/16/13/19/ilim-Limerick-Courthouse-Mulgrave-Street-13-7-26-5.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-27T18:25:37.732Z"
     },
     "9520361": {
       "id": "9520361",
@@ -9123,6 +9146,16 @@
       "author": "Emma Dineen",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-27T15:59:53.593Z"
+    },
+    "https://www.limerickpost.ie/?p=365471": {
+      "id": "https://www.limerickpost.ie/?p=365471",
+      "title": "Limerick schools called to take part in 2027 Our World Awards",
+      "link": "https://www.limerickpost.ie/2026/12/27/limerick-schools-called-to-take-part-in-2027-our-world-awards/",
+      "description": "FOLLOWING the success of local primary schools this year, schools across Limerick have been called on to take part in the 2027 Our World Awards. The annual awards are open to pupils in third to sixth class, giving them the opportunity to explore global issues through real-world stories and responding with their own creative projects. [&#8230;]\nThe post Limerick schools called to take part in 2027 Our World Awards appeared first on Limerick Post.",
+      "pubDate": "Sun, 27 Dec 2026 18:00:15 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-27T18:25:37.351Z"
     }
   },
   "rewritten": {
@@ -14690,6 +14723,23 @@
       "duplicateOf": "https://www.limerickpost.ie/?p=365714",
       "rewrittenAt": "2026-12-21T18:51:37.746Z"
     },
+    "9519183": {
+      "headline": "Limerick GP Dr Sinéad Ryan shares fashion advice after social media success",
+      "summary": "A chance social media post about Ballymaloe relish has helped a Limerick GP build a following of 45,000 people and start a new chapter.",
+      "story": "Dr Sinéad Ryan, a Limerick GP, has shared fashion advice following an unexpected rise to 45,000 followers sparked by a post about Ballymaloe relish.",
+      "localAngle": "The subject of the article is a Limerick general practitioner.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "‘Be fearless, just wear what you love’: Limerick influencer and GP Dr Sinéad Ryan shares fashion advice",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/lifestyle/be-fearless-just-wear-what-you-love-limerick-influencer-and-gp-dr-sinead-ryan-shares-fashion-advice-9519183",
+      "publishedAt": "Sun, 27 Dec 2026 16:00:36 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/11/11/ilim-Dr-Sinead-Ryan-17-8-26-2.jpeg?width=1200&auto=webp&trim=0%2C10%2C525%2C0",
+      "imageCredit": "PICTURE: ADRIAN BUTLER",
+      "rewrittenAt": "2026-12-27T18:26:26.324Z"
+    },
     "9520008": {
       "skipped": true,
       "duplicateOf": "6672916",
@@ -14744,6 +14794,22 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/15/22/WhatsApp-Image-2026-12-21-at-3-43-18-PM.jpeg?width=1200&auto=webp&trim=84%2C3%2C102%2C0",
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-12-21T18:52:44.764Z"
+    },
+    "9520213": {
+      "headline": "Limerick Man Sentenced to Prison for Reckless Thomondgate Offence",
+      "summary": "A serial offender has received a prison sentence after pleading guilty to multiple charges related to an incident in Thomondgate.",
+      "story": "Patrick Byrnes pleaded guilty to multiple charges stemming from a dangerous and reckless incident in the Thomondgate area. He has now been sentenced to prison for his actions.",
+      "localAngle": "The incident and subsequent court sentencing took place in the Thomondgate area of Limerick.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Prison sentence for Limerick man over ‘highly reckless and dangerous act’",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/prison-sentence-for-limerick-man-over-highly-reckless-and-dangerous-act-9520213",
+      "publishedAt": "Sun, 27 Dec 2026 18:00:08 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/07/16/13/19/ilim-Limerick-Courthouse-Mulgrave-Street-13-7-26-5.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "rewrittenAt": "2026-12-27T18:26:19.878Z"
     },
     "9520361": {
       "skipped": true,
@@ -21044,6 +21110,22 @@
       "rewrittenAt": "2026-12-27T16:01:10.413Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Top-teacher-D.J.-Lenihan-2026.jpg",
       "imageCheckedAt": "2026-12-27T16:01:12.418Z"
+    },
+    "https://www.limerickpost.ie/?p=365471": {
+      "headline": "Limerick primary schools invited to enter 2027 Our World Awards",
+      "summary": "Primary schools across Limerick are being called to register for the 2027 Our World Awards. The competition invites pupils from third to sixth class to create projects exploring global issues.",
+      "story": "Schools across Limerick are being urged to take part in the 2027 Our World Awards following strong performances by local primary pupils in previous years. \n\nOpen to children in third to sixth class, the annual competition encourages pupils to examine global issues through real-world stories and express their findings via creative projects. In the most recent awards, Limerick East Educate Together secured the STEM Award after exploring sustainable development goals through models, Lego, and animation.\n\nTeachers and students looking to participate can now access free resources and registration details online at ourworldawards.ie. The final deadline for all project entries is April 19, 2027.",
+      "localAngle": "Limerick primary schools are being encouraged to follow in the footsteps of local winners like Limerick East Educate Together by entering the national competition.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick schools called to take part in 2027 Our World Awards",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/27/limerick-schools-called-to-take-part-in-2027-our-world-awards/",
+      "publishedAt": "Sun, 27 Dec 2026 18:00:15 +0000",
+      "rewrittenAt": "2026-12-27T18:26:01.543Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/05/school-education-class-classroom-pexels-ali-ahmad-danesh-177079090-12168811.jpg",
+      "imageCheckedAt": "2026-12-27T18:26:26.741Z"
     }
   }
 }
