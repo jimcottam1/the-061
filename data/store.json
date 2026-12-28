@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-27T18:25:45.164Z",
-    "totalArticles": 24
+    "lastScrape": "2026-12-28T14:07:06.149Z",
+    "totalArticles": 33
   },
   "articles": {
     "6672886": {
@@ -153,18 +153,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-02T11:43:52.434Z"
     },
-    "9367906": {
-      "id": "9367906",
-      "title": "PICTURES: TUS Gaelic Grounds hosts Cumann na mBunscoil finals",
-      "link": "https://www.limerickleader.ie/sport/gaa/pictures-tus-gaelic-grounds-hosts-cumann-na-mbunscoil-finals-9367906",
-      "description": "Holders South Limerick retained the girl’s football title and captured the Larkin Shield while the City took home the Sarsfield Cup",
-      "pubDate": "Fri, 27 Nov 2026 20:30:18 GMT",
-      "author": "Pictures; Adrian Butler",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/45/MixCollage-23-Nov-2026-11-52-AM-345-12313f32.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Adrian Butler",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-27T21:54:19.320Z"
-    },
     "9369238": {
       "id": "9369238",
       "title": "PICTURES: Limerick woman celebrates milestone 100th birthday",
@@ -212,18 +200,6 @@
       "imageCredit": "LL",
       "source": "limerickleader",
       "scrapedAt": "2026-12-02T11:43:52.434Z"
-    },
-    "9370267": {
-      "id": "9370267",
-      "title": "All-Ireland League action resumes after three-week break",
-      "link": "https://www.limerickleader.ie/sport/rugby/all-ireland-league-action-resumes-after-three-week-break-9370267",
-      "description": "ENERGIA All-Ireland League action returns this weekend with all seven sides from the Treaty County back in action.",
-      "pubDate": "Fri, 27 Nov 2026 17:30:50 GMT",
-      "author": "Oisín Nolan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/24/10/12/Old-Crescent-v-Thomond-in-the-AIL-Division-2B-South-8.jpeg?width=1200&auto=webp&trim=75%2C3%2C127%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-27T18:49:55.824Z"
     },
     "9370492": {
       "id": "9370492",
@@ -273,42 +249,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-29T14:08:19.832Z"
     },
-    "9373154": {
-      "id": "9373154",
-      "title": "Limerick students ‘shine’ at Rotary Ireland Youth Leadership Club final",
-      "link": "https://www.limerickleader.ie/news/school-education/limerick-students-shine-at-rotary-ireland-youth-leadership-club-final-9373154",
-      "description": "Limerick secondary school students showcased their public speaking and leadership skills at a Rotary Ireland competition",
-      "pubDate": "Sat, 28 Nov 2026 14:00:32 GMT",
-      "author": "Claire Noonan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/11/50/DSC_1583.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageCredit": "PICTURE: PAUL MULLINS",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
-    },
-    "9373205": {
-      "id": "9373205",
-      "title": "Limerick organisations to benefit from Analog Devices’ €200k in donations",
-      "link": "https://www.limerickleader.ie/community/limerick-organisations-to-benefit-from-analog-devices-eur200k-in-donations-9373205",
-      "description": "A wide variety of organisations across Limerick, Cork, Clare, Galway and beyond will benefit from this year's awards",
-      "pubDate": "Sat, 28 Nov 2026 12:00:19 GMT",
-      "author": "Abigail Hayden",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/11/59/Analog-Community-Awards-027.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageCredit": "PICTURE: BRIAN ARTHUR",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
-    },
-    "9373288": {
-      "id": "9373288",
-      "title": "SMEs urged to strengthen climate resilience amid ‘significant gaps’",
-      "link": "https://www.limerickleader.ie/news/eco-live/smes-urged-to-strengthen-climate-resilience-amid-significant-gaps-9373288",
-      "description": "News research has highlighted the need to equip businesses and their people for climate-related disruptions",
-      "pubDate": "Sat, 28 Nov 2026 07:00:00 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/12/24/004-Launch-of-the-Enterprise-Climate-Readiness-2026-Report.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageCredit": "3rd Party Image",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
-    },
     "9374067": {
       "id": "9374067",
       "title": " ‘Physically large’ man jailed over spate of violent incidents in Limerick",
@@ -320,18 +260,6 @@
       "imageCredit": "Adrian Butler",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.988Z"
-    },
-    "9374459": {
-      "id": "9374459",
-      "title": "Vacant properties targeted by thieves in County Limerick",
-      "link": "https://www.limerickleader.ie/news/crime-courts/vacant-properties-targeted-by-thieves-in-county-limerick-9374459",
-      "description": "A homeowner in Newcastle West returned to her property and discovered two males in a car in her driveway",
-      "pubDate": "Fri, 27 Nov 2026 20:00:34 GMT",
-      "author": "Ellie McCarthy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/19/21/19/Iconicstockimage_backs-of-two-gardai-(new-uniforms).png?width=1200&auto=webp&trim=0%2C31%2C0%2C57",
-      "imageCredit": "File photo",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-27T21:54:19.320Z"
     },
     "9375220": {
       "id": "9375220",
@@ -356,18 +284,6 @@
       "imageCredit": "BRENDAN GLEESON",
       "source": "limerickleader",
       "scrapedAt": "2026-11-29T14:08:19.832Z"
-    },
-    "9376785": {
-      "id": "9376785",
-      "title": "Caherline looking for rare Limerick success in Munster JHC",
-      "link": "https://www.limerickleader.ie/sport/hurling/caherline-looking-for-rare-limerick-success-in-munster-jhc-9376785",
-      "description": "If Caherline are to follow in the footsteps of the Blackrock team of 2009, they will have to knock over Cork Premier Junior champions Kilshannig",
-      "pubDate": "Sat, 28 Nov 2026 08:30:27 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/26/16/19/Caherline-v-Dr-Crokes-4.jpeg?width=1200&auto=webp&trim=50%2C3%2C152%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
     },
     "9376795": {
       "id": "9376795",
@@ -428,18 +344,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
-    "9379270": {
-      "id": "9379270",
-      "title": "Illicit drugs shipped from United States seized at Shannon Airport",
-      "link": "https://www.limerickleader.ie/news/crime-courts/illicit-drugs-shipped-from-united-states-seized-at-shannon-airport-9379270",
-      "description": "The drugs were found in a shipment originating from the USA and were destined for an address in the west of the country",
-      "pubDate": "Fri, 27 Nov 2026 16:03:48 GMT",
-      "author": "David Hurley",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/15/16/Image-1-seized-herbal-cannabis-(1).jpeg?width=1200&auto=webp&trim=744%2C4%2C366%2C0",
-      "imageCredit": "Revenue",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-27T18:49:55.824Z"
-    },
     "9379337": {
       "id": "9379337",
       "title": "Damages for Limerick tenants who had heating bills like ‘a small factory’",
@@ -451,50 +355,6 @@
       "imageCredit": "Adobe Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.989Z"
-    },
-    "9379506": {
-      "id": "9379506",
-      "title": "‘End of an era’ as Irish peacekeepers return home from Lebanon",
-      "link": "https://www.limerickleader.ie/national/end-of-an-era-as-irish-peacekeepers-return-home-from-lebanon-9379506",
-      "description": "The families of soldiers crowded the arrivals area at Dublin Airport on Friday as 128th Infantry Battalion returned in time for Christmas.",
-      "pubDate": "Fri, 27 Nov 2026 18:01:27 GMT",
-      "author": "Cate McCurry and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/18/cs-e60463eb-ee42-413a-a160-e49a2bb3bf97.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-27T18:49:55.824Z"
-    },
-    "9379831": {
-      "id": "9379831",
-      "title": "Opposition TDs urge leaders to rethink backing for Health Minister in HSE row",
-      "link": "https://www.limerickleader.ie/national/opposition-tds-urge-leaders-to-rethink-backing-for-health-minister-in-hse-row-9379831",
-      "description": "It comes after claims from former HSE boss Anne O’Connor in an ‘explosive’ letter sent by her legal team.",
-      "pubDate": "Fri, 27 Nov 2026 23:17:48 GMT",
-      "author": "Mícheál Ó Scannáil and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/23/cs-547c7700-2f4d-4bfc-816b-40546d797da6.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
-    },
-    "9379840": {
-      "id": "9379840",
-      "title": "‘Devastating loss’ as Irish comedian and presenter PJ Gallagher dies aged 51",
-      "link": "https://www.limerickleader.ie/national/devastating-loss-as-irish-comedian-and-presenter-pj-gallagher-dies-aged-51-9379840",
-      "description": "Taoiseach Micheál Martin and Tánaiste Simon Harris were among those who paid tribute to Gallagher on Friday.",
-      "pubDate": "Sat, 28 Nov 2026 09:21:26 GMT",
-      "author": "Mícheál Ó Scannáil and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/09/cs-2dfc945f-d3e0-4588-bdef-bf7f56c29f56.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
-    },
-    "9379878": {
-      "id": "9379878",
-      "title": "Read our Fiat 600 Petrol Manual Long-term test: Report 1, getting to know you ",
-      "link": "https://www.limerickleader.ie/lifestyle/cars/fiat-600-petrol-long-term-test-fiat-600-la-prima-review-fiat-600-petrol-manual-fiat-600-trim-levels-fiat-600-la-prima-equipment-car-review-9379880",
-      "description": "Two weeks in, I’m sold on the massage seat and the proper buttons, but sharing the Fiat with my wife has exposed one feature I wish it had",
-      "pubDate": "Sat, 28 Nov 2026 10:25:10 GMT",
-      "author": "Gareth Butterfield",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/8/43/Rainy-Fiat-600-with-Android-Auto-inset.png?width=1200&auto=webp&trim=0%2C261%2C0%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T14:06:06.396Z"
     },
     "9379923": {
       "id": "9379923",
@@ -3937,6 +3797,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T15:55:15.357Z"
     },
+    "9509990": {
+      "id": "9509990",
+      "title": "‘Abbie is my why’ - Limerick firefighter and wife fight for daughter’s treatment ",
+      "link": "https://www.limerickleader.ie/community/abbie-is-my-why-limerick-firefighter-and-wife-fight-for-daughters-treatment-9509990",
+      "description": "A Limerick firefighter and his wife are appealing for support in their fight to secure better access to a life changing treatment for their daughter",
+      "pubDate": "Mon, 28 Dec 2026 09:29:01 GMT",
+      "author": "Ciara Nolan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/11/52/Abbie-suffers-from-a-condition-called-pku.jpeg?width=1200&auto=webp&trim=0%2C3%2C142%2C0",
+      "imageCredit": "Instagram",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
+    },
     "9510233": {
       "id": "9510233",
       "title": "‘Now or never’: Limerick woman set to open second coffee shop",
@@ -4595,6 +4467,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-27T18:25:37.732Z"
     },
+    "9519222": {
+      "id": "9519222",
+      "title": "Prison sentence for Limerick man who ‘stored’ drugs worth €1.5m",
+      "link": "https://www.limerickleader.ie/news/crime-courts/prison-sentence-for-limerick-man-who-stored-drugs-worth-eur15m-9519222",
+      "description": "Limerick Circuit Court hears cocaine and cannabis were seized after gardai stopped a white Ford transit van at Kilbranish Drive, Woodview",
+      "pubDate": "Mon, 28 Dec 2026 14:00:35 GMT",
+      "author": "Olivia O’Dwyer",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/11/10/Limerick-court-house.jpeg?width=1200&auto=webp&trim=0%2C3%2C0%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.357Z"
+    },
     "9520008": {
       "id": "9520008",
       "title": "Top Christmas classics available on Disney Plus (aff)",
@@ -4840,6 +4723,18 @@
       "imageCredit": "Tesco Mobile",
       "source": "limerickleader",
       "scrapedAt": "2026-12-22T16:37:29.246Z"
+    },
+    "9522580": {
+      "id": "9522580",
+      "title": "Generational Glam: Ela Maria Boutique in Newcastle West",
+      "link": "https://www.limerickleader.ie/news/business/generational-glam-ela-maria-boutique-in-newcastle-west-9522580",
+      "description": "For sisters Elaine Murrihy and Maria Field, fashion has always been a family affair, writes Kayley Hardiman - one that began in 1981 with their mother’s vision and has since evolved into one of the region’s most beloved boutique destinations.",
+      "pubDate": "Mon, 28 Dec 2026 13:00:35 GMT",
+      "author": "Kayley Hardiman",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/15/45/ilim-Ela-Maria-Boutique-14-4-26-8.jpg?width=1200&auto=webp&trim=0%2C8%2C181%2C0",
+      "imageCredit": "PICTURE: ADRIAN BUTLER",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.357Z"
     },
     "9522655": {
       "id": "9522655",
@@ -5226,6 +5121,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-24T16:19:35.777Z"
     },
+    "9525451": {
+      "id": "9525451",
+      "title": "Limerick to get new HSE respite facility to ease pressure on hospitals",
+      "link": "https://www.limerickleader.ie/news/limerick-to-get-new-hse-respite-facility-to-ease-pressure-on-hospitals-9525451",
+      "description": "The HSE is to convert properties into respite facilities, which will bring 154 additional beds into rotation, which should ease pressure on hospitals, including in Limerick",
+      "pubDate": "Mon, 28 Dec 2026 11:00:58 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/16/38/11--Co--Limerick.jpeg?width=1200&auto=webp&trim=0%2C111%2C0%2C110",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
+    },
     "9525553": {
       "id": "9525553",
       "title": "Limerick woman flies niece home from Australia for Christmas so she won’t be alone",
@@ -5273,6 +5180,29 @@
       "imageCredit": "FILE PICTURE",
       "source": "limerickleader",
       "scrapedAt": "2026-12-25T12:05:47.790Z"
+    },
+    "9526476": {
+      "id": "9526476",
+      "title": "New wedding exhibition in Limerick for couples searching for their happily ‘Ever After’",
+      "link": "https://www.limerickleader.ie/whats-on/weddings/new-wedding-exhibition-in-limerick-for-couples-searching-for-their-happily-ever-after-9526476",
+      "description": "The event is marketed towards ‘couples who are newly engaged or finally taking the plunge and starting their planning journey for the big day’",
+      "pubDate": "Mon, 28 Dec 2026 10:00:05 GMT",
+      "author": "Abigail Hayden",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/12/48/Lee-5.jpeg?width=1200&auto=webp&trim=1238%2C0%2C991%2C11",
+      "imageCredit": "PICTURES: WHITE COASTAL PHOTOGRAPHRY",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
+    },
+    "9526548": {
+      "id": "9526548",
+      "title": "No room at the inn as ‘trafficking’ victims seek asylum in Ireland",
+      "link": "https://www.limerickleader.ie/news/no-room-at-the-inn-as-trafficking-victims-seek-asylum-in-ireland-9526548",
+      "description": "An Iconic Media investigation into a State archive has revealed that 24 reported victims of trafficking were refused asylum by the International Protection Office from 2015 to 2025",
+      "pubDate": "Mon, 28 Dec 2026 08:00:50 GMT",
+      "author": "Brídín Ní Fhearraigh-Joyce",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/12/10/Iconic-Investigates_Christmas2.png?width=1200&auto=webp&trim=71%2C0%2C91%2C2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
     "9526616": {
       "id": "9526616",
@@ -5447,155 +5377,152 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-27T15:59:52.928Z"
     },
-    "https://www.limerickpost.ie/?p=364318": {
-      "id": "https://www.limerickpost.ie/?p=364318",
-      "title": "Retiring judge slams ‘sexual’ slurs aimed at court-appointed Gardaí",
-      "link": "https://www.limerickpost.ie/2026/11/27/retiring-judge-slams-sexual-slurs-aimed-at-court-appointed-gardai/",
-      "description": "LIMERICK District Court judge Patricia Harney, on her retirement on Thursday (November 26), said she was shocked at the amount of “misogynistic” and “unacceptable sexual” verbal abuse slung by offenders at female Gardaí who are working at the court. Judge Harney praised the court-appointed Gardaí, particularly female members, who, she said, continued to conduct themselves [&#8230;]\nThe post Retiring judge slams ‘sexual’ slurs aimed at court-appointed Gardaí appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 18:00:48 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T18:49:55.435Z"
+    "9528410": {
+      "id": "9528410",
+      "title": "‘A whole new trend?’: Internet loves Clare man’s proposal to Limerick designer",
+      "link": "https://www.limerickleader.ie/news/a-whole-new-trend-internet-loves-clare-mans-proposal-to-limerick-designer-9528410",
+      "description": "And the romance didn’t end there, with Bernard producing a bottle of Veuve Clicquot champagne and glasses he had hidden in the rocks overlooking the Atlantic Ocean for a celebratory toast",
+      "pubDate": "Sun, 27 Dec 2026 19:24:55 GMT",
+      "author": "Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/27/19/57/Aoife-McNamara-is-set-to-get-married.jpeg?width=1200&auto=webp&trim=110%2C7%2C161%2C5",
+      "imageCredit": "INSTAGRAM",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364370": {
-      "id": "https://www.limerickpost.ie/?p=364370",
-      "title": "Tredwell going from strength to strength",
-      "link": "https://www.limerickpost.ie/2026/11/27/tredwell-going-from-strength-to-strength/",
-      "description": "FOUNDED by Stefan Uhlemann in his humble garage in Limerick in 1991, Tredwell Electrical has grown to become an international company renowned for products that are synonymous with quality, reliability, and performance. Over the last three decades, the company has evolved into a trailblazer in lean manufacturing, specializing in electrical control panels and system integration. [&#8230;]\nThe post Tredwell going from strength to strength appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 17:56:59 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T18:49:55.435Z"
+    "9528505": {
+      "id": "9528505",
+      "title": "Adams accused Ahern of damaging peace process over bank raid claims, files show",
+      "link": "https://www.limerickleader.ie/national/adams-accused-ahern-of-damaging-peace-process-over-bank-raid-claims-files-show-9528505",
+      "description": "The taoiseach had claimed Sinn Féin’s leadership knew ahead of the Northern Bank robbery in December 2004.",
+      "pubDate": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-071ff6e4-ad8a-4660-9c12-2a33d028862b.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364334": {
-      "id": "https://www.limerickpost.ie/?p=364334",
-      "title": "Jury in Scarlett Faulkner murder trial to begin deliberations next week",
-      "link": "https://www.limerickpost.ie/2026/11/27/jury-in-scarlett-faulkner-murder-trial-to-begin-deliberations-next-week/",
-      "description": "THE jury in the Scarlett Faulkner murder trial at the Central Criminal Court in Dublin have been sent home for the weekend and are expected to begin deliberations on Monday (November 30). A 17-year-old teenage girl, who cannot be identified because she is a minor, has pleaded not guilty to murdering Ms Faulkner but guilty [&#8230;]\nThe post Jury in Scarlett Faulkner murder trial to begin deliberations next week appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 17:11:33 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T18:49:55.435Z"
+    "9528515": {
+      "id": "9528515",
+      "title": "Elite Army Ranger Wing launches new recruitment process",
+      "link": "https://www.limerickleader.ie/national/elite-army-ranger-wing-launches-new-recruitment-process-9528515",
+      "description": "The recruitment push comes as part of the ongoing transformation of the Defence Forces, which seeks to grow capability of special forces.",
+      "pubDate": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-1a7135d9-fe32-453e-8a59-b78fec48b1e5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=363673": {
-      "id": "https://www.limerickpost.ie/?p=363673",
-      "title": "Court hears man had knife taped to arm for own protection",
-      "link": "https://www.limerickpost.ie/2026/11/27/court-hears-man-had-knife-taped-to-arm-for-own-protection/",
-      "description": "A MAN who walked into Henry Street Garda Station with a knife strapped to his arm told Gardaí he had it for his own protection. David Kelly (42), of no fixed abode, pleaded guilty in Limerick District Court to a charge under the Firearms Act for possession of the knife on March 28 last. He [&#8230;]\nThe post Court hears man had knife taped to arm for own protection appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 16:30:26 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T18:49:55.435Z"
+    "9528521": {
+      "id": "9528521",
+      "title": "Jerry McCabe killers plan feared to cause political difficulties, records show",
+      "link": "https://www.limerickleader.ie/national/jerry-mccabe-killers-plan-feared-to-cause-political-difficulties-records-show-9528521",
+      "description": "Mo Mowlam said the British government was concerned about the Irish administration’s approach to the matter.",
+      "pubDate": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-950688e8-6e57-4f61-95ec-cedd0533e0ae.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364330": {
-      "id": "https://www.limerickpost.ie/?p=364330",
-      "title": "Shipment of cannabis from USA seized at Shannon Airport",
-      "link": "https://www.limerickpost.ie/2026/11/27/shipment-of-cannabis-from-usa-seized-at-shannon-airport/",
-      "description": "REVENUE Customs officers and Gardaí seized a large shipment of cannabis at Shannon Airport this Friday (November 27). The seizure came as part of routine operations from Revenue officers at Shannon Airport, with the assistance of colleagues based in Galway. 10kg of herbal cannabis worth an estimated €140,000 was seized from a shipment originating from [&#8230;]\nThe post Shipment of cannabis from USA seized at Shannon Airport appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 16:11:33 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T18:49:55.435Z"
+    "9528523": {
+      "id": "9528523",
+      "title": "Adams and McGuinness knew about Northern Bank robbery – Blair",
+      "link": "https://www.limerickleader.ie/national/adams-and-mcguinness-knew-about-northern-bank-robbery-blair-9528523",
+      "description": "The former prime minister intended to deliver an ‘uncompromising’ message at a meeting in Chequers in January 2005.",
+      "pubDate": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-3fa77407-429b-491f-a3a4-ae7febf78736.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=363937": {
-      "id": "https://www.limerickpost.ie/?p=363937",
-      "title": "Community Finance Ireland celebrates €2m in funding for Limerick at 25th anniversary",
-      "link": "https://www.limerickpost.ie/2026/11/27/community-finance-ireland-celebrates-e2m-in-funding-for-limerick-at-25th-anniversary/",
-      "description": "ALMOST €2m in funding has been spread across Limerick communities for over two decades. Community Finance Ireland (CFI) are celebrating 25 years giving back to community-led organisations in Limerick (€1.9m) and across Ireland (€134m). Since its first loan in 2001 as the Ulster Community Investment Trust (UCIT), CFI has evolved from a Northern Ireland-focused lender [&#8230;]\nThe post Community Finance Ireland celebrates €2m in funding for Limerick at 25th anniversary appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 15:00:47 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T18:49:55.435Z"
+    "9528529": {
+      "id": "9528529",
+      "title": "Irish government was willing to release Jerry McCabe killers if conditions met",
+      "link": "https://www.limerickleader.ie/national/irish-government-was-willing-to-release-jerry-mccabe-killers-if-conditions-met-9528529",
+      "description": "Det Garda McCabe was killed by the IRA on June 7 1996 during an attempted robbery of a Post Office van in Adare, Co Limerick.",
+      "pubDate": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-c785d5b8-d867-410c-b3f1-c7f03df42bc5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364228": {
-      "id": "https://www.limerickpost.ie/?p=364228",
-      "title": "New sports sponsor at MIC",
-      "link": "https://www.limerickpost.ie/2026/11/27/new-sports-sponsor-at-mic/",
-      "description": "ACROSS many sports, teams representing Limerick’s Mary Immaculate College (MIC) will wear new jerseys in 2027. It comes on the back of a three-year deal inked with Comhar Linn INO Teachers’ Credit Union. Feargal O’Callaghan, newly appointed Director of Sport at MIC, welcomed the partnership, highlighting it’s significance for the college’s sporting ambitions. “It will [&#8230;]\nThe post New sports sponsor at MIC appeared first on Limerick Post.",
-      "pubDate": "Fri, 27 Nov 2026 19:30:20 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-27T21:54:19.003Z"
+    "9528531": {
+      "id": "9528531",
+      "title": "Documents show Irish civil servants discussed release of Casement diaries",
+      "link": "https://www.limerickleader.ie/national/documents-show-irish-civil-servants-discussed-release-of-casement-diaries-9528531",
+      "description": "Secret documents released as part of the 2026 State Papers show that Dublin and London were aware of the impact of the so-called black diaries.",
+      "pubDate": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-150e0d47-ad9d-4afc-abd6-730eefc214da.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364245": {
-      "id": "https://www.limerickpost.ie/?p=364245",
-      "title": "Limerick North Munster Rotary to erect Rembrance Tree on Monday",
-      "link": "https://www.limerickpost.ie/2026/11/28/limerick-north-munster-rotary-to-erect-rembrance-tree-on-monday/",
-      "description": "LIMERICK North Munster Rotary Club will erect its annual Remembrance Tree this coming Monday (November 30) at Bedford Row. The tree is the focus for collecting for local charities. Cuan Mhuire, the Limerick branch of the Red Cross and Midwest Simon are the beneficiaries this year. Members of the Rotary Club and charity volunteers will [&#8230;]\nThe post Limerick North Munster Rotary to erect Rembrance Tree on Monday appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 13:00:45 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.240Z"
+    "9528607": {
+      "id": "9528607",
+      "title": "Munster coach ‘stoked’ for the players after thrilling Leinster win",
+      "link": "https://www.limerickleader.ie/sport/rugby/munster-coach-stoked-for-the-players-after-thrilling-leinster-win-9528607",
+      "description": "Clayton McMillan said the 24-7 win over Leinster on Sunday night in Thomond Park was as close as his team has come to a complete performance",
+      "pubDate": "Mon, 28 Dec 2026 08:47:07 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/8/46/3651864.jpeg?width=1200&auto=webp&trim=0%2C723%2C0%2C0",
+      "imageCredit": "© SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364328": {
-      "id": "https://www.limerickpost.ie/?p=364328",
-      "title": "Limerick Garda policing plan for the naughty and nice this Christmas",
-      "link": "https://www.limerickpost.ie/2026/11/28/limerick-garda-policing-plan-for-the-naughty-and-nice-this-christmas/",
-      "description": "ENHANCED resournces, additional policing hours, and community policing initiatives will form the cornerstone of the Limerick City Centre Christmas Policing Plan. That’s according to a statement from An Garda Síochána as the city’s Christmas plan to crack down on crime was launched. According to Gardaí, the plan will “strengthen crime prevention measures as people enjoy [&#8230;]\nThe post Limerick Garda policing plan for the naughty and nice this Christmas appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 11:45:24 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
+    "9528622": {
+      "id": "9528622",
+      "title": "Year in review: Plenty to build on for Limerick LGFA",
+      "link": "https://www.limerickleader.ie/sport/ladies-football/year-in-review-plenty-to-build-on-for-limerick-lgfa-9528622",
+      "description": "A 1-11 to 2-7 defeat to Sligo in Ballyhahill in a de facto knockout tie with Sligo meant the Treaty missed out on an All-Ireland semi-final by the narrowest of margins",
+      "pubDate": "Mon, 28 Dec 2026 11:30:36 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/12/51/Limerick-v-Sligo-Ladies-Football-3.jpeg?width=1200&auto=webp&trim=58%2C3%2C144%2C0",
+      "imageCredit": "BRENDAN GLEESON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364373": {
-      "id": "https://www.limerickpost.ie/?p=364373",
-      "title": "Final call issued to Limerick businesses for Ryder Cup 2027 opportunities",
-      "link": "https://www.limerickpost.ie/2026/11/28/final-call-issued-to-limerick-businesses-for-ryder-cup-2027-opportunities/",
-      "description": "LOCAL businesses hoping to secure a role in the delivery of one of the world&#8217;s biggest sporting events are being urged to act now, as the deadline to register interest in Ryder Cup 2027 subcontracting opportunities is fast approaching. The Ryder Cup 2027, which will take place at Adare Manor, County Limerick in September 2027, [&#8230;]\nThe post Final call issued to Limerick businesses for Ryder Cup 2027 opportunities appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 11:01:39 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
+    "9528844": {
+      "id": "9528844",
+      "title": "Dublin clamping van spotted using disabled parking spot",
+      "link": "https://www.limerickleader.ie/national/dublin-clamping-van-spotted-using-disabled-parking-spot-9528844",
+      "description": "A parking enforcement company has been asked to investigate why the vehicle was occupying a disabled parking spot outside Leinster House.",
+      "pubDate": "Mon, 28 Dec 2026 11:00:41 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-4695b6ec-3a00-4087-93bc-77981e6e8ef6.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364231": {
-      "id": "https://www.limerickpost.ie/?p=364231",
-      "title": "Man found not guilty of attempted murder but guilty of arson following petrol attack",
-      "link": "https://www.limerickpost.ie/2026/11/28/man-found-not-guilty-of-attempted-murder-but-guilty-of-arson-following-petrol-attack/",
-      "description": "A LIMERICK jury acquitted a man of a charge of the attempted murder of another man who told a court he was doused in petrol and set on fire. Chad Allan (28), of Cahir, County Tipperary, was found not guilty following his trial at the Central Criminal Court, sitting in Limerick, of the attempted murder [&#8230;]\nThe post Man found not guilty of attempted murder but guilty of arson following petrol attack appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 11:00:58 +0000",
-      "author": "David Raleigh",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
+    "9528850": {
+      "id": "9528850",
+      "title": "Simon Harris admits the government has not done enough to tackle cocaine problem",
+      "link": "https://www.limerickleader.ie/national/simon-harris-admits-the-government-has-not-done-enough-to-tackle-cocaine-problem-9528850",
+      "description": "A report published in May recorded 1,027 cases of drug-related intimidation in 2024 and 2025, with cocaine linked to 58.8% of cases.",
+      "pubDate": "Mon, 28 Dec 2026 11:00:04 GMT",
+      "author": "Mícheál Ó Scannáil and Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-3ef877fb-b3da-4b93-b89c-de9fffea016e.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364167": {
-      "id": "https://www.limerickpost.ie/?p=364167",
-      "title": "Limerick singer-songwriter Louise O’Flanagan follows debut single with tender ballad A Broken Heart",
-      "link": "https://www.limerickpost.ie/2026/11/28/limerick-singer-songwriter-louise-oflanagan-follows-debut-single-with-tender-ballad-a-broken-heart/",
-      "description": "Limerick singer-songwriter Louise O’Flanagan has followed her debut single with ‘A Broken Heart’, the second release from her six-song project Where the Heart Listens. O’Flanagan, who divides her time between Limerick and Kilkee, County Clare, released her debut single ‘Crooked Crown’ in September after more than three decades of songwriting. A Broken Heart is a [&#8230;]\nThe post Limerick singer-songwriter Louise O’Flanagan follows debut single with tender ballad A Broken Heart appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 09:20:39 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
+    "9528851": {
+      "id": "9528851",
+      "title": "Wicklow butcher says TikTok ‘driving force’ behind revenue rise",
+      "link": "https://www.limerickleader.ie/national/wicklow-butcher-says-tiktok-driving-force-behind-revenue-rise-9528851",
+      "description": "Keith Grant’s butchering videos on TikTok have amassed more than 92,000 followers and brought in new customers from across Ireland.",
+      "pubDate": "Mon, 28 Dec 2026 11:00:30 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-74669964-3f88-4d87-8a14-2dfd9a268613.jpeg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
-    "https://www.limerickpost.ie/?p=364196": {
-      "id": "https://www.limerickpost.ie/?p=364196",
-      "title": "14 women murdered in Limerick since 1996 as gender violence numbers soar",
-      "link": "https://www.limerickpost.ie/2026/11/28/14-women-murdered-in-limerick-since-1996-as-gender-violence-numbers-soar/",
-      "description": "THE NUMBER of women who were murdered in Limerick since 1996 stands at 14, the fourth highest number in the country. That&#8217;s according to a new report from Women&#8217;s Aid, which shows that femicides have almost doubled nationally in the last year. The Femicide Watch Report, published by Women&#8217;s Aid, revealed there was a nearly [&#8230;]\nThe post 14 women murdered in Limerick since 1996 as gender violence numbers soar appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 09:00:29 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
-    },
-    "https://www.limerickpost.ie/?p=364137": {
-      "id": "https://www.limerickpost.ie/?p=364137",
-      "title": "Limerick artist Peter Donnelly to open solo exhibition",
-      "link": "https://www.limerickpost.ie/2026/11/28/limerick-artist-peter-donnelly-to-open-solo-exhibition/",
-      "description": "Limerick artist, musician and songwriter Peter Donnelly will open a new solo exhibition, &#8216;Unbroken Threads&#8217;, on Friday December 4. The show, the first physical exhibition in some time from the frontman of The O&#8217;Malley&#8217;s, runs until Saturday December 19 at At 6s &#38; 7s Gallery on Davis Street, Tipperary Town. Donnelly describes his art and [&#8230;]\nThe post Limerick artist Peter Donnelly to open solo exhibition appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 08:50:38 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
-    },
-    "https://www.limerickpost.ie/?p=364336": {
-      "id": "https://www.limerickpost.ie/?p=364336",
-      "title": "Outstanding Cillian Murphy helps ROI into knock-outs at World Cup",
-      "link": "https://www.limerickpost.ie/2026/11/28/outstanding-cillian-murphy-helps-roi-into-knock-outs-at-world-cup/",
-      "description": "LIMERICK’S Cillian Murphy is a key member of the Republic of Ireland squad that has qualified, as group runners-up, for the knock-out stages of the 2026 U-17 World Cup in Qatar, Dubai. Narrowly beaten 2-1 by mighty Brazil, subsequent group winners, in the opening fixture, John Cotter’s side have since beaten both Costa Rica (2-0) [&#8230;]\nThe post Outstanding Cillian Murphy helps ROI into knock-outs at World Cup appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 07:30:09 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T14:06:06.241Z"
+    "9529053": {
+      "id": "9529053",
+      "title": "Popular Irish property website taken offline after users’ personal data accessed",
+      "link": "https://www.limerickleader.ie/national/popular-irish-property-website-taken-offline-after-users-personal-data-accessed-9529053",
+      "description": "Thousands of users are understood to have received fraudulent emails following the cybersecurity incident",
+      "pubDate": "Mon, 28 Dec 2026 12:50:59 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/12/15/jakub-zerdzicki-bqUZEAeWuok-unsplash.jpeg?width=1200&auto=webp&trim=0%2C7%2C5%2C0",
+      "imageCredit": "Stock",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T14:06:50.357Z"
     },
     "https://www.limerickpost.ie/?p=364247": {
       "id": "https://www.limerickpost.ie/?p=364247",
@@ -9156,6 +9083,46 @@
       "author": "Adam Leahy",
       "source": "limerickpost",
       "scrapedAt": "2026-12-27T18:25:37.351Z"
+    },
+    "https://www.limerickpost.ie/?p=365902": {
+      "id": "https://www.limerickpost.ie/?p=365902",
+      "title": "O’Donovan seeks world title in ‘27",
+      "link": "https://www.limerickpost.ie/2026/12/28/odonovan-seeks-world-title-in-27/",
+      "description": "PADDY ‘The Real Deal’ Donovan is aiming for a shot to become the World Welterweight Champion in 2027. The current title holder is American Devin Haney and Donovan is the International Boxing Federation’s mandatory challenger. “I want Haney and I want him now! I deserve my shot against him and I will beat him. I [&#8230;]\nThe post O’Donovan seeks world title in ‘27 appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 13:45:28 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T14:06:50.107Z"
+    },
+    "https://www.limerickpost.ie/?p=365527": {
+      "id": "https://www.limerickpost.ie/?p=365527",
+      "title": "Free course offers key to Living Well with long-term conditions",
+      "link": "https://www.limerickpost.ie/2026/12/28/free-course-offers-key-to-living-well-with-long-term-conditions/",
+      "description": "HSE Mid West is encouraging people living with long-term conditions to take the opportunity to participate in the HSE&#8217;s Living Well programme and to develop and enhance necessary skills while living day-to-day with a chronic illness. The free programme is open to adults aged 18 and over living with a long-term health condition. This includes [&#8230;]\nThe post Free course offers key to Living Well with long-term conditions appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 12:00:31 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T14:06:50.108Z"
+    },
+    "https://www.limerickpost.ie/?p=365778": {
+      "id": "https://www.limerickpost.ie/?p=365778",
+      "title": "Denise Chaila to headline Brigit 2027 opening concert",
+      "link": "https://www.limerickpost.ie/2026/12/28/denise-chaila-to-headline-brigit-2027-opening-concert/",
+      "description": "LIMERICK musician Denise Chaila will headline the flagship concert of Brigit 2027 at Dublin&#8217;s Abbey Presbyterian Church on Friday January 29, 2027. The gig will launch the 2027 album release and the An Seo tour for the rapper, MC and spoken word artist. It opens a weekend of celebrations at the 150-year-old venue. Brigit: Dublin [&#8230;]\nThe post Denise Chaila to headline Brigit 2027 opening concert appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 09:10:54 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T14:06:50.108Z"
+    },
+    "https://www.limerickpost.ie/?p=365525": {
+      "id": "https://www.limerickpost.ie/?p=365525",
+      "title": "Gardaí warn holidaymakers after Limerick woman caught in hotel scam",
+      "link": "https://www.limerickpost.ie/2026/12/28/gardai-warn-holidaymakers-after-limerick-woman-caught-in-hotel-scam/",
+      "description": "by Sophia English  news@limerickpost.ie GARDAÍ in Limerick have issued a warning across the county to beware of fraudsters after a woman in her 30s reported being scammed in a hotel booking. The woman reported to Mayorstone Garda Station that she had booked a hotel through an online booking platform. Following the booking, she received an [&#8230;]\nThe post Gardaí warn holidaymakers after Limerick woman caught in hotel scam appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 09:00:13 +0000",
+      "author": "Guest Writer",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T14:06:50.108Z"
     }
   },
   "rewritten": {
@@ -9362,23 +9329,6 @@
       "imageCredit": "FILE PICTURE",
       "rewrittenAt": "2026-12-02T11:46:31.538Z"
     },
-    "9367906": {
-      "headline": "TUS Gaelic Grounds Welcomes Cumann na mBunscoil Finals",
-      "summary": "South Limerick and the City secured titles at the recent Cumann na mBunscoil finals held at the TUS Gaelic Grounds.",
-      "story": "Holders South Limerick successfully defended their girl’s football title and won the Larkin Shield, while the City claimed the Sarsfield Cup at the TUS Gaelic Grounds.",
-      "localAngle": "The primary schools finals took place at the TUS Gaelic Grounds in Limerick, featuring teams from across South Limerick and the City.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: TUS Gaelic Grounds hosts Cumann na mBunscoil finals",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/gaa/pictures-tus-gaelic-grounds-hosts-cumann-na-mbunscoil-finals-9367906",
-      "publishedAt": "Fri, 27 Nov 2026 20:30:18 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/45/MixCollage-23-Nov-2026-11-52-AM-345-12313f32.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Adrian Butler",
-      "rewrittenAt": "2026-11-27T21:54:43.760Z"
-    },
     "9369238": {
       "headline": "Celine O'Sullivan Marks Centenary at Absolute Hotel",
       "summary": "Limerick resident Celine O’Sullivan recently marked her 100th birthday surrounded by family and friends.",
@@ -9446,23 +9396,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/10/29/image2-(1).jpeg?width=1200&auto=webp&trim=0%2C4%2C338%2C0",
       "imageCredit": "LL",
       "rewrittenAt": "2026-12-02T11:46:05.542Z"
-    },
-    "9370267": {
-      "headline": "Treaty County Rugby Teams Prepare For All-Ireland League Return",
-      "summary": "All seven Limerick sides return to Energia All-Ireland League action this weekend following a three-week break.",
-      "story": "Energia All-Ireland League action resumes this weekend after a three-week break, with all seven teams from the Treaty County back on the pitch.",
-      "localAngle": "All seven Limerick-based sides in the Energia All-Ireland League are returning to action this weekend after a three-week break.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "All-Ireland League action resumes after three-week break",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/rugby/all-ireland-league-action-resumes-after-three-week-break-9370267",
-      "publishedAt": "Fri, 27 Nov 2026 17:30:50 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/24/10/12/Old-Crescent-v-Thomond-in-the-AIL-Division-2B-South-8.jpeg?width=1200&auto=webp&trim=75%2C3%2C127%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "rewrittenAt": "2026-11-27T18:51:09.317Z"
     },
     "9370492": {
       "headline": "Pensioner targeted for cash envelope in Castletroy driveway attack",
@@ -9532,45 +9465,6 @@
       "imageCredit": "PICTURE: TUS",
       "rewrittenAt": "2026-11-29T14:10:30.497Z"
     },
-    "9373154": {
-      "headline": "Limerick pupils stand out at Rotary Ireland Youth Leadership event",
-      "summary": "Secondary school students from Limerick demonstrated their public speaking and leadership abilities during the Rotary Ireland competition.",
-      "story": "Limerick secondary school students showcased their public speaking and leadership skills at the Rotary Ireland youth leadership club final.",
-      "localAngle": "The event featured secondary school students from Limerick taking part in the Rotary Ireland competition.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick students ‘shine’ at Rotary Ireland Youth Leadership Club final",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/school-education/limerick-students-shine-at-rotary-ireland-youth-leadership-club-final-9373154",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:32 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/11/50/DSC_1583.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageCredit": "PICTURE: PAUL MULLINS",
-      "rewrittenAt": "2026-11-28T14:07:26.646Z"
-    },
-    "9373205": {
-      "headline": "Analog Devices distributes €200,000 to organizations in Limerick and surrounding areas",
-      "summary": "Analog Devices has announced a total of €200,000 in donations to various organizations across Limerick, Cork, Clare, and Galway.",
-      "story": "A wide variety of organizations in Limerick and beyond are set to benefit from this year's awards funded by Analog Devices. The funding is part of a €200k donation initiative spanning multiple counties.",
-      "localAngle": "Limerick organizations are among the recipients of this year's €200k funding awards from Analog Devices.",
-      "section": "Business",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick organisations to benefit from Analog Devices’ €200k in donations",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/community/limerick-organisations-to-benefit-from-analog-devices-eur200k-in-donations-9373205",
-      "publishedAt": "Sat, 28 Nov 2026 12:00:19 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/11/59/Analog-Community-Awards-027.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "imageCredit": "PICTURE: BRIAN ARTHUR",
-      "rewrittenAt": "2026-11-28T14:07:44.777Z"
-    },
-    "9373288": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364196",
-      "rewrittenAt": "2026-11-28T14:07:21.211Z"
-    },
     "9374067": {
       "headline": "Mamadou Fofana sentenced to prison following Limerick violent incidents",
       "summary": "A man described as physically large has been jailed at Limerick Circuit Court after admitting to six charges.",
@@ -9587,23 +9481,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/25/13/21/Limerick-Courthouse-Mulgrave-Street.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "imageCredit": "Adrian Butler",
       "rewrittenAt": "2026-12-03T11:18:29.953Z"
-    },
-    "9374459": {
-      "headline": "County Limerick Homeowner Finds Thieves Targeting Vacant Property",
-      "summary": "A homeowner in Newcastle West returned to her vacant property to discover two males in a car in her driveway.",
-      "story": "A Newcastle West homeowner returned to her property to find two males sitting in a car in her driveway as vacant properties in County Limerick are targeted by thieves.",
-      "localAngle": "This incident occurred at a property in Newcastle West, County Limerick.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Vacant properties targeted by thieves in County Limerick",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/crime-courts/vacant-properties-targeted-by-thieves-in-county-limerick-9374459",
-      "publishedAt": "Fri, 27 Nov 2026 20:00:34 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/19/21/19/Iconicstockimage_backs-of-two-gardai-(new-uniforms).png?width=1200&auto=webp&trim=0%2C31%2C0%2C57",
-      "imageCredit": "File photo",
-      "rewrittenAt": "2026-11-28T14:09:55.792Z"
     },
     "9375220": {
       "headline": "Limerick Father Jailed After Armed Off-Licence Robbery",
@@ -9638,23 +9515,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/26/15/31/Dromin-Athlacca-v-Clarecastle-5-(1).jpeg?width=1200&auto=webp&trim=122%2C3%2C80%2C0",
       "imageCredit": "BRENDAN GLEESON",
       "rewrittenAt": "2026-11-29T14:10:48.614Z"
-    },
-    "9376785": {
-      "headline": "Caherline face Kilshannig in Munster JHC clash",
-      "summary": "Caherline are aiming to emulate Blackrock's 2009 success as they prepare to face Cork Premier Junior champions Kilshannig in the Munster JHC.",
-      "story": "Caherline take on Cork Premier Junior champions Kilshannig as they look to secure a rare Limerick victory in the Munster JHC, mirroring Blackrock's achievement from 2009.",
-      "localAngle": "Caherline are carrying Limerick hopes in the provincial club hurling championship.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Caherline looking for rare Limerick success in Munster JHC",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/hurling/caherline-looking-for-rare-limerick-success-in-munster-jhc-9376785",
-      "publishedAt": "Sat, 28 Nov 2026 08:30:27 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/26/16/19/Caherline-v-Dr-Crokes-4.jpeg?width=1200&auto=webp&trim=50%2C3%2C152%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "rewrittenAt": "2026-11-28T14:09:37.811Z"
     },
     "9376795": {
       "headline": "Review of the CUKTECH CP13 Magnetic Power Bank",
@@ -9717,11 +9577,6 @@
       "duplicateOf": "https://www.limerickpost.ie/?p=364338",
       "rewrittenAt": "2026-11-30T16:50:37.931Z"
     },
-    "9379270": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364330",
-      "rewrittenAt": "2026-11-27T18:50:45.826Z"
-    },
     "9379337": {
       "headline": "Limerick tenants awarded damages over extreme heating bills",
       "summary": "Tenants in Limerick have received damages after facing heating bills comparable to those of a small factory.",
@@ -9738,59 +9593,6 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjQ4OTcyOTM5LWRmMDAtNDhkMi1hNmY1LThhMzVkNDA0ODFkNjoyYzNkY2M5MS1lODc5LTQ3YzYtYTQxNS1lNzU0Y2FmNTFlNjk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Adobe Stock",
       "rewrittenAt": "2026-12-03T11:19:18.435Z"
-    },
-    "9379506": {
-      "headline": "Irish Peacekeepers Arrive Home From Lebanon for Christmas",
-      "summary": "Families welcomed the 128th Infantry Battalion at Dublin Airport on Friday as they returned from Lebanon.",
-      "story": "The families of soldiers crowded the arrivals area at Dublin Airport on Friday as the 128th Infantry Battalion returned home in time for Christmas.",
-      "localAngle": "Local families and soldiers from the region are among those affected by the return of the 128th Infantry Battalion from Lebanon.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "‘End of an era’ as Irish peacekeepers return home from Lebanon",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/end-of-an-era-as-irish-peacekeepers-return-home-from-lebanon-9379506",
-      "publishedAt": "Fri, 27 Nov 2026 18:01:27 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/18/cs-e60463eb-ee42-413a-a160-e49a2bb3bf97.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-27T18:50:51.511Z"
-    },
-    "9379831": {
-      "skipped": true,
-      "duplicateOf": "9375480",
-      "rewrittenAt": "2026-11-28T14:07:21.211Z"
-    },
-    "9379840": {
-      "headline": "Comedian and Presenter PJ Gallagher Passes Away at Age 51",
-      "summary": "Irish comedian and presenter PJ Gallagher has died at the age of 51, drawing tributes from political leaders including Taoiseach Micheál Martin and Tánaiste Simon Harris.",
-      "story": "Taoiseach Micheál Martin and Tánaiste Simon Harris were among those who paid tribute to Gallagher following his death on Friday.",
-      "localAngle": "As a prominent national figure and broadcaster, his passing has prompted nationwide reaction, including from readers across the 061 region.",
-      "section": "Arts & Culture",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "‘Devastating loss’ as Irish comedian and presenter PJ Gallagher dies aged 51",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/devastating-loss-as-irish-comedian-and-presenter-pj-gallagher-dies-aged-51-9379840",
-      "publishedAt": "Sat, 28 Nov 2026 09:21:26 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/09/cs-2dfc945f-d3e0-4588-bdef-bf7f56c29f56.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-28T14:09:01.874Z"
-    },
-    "9379878": {
-      "headline": "First Report Issued on Long-Term Fiat 600 Petrol Manual Test",
-      "summary": "After two weeks, the reviewer likes the massage seat and proper buttons of the Fiat 600, though sharing it with their wife revealed one missing feature.",
-      "story": "Two weeks into the long-term test of the Fiat 600 petrol manual, the reviewer highlights appreciation for the massage seat and proper buttons while noting a drawback discovered when sharing the vehicle with their wife.",
-      "localAngle": "This motoring review is of interest to drivers across the 061 region following new vehicle reports.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Read our Fiat 600 Petrol Manual Long-term test: Report 1, getting to know you ",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/lifestyle/cars/fiat-600-petrol-long-term-test-fiat-600-la-prima-review-fiat-600-petrol-manual-fiat-600-trim-levels-fiat-600-la-prima-equipment-car-review-9379880",
-      "publishedAt": "Sat, 28 Nov 2026 10:25:10 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/8/43/Rainy-Fiat-600-with-Android-Auto-inset.png?width=1200&auto=webp&trim=0%2C261%2C0%2C0",
-      "rewrittenAt": "2026-11-28T14:08:02.850Z"
     },
     "9379923": {
       "headline": "Testing a professional driveway valeting service on a winter-grimed SUV",
@@ -13929,6 +13731,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/11/cs-2fafbb22-6c6c-4a89-99f3-63f51fe99b8e.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-16T16:03:03.959Z"
     },
+    "9509990": {
+      "headline": "Limerick firefighter and wife seek support for daughter's treatment",
+      "summary": "A Limerick firefighter and his wife are appealing for support to secure life-changing treatment for their daughter, Abbie.",
+      "story": "The couple are fighting for better access to a life-changing treatment for their daughter, Abbie, and are appealing for public support.",
+      "localAngle": "The family involved is based in Limerick, with the father working locally as a firefighter.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "‘Abbie is my why’ - Limerick firefighter and wife fight for daughter’s treatment ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/abbie-is-my-why-limerick-firefighter-and-wife-fight-for-daughters-treatment-9509990",
+      "publishedAt": "Mon, 28 Dec 2026 09:29:01 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/11/52/Abbie-suffers-from-a-condition-called-pku.jpeg?width=1200&auto=webp&trim=0%2C3%2C142%2C0",
+      "imageCredit": "Instagram",
+      "rewrittenAt": "2026-12-28T14:11:56.359Z"
+    },
     "9510233": {
       "headline": "Newcastle West café owner Aoife Brosnan prepares for second location",
       "summary": "Sneasa Brew owner Aoife Brosnan discusses leaving the corporate world and opening a second coffee shop.",
@@ -14740,6 +14559,22 @@
       "imageCredit": "PICTURE: ADRIAN BUTLER",
       "rewrittenAt": "2026-12-27T18:26:26.324Z"
     },
+    "9519222": {
+      "headline": "Limerick Man Jailed After €1.5m Drug Seizure",
+      "summary": "A Limerick man has received a prison sentence after gardai seized €1.5m worth of cocaine and cannabis from a van in Woodview.",
+      "story": "Limerick Circuit Court heard that the drugs were recovered following a garda stop of a white Ford transit van at Kilbranish Drive, Woodview. The seizure included both cocaine and cannabis with a total value of €1.5m.",
+      "localAngle": "The court case and drug seizure took place locally in Limerick at Woodview and Limerick Circuit Court.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Prison sentence for Limerick man who ‘stored’ drugs worth €1.5m",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/prison-sentence-for-limerick-man-who-stored-drugs-worth-eur15m-9519222",
+      "publishedAt": "Mon, 28 Dec 2026 14:00:35 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/11/10/Limerick-court-house.jpeg?width=1200&auto=webp&trim=0%2C3%2C0%2C0",
+      "rewrittenAt": "2026-12-28T14:09:48.589Z"
+    },
     "9520008": {
       "skipped": true,
       "duplicateOf": "6672916",
@@ -15054,6 +14889,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/15/46/gettyimages-1388943864.jpeg?width=1200&auto=webp&trim=0%2C9%2C7%2C0",
       "imageCredit": "Tesco Mobile",
       "rewrittenAt": "2026-12-22T16:39:03.289Z"
+    },
+    "9522580": {
+      "headline": "Newcastle West boutique Ela Maria traces roots back to 1981",
+      "summary": "Sisters Elaine Murrihy and Maria Field run Ela Maria Boutique, a fashion destination established by their mother in 1981.",
+      "story": "Started by their mother in 1981, fashion has been a family affair for sisters Elaine Murrihy and Maria Field as they evolved the business into a beloved regional boutique destination.",
+      "localAngle": "The family-run boutique is located in Newcastle West, County Limerick.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Generational Glam: Ela Maria Boutique in Newcastle West",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/business/generational-glam-ela-maria-boutique-in-newcastle-west-9522580",
+      "publishedAt": "Mon, 28 Dec 2026 13:00:35 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/15/45/ilim-Ela-Maria-Boutique-14-4-26-8.jpg?width=1200&auto=webp&trim=0%2C8%2C181%2C0",
+      "imageCredit": "PICTURE: ADRIAN BUTLER",
+      "rewrittenAt": "2026-12-28T14:10:42.223Z"
     },
     "9522655": {
       "skipped": true,
@@ -15514,6 +15366,23 @@
       "imageCredit": "Pixabay",
       "rewrittenAt": "2026-12-24T16:20:18.500Z"
     },
+    "9525451": {
+      "headline": "HSE Respite Properties Planned to Relieve Hospital Strain",
+      "summary": "The HSE is converting properties into respite facilities to add 154 beds and ease pressure on hospitals, including in Limerick.",
+      "story": "Properties are being converted by the HSE to create respite facilities that will bring 154 additional beds into rotation, helping to ease pressure on hospitals in Limerick and elsewhere. The initiative was reported on December 28, 2026.",
+      "localAngle": "The new respite facilities and additional beds are intended to ease pressure on hospitals located in Limerick.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick to get new HSE respite facility to ease pressure on hospitals",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/limerick-to-get-new-hse-respite-facility-to-ease-pressure-on-hospitals-9525451",
+      "publishedAt": "Mon, 28 Dec 2026 11:00:58 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/16/38/11--Co--Limerick.jpeg?width=1200&auto=webp&trim=0%2C111%2C0%2C110",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-12-28T14:11:14.405Z"
+    },
     "9525553": {
       "headline": "Trisha Lewis brings niece home from Australia for Christmas",
       "summary": "Limerick woman Trisha Lewis ensured her niece Eva would not be alone for Christmas by flying her home from Australia.",
@@ -15581,6 +15450,39 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjA3NTIxYzBkLTk3YzUtNGU2ZC1iYjNiLWJkYTk1MmNlNDg5Yjo4ZjIxM2U0NS1mYjViLTRiOTYtYTI4ZS04YmNiYTI4NzM2MTI=.jpg?width=1200&auto=webp&trim=0%2C28%2C0%2C28",
       "imageCredit": "FILE PICTURE",
       "rewrittenAt": "2026-12-25T12:07:47.455Z"
+    },
+    "9526476": {
+      "headline": "Upcoming Limerick Wedding Expo Aimed at Newly Engaged Couples",
+      "summary": "A new wedding exhibition has been announced in Limerick for couples starting their planning journey.",
+      "story": "The event is marketed towards couples who are newly engaged or finally taking the plunge and starting their planning journey for the big day.",
+      "localAngle": "The wedding exhibition is being held in Limerick for local couples planning their ceremonies.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "New wedding exhibition in Limerick for couples searching for their happily ‘Ever After’",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/whats-on/weddings/new-wedding-exhibition-in-limerick-for-couples-searching-for-their-happily-ever-after-9526476",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:05 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/12/48/Lee-5.jpeg?width=1200&auto=webp&trim=1238%2C0%2C991%2C11",
+      "imageCredit": "PICTURES: WHITE COASTAL PHOTOGRAPHRY",
+      "rewrittenAt": "2026-12-28T14:11:48.816Z"
+    },
+    "9526548": {
+      "headline": "State Archive Reveals Dozens of Trafficking Victims Denied Asylum",
+      "summary": "An investigation shows that 24 reported trafficking victims were refused asylum by the International Protection Office between 2015 and 2025.",
+      "story": "An Iconic Media investigation into a State archive revealed that 24 reported victims of trafficking were refused asylum by the International Protection Office from 2015 to 2025.",
+      "localAngle": "This national investigation may be of interest to readers in Limerick following reports by the Limerick Leader.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "No room at the inn as ‘trafficking’ victims seek asylum in Ireland",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/no-room-at-the-inn-as-trafficking-victims-seek-asylum-in-ireland-9526548",
+      "publishedAt": "Mon, 28 Dec 2026 08:00:50 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/12/10/Iconic-Investigates_Christmas2.png?width=1200&auto=webp&trim=71%2C0%2C91%2C2",
+      "rewrittenAt": "2026-12-28T14:12:38.123Z"
     },
     "9526616": {
       "headline": "Waterford Man Remanded Over Fatal Arson Attack",
@@ -15795,201 +15697,183 @@
       "imageCredit": "INSTAGRAM AND SPORTSFILE",
       "rewrittenAt": "2026-12-27T16:00:41.528Z"
     },
-    "https://www.limerickpost.ie/?p=364318": {
-      "skipped": true,
-      "duplicateOf": "9376586",
-      "rewrittenAt": "2026-11-27T18:50:45.826Z"
-    },
-    "https://www.limerickpost.ie/?p=364334": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364324",
-      "rewrittenAt": "2026-11-27T18:50:45.826Z"
-    },
-    "https://www.limerickpost.ie/?p=364370": {
-      "headline": "Tredwell Electrical marks 35 years with new 18,000 sq ft Shannon facility",
-      "summary": "Founded in a Limerick garage in 1991, Tredwell Electrical has expanded its operations with a new manufacturing facility in Clare, bringing its total footprint to 37,200 square feet.",
-      "story": "Tredwell Electrical is celebrating its 35th anniversary by opening a new 18,000 square-foot manufacturing facility in Shannon, County Clare. The company, which specializes in electrical control panels and system integration, was originally founded by Stefan Uhlemann in a humble garage in Limerick in 1991.\n\nMinister of State Timmy Dooley TD officially opened the new site at the Shannon Airport Business Park, which is supported by The Shannon Airport Group. The new facility complements Tredwell’s existing 19,200 square-foot operation in Limerick, bringing the company's total manufacturing footprint to 37,200 square feet.\n\nGlenn Bain, General Manager of Tredwell Electrical, said: “আমরা very excited to open the new state of the art facility in Shannon, to help meet future expansion and production requirements.”\n\nThe expansion significantly increases the firm's production capacity to support future growth. The investment in the Shannon Airport Business Park—home to over 300 companies and 10,000 employees—reinforces the wider Mid West region's reputation as a center for engineering and advanced manufacturing while supporting local employment.",
-      "localAngle": "The company was originally founded in Limerick in 1991 and maintains its existing 19,200sq/ft operation in the city alongside its new Clare facility.",
-      "section": "Business",
-      "importance": 4,
-      "positivity": 4,
-      "originalTitle": "Tredwell going from strength to strength",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/27/tredwell-going-from-strength-to-strength/",
-      "publishedAt": "Fri, 27 Nov 2026 17:56:59 +0000",
-      "rewrittenAt": "2026-11-27T18:51:01.091Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/DSC_0729.jpg",
-      "imageCheckedAt": "2026-11-27T18:51:37.461Z"
-    },
-    "https://www.limerickpost.ie/?p=363673": {
-      "headline": "Limerick Man Handed Suspended Sentence After Walking into Garda Station with Taped Knife",
-      "summary": "David Kelly walked into Henry Street Garda Station asking for an ambulance with a Stanley knife taped to his arm. He pleaded guilty to weapons and theft charges at Limerick District Court and received a four-week suspended sentence.",
-      "story": "A 42-year-old man who walked into Henry Street Garda Station with a Stanley knife strapped to his arm told Gardaí he was carrying it for his own protection, a court has heard. David Kelly, of no fixed abode, appeared before Limerick District Court where he pleaded guilty to a charge under the Firearms Act for possession of the knife on March 28.\n\nDuring the hearing, evidence was presented that Mr Kelly had entered the city centre Garda station seeking help and stating that he required an ambulance. A Garda witness told Judge Patricia Harney that the defendant had the knife taped directly to his arm, and when questioned about it, replied that it was for self-protection.\n\nAlongside the weapons charge, Mr Kelly also entered guilty pleas for two separate retail thefts in the city. He admitted to stealing €45 worth of goods from Mace on William Street and €190 worth of goods from Dunnes Stores on March 26.\n\nThe court heard that Mr Kelly has 27 previous convictions on his record, which include seven for theft, one for handling stolen goods, and one for burglary. His solicitor informed the judge that his client is currently undertaking a course with Slaintecare. Judge Harney sentenced Mr Kelly to four weeks in prison, which was suspended for a full year.",
-      "localAngle": "The incident occurred at Henry Street Garda Station and involved retail thefts on William Street and at Dunnes Stores in Limerick City.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 2,
-      "originalTitle": "Court hears man had knife taped to arm for own protection",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/27/court-hears-man-had-knife-taped-to-arm-for-own-protection/",
-      "publishedAt": "Fri, 27 Nov 2026 16:30:26 +0000",
-      "rewrittenAt": "2026-11-27T18:51:19.531Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/10/Limerick-Court-1200x900-1.jpg",
-      "imageCheckedAt": "2026-11-27T18:51:38.494Z"
-    },
-    "https://www.limerickpost.ie/?p=364330": {
-      "headline": "Revenue and Gardaí seize €140,000 in herbal cannabis at Shannon Airport",
-      "summary": "Customs officers seized 10kg of herbal cannabis originating from the USA during routine operations at Shannon Airport on Friday. The illicit shipment, valued at €140,000, was destined for an address in the west of the country.",
-      "story": "Revenue Customs officers and Gardaí intercepted a large shipment of illegal drugs at Shannon Airport on Friday (November 27), seizing 10kg of herbal cannabis with an estimated street value of €140,000.\n\nThe discovery was made during routine operations carried out by Revenue personnel at the airport, who were assisted by colleagues based in Galway. According to authorities, the drug shipment originated in the United States and was addressed for delivery to the west of Ireland.\n\nRevenue confirmed that investigations into the seizure are currently ongoing. The interception forms part of ongoing operations by customs authorities aimed at targeting the illegal importation of drugs into the country.\n\nAuthorities have appealed to members of the public and businesses who may have information regarding drug smuggling to come forward. Informants can contact Revenue in confidence through their confidential phone line at 1800 295 295.",
-      "localAngle": "The significant drug seizure was made at Shannon Airport, a key international transport hub serving the Limerick and Mid-West region.",
-      "section": "News",
-      "importance": 4,
-      "positivity": 2,
-      "originalTitle": "Shipment of cannabis from USA seized at Shannon Airport",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/27/shipment-of-cannabis-from-usa-seized-at-shannon-airport/",
-      "publishedAt": "Fri, 27 Nov 2026 16:11:33 +0000",
-      "rewrittenAt": "2026-11-27T18:51:28.111Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Image-1-a%C2%80%C2%93-seized-herbal-cannabis.jpg",
-      "imageCheckedAt": "2026-11-27T18:51:38.806Z"
-    },
-    "https://www.limerickpost.ie/?p=363937": {
-      "headline": "Community Finance Ireland Marks 25 Years with €1.9m Invested in Limerick",
-      "summary": "Community Finance Ireland has celebrated its 25th anniversary by revealing that nearly €2 million has been distributed to community-led groups, sports clubs, and social enterprises across County Limerick since 2001.",
-      "story": "Community Finance Ireland (CFI) has marked a quarter of a century in operation by highlighting a total of €1.9 million invested into community-led organisations, sports clubs, and social enterprises across County Limerick over the last two decades.\n\nOriginally established in 2001 as the Ulster Community Investment Trust (UCIT), the organisation has grown from its initial Northern Ireland-focused roots to become the only all-island social finance provider. Across the country, CFI has distributed a total of €134 million to various community initiatives.\n\nLocal groups in Limerick looking to access similar funding are being directed to the organisation's website to find out if a social finance loan could benefit their specific community organisation.",
-      "localAngle": "The funding highlights two decades of financial support distributed directly to community groups, sports clubs, and social enterprises across County Limerick.",
-      "section": "Business",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "Community Finance Ireland celebrates €2m in funding for Limerick at 25th anniversary",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/27/community-finance-ireland-celebrates-e2m-in-funding-for-limerick-at-25th-anniversary/",
-      "publishedAt": "Fri, 27 Nov 2026 15:00:47 +0000",
-      "rewrittenAt": "2026-11-27T18:51:36.931Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/12/Counterfeit-cash-scaled.jpg",
-      "imageCheckedAt": "2026-11-27T18:51:39.099Z"
-    },
-    "https://www.limerickpost.ie/?p=364228": {
-      "headline": "MIC Teams to Don New Jerseys in Three-Year Comhar Linn Sponsorship Deal",
-      "summary": "Mary Immaculate College has signed a three-year sponsorship agreement with Comhar Linn INO Teachers' Credit Union, bringing new jerseys to teams across multiple sports in 2027. The partnership coincides with ongoing expansions to the college's sports facilities, including a new gym scheduled to open in spring 2027.",
-      "story": "Teams representing Limerick’s Mary Immaculate College (MIC) will step out in new jerseys next year following a newly inked three-year partnership with Comhar Linn INO Teachers’ Credit Union. The agreement will see the credit union back student athletes across a range of sports starting in 2027.\n\nFeargal O’Callaghan, the newly appointed Director of Sport at MIC, welcomed the collaboration as a major boost for the college's athletic ambitions. \"It will provide valuable support to our teams, helping to enhance the student sporting experience and foster a strong sense of identity and pride among our players,\" he said.\n\nO'Callaghan also pointed to broader developments on campus, noting that the Sports Office is expanding alongside new student initiatives. Construction is currently underway on a new college gym expected to open in spring 2027, which will serve both MIC teams and the wider student body. Sean Murray of Comhar Linn added that the partnership builds on the organization's commitment to supporting future teachers, leaders, and communities across Ireland.\n\nMIC currently offers a range of scholarships and bursaries to support its student population.",
-      "localAngle": "The partnership directly supports student athletes and sports facilities at Limerick's Mary Immaculate College.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "New sports sponsor at MIC",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/27/new-sports-sponsor-at-mic/",
-      "publishedAt": "Fri, 27 Nov 2026 19:30:20 +0000",
-      "rewrittenAt": "2026-11-27T21:55:02.618Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/IMG_0443.jpg",
-      "imageCheckedAt": "2026-11-27T21:55:03.054Z"
-    },
-    "https://www.limerickpost.ie/?p=364328": {
-      "skipped": true,
-      "duplicateOf": "9377841",
-      "rewrittenAt": "2026-11-28T14:07:21.210Z"
-    },
-    "https://www.limerickpost.ie/?p=364373": {
-      "skipped": true,
-      "duplicateOf": "9374447",
-      "rewrittenAt": "2026-11-28T14:07:21.211Z"
-    },
-    "https://www.limerickpost.ie/?p=364245": {
-      "headline": "Mayor John Moran to open Limerick's annual Bedford Row Remembrance Tree",
-      "summary": "The Limerick North Munster Rotary Club will erect its annual Remembrance Tree on Bedford Row this Monday, November 30. Mayor John Moran will officially open the charity collection appeal at 4pm.",
-      "story": "Limerick's Bedford Row will host the annual North Munster Rotary Club Remembrance Tree starting this Monday, November 30. The fixture serves as the focal point for local fundraising efforts throughout the festive season.\n\nThis year's initiative will raise funds for three designated beneficiaries: Cuan Mhuire, the Limerick branch of the Red Cross, and the Midwest Simon Community. Members of the Rotary Club and charity volunteers will be present at the tree daily from 10.30am to 4.30pm to accept donations from the public.\n\nMayor of Limerick, John Moran, is scheduled to officially cut the ribbon on the annual appeal on Monday afternoon at 4pm.",
-      "localAngle": "The annual Remembrance Tree on Bedford Row raises vital funds for local Limerick charities including Cuan Mhuire, the Red Cross, and Midwest Simon.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Limerick North Munster Rotary to erect Rembrance Tree on Monday",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/limerick-north-munster-rotary-to-erect-rembrance-tree-on-monday/",
-      "publishedAt": "Sat, 28 Nov 2026 13:00:45 +0000",
-      "rewrittenAt": "2026-11-28T14:07:36.035Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2017/01/dont-throw-out-your-broken-bulbs-turn-them-into-better-christmas-tree-ornaments.w1456.jpg",
-      "imageCheckedAt": "2026-11-28T14:09:56.173Z"
-    },
-    "https://www.limerickpost.ie/?p=364231": {
-      "headline": "Chad Allan cleared of attempted murder but convicted of arson in Limerick trial",
-      "summary": "A Central Criminal Court jury sitting in Limerick has cleared 28-year-old Chad Allan of attempted murder, but found him guilty of arson following a petrol attack near Cahir in October 2025.",
-      "story": "A Limerick jury has acquitted 28-year-old Chad Allan of the attempted murder of a man who testified he was doused in petrol and set on fire. The Central Criminal Court trial, sitting in Limerick, concluded with the jury returning a unanimous guilty verdict against Mr Allan on a single charge of arson regarding a car driven by the victim, Patrick Williams, on the night of October 11, 2025.\n\nAlong with the attempted murder charge, Mr Allan, of Cahir, County Tipperary, was also cleared of assaulting Mr Williams to cause serious harm, and of stealing petrol from a filling station on the same date. Mr Allan had denied all four charges brought against him. He was remanded in custody to appear for sentencing at the Criminal Courts of Justice in Dublin next Monday.\n\nDuring the trial, Mr Williams told the court he went \"up in flames\" and suffered severe agony after his car was rammed near Cahir. CCTV footage played to the jury showed two separate fireballs exploding in a yard, followed by a man screaming in distress. Mr Williams recounted managing to put out the flames by rolling on the ground and removing his burning clothes before fleeing naked to a nearby house. \n\nAnother man, 29-year-old Luke Caplice of Knockane, Ballylooby, County Tipperary, previously pleaded guilty to the attempted murder of Mr Williams at the same location and date, and is currently awaiting sentence.",
-      "localAngle": "The trial took place at the Central Criminal Court sitting in Limerick, where the jury deliberated and delivered its verdicts.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 1,
-      "originalTitle": "Man found not guilty of attempted murder but guilty of arson following petrol attack",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/man-found-not-guilty-of-attempted-murder-but-guilty-of-arson-following-petrol-attack/",
-      "publishedAt": "Sat, 28 Nov 2026 11:00:58 +0000",
-      "rewrittenAt": "2026-11-28T14:07:54.567Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/05/pexels-boko-shots-812604874-33678872.jpg",
-      "imageCheckedAt": "2026-11-28T14:09:56.592Z"
-    },
-    "https://www.limerickpost.ie/?p=364167": {
-      "headline": "Limerick Singer-Songwriter Louise O'Flanagan Releases New Single 'A Broken Heart'",
-      "summary": "Limerick and Clare-based singer-songwriter Louise O'Flanagan has released her second single, 'A Broken Heart', following her debut in September after three decades of songwriting.",
-      "story": "Limerick singer-songwriter Louise O'Flanagan has released her second single, 'A Broken Heart', continuing her six-song musical project titled Where the Heart Listens.\n\nThe tender acoustic ballad is built around an unhurried melody and a soft, recurring vocal motif. The track traces a journey through heartbreak and distrust towards trusting in love again. O'Flanagan wrote and composed the song, which was produced by Jon O'Connell.\n\nRecording for the track took place at Malbay Studios in County Clare, engineered by Martin O'Malley. The single was subsequently mastered by Richard Dowling at WAV Mastering.\n\nO'Flanagan, who divides her time between Limerick and Kilkee, County Clare, previously released her debut single 'Crooked Crown' in September. That release marked a milestone following more than three decades of songwriting.",
-      "localAngle": "The artist divides her time between Limerick and County Clare, with her latest project continuing her local musical endeavours.",
+    "9528410": {
+      "headline": "Clare Man Proposes to Limerick Designer Overlooking the Atlantic",
+      "summary": "A Clare man proposed to a Limerick designer overlooking the Atlantic Ocean and celebrated with hidden champagne.",
+      "story": "Bernard proposed to a Limerick designer and produced a hidden bottle of Veuve Clicquot champagne and glasses from the rocks overlooking the Atlantic Ocean for a celebratory toast, prompting internet attention.",
+      "localAngle": "The engagement involves a Limerick designer and has drawn online interest locally and beyond.",
       "section": "Arts & Culture",
       "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Limerick singer-songwriter Louise O’Flanagan follows debut single with tender ballad A Broken Heart",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/limerick-singer-songwriter-louise-oflanagan-follows-debut-single-with-tender-ballad-a-broken-heart/",
-      "publishedAt": "Sat, 28 Nov 2026 09:20:39 +0000",
-      "rewrittenAt": "2026-11-28T14:09:11.319Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/LOUISE-O-FLAN-artworks-OkYqrNmMzArCnoZw-YMWm3w-t500x500.jpg",
-      "imageCheckedAt": "2026-11-28T14:09:56.800Z"
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "‘A whole new trend?’: Internet loves Clare man’s proposal to Limerick designer",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/a-whole-new-trend-internet-loves-clare-mans-proposal-to-limerick-designer-9528410",
+      "publishedAt": "Sun, 27 Dec 2026 19:24:55 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/27/19/57/Aoife-McNamara-is-set-to-get-married.jpeg?width=1200&auto=webp&trim=110%2C7%2C161%2C5",
+      "imageCredit": "INSTAGRAM",
+      "rewrittenAt": "2026-12-28T14:13:25.093Z"
     },
-    "https://www.limerickpost.ie/?p=364196": {
-      "headline": "Limerick Records 14 Femicide Deaths Since 1996 as National Figures Surge",
-      "summary": "A new report from Women's Aid reveals that 14 women have died violently in Limerick since 1996, marking the fourth highest total in the country as national femicide figures nearly double.",
-      "story": "Limerick has recorded 14 violent deaths of women since 1996, according to the latest Femicide Watch Report published by Women’s Aid. The figure places Limerick as having the fourth highest total for women murdered in the country over the last three decades.\n\nNationally, the report shows a nearly 50 per cent increase in women killed so far this year, with fatalities rising from seven in 2025 to 13 in 2026. Across the 30-year period since Women's Aid began tracking, 291 women have died violently in Ireland. Dublin recorded the highest total at 86, followed by Cork with 30, and Galway with 16.\n\nData from resolved cases indicates that 57 per cent of victims were killed by a current or former partner, while 89 per cent were killed by a man they knew. Furthermore, two in three women were killed in their own homes.\n\n“Our findings match what UN and EU data show: the most dangerous place for a woman is her own home, and the most likely killer is a man she knows, very often a current or former partner,” said Women’s Aid CEO Sarah Benson. “Intimate partner femicide rarely comes out of nowhere. Separation, coercive control, non-fatal strangulation, threats to kill and stalking are all known warning signs.”\n\nFor anyone affected by domestic abuse, Women’s Aid operates a 24-hour helpline at 1800 341 900.",
-      "localAngle": "Limerick accounts for 14 of the 291 violent deaths of women recorded nationally since 1996, giving the county the fourth highest total in Ireland.",
+    "9528505": {
+      "headline": "Newly Released Files Reveal Historic Clash Over Northern Bank Robbery Claims",
+      "summary": "Newly released files show that Gerry Adams accused Bertie Ahern of damaging the peace process following claims that Sinn Féin's leadership knew about the December 2004 Northern Bank robbery in advance.",
+      "story": "Recently published state files show that Gerry Adams accused the taoiseach of damaging the peace process after the taoiseach claimed Sinn Féin's leadership knew ahead of the December 2004 Northern Bank robbery.",
+      "localAngle": "This national political history story is of general interest to readers across Ireland, including those in Limerick.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Adams accused Ahern of damaging peace process over bank raid claims, files show",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/adams-accused-ahern-of-damaging-peace-process-over-bank-raid-claims-files-show-9528505",
+      "publishedAt": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-071ff6e4-ad8a-4660-9c12-2a33d028862b.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:12:50.044Z"
+    },
+    "9528515": {
+      "headline": "Army Ranger Wing Initiates New Special Forces Recruitment Campaign",
+      "summary": "The Defence Forces have opened a new recruitment process to grow the capability of the elite Army Ranger Wing as part of an ongoing transformation.",
+      "story": "The recruitment push aims to increase the special forces capabilities of the Defence Forces amidst their ongoing transformation. Further details can be found in the original report by the Limerick Leader.",
+      "localAngle": "The recruitment drive applies to the national Defence Forces, with the announcement reported by the Limerick Leader.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Elite Army Ranger Wing launches new recruitment process",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/elite-army-ranger-wing-launches-new-recruitment-process-9528515",
+      "publishedAt": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-1a7135d9-fe32-453e-8a59-b78fec48b1e5.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:12:55.954Z"
+    },
+    "9528521": {
+      "headline": "State records reveal concern over release plans for Jerry McCabe killers",
+      "summary": "Newly released records show Mo Mowlam feared the Irish administration's approach to the killers' release plans would cause political difficulties.",
+      "story": "Newly available records indicate that former British Secretary of State Mo Mowlam expressed concern that the Irish government's handling of the matter could create political challenges.",
+      "localAngle": "The case relates to the killing of Garda Jerry McCabe, an event with deep and lasting resonance in Limerick and across the country.",
       "section": "News",
       "importance": 5,
       "positivity": 1,
-      "originalTitle": "14 women murdered in Limerick since 1996 as gender violence numbers soar",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/14-women-murdered-in-limerick-since-1996-as-gender-violence-numbers-soar/",
-      "publishedAt": "Sat, 28 Nov 2026 09:00:29 +0000",
-      "rewrittenAt": "2026-11-28T14:09:20.618Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/02/Domestic-abuse-woman-dark-violence-scaled.avif",
-      "imageCheckedAt": "2026-11-28T14:09:56.975Z"
+      "brief": true,
+      "originalTitle": "Jerry McCabe killers plan feared to cause political difficulties, records show",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/jerry-mccabe-killers-plan-feared-to-cause-political-difficulties-records-show-9528521",
+      "publishedAt": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-950688e8-6e57-4f61-95ec-cedd0533e0ae.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:13:06.165Z"
     },
-    "https://www.limerickpost.ie/?p=364137": {
-      "headline": "Limerick artist and musician Peter Donnelly launches new solo exhibition in Tipperary",
-      "summary": "Limerick singer-songwriter Peter Donnelly opens his new solo exhibition, 'Unbroken Threads', at At 6s & 7s Gallery on Davis Street in Tipperary Town. The physical exhibition runs from December 4 until December 19.",
-      "story": "Limerick artist, musician, and songwriter Peter Donnelly is set to open a new solo exhibition titled 'Unbroken Threads' on Friday, December 4.\n\nRunning until Saturday, December 19, the showcase marks the first physical exhibition in some time from the frontman of The O'Malley's. The collection is being hosted at the At 6s & 7s Gallery on Davis Street in Tipperary Town.\n\nDonnelly's artwork explores humanity's oldest tradition of self-expression alongside his music. The exhibition's title and theme draw inspiration from a theory by physicist Richard Feynman regarding patterns of atoms and energy forming the universe.\n\n\"We are like a wave in the sea, where the molecules change constantly, but the shape of the wave remains the same as it finds land,\" Donnelly said.",
-      "localAngle": "Limerick musician and artist Peter Donnelly is launching his first physical exhibition in some time, bringing his work from Treaty City shores to neighbouring Tipperary Town.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Limerick artist Peter Donnelly to open solo exhibition",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/limerick-artist-peter-donnelly-to-open-solo-exhibition/",
-      "publishedAt": "Sat, 28 Nov 2026 08:50:38 +0000",
-      "rewrittenAt": "2026-11-28T14:09:29.193Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/peter-o-malley-copy.jpg",
-      "imageCheckedAt": "2026-11-28T14:09:57.152Z"
+    "9528523": {
+      "skipped": true,
+      "duplicateOf": "9528505",
+      "rewrittenAt": "2026-12-28T14:09:42.620Z"
     },
-    "https://www.limerickpost.ie/?p=364336": {
-      "headline": "Limerick's Cillian Murphy fires Republic of Ireland into U-17 World Cup knock-outs",
-      "summary": "Ballybricken native Cillian Murphy scored three goals as the Republic of Ireland U-17 squad advanced to the knockout stages of the World Cup in Qatar as group runners-up.",
-      "story": "Limerick teenager Cillian Murphy has played a starring role in helping the Republic of Ireland secure their place in the knockout stages of the 2026 U-17 World Cup in Qatar. \n\nJohn Cotter’s side bounced back from a narrow 2-1 defeat against group winners Brazil in their opening fixture to secure crucial victories over Costa Rica (2-0) and Tanzania (3-1). Murphy has emerged as Ireland's standout performer of the tournament, netting three goals across the recent fixtures, including a crucial double in Friday's win against Tanzania.\n\nThe Ballybricken youngster arrives on the international stage following a breakthrough season with League of Ireland Premier Division side Cork City. His impressive form has already caught the attention of European heavyweights Arsenal and Borussia Dortmund ahead of an expected major transfer when he turns 18 next summer.\n\nIreland will now prepare for a last-32 tie, which is scheduled for Monday and will be broadcast live on RTÉ2 television.",
-      "localAngle": "Ballybricken native Cillian Murphy is starring for the Republic of Ireland at the U-17 World Cup.",
+    "9528529": {
+      "skipped": true,
+      "duplicateOf": "9528521",
+      "rewrittenAt": "2026-12-28T14:09:42.620Z"
+    },
+    "9528531": {
+      "headline": "State Papers Reveal Civil Servants Discussed Casement Diaries Release",
+      "summary": "Newly released 2026 State Papers reveal that officials in Dublin and London discussed the impact of the black diaries.",
+      "story": "Secret documents from the 2026 State Papers show that Dublin and London were aware of the impact surrounding the release of the so-called black diaries.",
+      "localAngle": "This national historical archive release is of interest to readers in Limerick following state document disclosures.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Documents show Irish civil servants discussed release of Casement diaries",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/documents-show-irish-civil-servants-discussed-release-of-casement-diaries-9528531",
+      "publishedAt": "Mon, 28 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/00/cs-150e0d47-ad9d-4afc-abd6-730eefc214da.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:13:14.533Z"
+    },
+    "9528607": {
+      "headline": "Clayton McMillan praises players following Munster's win over Leinster",
+      "summary": "Munster coach Clayton McMillan expressed his delight for the players after their 24-7 victory against Leinster at Thomond Park on Sunday night.",
+      "story": "Following the 24-7 win over Leinster on Sunday night in Thomond Park, coach Clayton McMillan stated that it was as close as his team has come to a complete performance and expressed that he was 'stoked' for the players.",
+      "localAngle": "The match took place at Thomond Park in Limerick, involving the local Munster rugby team.",
       "section": "Sport",
       "importance": 5,
       "positivity": 4,
-      "originalTitle": "Outstanding Cillian Murphy helps ROI into knock-outs at World Cup",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/outstanding-cillian-murphy-helps-roi-into-knock-outs-at-world-cup/",
-      "publishedAt": "Sat, 28 Nov 2026 07:30:09 +0000",
-      "rewrittenAt": "2026-11-28T14:09:47.389Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2020/05/Junior-Soccer-Stock-0002-1080x720-1.jpg",
-      "imageCheckedAt": "2026-11-28T14:09:57.315Z"
+      "brief": true,
+      "originalTitle": "Munster coach ‘stoked’ for the players after thrilling Leinster win",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/rugby/munster-coach-stoked-for-the-players-after-thrilling-leinster-win-9528607",
+      "publishedAt": "Mon, 28 Dec 2026 08:47:07 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/8/46/3651864.jpeg?width=1200&auto=webp&trim=0%2C723%2C0%2C0",
+      "imageCredit": "© SPORTSFILE",
+      "rewrittenAt": "2026-12-28T14:12:28.715Z"
+    },
+    "9528622": {
+      "skipped": true,
+      "duplicateOf": "9524364",
+      "rewrittenAt": "2026-12-28T14:09:42.620Z"
+    },
+    "9528844": {
+      "headline": "Dublin Clamping Vehicle Spotted Occupying Disabled Parking Bay",
+      "summary": "A parking enforcement company is investigating a vehicle parked in a disabled bay outside Leinster House.",
+      "story": "An investigation has been requested after a parking enforcement van was seen occupying a disabled parking spot outside Leinster House.",
+      "localAngle": "This national transport and parking incident is of general interest to readers across Ireland, including those in the 061 area.",
+      "section": "News",
+      "importance": 1,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Dublin clamping van spotted using disabled parking spot",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/dublin-clamping-van-spotted-using-disabled-parking-spot-9528844",
+      "publishedAt": "Mon, 28 Dec 2026 11:00:41 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-4695b6ec-3a00-4087-93bc-77981e6e8ef6.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:11:20.122Z"
+    },
+    "9528850": {
+      "headline": "Simon Harris Acknowledges Government Falling Short on Cocaine Issue",
+      "summary": "Taoiseach Simon Harris has admitted the government has not done enough to tackle the cocaine problem, as a recent report highlights widespread drug-related intimidation.",
+      "story": "A report published in May recorded 1,027 cases of drug-related intimidation across 2024 and 2025, with cocaine linked to 58.8% of those cases. Following these figures, Simon Harris admitted that the government has not done enough to tackle the cocaine problem.",
+      "localAngle": "This national drug intimidation issue and government response directly impacts communities and local policing priorities across Limerick and the wider 061 region.",
+      "section": "Council",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Simon Harris admits the government has not done enough to tackle cocaine problem",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/simon-harris-admits-the-government-has-not-done-enough-to-tackle-cocaine-problem-9528850",
+      "publishedAt": "Mon, 28 Dec 2026 11:00:04 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-3ef877fb-b3da-4b93-b89c-de9fffea016e.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:11:39.690Z"
+    },
+    "9528851": {
+      "headline": "Wicklow Butcher Credits TikTok Success for Boosting Sales and Drawing Customers",
+      "summary": "A Wicklow butcher has seen his revenue rise and attracted customers from across Ireland thanks to his videos on TikTok.",
+      "story": "Keith Grant's butchering videos have gathered over 92,000 followers on TikTok, which he reports has been the driving force behind his increased revenue and new customers from across the country.",
+      "localAngle": "While based in Wicklow, this story highlights how social media platforms are impacting traditional businesses across Ireland.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Wicklow butcher says TikTok ‘driving force’ behind revenue rise",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/wicklow-butcher-says-tiktok-driving-force-behind-revenue-rise-9528851",
+      "publishedAt": "Mon, 28 Dec 2026 11:00:30 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-74669964-3f88-4d87-8a14-2dfd9a268613.jpeg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-28T14:11:28.909Z"
+    },
+    "9529053": {
+      "headline": "Irish Property Website Offline Following Personal Data Breach",
+      "summary": "Thousands of users have reportedly received fraudulent emails after a cybersecurity incident compromised personal data on a popular Irish property website.",
+      "story": "A popular Irish property website has been taken offline after a cybersecurity incident allowed users' personal data to be accessed. Thousands of users are understood to have received fraudulent emails following the breach.",
+      "localAngle": "The website outage and subsequent fraudulent emails potentially impact property seekers and users across Limerick and the wider country.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Popular Irish property website taken offline after users’ personal data accessed",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/popular-irish-property-website-taken-offline-after-users-personal-data-accessed-9529053",
+      "publishedAt": "Mon, 28 Dec 2026 12:50:59 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/12/15/jakub-zerdzicki-bqUZEAeWuok-unsplash.jpeg?width=1200&auto=webp&trim=0%2C7%2C5%2C0",
+      "imageCredit": "Stock",
+      "rewrittenAt": "2026-12-28T14:10:53.662Z"
     },
     "https://www.limerickpost.ie/?p=364247": {
       "skipped": true,
@@ -21126,6 +21010,70 @@
       "rewrittenAt": "2026-12-27T18:26:01.543Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/05/school-education-class-classroom-pexels-ali-ahmad-danesh-177079090-12168811.jpg",
       "imageCheckedAt": "2026-12-27T18:26:26.741Z"
+    },
+    "https://www.limerickpost.ie/?p=365902": {
+      "headline": "Limerick boxer Paddy Donovan targets 2027 world title shot against Devin Haney",
+      "summary": "Limerick welterweight contender Paddy 'The Real Deal' Donovan has set his sights on capturing a world title in 2027. As the IBF's mandatory challenger, he is calling for a championship bout against current title holder Devin Haney.",
+      "story": "Limerick professional boxer Paddy ‘The Real Deal’ Donovan is aiming for a shot at the World Welterweight Championship in 2027. As the International Boxing Federation’s mandatory challenger, Donovan has set his sights squarely on the division's current title holder, American fighter Devin Haney.\n\nFollowing a successful 2026 campaign that saw him bounce back from earlier defeats with victories over Karen Chukhadzhian in Germany and Tyrone McKenna on the Katie Taylor Croke Park undercard, Donovan believes he has earned his opportunity. “I want Haney and I want him now! I deserve my shot against him and I will beat him,” Donovan told The 061. “Let’s make it happen: USA versus Ireland is always a special night of boxing. 2027 is the year I become world champion with the help of my team.”\n\nManaged by Keith Sullivan and trained by Castleconnell native and former World Middleweight Champion Andy Lee, Donovan has positioned himself among the elite welterweights in the division. Sullivan expressed full confidence in the Limerick fighter's readiness to claim a world crown, noting that every experience inside the ring has shaped him into a more complete competitor.\n\nWith his mandatory status secured and a strong team behind him, the camp's entire focus is now directed towards finalizing a bout with Haney in the coming year, marking a potential landmark moment for Irish boxing on the global stage.",
+      "localAngle": "Limerick welterweight Paddy Donovan is pursuing a world boxing title, aiming to bring a championship belt back to the Treaty County.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "O’Donovan seeks world title in ‘27",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/odonovan-seeks-world-title-in-27/",
+      "publishedAt": "Mon, 28 Dec 2026 13:45:28 +0000",
+      "rewrittenAt": "2026-12-28T14:10:35.693Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/PD.png",
+      "imageCheckedAt": "2026-12-28T14:13:25.471Z"
+    },
+    "https://www.limerickpost.ie/?p=365527": {
+      "headline": "HSE Mid West launches free Living Well programme for chronic illness sufferers",
+      "summary": "Adults living with long-term health conditions in the Mid West are being invited to join a free, six-week peer-led HSE programme designed to help manage daily symptoms and improve wellbeing.",
+      "story": "HSE Mid West is encouraging local adults living with long-term health conditions to sign up for its free Living Well programme. Open to anyone over 18 managing a chronic illness—such as diabetes, heart disease, COPD, stroke recovery, fibromyalgia, Parkinson's disease, or long Covid—the initiative aims to help participants develop practical skills for day-to-day management.\n\nThe six-week, peer-led programme covers topics including symptom management, fatigue, stress, healthy eating, physical activity, and mental health. Workshops focus on dealing with low mood, self-talk, and overcoming anxiety through techniques like relaxation and positive thinking. National research shows participants experienced a 35 per cent drop in unscheduled GP visits in the six months following completion.\n\nPhilip Hennessy, Living Well Programme Coordinator with HSE Mid West, noted that winter can be particularly difficult for those with chronic conditions, offering the course as a supportive environment to build confidence. Kay Murphy, a former participant from nearby Shannon, added that the course provided excellent practical information and fostered lasting support networks among attendees.\n\nThe programme is available both online and in person. Interested individuals in the region can contact Philip Hennessy at 087 179 9396 or via email to enquire about joining.",
+      "localAngle": "The HSE initiative is actively recruiting adults living with chronic illnesses across Limerick and the wider Mid West region.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Free course offers key to Living Well with long-term conditions",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/free-course-offers-key-to-living-well-with-long-term-conditions/",
+      "publishedAt": "Mon, 28 Dec 2026 12:00:31 +0000",
+      "rewrittenAt": "2026-12-28T14:11:02.096Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Kay-Murphy.jpg",
+      "imageCheckedAt": "2026-12-28T14:13:26.109Z"
+    },
+    "https://www.limerickpost.ie/?p=365778": {
+      "headline": "Limerick's Denise Chaila to headline Brigit 2027 opening concert in Dublin",
+      "summary": "Limerick musician Denise Chaila will kick off her An Seo tour and new album release by headlining the opening concert of Dublin's Brigit 2027 festival on Friday, January 29, 2027.",
+      "story": "Limerick rapper, MC, and spoken word artist Denise Chaila is set to headline the flagship concert of Brigit 2027 at Dublin’s Abbey Presbyterian Church. Taking place on Friday, January 29, 2027, the high-profile gig will launch both her upcoming 2027 album release and her new An Seo tour at the historic 150-year-old venue.\n\nThe concert opens a four-day weekend of celebrations for Brigit: Dublin City Celebrating Women, a Dublin City Council initiative running until February 1, 2027. Now in its sixth year, the festival honours women's voices, creativity, and cultural expression with over 150 events planned across the capital, including the Brigit Parade and the Imbolc Fair.\n\nChaila will be joined at the opening night event by two emerging artists: Dublin-born Nigerian poet and national slam champion Maureen Onwunali, and Dublin-based singer-songwriter KK Lewis. Curated in partnership with District Magazine, the performance will showcase Chaila's new show drawing on rap, spoken word, poetry, and Irish dance.\n\nSince her breakthrough track Copper Bullet and 2019 debut EP Dual Citizenship, followed by her critically acclaimed 2020 mixtape Go Bravely, Chaila has established herself as one of Ireland's most in-demand artists.",
+      "localAngle": "Limerick musician Denise Chaila takes centre stage as the headline act for a major national festival opening in Dublin.",
+      "section": "Arts & Culture",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Denise Chaila to headline Brigit 2027 opening concert",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/denise-chaila-to-headline-brigit-2027-opening-concert/",
+      "publishedAt": "Mon, 28 Dec 2026 09:10:54 +0000",
+      "rewrittenAt": "2026-12-28T14:12:06.442Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/denise-chaila-2b735fd_DC_Green.jpg",
+      "imageCheckedAt": "2026-12-28T14:13:26.366Z"
+    },
+    "https://www.limerickpost.ie/?p=365525": {
+      "headline": "Limerick Gardaí issue holiday scam warning after woman loses money in hotel booking",
+      "summary": "A Limerick woman in her 30s had money stolen from her bank account after clicking a fraudulent link in an email about a genuine hotel booking. Gardaí have issued a county-wide warning to holidaymakers to verify booking communications directly with hotels.",
+      "story": "Gardaí in Limerick have issued a county-wide warning to holidaymakers following an incident where a woman in her 30s had money stolen from her bank account in a hotel booking scam. \n\nThe woman reported the fraud to Mayorstone Garda Station after booking a hotel through an online platform. Shortly after making the reservation, she received an email appearing to come from the hotel which instructed her to click a link to confirm her stay, assuring her that no payment would be taken until she arrived. \n\nUpon clicking the link, the victim was directed to a page resembling her banking app and asked to authorise a transaction. After completing the prompt, a sum of money was taken from her account without authorisation. When she subsequently contacted the hotel directly, staff confirmed they had neither sent the email nor received any payment.\n\nSergeant Michelle O'Halloran, crime prevention officer at Henry Street Garda Station, warned that fraudsters are exploiting genuine bookings to impersonate hotels. \"My advice is never to click on payment or verification links in unexpected emails or messages, even if they appear to relate to a genuine reservation,\" Sergeant O'Halloran said. She advised anyone contacted by a hotel requesting payment details to ring the establishment directly using official website details and never to assume a link is authentic just because it displays a hotel's name or logo.",
+      "localAngle": "A Limerick woman was targeted by fraudsters at Mayorstone Garda Station, prompting a county-wide security warning from local Gardaí.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "originalTitle": "Gardaí warn holidaymakers after Limerick woman caught in hotel scam",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/gardai-warn-holidaymakers-after-limerick-woman-caught-in-hotel-scam/",
+      "publishedAt": "Mon, 28 Dec 2026 09:00:13 +0000",
+      "rewrittenAt": "2026-12-28T14:12:22.160Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2014/12/fraud.jpg",
+      "imageCheckedAt": "2026-12-28T14:13:26.596Z"
     }
   }
 }
