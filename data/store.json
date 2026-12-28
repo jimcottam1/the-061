@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-28T14:07:06.149Z",
-    "totalArticles": 33
+    "lastScrape": "2026-12-28T19:56:45.158Z",
+    "totalArticles": 35
   },
   "articles": {
     "6672886": {
@@ -355,29 +355,6 @@
       "imageCredit": "Adobe Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.989Z"
-    },
-    "9379923": {
-      "id": "9379923",
-      "title": "Clean Me review: I tried a driveway valeting service on my winter-grimed SUV ",
-      "link": "https://www.limerickleader.ie/lifestyle/cars/clean-me-review-mobile-car-valeting-car-valet-at-home-clean-me-essential-clean-winter-car-cleaning-review-9380254",
-      "description": "My local hand car wash charges around £25, so I wanted to see what a professional valeter could do with three hours, a set of keys and a driveway",
-      "pubDate": "Sat, 28 Nov 2026 16:38:36 GMT",
-      "author": "Gareth Butterfield",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/9/54/WhatsApp-Image-2026-11-28-at-09-55-37.jpeg?width=1200&auto=webp&trim=0%2C6%2C176%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T17:28:32.822Z"
-    },
-    "9380232": {
-      "id": "9380232",
-      "title": "Limerick businesswoman Louise Cooney welcomes baby with a rare Irish name",
-      "link": "https://www.limerickleader.ie/news/limerick-businesswoman-louise-cooney-welcomes-baby-with-a-rare-irish-name-9380232",
-      "description": "Louise and Mark, a talented Gaelic footballer and actuary from Antrim, met online during Covid and live in Dublin",
-      "pubDate": "Sat, 28 Nov 2026 16:15:23 GMT",
-      "author": "Reporter",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/16/50/Louise-Cooney-cradling-her-newborn-baby-boy-Shea.jpeg?width=1200&auto=webp&trim=457%2C4%2C928%2C0",
-      "imageCredit": "LOUISE COONEY INSTAGRAM",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T17:28:32.822Z"
     },
     "9380384": {
       "id": "9380384",
@@ -4065,6 +4042,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-23T16:28:14.298Z"
     },
+    "9514414": {
+      "id": "9514414",
+      "title": "Small shops set for a different kind of sale as their January orders move online (aff)",
+      "link": "https://www.limerickleader.ie/recommended/sumup-small-shops-payment-links-online-card-readers-january-9514414",
+      "description": "The distinction between a payment made at the counter and one made remotely matters to independent retailers.",
+      "pubDate": "Mon, 28 Dec 2026 19:15:34 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/20/10/45/imgi_183_Hero3-Desktop-UK.png?width=1200&auto=webp&trim=240%2C0%2C240%2C0",
+      "imageCredit": "SumUp",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T19:56:36.752Z"
+    },
     "9514631": {
       "id": "9514631",
       "title": "Gardai investigating after drone is stolen in Limerick city",
@@ -5121,6 +5110,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-24T16:19:35.777Z"
     },
+    "9525125": {
+      "id": "9525125",
+      "title": "Limerick artist believes that older people have so much to contribute",
+      "link": "https://www.limerickleader.ie/news/limerick-artist-believes-that-older-people-have-so-much-to-contribute-9525125",
+      "description": "Limerick artist Helena McMahon who lives between Foynes and Loughill, believes older people have more to offer society than many realise",
+      "pubDate": "Mon, 28 Dec 2026 17:00:31 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/15/04/ilim-Artist-Helena-McMahon-8-7-26-7.jpeg?width=1200&auto=webp&trim=75%2C7%2C563%2C0",
+      "imageCredit": "ADRIAN BUTLER",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T19:56:36.752Z"
+    },
     "9525451": {
       "id": "9525451",
       "title": "Limerick to get new HSE respite facility to ease pressure on hospitals",
@@ -5144,6 +5145,18 @@
       "imageCredit": "Iconic Media Group",
       "source": "limerickleader",
       "scrapedAt": "2026-12-25T16:26:31.797Z"
+    },
+    "9525567": {
+      "id": "9525567",
+      "title": "Young woman charged in Limerick with money laundering for having money in her account",
+      "link": "https://www.limerickleader.ie/news/crime-courts/young-woman-charged-in-limerick-with-money-laundering-for-having-money-in-her-account-9525567",
+      "description": "A young woman with a Tipperary address in Nenagh has been charged in Newcastle West District Court with money laundering for having almost €20,000 in her bank account and knowing that the money was the proceeds of crime",
+      "pubDate": "Mon, 28 Dec 2026 18:00:10 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/21/14/31/15601120-library.jpeg?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T19:56:36.752Z"
     },
     "9525668": {
       "id": "9525668",
@@ -5524,45 +5537,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T14:06:50.357Z"
     },
-    "https://www.limerickpost.ie/?p=364247": {
-      "id": "https://www.limerickpost.ie/?p=364247",
-      "title": "‘Remember Me’: Songs in St Joseph’s Church for those no longer with us",
-      "link": "https://www.limerickpost.ie/2026/11/28/remember-me-songs-in-st-josephs-church-for-those-no-longer-with-us/",
-      "description": "REMEMBER Me is the theme of the C Thompsons Funeral Directors and Limerick soprano Eve Stafford inaugural charity candlelit concert of remembrance taking place on Sunday November 29 at 7.30pm at St Joseph’s Church, with this year&#8217;s proceeds supporting ALONE. The event is designed as a candlelit evening of remembrance music and song to soothe [&#8230;]\nThe post &#8216;Remember Me&#8217;: Songs in St Joseph&#8217;s Church for those no longer with us appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 17:00:48 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T17:28:32.270Z"
-    },
-    "https://www.limerickpost.ie/?p=364246": {
-      "id": "https://www.limerickpost.ie/?p=364246",
-      "title": "AOIDE Voices choir sing for a good cause",
-      "link": "https://www.limerickpost.ie/2026/11/28/aoide-voices-choir-sing-for-a-good-cause/",
-      "description": "THE AOIDE Voices Community Choir &#8211; which rehearses weekly in Kilmurry Arts and Heritage Centre, Castletroy, under directors Owen Gilhooly-Miles and Triona Walsh &#8211; is planning a Christmas celebration. On November 29, the concert will be held in St Michael&#8217;s Church, Pery Square. This year  beneficiary of the event is  Aortic Dissection Awareness UK &#38; [&#8230;]\nThe post AOIDE Voices choir sing for a good cause appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 15:00:46 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T17:28:32.271Z"
-    },
-    "https://www.limerickpost.ie/?p=364338": {
-      "id": "https://www.limerickpost.ie/?p=364338",
-      "title": "Uisce Éireann’s €60million national laboratory in Limerick marks new era for water testing",
-      "link": "https://www.limerickpost.ie/2026/11/28/uisce-eireanns-e60million-national-laboratory-in-limerick-marks-new-era-for-water-testing/",
-      "description": "THE promise of faster water quality results, quicker responses when issues arise, and stronger protection for public health is the promise from Uisce Éireann on the back of its new €60million National Laboratory in Limerick. Located on Campas Uisce Éireann, a 20-acre site in Ballysimon, this critical investment in the Mid West, creating 90 specialist [&#8230;]\nThe post Uisce Éireann’s €60million national laboratory in Limerick marks new era for water testing appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 14:15:58 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T17:28:32.271Z"
-    },
-    "https://limerickvoice.com/?p=54143": {
-      "id": "https://limerickvoice.com/?p=54143",
-      "title": "History-making Templeglantine take fairytale run to Croke Park",
-      "link": "https://limerickvoice.com/sport/templeglantine-camogie-limerick-all-ireland-junior-championship/",
-      "description": "Templeglantine are Croke Park bound after All-Ireland semi-final victory over Oran of Roscommon.   TEMPLEGLANTINE have become notorious for their strong finishes to games, and the semi-final was no different as they ran out 2-08 to 1-09 winners.   It was an end-to-end first half with neither side being able to establish clear dominance. Going into the [&#8230;]\nThe post History-making Templeglantine take fairytale run to Croke Park appeared first on .",
-      "pubDate": "Sat, 28 Nov 2026 15:43:53 +0000",
-      "author": "Stephen Kelly",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-28T17:28:33.453Z"
+    "9529468": {
+      "id": "9529468",
+      "title": "Good day for the punters as favourites rule the roost at Limerick",
+      "link": "https://www.limerickleader.ie/sport/horse-racing/good-day-for-the-punters-as-favourites-rule-the-roost-at-limerick-9529468",
+      "description": "It was a good day for punters at Limerick Racecourse with favourites winning four of the seven races",
+      "pubDate": "Mon, 28 Dec 2026 17:32:32 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/17/05/3340641.jpeg?width=1200&auto=webp&trim=0%2C67%2C0%2C100",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T19:56:36.752Z"
     },
     "https://www.limerickpost.ie/?p=364384": {
       "id": "https://www.limerickpost.ie/?p=364384",
@@ -9123,6 +9108,56 @@
       "author": "Guest Writer",
       "source": "limerickpost",
       "scrapedAt": "2026-12-28T14:06:50.108Z"
+    },
+    "https://www.limerickpost.ie/?p=365532": {
+      "id": "https://www.limerickpost.ie/?p=365532",
+      "title": "Limerick connection to Copenhagen celebrated in Bohermore",
+      "link": "https://www.limerickpost.ie/2026/12/28/limerick-connection-to-copenhagen-celebrated-in-bohermore/",
+      "description": "THE spirit of international friendship was in the air as songs, smiles, and ideas between Limerick and the Danish capital of Copenhagen were shared in Bohermore National School. Bohermore staff and pupils welcomed teachers from Esajasskolen in Copenhagen for a week of learning and friendship. The visit from Danish teachers Dorthe, Irene, and Marianna was [&#8230;]\nThe post Limerick connection to Copenhagen celebrated in Bohermore appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 18:00:01 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T19:56:36.163Z"
+    },
+    "https://www.limerickpost.ie/?p=365903": {
+      "id": "https://www.limerickpost.ie/?p=365903",
+      "title": "Munster top Leinster on home turf",
+      "link": "https://www.limerickpost.ie/2026/12/28/munster-top-leinster-on-home-turf/",
+      "description": "IN A throwback to the great days, Munster stuffed Leinster &#8211; 24-7 &#8211; in a traditional festive URC clash at a heavy Thomond Park. By a distance, Clayton McMillan’s side were far superior than the title-holders. At a sodden venue, the home tries came from Ben O’Connor, Brian Gleeson (Player of the Match) and Alex [&#8230;]\nThe post Munster top Leinster on home turf appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 16:45:30 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T19:56:36.163Z"
+    },
+    "https://www.limerickpost.ie/?p=365530": {
+      "id": "https://www.limerickpost.ie/?p=365530",
+      "title": "Limerick TD welcomes launch of Electronic Monitoring Pilot Project",
+      "link": "https://www.limerickpost.ie/2026/12/28/limerick-td-welcomes-launch-of-electronic-monitoring-pilot-project/",
+      "description": "LOCAL TD and Minister of State at the Department of Agriculture, Niall Collins, has welcomed the announcement from Minister for Justice Jim O&#8217;Callaghan of the launch of the Electronic Monitoring Pilot Project, saying it marks continued progress towards modernising the State&#8217;s criminal justice system. Minister Collins said:&#8220;Electronic Monitoring is already being used effectively in many [&#8230;]\nThe post Limerick TD welcomes launch of Electronic Monitoring Pilot Project appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 15:00:20 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T19:56:36.163Z"
+    },
+    "https://limerickvoice.com/?p=54429": {
+      "id": "https://limerickvoice.com/?p=54429",
+      "title": "McGuane re-signs with Limerick FC as Lawlee joins Shelbourne",
+      "link": "https://limerickvoice.com/sport/mcguane-re-signs-with-limerick-fc-as-lawlee-joins-shelbourne/",
+      "description": "McGuane stays in Limerick as Lawlee joins Shelbourne. THE HIGHLY-RATED Limerick teenager commits to another season at the Markets Field after attracting interest from English clubs, while Lawlee departs for Dublin. Limerick FC have secured the future of one of Irish women&#8217;s football&#8217;s most exciting young talents, with Madison McGuane re-signing for the 2027 season. [&#8230;]\nThe post McGuane re-signs with Limerick FC as Lawlee joins Shelbourne appeared first on .",
+      "pubDate": "Mon, 28 Dec 2026 18:30:35 +0000",
+      "author": "Emma Dineen",
+      "source": "limerickvoice",
+      "scrapedAt": "2026-12-28T19:56:37.657Z"
+    },
+    "https://limerickvoice.com/?p=54418": {
+      "id": "https://limerickvoice.com/?p=54418",
+      "title": "The power of reading: How a Limerick book club is helping people switch off",
+      "link": "https://limerickvoice.com/entertainment/books-literature/the-power-of-reading-how-a-limerick-book-club-is-helping-people-switch-off/",
+      "description": "Lucky Lane encourages a phone-free experience with monthly book club. ON the first Sunday of every month, around 15 people gather at Lucky Lane on Catherine Street in Limerick for an unusual book club where there is no assigned reading and mobile phones are put away.  For one hour, participants sit together and read in [&#8230;]\nThe post The power of reading: How a Limerick book club is helping people switch off appeared first on .",
+      "pubDate": "Mon, 28 Dec 2026 10:00:28 +0000",
+      "author": "Robin Palin",
+      "source": "limerickvoice",
+      "scrapedAt": "2026-12-28T19:56:37.657Z"
     }
   },
   "rewritten": {
@@ -9593,39 +9628,6 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjQ4OTcyOTM5LWRmMDAtNDhkMi1hNmY1LThhMzVkNDA0ODFkNjoyYzNkY2M5MS1lODc5LTQ3YzYtYTQxNS1lNzU0Y2FmNTFlNjk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Adobe Stock",
       "rewrittenAt": "2026-12-03T11:19:18.435Z"
-    },
-    "9379923": {
-      "headline": "Testing a professional driveway valeting service on a winter-grimed SUV",
-      "summary": "A reviewer compares a three-hour professional driveway valet to a local hand car wash.",
-      "story": "A reviewer handed over a set of keys and a driveway for three hours to see how a professional valeter compares to a local hand car wash that charges around £25 for a winter-grimed SUV.",
-      "localAngle": "This feature details a local motoring review published by the Limerick Leader.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Clean Me review: I tried a driveway valeting service on my winter-grimed SUV ",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/lifestyle/cars/clean-me-review-mobile-car-valeting-car-valet-at-home-clean-me-essential-clean-winter-car-cleaning-review-9380254",
-      "publishedAt": "Sat, 28 Nov 2026 16:38:36 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/9/54/WhatsApp-Image-2026-11-28-at-09-55-37.jpeg?width=1200&auto=webp&trim=0%2C6%2C176%2C0",
-      "rewrittenAt": "2026-11-28T17:29:34.073Z"
-    },
-    "9380232": {
-      "headline": "Limerick Entrepreneur Louise Cooney Announces Arrival of Newborn with Unique Irish Moniker",
-      "summary": "Limerick businesswoman Louise Cooney and her partner Mark have welcomed a baby with a rare Irish name.",
-      "story": "The couple, who met online during Covid, currently live in Dublin and include Mark, an actuary and talented Gaelic footballer from Antrim.",
-      "localAngle": "The news features prominent Limerick businesswoman Louise Cooney.",
-      "section": "Business",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Limerick businesswoman Louise Cooney welcomes baby with a rare Irish name",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/limerick-businesswoman-louise-cooney-welcomes-baby-with-a-rare-irish-name-9380232",
-      "publishedAt": "Sat, 28 Nov 2026 16:15:23 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/16/50/Louise-Cooney-cradling-her-newborn-baby-boy-Shea.jpeg?width=1200&auto=webp&trim=457%2C4%2C928%2C0",
-      "imageCredit": "LOUISE COONEY INSTAGRAM",
-      "rewrittenAt": "2026-11-28T17:29:56.425Z"
     },
     "9380384": {
       "headline": "Old Crescent Claim Narrow Derby Victory Against Bruff",
@@ -14070,6 +14072,23 @@
       "imageCredit": "Halfords",
       "rewrittenAt": "2026-12-23T16:31:46.046Z"
     },
+    "9514414": {
+      "headline": "Independent retailers shift January orders to online platforms",
+      "summary": "Independent retailers are navigating a shift as their January orders move from counter payments to remote online transactions.",
+      "story": "Independent retailers face a changing landscape for January orders as transactions shift from counter payments to remote online methods. The distinction between paying at the counter and paying remotely is an important one for these shop owners.",
+      "localAngle": "This shift in retail ordering practices impacts independent shops across the local 061 region.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Small shops set for a different kind of sale as their January orders move online (aff)",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/sumup-small-shops-payment-links-online-card-readers-january-9514414",
+      "publishedAt": "Mon, 28 Dec 2026 19:15:34 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/20/10/45/imgi_183_Hero3-Desktop-UK.png?width=1200&auto=webp&trim=240%2C0%2C240%2C0",
+      "imageCredit": "SumUp",
+      "rewrittenAt": "2026-12-28T19:57:34.649Z"
+    },
     "9514631": {
       "headline": "Gardaí Probe Theft of Drone from Vehicle in Limerick City",
       "summary": "Gardaí are investigating the theft of a drone in Limerick city and advising motorists to keep their cars locked.",
@@ -15366,6 +15385,23 @@
       "imageCredit": "Pixabay",
       "rewrittenAt": "2026-12-24T16:20:18.500Z"
     },
+    "9525125": {
+      "headline": "Foynes and Loughill Artist Highlights Value of Older People in Society",
+      "summary": "Limerick artist Helena McMahon expresses her view that older members of society have significant contributions to make.",
+      "story": "Helena McMahon, an artist who lives between Foynes and Loughill, has shared her belief that older people have much more to offer society than is commonly realised.",
+      "localAngle": "The artist is based locally between Foynes and Loughill in County Limerick.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick artist believes that older people have so much to contribute",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/limerick-artist-believes-that-older-people-have-so-much-to-contribute-9525125",
+      "publishedAt": "Mon, 28 Dec 2026 17:00:31 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/15/04/ilim-Artist-Helena-McMahon-8-7-26-7.jpeg?width=1200&auto=webp&trim=75%2C7%2C563%2C0",
+      "imageCredit": "ADRIAN BUTLER",
+      "rewrittenAt": "2026-12-28T19:58:08.316Z"
+    },
     "9525451": {
       "headline": "HSE Respite Properties Planned to Relieve Hospital Strain",
       "summary": "The HSE is converting properties into respite facilities to add 154 beds and ease pressure on hospitals, including in Limerick.",
@@ -15399,6 +15435,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/17/20/WhatsApp-Image-2026-12-23-at-5-04-18-PM.jpeg?width=1200&auto=webp&trim=69%2C3%2C735%2C3",
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-12-25T16:28:21.827Z"
+    },
+    "9525567": {
+      "headline": "Nenagh Woman Faces Money Laundering Charge at Newcastle West Court",
+      "summary": "A young woman from Nenagh has appeared in Newcastle West District Court facing a money laundering charge related to funds in her bank account.",
+      "story": "The young woman with a Tipperary address in Nenagh was charged in Newcastle West District Court with money laundering after having almost €20,000 in her bank account, knowing it was the proceeds of crime.",
+      "localAngle": "The court appearance took place at Newcastle West District Court within the region.",
+      "section": "Courts",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Young woman charged in Limerick with money laundering for having money in her account",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/young-woman-charged-in-limerick-with-money-laundering-for-having-money-in-her-account-9525567",
+      "publishedAt": "Mon, 28 Dec 2026 18:00:10 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/21/14/31/15601120-library.jpeg?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-12-28T19:57:40.061Z"
     },
     "9525668": {
       "headline": "Gardaí Seize Cash, Drugs, and Weapons in Co. Limerick Operations",
@@ -15875,58 +15928,22 @@
       "imageCredit": "Stock",
       "rewrittenAt": "2026-12-28T14:10:53.662Z"
     },
-    "https://www.limerickpost.ie/?p=364247": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364160",
-      "rewrittenAt": "2026-11-28T17:29:17.557Z"
-    },
-    "https://limerickvoice.com/?p=54143": {
-      "headline": "History-making Templeglantine reach All-Ireland final after narrow win over Oran",
-      "summary": "Templeglantine have booked their place in the All-Ireland final after a 2-08 to 1-09 victory over Roscommon's Oran. The West Limerick side will now face Derry's Ballinderry at Croke Park on December 13.",
-      "story": "Templeglantine are Croke Park bound after securing a hard-fought 2-08 to 1-09 All-Ireland semi-final victory over Roscommon side Oran. True to their reputation for strong finishes, the West Limerick outfit held their composure in a tight contest to book their place in GAA headquarters.\n\nIt was an end-to-end opening half with neither side able to establish clear dominance. The teams went into the break level at 1-04 to 1-04 before Templeglantine edged ahead in the second half to seal their historic trip to Dublin in two weeks' time.\n\nWith this win, the Limerick intermediate champions become the first team from the county to reach the All-Ireland final at this level since the competition was introduced in 2003. Oran fell at the final hurdle after dropping into the competition following their Connacht Intermediate final defeat to Galway’s Liam Mellows.\n\nTempleglantine will face Derry's Ballinderry in the final on December 13. The Ulster Junior A Champions advanced with a convincing 2-10 to 0-04 semi-final win over Westmeath side Crookedwood. The starting XV for Templeglantine included Amy Stack, Kiara Cahill, Shannyn Sheehan, Julie Murphy, Shauna Quinlivan, captain Connie Sheehan, Lauren O’Connor, Stephanie Woulfe, Sarah Curtin, Ciara Curtin, Noelle Curtin, Stacey Flynn, Michelle Curtin, Sarah O’Brien, and Orla O’Connor.",
-      "localAngle": "Templeglantine are the first Limerick team to reach the All-Ireland intermediate final at this level since the competition began in 2003.",
+    "9529468": {
+      "headline": "Punters Celebrate as Favourites Dominate Limerick Racecourse",
+      "summary": "Racegoers enjoyed a successful day at Limerick Racecourse after favourites won four out of seven races.",
+      "story": "It proved to be a profitable outing for punters at Limerick Racecourse following a day where favourites triumphed in four of the seven scheduled races.",
+      "localAngle": "The event took place locally at Limerick Racecourse.",
       "section": "Sport",
-      "importance": 5,
-      "positivity": 4,
-      "originalTitle": "History-making Templeglantine take fairytale run to Croke Park",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/sport/templeglantine-camogie-limerick-all-ireland-junior-championship/",
-      "publishedAt": "Sat, 28 Nov 2026 15:43:53 +0000",
-      "rewrittenAt": "2026-11-28T17:30:14.619Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/10/original-4E8BDF0E-478C-47BD-B48D-B35920105708_Stephen-Kelly-e1793125918854.jpeg",
-      "imageCheckedAt": "2026-11-28T17:30:35.182Z"
-    },
-    "https://www.limerickpost.ie/?p=364246": {
-      "headline": "AOIDE Voices choir holds Christmas concert in St Michael’s Church for medical charity",
-      "summary": "The Castletroy-based AOIDE Voices Community Choir is hosting its Christmas celebration concert at St Michael’s Church on Pery Square to raise funds for Aortic Dissection Awareness UK & Ireland.",
-      "story": "The AOIDE Voices Community Choir is bringing its festive celebrations to the city centre this weekend, hosting a charity concert at St Michael’s Church on Pery Square.\n\nThe event, taking place on November 29, will raise vital funds and awareness for Aortic Dissection Awareness UK & Ireland. Organisers highlighted that aortic dissection can affect anyone, and because many people remain unaware of their risk, the condition is frequently misdiagnosed in emergency rooms with tragic consequences. Raising awareness is seen as critical to preventing loss of life.\n\nThe community choir, which usually rehearses weekly at the Kilmurry Arts and Heritage Centre in Castletroy, is led by musical directors Owen Gilhooly-Miles and Triona Walsh.",
-      "localAngle": "The Castletroy-based choir is performing at St Michael's Church on Pery Square to support a national medical charity.",
-      "section": "Arts & Culture",
       "importance": 2,
       "positivity": 4,
-      "originalTitle": "AOIDE Voices choir sing for a good cause",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/aoide-voices-choir-sing-for-a-good-cause/",
-      "publishedAt": "Sat, 28 Nov 2026 15:00:46 +0000",
-      "rewrittenAt": "2026-11-28T17:30:21.115Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/choir-music-christmas-carol-song-david-beale-gOsGgt4olNs-unsplash.jpg",
-      "imageCheckedAt": "2026-11-28T17:30:36.074Z"
-    },
-    "https://www.limerickpost.ie/?p=364338": {
-      "headline": "Uisce Éireann Opens €60 Million National Water Laboratory in Ballysimon, Creating 90 Jobs",
-      "summary": "Uisce Éireann has officially opened its new €60 million national water and wastewater testing laboratory on a 20-acre site in Ballysimon, Limerick. The facility will create 90 specialist jobs and process over one million tests annually.",
-      "story": "Uisce Éireann's new €60 million National Laboratory at Campas Uisce Éireann in Ballysimon was officially opened this past Friday, November 27. The 20-acre site marks the first time all national water and wastewater testing and analysis will be centralised in a single location, creating 90 specialist scientific roles in the Mid West.\n\nOperating 364 days a year, the facility will employ 90 laboratory specialists alongside a national team of 90 sampling officers. The laboratory will handle over one million tests each year, delivering the majority of results within 24 to 48 hours. This turnaround will provide water quality experts with faster access to data to protect public health and the environment, while also establishing Ireland's first national database for water samples and test results. In addition, the site is equipped to test for emerging contaminants such as microplastics and micropollutants.\n\nMayor of Limerick John Moran opened the facility alongside Minister for Housing, Local Government and Heritage James Browne TD and Uisce Éireann CEO Niall Gleeson. Mayor Moran described the investment as a significant vote of confidence in the region, noting that the skilled roles allow locals to build careers without leaving the area.\n\nMinister Browne added that the Government-backed investment will enhance Ireland's capacity to monitor water quality and respond rapidly to issues. He stated that bringing scientists, technology, and a nationwide sampling network together will benefit communities nationwide for decades to come.",
-      "localAngle": "The €60 million national facility is located on a 20-acre site in Ballysimon, Limerick, creating 90 specialist scientific jobs in the region.",
-      "section": "Business",
-      "importance": 4,
-      "positivity": 4,
-      "originalTitle": "Uisce Éireann’s €60million national laboratory in Limerick marks new era for water testing",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/28/uisce-eireanns-e60million-national-laboratory-in-limerick-marks-new-era-for-water-testing/",
-      "publishedAt": "Sat, 28 Nov 2026 14:15:58 +0000",
-      "rewrittenAt": "2026-11-28T17:30:34.651Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/27112026_Uisce_Eireann_0080.jpg",
-      "imageCheckedAt": "2026-11-28T17:30:36.672Z"
+      "brief": true,
+      "originalTitle": "Good day for the punters as favourites rule the roost at Limerick",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/horse-racing/good-day-for-the-punters-as-favourites-rule-the-roost-at-limerick-9529468",
+      "publishedAt": "Mon, 28 Dec 2026 17:32:32 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/17/05/3340641.jpeg?width=1200&auto=webp&trim=0%2C67%2C0%2C100",
+      "imageCredit": "©SPORTSFILE",
+      "rewrittenAt": "2026-12-28T19:58:00.232Z"
     },
     "https://www.limerickpost.ie/?p=364384": {
       "skipped": true,
@@ -21074,6 +21091,64 @@
       "rewrittenAt": "2026-12-28T14:12:22.160Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2014/12/fraud.jpg",
       "imageCheckedAt": "2026-12-28T14:13:26.596Z"
+    },
+    "https://limerickvoice.com/?p=54429": {
+      "skipped": true,
+      "duplicateOf": "https://limerickvoice.com/?p=54422",
+      "rewrittenAt": "2026-12-28T19:57:23.654Z"
+    },
+    "https://www.limerickpost.ie/?p=365903": {
+      "skipped": true,
+      "duplicateOf": "9528607",
+      "rewrittenAt": "2026-12-28T19:57:23.654Z"
+    },
+    "https://www.limerickpost.ie/?p=365532": {
+      "headline": "Danish Teachers Visit Bohermore National School for Erasmus+ Programme",
+      "summary": "Three educators from Copenhagen's Esajasskolen visited Bohermore National School for a week of job shadowing, cultural exchange, and classroom observation.",
+      "story": "The spirit of international collaboration came to Bohermore recently as staff and pupils welcomed three visiting teachers from Copenhagen. Educators Dorthe, Irene, and Marianna traveled from Esajasskolen to spend a week at the local school as part of an Erasmus+ job shadowing programme.\n\nDuring the visit, the Danish teachers observed teaching and learning methods across infants and first classes. The classroom observations provided new perspectives for Bohermore staff, sparking inter-cultural conversations and the sharing of educational ideas between the two institutions.\n\nThe week also offered local pupils a chance to learn directly about their visitors' home country. The visiting teachers delivered a dedicated lesson on Denmark, rounding out a packed week of learning and friendship between the Limerick and Copenhagen schools.",
+      "localAngle": "Bohermore National School hosted international educators from Copenhagen to exchange teaching ideas and foster cross-cultural connections in Limerick.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick connection to Copenhagen celebrated in Bohermore",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/limerick-connection-to-copenhagen-celebrated-in-bohermore/",
+      "publishedAt": "Mon, 28 Dec 2026 18:00:01 +0000",
+      "rewrittenAt": "2026-12-28T19:57:53.668Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Danish-friends.jpg",
+      "imageCheckedAt": "2026-12-28T19:58:28.382Z"
+    },
+    "https://www.limerickpost.ie/?p=365530": {
+      "headline": "Limerick TD Niall Collins welcomes new electronic tagging pilot scheme",
+      "summary": "Local TD Niall Collins has backed the Department of Justice's new Electronic Monitoring Pilot Project. He says the initiative will help modernise the criminal justice system and ease prison overcrowding.",
+      "story": "Local TD and Minister of State Niall Collins has welcomed the launch of the Department of Justice's new Electronic Monitoring Pilot Project. Announced by Minister for Justice Jim O’Callaghan, the scheme is being hailed by the Limerick politician as a positive step toward modernising the State’s criminal justice system.\n\nWhile noting that electronic monitoring is already used effectively in other jurisdictions, Mr Collins stressed that the technology is not a replacement for custodial sentences. Instead, he pointed to its potential benefits in alleviating pressure on the prison system.\n\n\"It is not a replacement for custody, but it is welcome in that it may assist in freeing up prison capacity in some cases,\" Minister Collins said. He added that the pilot will also ensure better compliance with restrictions while supporting the gradual reintegration of offenders into the community where appropriate.",
+      "localAngle": "Limerick TD and Minister of State Niall Collins has publicly backed the national justice initiative, highlighting its potential impact on prison capacity and community reintegration.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Limerick TD welcomes launch of Electronic Monitoring Pilot Project",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/limerick-td-welcomes-launch-of-electronic-monitoring-pilot-project/",
+      "publishedAt": "Mon, 28 Dec 2026 15:00:20 +0000",
+      "rewrittenAt": "2026-12-28T19:58:18.991Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/03/niall-collins.png",
+      "imageCheckedAt": "2026-12-28T19:58:29.053Z"
+    },
+    "https://limerickvoice.com/?p=54418": {
+      "headline": "Lucky Lane on Catherine Street hosts monthly phone-free book club",
+      "summary": "Around 15 people gather at the Limerick city centre shop on the first Sunday of every month to read in silence for an hour without mobile phones. Owner David Irwin reports strong book sales this Christmas despite concerns over retail closures on the street.",
+      "story": "On the first Sunday of every month, a group of about 15 people gathers at Lucky Lane on Catherine Street in Limerick for a unique book club where mobile phones are put away and there is no assigned reading. Participants sit together in silence for an hour before discussing their books with one another.\n\nStore owner David Irwin said breaking the habit of checking a phone can initially feel like \"quitting smoking,\" but noted that the urge typically disappears by the end of the hour. Alongside the monthly reading sessions, the independent venue has previously hosted live bands, poetry readings, and a fully staged play since opening over a decade ago in 2013.\n\nIrwin noted that the shop specializes in pre-ISBN books, with unique copies dating back 50 to 100 years, distinguishing them from identical paperbacks found in mainstream bookshops. While reporting a busy Christmas trading period with strong book sales, Irwin expressed concern over the future of Catherine Street following the closure of several nearby commercial units and the conversion of a retail space into apartments.\n\nDespite retail challenges, Irwin plans to continue the monthly gatherings in the new year. \"Bring a book, or borrow one. Leave the phone,\" he said.",
+      "localAngle": "The monthly book club offers a physical, offline community space for locals at Lucky Lane on Catherine Street in Limerick city centre.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "The power of reading: How a Limerick book club is helping people switch off",
+      "originalSource": "limerickvoice",
+      "originalLink": "https://limerickvoice.com/entertainment/books-literature/the-power-of-reading-how-a-limerick-book-club-is-helping-people-switch-off/",
+      "publishedAt": "Mon, 28 Dec 2026 10:00:28 +0000",
+      "rewrittenAt": "2026-12-28T19:58:27.768Z",
+      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/IMG_1306-e1761746874181-1024x770.png",
+      "imageCheckedAt": "2026-12-28T19:58:29.465Z"
     }
   }
 }
