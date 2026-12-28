@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-28T19:56:45.158Z",
-    "totalArticles": 35
+    "lastScrape": "2026-12-28T23:18:04.485Z",
+    "totalArticles": 37
   },
   "articles": {
     "6672886": {
@@ -213,18 +213,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T04:51:04.000Z"
     },
-    "9371432": {
-      "id": "9371432",
-      "title": "Man convicted and fined for spitting at Limerick hotel employee",
-      "link": "https://www.limerickleader.ie/news/crime-courts/man-convicted-and-fined-for-spitting-at-limerick-hotel-employee-9371432",
-      "description": "A man who spat in the face of a Limerick hotel employee while drunk has been convicted and fined at Newcastle West District Court",
-      "pubDate": "Sat, 28 Nov 2026 20:00:35 GMT",
-      "author": "Sandra Quinn",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/21/14/31/15601120-library.jpeg?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
-      "imageCredit": "Iconic Media Group",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T20:51:03.112Z"
-    },
     "9371460": {
       "id": "9371460",
       "title": "Limerick man convicted for possession of cannabis",
@@ -355,42 +343,6 @@
       "imageCredit": "Adobe Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.989Z"
-    },
-    "9380384": {
-      "id": "9380384",
-      "title": "Old Crescent edge Limerick All-Ireland League derby against Bruff",
-      "link": "https://www.limerickleader.ie/sport/club-rugby/old-crescent-edge-limerick-all-ireland-league-derby-against-bruff-9380384",
-      "description": "Old Crescent moved to third in the table after a two-point win over Bruff in Division 2B South of the All-Ireland League",
-      "pubDate": "Sat, 28 Nov 2026 20:10:29 GMT",
-      "author": "John Keogh",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/20/23/Old-Crescent-v-Bruff-AIL-2026-11-28-10.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Dermot Lynch",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T20:51:03.112Z"
-    },
-    "9380389": {
-      "id": "9380389",
-      "title": "‘We just weren’t clued in’: Caherline rue slow start in Munster final",
-      "link": "https://www.limerickleader.ie/sport/hurling/we-just-werent-clued-in-caherline-rue-slow-start-in-munster-final-9380389",
-      "description": "Losing the county final to Doon means that Caherline will once again play in the Premier Junior ‘A’ Championship locally in 2027",
-      "pubDate": "Sat, 28 Nov 2026 17:52:11 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/17/25/Caherline-v-Dr-Crokes-2-(1).jpeg?width=1200&auto=webp&trim=112%2C3%2C90%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T20:51:03.112Z"
-    },
-    "9380550": {
-      "id": "9380550",
-      "title": "Four wins for Limerick sides after busy day of All-Ireland League",
-      "link": "https://www.limerickleader.ie/sport/club-rugby/four-wins-for-limerick-sides-after-busy-day-of-all-ireland-league-9380550",
-      "description": "There were wins for Garryowen, Old Crescent, Thomond and UL Bohemians’ women’s team from Saturday’s action",
-      "pubDate": "Sat, 28 Nov 2026 20:30:51 GMT",
-      "author": "Limerick Live Reporter",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/20/51/Old-Crescent-v-Bruff-AIL-2026-11-28-8.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Dermot Lynch",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-28T20:51:03.112Z"
     },
     "9380704": {
       "id": "9380704",
@@ -5525,6 +5477,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T14:06:50.358Z"
     },
+    "9528879": {
+      "id": "9528879",
+      "title": "PICTURES: Ladies Day at Limerick Christmas Racing Festival",
+      "link": "https://www.limerickleader.ie/sport/horse-racing/pictures-ladies-day-at-limerick-christmas-racing-festival-9528879",
+      "description": "Ladies Day was a huge success yet again on Day 2 of the Mr Binman Limerick Christmas Racing Festival",
+      "pubDate": "Mon, 28 Dec 2026 20:30:03 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/17/MixCollage-28-Dec-2026-11-07-AM-3814.jpeg?width=1200&auto=webp&trim=33%2C2%2C88%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T23:17:56.169Z"
+    },
     "9529053": {
       "id": "9529053",
       "title": "Popular Irish property website taken offline after users’ personal data accessed",
@@ -5548,16 +5512,6 @@
       "imageCredit": "©SPORTSFILE",
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T19:56:36.752Z"
-    },
-    "https://www.limerickpost.ie/?p=364384": {
-      "id": "https://www.limerickpost.ie/?p=364384",
-      "title": "Cannabis worth €14,000 seized at Shannon airport",
-      "link": "https://www.limerickpost.ie/2026/11/28/cannabis-worth-e14000-seized-at-shannon-airport/",
-      "description": "A HAUL of herbal cannabis has been seized at Shannon airport. As a result of routine operations yesterday (Friday), Revenue officers at Shannon Airport, with the assistance of Revenue colleagues based in Galway, seized 10 kg of herbal cannabis. The illicit drugs, with an estimated value of €140,000, were discovered in a shipment originating from [&#8230;]\nThe post Cannabis worth €14,000 seized at Shannon airport appeared first on Limerick Post.",
-      "pubDate": "Sat, 28 Nov 2026 18:18:11 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-28T20:51:02.843Z"
     },
     "https://www.limerickpost.ie/?p=364261": {
       "id": "https://www.limerickpost.ie/?p=364261",
@@ -9158,6 +9112,28 @@
       "author": "Robin Palin",
       "source": "limerickvoice",
       "scrapedAt": "2026-12-28T19:56:37.657Z"
+    },
+    "https://www.limerickpost.ie/?p=365484": {
+      "id": "https://www.limerickpost.ie/?p=365484",
+      "title": "LIMERICK IN PHOTOS: Culture vultures turn out for EVA launch",
+      "link": "https://www.limerickpost.ie/2026/12/28/limerick-in-photos-culture-vultures-turn-out-for-eva-launch/",
+      "description": "CULTURE vultures turned out from near and for to get a glimpse of the line-up for EVA 2027.\nThe post LIMERICK IN PHOTOS: Culture vultures turn out for EVA launch appeared first on Limerick Post.",
+      "pubDate": "Mon, 28 Dec 2026 21:00:13 +0000",
+      "author": "Staff Reporter",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-28T23:17:55.856Z"
+    },
+    "/news/9529553": {
+      "id": "/news/9529553",
+      "title": "Love conquers all: All-Ireland winning Limerick hurler weds former Cork camogie star",
+      "link": "https://www.limerickleader.ie/news/9529553",
+      "description": "The couple exchanged vows in Holy Trinity Abbey, Adare, with the reception taking place at the nearby Dunraven Arms Hotel",
+      "pubDate": "Mon, 28 Dec 2026 21:11:00 GMT",
+      "author": "Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/20/48/Wedding.jpeg?width=1200&auto=webp&trim=721%2C0%2C522%2C11",
+      "imageCredit": "DERMOT CULHANE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-28T23:17:56.169Z"
     }
   },
   "rewritten": {
@@ -9449,23 +9425,6 @@
       "imageCredit": "FILE PHOTO",
       "rewrittenAt": "2026-12-03T04:55:09.871Z"
     },
-    "9371432": {
-      "headline": "Court Fines Man Who Spat at Limerick Hotel Staff Member",
-      "summary": "A drunk man who spat in a Limerick hotel employee's face has received a court conviction and fine.",
-      "story": "Newcastle West District Court convicted and fined a man who spat in the face of a Limerick hotel employee while he was drunk. Read the full story on Limerick Leader.",
-      "localAngle": "The incident took place at a Limerick hotel and was processed through the local district court.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "Man convicted and fined for spitting at Limerick hotel employee",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/crime-courts/man-convicted-and-fined-for-spitting-at-limerick-hotel-employee-9371432",
-      "publishedAt": "Sat, 28 Nov 2026 20:00:35 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/21/14/31/15601120-library.jpeg?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
-      "imageCredit": "Iconic Media Group",
-      "rewrittenAt": "2026-11-28T20:51:52.039Z"
-    },
     "9371460": {
       "headline": "Limerick Man Fined for Cannabis Possession at Newcastle West Court",
       "summary": "A Limerick man has been convicted and fined for possession of cannabis for personal use following a hearing at Newcastle West District Court.",
@@ -9628,33 +9587,6 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjQ4OTcyOTM5LWRmMDAtNDhkMi1hNmY1LThhMzVkNDA0ODFkNjoyYzNkY2M5MS1lODc5LTQ3YzYtYTQxNS1lNzU0Y2FmNTFlNjk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Adobe Stock",
       "rewrittenAt": "2026-12-03T11:19:18.435Z"
-    },
-    "9380384": {
-      "headline": "Old Crescent Claim Narrow Derby Victory Against Bruff",
-      "summary": "Old Crescent secured a two-point win against Bruff to climb to third in Division 2B South of the All-Ireland League.",
-      "story": "Old Crescent moved up to third place in the table following their narrow victory over Bruff in the All-Ireland League derby.",
-      "localAngle": "This match took place between two Limerick rugby clubs competing in the All-Ireland League.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Old Crescent edge Limerick All-Ireland League derby against Bruff",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/club-rugby/old-crescent-edge-limerick-all-ireland-league-derby-against-bruff-9380384",
-      "publishedAt": "Sat, 28 Nov 2026 20:10:29 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/28/20/23/Old-Crescent-v-Bruff-AIL-2026-11-28-10.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Dermot Lynch",
-      "rewrittenAt": "2026-11-28T20:51:43.233Z"
-    },
-    "9380389": {
-      "skipped": true,
-      "duplicateOf": "9376785",
-      "rewrittenAt": "2026-11-28T20:51:37.541Z"
-    },
-    "9380550": {
-      "skipped": true,
-      "duplicateOf": "9370267",
-      "rewrittenAt": "2026-11-28T20:51:37.540Z"
     },
     "9380704": {
       "headline": "Review of the Peugeot 5008 Hybrid 145 and Its Features",
@@ -15911,6 +15843,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/cs-74669964-3f88-4d87-8a14-2dfd9a268613.jpeg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-28T14:11:28.909Z"
     },
+    "9528879": {
+      "headline": "Photo Gallery: Successful Ladies Day at Limerick Christmas Racing Festival",
+      "summary": "Day 2 of the Mr Binman Limerick Christmas Racing Festival featured a very successful Ladies Day event.",
+      "story": "Photographs have been released showing the action from Ladies Day on Day 2 of the Mr Binman Limerick Christmas Racing Festival. The event proved to be a huge success yet again.",
+      "localAngle": "The event took place locally as part of the Limerick Christmas Racing Festival.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Ladies Day at Limerick Christmas Racing Festival",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/horse-racing/pictures-ladies-day-at-limerick-christmas-racing-festival-9528879",
+      "publishedAt": "Mon, 28 Dec 2026 20:30:03 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/11/17/MixCollage-28-Dec-2026-11-07-AM-3814.jpeg?width=1200&auto=webp&trim=33%2C2%2C88%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-12-28T23:18:37.722Z"
+    },
     "9529053": {
       "headline": "Irish Property Website Offline Following Personal Data Breach",
       "summary": "Thousands of users have reportedly received fraudulent emails after a cybersecurity incident compromised personal data on a popular Irish property website.",
@@ -15944,11 +15893,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/17/05/3340641.jpeg?width=1200&auto=webp&trim=0%2C67%2C0%2C100",
       "imageCredit": "©SPORTSFILE",
       "rewrittenAt": "2026-12-28T19:58:00.232Z"
-    },
-    "https://www.limerickpost.ie/?p=364384": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364330",
-      "rewrittenAt": "2026-11-28T20:51:37.541Z"
     },
     "https://www.limerickpost.ie/?p=364261": {
       "skipped": true,
@@ -21149,6 +21093,39 @@
       "rewrittenAt": "2026-12-28T19:58:27.768Z",
       "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/IMG_1306-e1761746874181-1024x770.png",
       "imageCheckedAt": "2026-12-28T19:58:29.465Z"
+    },
+    "/news/9529553": {
+      "headline": "Limerick Hurler Marries Former Cork Camogie Player in Adare",
+      "summary": "An All-Ireland winning Limerick hurler and a former Cork camogie star have married in Adare.",
+      "story": "The couple exchanged vows at Holy Trinity Abbey and held their reception at the nearby Dunraven Arms Hotel. The wedding brought together two prominent figures from hurling and camogie.",
+      "localAngle": "The wedding ceremony took place at Holy Trinity Abbey in Adare, Co Limerick.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 5,
+      "brief": true,
+      "originalTitle": "Love conquers all: All-Ireland winning Limerick hurler weds former Cork camogie star",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/9529553",
+      "publishedAt": "Mon, 28 Dec 2026 21:11:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/20/48/Wedding.jpeg?width=1200&auto=webp&trim=721%2C0%2C522%2C11",
+      "imageCredit": "DERMOT CULHANE",
+      "rewrittenAt": "2026-12-28T23:18:19.691Z"
+    },
+    "https://www.limerickpost.ie/?p=365484": {
+      "headline": "Art enthusiasts gather at Ormston House for EVA 2027 programme launch",
+      "summary": "Culture enthusiasts turned out in numbers at Ormston House for the official launch of the programme for EVA 2027. Attendees gathered to get a first glimpse of the upcoming line-up.",
+      "story": "Art lovers and culture enthusiasts gathered in Limerick for the official programme launch for EVA 2027.\n\nHosted at Ormston House, the event drew crowds from near and far to view the newly announced line-up for the upcoming international art exhibition.\n\nPhotographs from the launch event, captured by Julie McLoughlin, show attendees viewing the preview materials and discussing the upcoming programme details. The launch marks the beginning of the build-up to the 2027 exhibition cycle for the county's major visual art event.",
+      "localAngle": "The launch event took place at Ormston House in Limerick, previewing the upcoming EVA 2027 international art programme for local culture enthusiasts.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "LIMERICK IN PHOTOS: Culture vultures turn out for EVA launch",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/28/limerick-in-photos-culture-vultures-turn-out-for-eva-launch/",
+      "publishedAt": "Mon, 28 Dec 2026 21:00:13 +0000",
+      "rewrittenAt": "2026-12-28T23:18:29.133Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/EVA-International-Programme-Launch-Ormston-House-2026.-Photograph-courtesy-of-EVA-International.-Photo_-Julie-McLoughlin.-7.jpg",
+      "imageCheckedAt": "2026-12-28T23:18:38.142Z"
     }
   }
 }
