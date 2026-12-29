@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-28T23:18:04.485Z",
-    "totalArticles": 37
+    "lastScrape": "2026-12-29T13:27:38.864Z",
+    "totalArticles": 34
   },
   "articles": {
     "6672886": {
@@ -4006,6 +4006,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T19:56:36.752Z"
     },
+    "9514427": {
+      "id": "9514427",
+      "title": "Broadband bills can still rise during a fixed-term contract despite changes to the rules",
+      "link": "https://www.limerickleader.ie/recommended/broadband-genie-mid-contract-price-rises-ofcom-fixed-price-9514427",
+      "description": "Broadband Genie's campaign highlights the difference between a fixed term and a fixed monthly price.",
+      "pubDate": "Tue, 29 Dec 2026 12:15:40 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/18/12/00/genie2.png?width=1200&auto=webp&trim=0%2C0%2C0%2C254",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
     "9514631": {
       "id": "9514631",
       "title": "Gardai investigating after drone is stolen in Limerick city",
@@ -4641,6 +4653,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-27T11:43:23.638Z"
     },
+    "9522436": {
+      "id": "9522436",
+      "title": "New pocket ‘Pigtown’ park opens in Limerick city centre",
+      "link": "https://www.limerickleader.ie/news/new-wickham-street-pocket-pigtown-park-opens-9522436",
+      "description": "The Wickham Street Pocket Park, a previously inaccessible and overgrown site, has been transformed into an attractive public space for residents, businesses and visitors, thanks to a €80,000 investment from the 2026 Mayoral Fund.",
+      "pubDate": "Tue, 29 Dec 2026 07:00:08 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/14/46/wickhamstreetpark.jpg?width=1200&auto=webp&trim=0%2C8%2C5%2C0",
+      "imageCredit": "PICTURE: KEITH WISEMAN",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
     "9522489": {
       "id": "9522489",
       "title": "Limerick student becomes ‘honorary member’ of Kingfishr during special Christmas concert",
@@ -4652,6 +4676,18 @@
       "imageCredit": "PICTURE: INSTAGRAM",
       "source": "limerickleader",
       "scrapedAt": "2026-12-22T16:37:29.246Z"
+    },
+    "9522536": {
+      "id": "9522536",
+      "title": "Limerick gift card hits half a million euro in sales ",
+      "link": "https://www.limerickleader.ie/news/business/limerick-gift-card-hits-half-a-million-euro-in-sales-9522536",
+      "description": "The Limerick Gift Card has officially reached an “impressive” €500,000 in sales, marking a “significant milestone for the initiative and demonstrating strong community support for shopping local across Limerick City and County.”",
+      "pubDate": "Tue, 29 Dec 2026 13:00:23 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/15/29/Christmas-in-Limerick-Shopping.jpg?width=1200&auto=webp&trim=0%2C13%2C26%2C0",
+      "imageCredit": "PICTURE: ALAN PLACE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
     },
     "9522570": {
       "id": "9522570",
@@ -5512,6 +5548,131 @@
       "imageCredit": "©SPORTSFILE",
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T19:56:36.752Z"
+    },
+    "9529538": {
+      "id": "9529538",
+      "title": "Trip to Walsh Park awaits Limerick senior camogie team in Munster ",
+      "link": "https://www.limerickleader.ie/sport/camogie/trip-to-walsh-park-awaits-limerick-senior-camogie-team-in-munster-9529538",
+      "description": "A win over Waterford at Walsh Park would see Limerick play Cork in a Munster Championship semi-final",
+      "pubDate": "Tue, 29 Dec 2026 08:30:23 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/19/15/ILIM-30-5-26-Limerick-v-Offaly-in-the-All-Ireland-Camogie-Championship-6.jpeg?width=1200&auto=webp&trim=112%2C3%2C90%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529595": {
+      "id": "9529595",
+      "title": "Iran hinted at release of Brian Keenan in exchange for ban on The Satanic Verses",
+      "link": "https://www.limerickleader.ie/national/iran-hinted-at-release-of-brian-keenan-in-exchange-for-ban-on-the-satanic-verses-9529595",
+      "description": "The move has been revealed after the release of this year’s state papers by the National Archives of Ireland.",
+      "pubDate": "Tue, 29 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-1a7bf93a-f4a5-47a0-8061-c3a49adf728d.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529600": {
+      "id": "9529600",
+      "title": "Robert McCartney’s family believed senior Pira figure was behind his killing",
+      "link": "https://www.limerickleader.ie/national/robert-mccartneys-family-believed-senior-pira-figure-was-behind-his-killing-9529600",
+      "description": "Robert McCartney, 33, was beaten and stabbed to death outside Magennis’s bar in Belfast city centre on 30 January 2005.",
+      "pubDate": "Tue, 29 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-10bc4459-dff2-4789-b258-3ae06a47f703.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529603": {
+      "id": "9529603",
+      "title": "Tony Blair rejected demands to examine files about Dublin bombings",
+      "link": "https://www.limerickleader.ie/national/tony-blair-rejected-demands-to-examine-files-about-dublin-bombings-9529603",
+      "description": "Newly released state files include a letter from the former British prime minister to former taoiseach Bertie Ahern in January 2005.",
+      "pubDate": "Tue, 29 Dec 2026 00:04:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-fa51e169-4e59-41ef-ba67-eba94ede027d.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529627": {
+      "id": "9529627",
+      "title": "Charles prefers light food – what officials were told ahead of 1995 Irish visit",
+      "link": "https://www.limerickleader.ie/national/charles-prefers-light-food-what-officials-were-told-ahead-of-1995-irish-visit-9529627",
+      "description": "Documents released as part of the State Papers have revealed the preparations for the visit by the then Prince of Wales.",
+      "pubDate": "Tue, 29 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-97c4346f-4378-4292-ae7d-037d8136bf44.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529719": {
+      "id": "9529719",
+      "title": "EuroMillions jackpot is £14m tonight and new players can get 500 syndicate lines for £9",
+      "link": "https://www.limerickleader.ie/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-wowcher-lottery-deal-silentmode-9529719",
+      "description": "Rather than relying on a single ticket ahead of Tuesday's £14m draw, new You Play We Play customers can join a 50-player syndicate for £9 and share 500 National Lottery entries and 500 Millionaires Raffle tickets",
+      "pubDate": "Tue, 29 Dec 2026 09:30:08 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjBiMTBhYWU2LTIyMDQtNDJkNS04NTA1LTIyY2ZmOTE4MDNlOTowYWExNjQ0OS04ZTkwLTQ4MDAtOGEyMC0wODQ0ZTYxYjA0ZTk=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529730": {
+      "id": "9529730",
+      "title": "Parkdean Resorts winter sale cuts four-night UK beach breaks to £79",
+      "link": "https://www.limerickleader.ie/recommended/parkdean-resorts-sale-79-pound-beach-holidays-uk-caravan-breaks-parkdean-2027-sale-cheap-february-staycations-9529730",
+      "description": "Covering all 65 UK parks until 11.59pm on January 6, the offer includes coastal stays at Looe Bay and Kessingland Beach from under £20 a night plus free swimming and evening entertainment",
+      "pubDate": "Tue, 29 Dec 2026 08:59:11 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "imageCredit": "Parkdean Resorts",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529872": {
+      "id": "9529872",
+      "title": "John Lynch looks ahead to 2027 with high expectations",
+      "link": "https://www.limerickleader.ie/sport/ladies-football/john-lynch-looks-ahead-to-2027-with-high-expectations-9529872",
+      "description": "While a young and inexperienced side held their own in the All-Ireland Junior Championship in 2026. a difficult Division Three campaign ended in relegation",
+      "pubDate": "Tue, 29 Dec 2026 11:30:05 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/30/10/58/Limerick-v-Sligo-Ladies-Football-2.jpeg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "BRENDAN GLEESON",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9529909": {
+      "id": "9529909",
+      "title": "Met Éireann predicts brutal change in weather with possibility of snow",
+      "link": "https://www.limerickleader.ie/national/met-eireann-predicts-brutal-change-in-weather-with-possibility-of-snow-9529909",
+      "description": "A major change in weather conditions has been forecast by Met Éireann with the possibility of freezing fog, hail and thunder on the way.",
+      "pubDate": "Tue, 29 Dec 2026 12:15:31 GMT",
+      "author": "David Power",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/29/06/iconic-upload-1581270156789.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9530038": {
+      "id": "9530038",
+      "title": "Limerick gardai seize heroin and cocaine worth nearly €2 million",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-gardai-seize-heroin-and-cocaine-worth-nearly-eur2-million-9530038",
+      "description": "A man, aged in his 30s, was arrested at the scene and is currently being detained at a garda station",
+      "pubDate": "Tue, 29 Dec 2026 10:53:06 GMT",
+      "author": "Ellie McCarthy",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/10/45/Limerick-gardai-seize-heroin-and-cocaine-worth-nearly-2-million.jpeg?width=1200&auto=webp&trim=18%2C2%2C98%2C0",
+      "imageCredit": "AGS",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
+    },
+    "9530097": {
+      "id": "9530097",
+      "title": "Garvaghy Road dispute laid down ‘powerful marker’, Mary Lou McDonald says",
+      "link": "https://www.limerickleader.ie/national/garvaghy-road-dispute-laid-down-powerful-marker-mary-lou-mcdonald-says-9530097",
+      "description": "Sinn Féin ‘did the right thing’ in participating in the protest against an Orange Order march, Ms McDonald said.",
+      "pubDate": "Tue, 29 Dec 2026 11:00:46 GMT",
+      "author": "Cillian Sherlock and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/11/cs-4219b8b7-c3a5-4dd8-8e0b-5603e25fe85a.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T13:27:29.431Z"
     },
     "https://www.limerickpost.ie/?p=364261": {
       "id": "https://www.limerickpost.ie/?p=364261",
@@ -9134,6 +9295,56 @@
       "imageCredit": "DERMOT CULHANE",
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T23:17:56.169Z"
+    },
+    "https://www.limerickpost.ie/?p=365539": {
+      "id": "https://www.limerickpost.ie/?p=365539",
+      "title": "Traveller women play central role in menopause awareness in Limerick",
+      "link": "https://www.limerickpost.ie/2026/12/29/traveller-women-play-central-role-in-menopause-awareness-in-limerick/",
+      "description": "HSE Mid West and a group of Traveller women from West Limerick have collaborated on a suite of purpose-designed information resources aimed at improving awareness of menopause among members of the Travelling community. The resources, entitled &#8216;Every Traveller Woman Deserves a Conversation Around Menopause&#8216;, include two leaflets exploring perimenopause and menopause, a symptoms checklist that [&#8230;]\nThe post Traveller women play central role in menopause awareness in Limerick appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 12:00:48 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T13:27:28.963Z"
+    },
+    "https://www.limerickpost.ie/?p=365907": {
+      "id": "https://www.limerickpost.ie/?p=365907",
+      "title": "BREAKING: Limerick Gardaí seize €2m in drugs and cash",
+      "link": "https://www.limerickpost.ie/2026/12/29/breaking-limerick-gardai-seize-e2m-in-drugs-and-cash/",
+      "description": "GARDAÍ from the Limerick Divisional Drug Unit made a major cash and drugs seizure in connection with a national anti-drugs operation. The seizure came as part of an intelligence-led operation which led to the search of a home and adjacent lands at Clonlara, County Clare, on December 28. Gardaí from the Limerick Divisional Drug Unit, [&#8230;]\nThe post BREAKING: Limerick Gardaí seize €2m in drugs and cash appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 11:19:56 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T13:27:28.964Z"
+    },
+    "https://www.limerickpost.ie/?p=365781": {
+      "id": "https://www.limerickpost.ie/?p=365781",
+      "title": "EVA International to mark 50 years with Forms of Inheritance",
+      "link": "https://www.limerickpost.ie/2026/12/29/eva-international-to-mark-50-years-with-forms-of-inheritance/",
+      "description": "Ireland&#8217;s Biennial of Contemporary Art will celebrate its 50th anniversary next year with a large-scale programme of new commissions, exhibitions and events across Limerick city. EVA International&#8217;s 2027 edition, titled Forms of Inheritance, will run from Friday August 27 to Sunday October 24, 2027. It will explore the values passed between past and future at [&#8230;]\nThe post EVA International to mark 50 years with Forms of Inheritance appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 09:30:49 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T13:27:28.964Z"
+    },
+    "https://www.limerickpost.ie/?p=365535": {
+      "id": "https://www.limerickpost.ie/?p=365535",
+      "title": "‘I genuinely love working there’: Limerick councillor and speech therapist gives inside view on UHL",
+      "link": "https://www.limerickpost.ie/2026/12/29/i-genuinely-love-working-there-limerick-councillor-and-speech-therapist-gives-inside-view-on-uhl/",
+      "description": "Elisa O’Donovan, local Social Democrats Councillor and speech and language therapist at University Hospital Limerick, gives her two cents on life at the Dooradoyle hospital. FOR the past 20 months, I have had the privilege of working as a frontline healthcare worker in University Hospital Limerick (UHL). I also have the honour to be a local councillor [&#8230;]\nThe post ‘I genuinely love working there’: Limerick councillor and speech therapist gives inside view on UHL appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 09:00:12 +0000",
+      "author": "Guest Writer",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T13:27:28.964Z"
+    },
+    "https://www.limerickpost.ie/?p=365767": {
+      "id": "https://www.limerickpost.ie/?p=365767",
+      "title": "Man arrested on suspicion of drug driving just days before Christmas",
+      "link": "https://www.limerickpost.ie/2026/12/29/man-arrested-on-suspicion-of-drug-driving-just-days-before-christmas/",
+      "description": "A DRIVER was arrested in County Limerick just days before Christmas on suspicion of drug driving and charged with road traffic offences. According to a post on the An Garda Síochána Limerick Facebook page, roads policing officers carrying out a speed check in Rathkeale clocked a car travelling 104km/h in a 50 km/h zone. “Our [&#8230;]\nThe post Man arrested on suspicion of drug driving just days before Christmas appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 07:00:20 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T13:27:28.964Z"
     }
   },
   "rewritten": {
@@ -14021,6 +14232,23 @@
       "imageCredit": "SumUp",
       "rewrittenAt": "2026-12-28T19:57:34.649Z"
     },
+    "9514427": {
+      "headline": "Why Fixed-Term Broadband Contracts Can Still See Price Hikes",
+      "summary": "Broadband Genie's campaign highlights that fixed-term contracts do not always guarantee a fixed monthly price.",
+      "story": "A new campaign from Broadband Genie highlights that broadband bills can still rise during a fixed-term contract due to the difference between a fixed term and a fixed monthly price.",
+      "localAngle": "This consumer issue affects households across Limerick who rely on broadband services and fixed-term contracts.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Broadband bills can still rise during a fixed-term contract despite changes to the rules",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/broadband-genie-mid-contract-price-rises-ofcom-fixed-price-9514427",
+      "publishedAt": "Tue, 29 Dec 2026 12:15:40 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/09/18/12/00/genie2.png?width=1200&auto=webp&trim=0%2C0%2C0%2C254",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-12-29T13:29:23.732Z"
+    },
     "9514631": {
       "headline": "Gardaí Probe Theft of Drone from Vehicle in Limerick City",
       "summary": "Gardaí are investigating the theft of a drone in Limerick city and advising motorists to keep their cars locked.",
@@ -14807,6 +15035,23 @@
       "imageCredit": "File photo",
       "rewrittenAt": "2026-12-27T11:46:13.996Z"
     },
+    "9522436": {
+      "headline": "Wickham Street Pocket Park Opens in Limerick City Centre",
+      "summary": "An overgrown site on Wickham Street has been turned into a new public park using €80,000 from the 2026 Mayoral Fund.",
+      "story": "The Wickham Street Pocket Park has opened as a new public space for residents, businesses, and visitors following an €80,000 investment from the 2026 Mayoral Fund. The site was previously inaccessible and overgrown before its transformation.",
+      "localAngle": "The new park provides an upgraded public space directly within Limerick city centre for locals and visitors to enjoy.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "New pocket ‘Pigtown’ park opens in Limerick city centre",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/new-wickham-street-pocket-pigtown-park-opens-9522436",
+      "publishedAt": "Tue, 29 Dec 2026 07:00:08 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/14/46/wickhamstreetpark.jpg?width=1200&auto=webp&trim=0%2C8%2C5%2C0",
+      "imageCredit": "PICTURE: KEITH WISEMAN",
+      "rewrittenAt": "2026-12-29T13:31:53.431Z"
+    },
     "9522489": {
       "headline": "Limerick Student Inducted Into Kingfishr During Christmas Gig",
       "summary": "Kingfishr performed a private concert at St Gabriel’s School where a student became an honorary member of the band.",
@@ -14823,6 +15068,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/15/32/IMG_8233.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "imageCredit": "PICTURE: INSTAGRAM",
       "rewrittenAt": "2026-12-22T16:39:12.107Z"
+    },
+    "9522536": {
+      "headline": "Limerick Gift Card Reaches €500,000 in Total Sales",
+      "summary": "Sales for the Limerick Gift Card have reached €500,000, according to a recent report.",
+      "story": "The initiative has hit the half-million euro milestone, showing strong community support for shopping local across Limerick City and County. Read the full story on the Limerick Leader.",
+      "localAngle": "The sales milestone reflects community support for shopping local across Limerick City and County.",
+      "section": "Business",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick gift card hits half a million euro in sales ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/business/limerick-gift-card-hits-half-a-million-euro-in-sales-9522536",
+      "publishedAt": "Tue, 29 Dec 2026 13:00:23 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/22/15/29/Christmas-in-Limerick-Shopping.jpg?width=1200&auto=webp&trim=0%2C13%2C26%2C0",
+      "imageCredit": "PICTURE: ALAN PLACE",
+      "rewrittenAt": "2026-12-29T13:29:14.789Z"
     },
     "9522570": {
       "headline": "Tesco Mobile Offers 100GB 5G Data Deal for £12.50 Monthly",
@@ -15893,6 +16155,174 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/17/05/3340641.jpeg?width=1200&auto=webp&trim=0%2C67%2C0%2C100",
       "imageCredit": "©SPORTSFILE",
       "rewrittenAt": "2026-12-28T19:58:00.232Z"
+    },
+    "9529538": {
+      "headline": "Limerick Senior Camogie Team Faces Waterford Clash in Munster Championship",
+      "summary": "The Limerick senior camogie team will travel to Walsh Park to face Waterford, with a Munster Championship semi-final against Cork awaiting the winner.",
+      "story": "A victory against Waterford at Walsh Park would advance the Limerick senior camogie team to a Munster Championship semi-final clash with Cork. The fixture details were outlined following the recent championship path announcement.",
+      "localAngle": "The article focuses on the path of the Limerick senior camogie team in the upcoming Munster Championship.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Trip to Walsh Park awaits Limerick senior camogie team in Munster ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/camogie/trip-to-walsh-park-awaits-limerick-senior-camogie-team-in-munster-9529538",
+      "publishedAt": "Tue, 29 Dec 2026 08:30:23 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/28/19/15/ILIM-30-5-26-Limerick-v-Offaly-in-the-All-Ireland-Camogie-Championship-6.jpeg?width=1200&auto=webp&trim=112%2C3%2C90%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-12-29T13:31:35.096Z"
+    },
+    "9529595": {
+      "headline": "State papers reveal Iran tied Brian Keenan's release to book ban",
+      "summary": "Newly released state papers show Iran suggested freeing Brian Keenan if a ban was placed on The Satanic Verses.",
+      "story": "The disclosure comes from state papers released this year by the National Archives of Ireland. The documents indicate that Iran hinted at releasing Brian Keenan in exchange for the book ban.",
+      "localAngle": "The release of state papers detailing international events involving an Irish hostage is of general public interest to readers in Limerick.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Iran hinted at release of Brian Keenan in exchange for ban on The Satanic Verses",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/iran-hinted-at-release-of-brian-keenan-in-exchange-for-ban-on-the-satanic-verses-9529595",
+      "publishedAt": "Tue, 29 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-1a7bf93a-f4a5-47a0-8061-c3a49adf728d.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:32:40.321Z"
+    },
+    "9529600": {
+      "headline": "Family of Robert McCartney pointed to senior Pira figure over killing",
+      "summary": "Robert McCartney's family believed a senior Pira figure was behind his fatal stabbing outside a Belfast bar in 2005.",
+      "story": "Thirty-three-year-old Robert McCartney was beaten and stabbed to death outside Magennis’s bar in Belfast city centre on January 30, 2005, with his family believing a senior Pira figure was behind the killing.",
+      "localAngle": "As an online news outlet based in Limerick, The 061 shares this national news report regarding the long-standing developments in the 2005 killing of Robert McCartney.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "brief": true,
+      "originalTitle": "Robert McCartney’s family believed senior Pira figure was behind his killing",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/robert-mccartneys-family-believed-senior-pira-figure-was-behind-his-killing-9529600",
+      "publishedAt": "Tue, 29 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-10bc4459-dff2-4789-b258-3ae06a47f703.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:32:50.904Z"
+    },
+    "9529603": {
+      "headline": "Former British PM Tony Blair refused Dublin bombings file review demands",
+      "summary": "Newly released state files reveal a 2005 letter from Tony Blair to Bertie Ahern regarding the Dublin bombings.",
+      "story": "Newly released state files from January 2005 include a letter showing that former British prime minister Tony Blair rejected demands to examine files concerning the Dublin bombings in correspondence with former taoiseach Bertie Ahern.",
+      "localAngle": "This national historical disclosure is of interest to readers in Limerick following the release of state archives.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Tony Blair rejected demands to examine files about Dublin bombings",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/tony-blair-rejected-demands-to-examine-files-about-dublin-bombings-9529603",
+      "publishedAt": "Tue, 29 Dec 2026 00:04:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-fa51e169-4e59-41ef-ba67-eba94ede027d.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:32:01.147Z"
+    },
+    "9529627": {
+      "headline": "Newly released State Papers reveal details of Charles's 1995 Ireland visit",
+      "summary": "State Papers show officials were briefed on the then Prince of Wales's dietary preferences ahead of his 1995 visit.",
+      "story": "Recently released State Papers outline the preparations made for the visit by the then Prince of Wales, including instructions that he preferred light food. The documents provide a glimpse into the official arrangements handled ahead of the trip.",
+      "localAngle": "The story looks at historical State Papers detailing royal visit preparations that are of general interest to readers across Ireland.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Charles prefers light food – what officials were told ahead of 1995 Irish visit",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/charles-prefers-light-food-what-officials-were-told-ahead-of-1995-irish-visit-9529627",
+      "publishedAt": "Tue, 29 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/00/cs-97c4346f-4378-4292-ae7d-037d8136bf44.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:32:58.774Z"
+    },
+    "9529719": {
+      "headline": "EuroMillions Offers £14m Jackpot With New Syndicate Deal",
+      "summary": "New customers can access 500 syndicate lines for £9 ahead of tonight's £14m EuroMillions draw.",
+      "story": "Ahead of tonight's £14m EuroMillions draw, new You Play We Play customers have the option to join a 50-player syndicate for £9 to share 500 National Lottery entries and 500 Millionaires Raffle tickets.",
+      "localAngle": "This promotional offer is available to players ahead of the Tuesday night EuroMillions draw.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "EuroMillions jackpot is £14m tonight and new players can get 500 syndicate lines for £9",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-wowcher-lottery-deal-silentmode-9529719",
+      "publishedAt": "Tue, 29 Dec 2026 09:30:08 GMT",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjBiMTBhYWU2LTIyMDQtNDJkNS04NTA1LTIyY2ZmOTE4MDNlOTowYWExNjQ0OS04ZTkwLTQ4MDAtOGEyMC0wODQ0ZTYxYjA0ZTk=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:31:08.227Z"
+    },
+    "9529730": {
+      "headline": "Parkdean Resorts Launches Winter Sale on UK Coastal Breaks",
+      "summary": "Parkdean Resorts has launched a winter sale offering four-night UK beach breaks from £79 across all 65 of its parks.",
+      "story": "The promotional offer is available until 11.59pm on January 6 and includes coastal stays at locations such as Looe Bay and Kessingland Beach from under £20 a night, along with free swimming and evening entertainment.",
+      "localAngle": "While this is a UK-based travel promotion rather than a local Limerick story, it may still interest readers looking to book an overseas holiday.",
+      "section": "Business",
+      "importance": 1,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Parkdean Resorts winter sale cuts four-night UK beach breaks to £79",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/parkdean-resorts-sale-79-pound-beach-holidays-uk-caravan-breaks-parkdean-2027-sale-cheap-february-staycations-9529730",
+      "publishedAt": "Tue, 29 Dec 2026 08:59:11 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "imageCredit": "Parkdean Resorts",
+      "rewrittenAt": "2026-12-29T13:31:24.184Z"
+    },
+    "9529872": {
+      "headline": "John Lynch Sets High Expectations for 2027 Season",
+      "summary": "John Lynch is looking ahead to 2027 with high expectations following a 2026 season that included relegation from Division Three and a competitive run in the All-Ireland Junior Championship by a young and inexperienced squad.",
+      "story": "Despite suffering relegation in a difficult Division Three campaign, a young and inexperienced team held their own in the All-Ireland Junior Championship during 2026. John Lynch is now looking ahead to the 2027 season with high expectations.",
+      "localAngle": "The article covers local sporting ambitions and team performance for the year ahead.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "John Lynch looks ahead to 2027 with high expectations",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/ladies-football/john-lynch-looks-ahead-to-2027-with-high-expectations-9529872",
+      "publishedAt": "Tue, 29 Dec 2026 11:30:05 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/30/10/58/Limerick-v-Sligo-Ladies-Football-2.jpeg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "BRENDAN GLEESON",
+      "rewrittenAt": "2026-12-29T13:30:01.970Z"
+    },
+    "9529909": {
+      "headline": "Met Éireann Forecasts Severe Weather and Potential Snow",
+      "summary": "Met Éireann has forecast a major change in weather conditions, including the possibility of snow, freezing fog, hail, and thunder.",
+      "story": "Meteorologists predict a significant shift in conditions with risks of freezing fog, hail, thunder, and potential snow on the way.",
+      "localAngle": "This weather forecast applies to Limerick and the rest of the country.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Met Éireann predicts brutal change in weather with possibility of snow",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/met-eireann-predicts-brutal-change-in-weather-with-possibility-of-snow-9529909",
+      "publishedAt": "Tue, 29 Dec 2026 12:15:31 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/29/06/iconic-upload-1581270156789.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:29:32.782Z"
+    },
+    "9530038": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365907",
+      "rewrittenAt": "2026-12-29T13:29:08.988Z"
+    },
+    "9530097": {
+      "headline": "Mary Lou McDonald reflects on Garvaghy Road dispute",
+      "summary": "Sinn Féin leader Mary Lou McDonald stated that her party did the right thing by participating in protests against an Orange Order march.",
+      "story": "Ms McDonald stated that Sinn Féin 'did the right thing' in joining the protest against the march, noting that the dispute laid down a 'powerful marker'.",
+      "localAngle": "This national political commentary is of general interest to readers across Limerick tracking political history and statements by party leaders.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Garvaghy Road dispute laid down ‘powerful marker’, Mary Lou McDonald says",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/garvaghy-road-dispute-laid-down-powerful-marker-mary-lou-mcdonald-says-9530097",
+      "publishedAt": "Tue, 29 Dec 2026 11:00:46 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/11/cs-4219b8b7-c3a5-4dd8-8e0b-5603e25fe85a.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-29T13:30:58.380Z"
     },
     "https://www.limerickpost.ie/?p=364261": {
       "skipped": true,
@@ -21126,6 +21556,75 @@
       "rewrittenAt": "2026-12-28T23:18:29.133Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/EVA-International-Programme-Launch-Ormston-House-2026.-Photograph-courtesy-of-EVA-International.-Photo_-Julie-McLoughlin.-7.jpg",
       "imageCheckedAt": "2026-12-28T23:18:38.142Z"
+    },
+    "https://www.limerickpost.ie/?p=365781": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365484",
+      "rewrittenAt": "2026-12-29T13:29:08.989Z"
+    },
+    "https://www.limerickpost.ie/?p=365539": {
+      "headline": "West Limerick Traveller Women Launch Groundbreaking Menopause Resources with HSE",
+      "summary": "Traveller women in West Limerick have collaborated with HSE Mid West to launch new menopause awareness resources. The project has also been named a finalist for a national health service award.",
+      "story": "A new suite of information resources aimed at improving menopause awareness among the Travelling community has been launched in West Counties Limerick. Entitled 'Every Traveller Woman Deserves a Conversation Around Menopause', the project is a collaboration between HSE Mid West and a group of Traveller women from the West Limerick Primary Health Care for Travellers Project (PHCTP).\n\nThe initiative includes two leaflets exploring perimenopause and menopause, a symptoms checklist designed for doctor appointments, and a series of educational videos. The content was funded by the Department of Health and officially launched at the Longcourt House Hotel in Newcastle West.\n\nTo ensure the resources reflected real experiences, the Traveller women used doorstep surveys and focus groups across West Limerick, guided by community facilitator Mary Kennedy. They were supported by an oversight committee featuring representatives from the HSE Mid West Traveller Health Unit, the Complex Menopause Service at Nenagh Hospital, and local community health workers.\n\nThe project's impact has already extended beyond the county, having been shortlisted as a finalist for the HSE Health Service Excellence Awards under the 'Innovation In Integrated Care – Sláintecare' category.\n\nHSE Mid West Regional Executive Officer Sandra Broderick praised the initiative, stating that the resources are a powerful example of community collaboration in action, with Traveller women helping to shape accessible information grounded in lived experience.",
+      "localAngle": "The initiative was developed by West Limerick Traveller women in partnership with HSE Mid West and launched in Newcastle West.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 4,
+      "originalTitle": "Traveller women play central role in menopause awareness in Limerick",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/traveller-women-play-central-role-in-menopause-awareness-in-limerick/",
+      "publishedAt": "Tue, 29 Dec 2026 12:00:48 +0000",
+      "rewrittenAt": "2026-12-29T13:29:46.279Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Menopause-HSE-Traveller-collab-pic2.jpg",
+      "imageCheckedAt": "2026-12-29T13:32:59.293Z"
+    },
+    "https://www.limerickpost.ie/?p=365907": {
+      "headline": "Limerick Gardaí seize €2m in drugs and cash in cross-border raid",
+      "summary": "Gardaí from the Limerick Divisional Drug Unit have seized an estimated €1.97m in suspected drugs and cash following a search in Clonlara, County Clare, arresting a man in his 30s.",
+      "story": "A man in his 30s has been arrested following a major intelligence-led operation that resulted in the seizure of approximately €1.97 million in suspected drugs and cash on December 28.\n\nOfficers from the Limerick Divisional Drug Unit, backed by the Southern Regional Armed Support Unit, carried out a search of a residential property and adjacent lands in Clonlara, County Clare. During the operation, Gardaí uncovered a significant quantity of cash alongside suspected diamorphine with an estimated street value of €1.65 million, and suspected cocaine valued at around €319,000.\n\nThe man arrested at the scene was detained at a Garda station in the Southern Region under Section 2 of the Criminal Justice (Drug Trafficking) Act 1996. The seized substances have been sent to Forensic Science Ireland for formal analysis.\n\nThe operation was conducted as part of Operation Tara, an enhanced national strategy launched by the Garda Commissioner in July 2021 aimed at disrupting and dismantling drug trafficking networks at local, national, and international levels. Gardaí confirmed that investigations into the seizure remain ongoing.",
+      "localAngle": "The operation was led by the Limerick Divisional Drug Unit targeting criminality in the wider region.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 2,
+      "originalTitle": "BREAKING: Limerick Gardaí seize €2m in drugs and cash",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/breaking-limerick-gardai-seize-e2m-in-drugs-and-cash/",
+      "publishedAt": "Tue, 29 Dec 2026 11:19:56 +0000",
+      "rewrittenAt": "2026-12-29T13:30:50.664Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Clare-Seizure-28-12-2026.jpg",
+      "imageCheckedAt": "2026-12-29T13:33:00.327Z"
+    },
+    "https://www.limerickpost.ie/?p=365535": {
+      "headline": "Social Democrats Councillor Elisa O'Donovan Defends Staff Culture at University Hospital Limerick",
+      "summary": "Limerick councillor and speech therapist Elisa O'Donovan has spoken out about her 20-month experience working on the frontline at University Hospital Limerick, highlighting staff solidarity and community behind the headlines.",
+      "story": "Local Social Democrats Councillor and speech and language therapist Elisa O'Donovan has shared an inside perspective on life at University Hospital Limerick (UHL), where she has worked on the frontline for the past 20 months.\n\nWhile acknowledging the well-documented challenges facing the Dooradoyle hospital—including overcrowding, inadequate staffing, and pressures on capacity—O’Donovan emphasized the strong sense of camaraderie and solidarity among the staff. She noted that nurses, healthcare assistants, therapists, porters, kitchen staff, cleaners, and doctors look out for each other and care deeply about patients.\n\nRecalling a memorable farewell for a long-serving hospital chaplain, O’Donovan described how staff from every corner of UHL squeezed into a packed room to sing and celebrate together. She cautioned that the constant negative public narrative around the hospital can make it difficult for staff, stressing the need to protect the thousands of workers who turn up daily from becoming collateral damage in public criticism.\n\nO'Donovan suggested that alongside listening to patients and families failed by the health service, people should also recognize the daily efforts and professionalism of the hospital workforce working under severe pressure.",
+      "localAngle": "The story provides a frontline worker and local councillor's perspective on University Hospital Limerick, the primary acute hospital serving Limerick city and county.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "‘I genuinely love working there’: Limerick councillor and speech therapist gives inside view on UHL",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/i-genuinely-love-working-there-limerick-councillor-and-speech-therapist-gives-inside-view-on-uhl/",
+      "publishedAt": "Tue, 29 Dec 2026 09:00:12 +0000",
+      "rewrittenAt": "2026-12-29T13:31:18.244Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/IMG_5680.jpeg",
+      "imageCheckedAt": "2026-12-29T13:33:00.593Z"
+    },
+    "https://www.limerickpost.ie/?p=365767": {
+      "headline": "Rathkeale driver clocked at 104km/h arrested for drug driving before Christmas",
+      "summary": "A motorist in County Limerick caught speeding at double the limit with four passengers on board has been arrested and charged after testing positive for cocaine.",
+      "story": "A driver was arrested in County Limerick just days before Christmas on suspicion of drug driving after being clocked travelling at more than double the speed limit in Rathkeale.\n\nAccording to An Garda Síochána, roads policing officers conducting a speed check caught a vehicle travelling at 104km/h in a designated 50km/h zone. An unmarked Garda car pursued the vehicle, which was carrying the driver and four passengers who told officers they were \"just out for a spin\".\n\nOfficers carried out a roadside drug test at the scene, which indicated the presence of cocaine. The driver was subsequently arrested on suspicion of drug driving and charged with road traffic offences to appear before the District Court.\n\nGardaí confirmed that the vehicle involved in the incident was also seized following the stop.",
+      "localAngle": "The incident occurred in Rathkeale, County Limerick, and involved local roads policing officers.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "originalTitle": "Man arrested on suspicion of drug driving just days before Christmas",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/man-arrested-on-suspicion-of-drug-driving-just-days-before-christmas/",
+      "publishedAt": "Tue, 29 Dec 2026 07:00:20 +0000",
+      "rewrittenAt": "2026-12-29T13:31:43.199Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/06/Garda-stock-pexels-paolo-t-6862-942029.jpg",
+      "imageCheckedAt": "2026-12-29T13:33:00.839Z"
     }
   }
 }
