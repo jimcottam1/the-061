@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-29T17:06:09.788Z",
-    "totalArticles": 39
+    "lastScrape": "2026-12-29T20:43:14.232Z",
+    "totalArticles": 40
   },
   "articles": {
     "6672886": {
@@ -237,17 +237,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
-    "9378248": {
-      "id": "9378248",
-      "title": "Limerick woman loses major amount of money following phone scam",
-      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-woman-loses-major-amount-of-money-following-phone-scam-9378248",
-      "description": "A bank would never ask a member to transfer money to a so-called safe account in order to protect it",
-      "pubDate": "Sun, 29 Nov 2026 16:00:48 GMT",
-      "author": "Ellie McCarthy",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/09/11/cs-44089747-a8d2-46de-a997-dce79c6c4837.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-29T17:39:07.060Z"
-    },
     "9378423": {
       "id": "9378423",
       "title": "PICTURES: Limerick Mental Health marks one year at Solace Café",
@@ -283,30 +272,6 @@
       "imageCredit": "Adobe Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.989Z"
-    },
-    "9380749": {
-      "id": "9380749",
-      "title": "Volvo EX60 review: The 503-mile electric SUV that has more going for it than range",
-      "link": "https://www.limerickleader.ie/lifestyle/cars/volvo-ex60-review-volvo-ex60-range-volvo-ex60-p6-volvo-ex60-p12-volvo-ex60-uk-price-car-review-9380756",
-      "description": "The EX60’s quiet cabin and settled ride won me over, though I’d still trade some of its touchscreen controls for a few proper buttons",
-      "pubDate": "Sun, 29 Nov 2026 16:30:05 GMT",
-      "author": "Gareth Butterfield",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/10/59/MFS07913-Edit.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
-      "imageCredit": "Volvo",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-29T17:39:07.060Z"
-    },
-    "9380994": {
-      "id": "9380994",
-      "title": "Paul Neenan proud of Dromin-Athlacca side who ‘turned up and hurled’",
-      "link": "https://www.limerickleader.ie/sport/hurling/neenan-proud-of-dromin-athlacca-side-who-turned-up-and-hurled-9380994",
-      "description": "For the third time in their history, Dromin-Athlacca were beaten in the AIB Munster Club Intermediate Hurling Championship final",
-      "pubDate": "Sun, 29 Nov 2026 17:30:30 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/15/15/Dromin-Athlacca-v-Clarecastle-5-(1).jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-29T17:39:07.060Z"
     },
     "9381180": {
       "id": "9381180",
@@ -4817,6 +4782,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-23T12:11:52.261Z"
     },
+    "9523835": {
+      "id": "9523835",
+      "title": "PICTURES: Patrickswell active retirement group celebrate book launch ",
+      "link": "https://www.limerickleader.ie/news/pictures-patrickswell-active-retirement-group-celebrate-book-launch-9523835",
+      "description": "Patrickswell active retirement group celebrated the launch of their book ‘Wellsprings’ on Thursday, December 17",
+      "pubDate": "Tue, 29 Dec 2026 18:00:14 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/10/46/PICTURES-Patrickswell-active-retirement-group-celebrate-book-launch-2a96bd1b.jpeg?width=1200&auto=webp&trim=30%2C3%2C172%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T20:43:05.182Z"
+    },
     "9523863": {
       "id": "9523863",
       "title": "Munster minor and U20 championship fixtures confirmed for Limerick ",
@@ -5134,6 +5111,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/13/cs-5673b70d-144c-4f34-84db-46eb3f468dae.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-24T16:19:35.777Z"
+    },
+    "9526685": {
+      "id": "9526685",
+      "title": "A whole week away from £199 in Parkdean’s UK holiday sale",
+      "link": "https://www.limerickleader.ie/recommended/parkdean-seven-night-holidays-199-sale-9526685",
+      "description": "Parkdean has seven-night stays from £199, with savings of up to £200 on eligible weeks in its main sale.",
+      "pubDate": "Tue, 29 Dec 2026 18:40:23 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "imageCredit": "Parkdean Resorts",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T20:43:05.182Z"
     },
     "9526870": {
       "id": "9526870",
@@ -5593,6 +5582,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-29T13:27:29.431Z"
     },
+    "9530338": {
+      "id": "9530338",
+      "title": "Surprising Limerick shout-out in final season of hit Netflix show",
+      "link": "https://www.limerickleader.ie/culture/celebrity/surprising-limerick-shout-out-in-final-season-of-hit-netflix-show-9530338",
+      "description": "While Paris may have been the star of the show, it is a welcome surprise that Limerick got some time in the spotlight too",
+      "pubDate": "Tue, 29 Dec 2026 19:00:53 GMT",
+      "author": "Ellie McCarthy",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/12/34/Surprising-Limerick-shout-out-in-final-season-of-hit-Netflix-show.png?width=1200&auto=webp&trim=0%2C1%2C7%2C0",
+      "imageCredit": "Instagram @EmilyInParis",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T20:43:05.182Z"
+    },
     "9530470": {
       "id": "9530470",
       "title": "Limerick students all set for Young Scientist & Technology Exhibition",
@@ -5616,6 +5617,18 @@
       "imageCredit": "Iconic Media",
       "source": "limerickleader",
       "scrapedAt": "2026-12-29T17:06:01.455Z"
+    },
+    "9530695": {
+      "id": "9530695",
+      "title": "PICTURES: Liam MacCarthy Cup makes visit to Kilteely-Dromkeen GAA Club",
+      "link": "https://www.limerickleader.ie/sport/gaa/pictures-liam-maccarthy-cup-makes-visit-to-kilteely-dromkeen-gaa-club-9530695",
+      "description": "The five trophies that Limerick’s senior hurlers won in 2026 were on show at Kilteely-Dromkeen GAA Club",
+      "pubDate": "Tue, 29 Dec 2026 20:30:22 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/13/35/MixCollage-29-Dec-2026-01-58-PM-1914.jpeg?width=1200&auto=webp&trim=89%2C0%2C32%2C2",
+      "imageCredit": "KD GAA Club",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T20:43:05.182Z"
     },
     "9530710": {
       "id": "9530710",
@@ -5652,15 +5665,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-29T17:06:01.455Z"
     },
-    "https://www.limerickpost.ie/?p=364262": {
-      "id": "https://www.limerickpost.ie/?p=364262",
-      "title": "Film Column – Hallowarrior",
-      "link": "https://www.limerickpost.ie/2026/11/29/film-column-hallowarrior/",
-      "description": "HALLOWARRIOR tells the story of Halloween-obsessed Pumpkin (Milly Shapiro), who has been alone for so long after a humanity-ending plague, that she believes she must be the very last girl on the planet. The days of trick or treating are long over, but when this lonesome lass takes to her old CB radio in a [&#8230;]\nThe post Film Column &#8211; Hallowarrior appeared first on Limerick Post.",
-      "pubDate": "Sun, 29 Nov 2026 15:00:46 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-29T17:39:06.248Z"
+    "9531203": {
+      "id": "9531203",
+      "title": "Christmas Racing Festival comes to and end at Limerick Racecourse",
+      "link": "https://www.limerickleader.ie/sport/horse-racing/christmas-racing-festival-comes-to-and-end-at-limerick-racecourse-9531203",
+      "description": "The highly entertaining festival came to an end this Tuesday with a Family Fun Day at Limerick Racecourse",
+      "pubDate": "Tue, 29 Dec 2026 17:37:21 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/17/17/3261201-(1).jpeg?width=1200&auto=webp&trim=0%2C6%2C35%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-29T20:43:05.182Z"
     },
     "https://www.limerickpost.ie/?p=364020": {
       "id": "https://www.limerickpost.ie/?p=364020",
@@ -9283,6 +9298,36 @@
       "author": "Adam Leahy",
       "source": "limerickpost",
       "scrapedAt": "2026-12-29T17:06:00.759Z"
+    },
+    "https://www.limerickpost.ie/?p=365914": {
+      "id": "https://www.limerickpost.ie/?p=365914",
+      "title": "UHL urges public to consider all treatment options as emergency department sees surge of presentations",
+      "link": "https://www.limerickpost.ie/2026/12/29/uhl-urges-public-to-consider-all-treatment-options-as-emergency-department-sees-surge-of-presentations/",
+      "description": "THE HSE this Tuesday evening (December) asked the public to avoid University Hospital Limerick’s emergency department (ED) unless absolutely necessary after almost 700 patients presented there over the previous two days. The health service urged the public to “consider alternative care options” to the ED. According to hospital sources 200 patients attended the Limerick ED [&#8230;]\nThe post UHL urges public to consider all treatment options as emergency department sees surge of presentations appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 20:41:55 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T20:43:04.886Z"
+    },
+    "https://www.limerickpost.ie/?p=365911": {
+      "id": "https://www.limerickpost.ie/?p=365911",
+      "title": "Big local basketball derby at UL",
+      "link": "https://www.limerickpost.ie/2026/12/29/big-local-basketball-derby-at-ul/",
+      "description": "IN a much-anticipated Men’s Super League Derby, leaders Limerick Celtics and Limerick Eagles clash at UL Arena on Saturday, tip-off 7pm. Celtics already took care of this week’s opponents in round four, coming away 85-76 winners at UL. The Celtics table-topping position has come at the expense of a 9-2 record with four players averaging [&#8230;]\nThe post Big local basketball derby at UL appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 20:00:42 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T20:43:04.887Z"
+    },
+    "https://www.limerickpost.ie/?p=365545": {
+      "id": "https://www.limerickpost.ie/?p=365545",
+      "title": "Late member of Knights of St Columbanus bestowed for years of service",
+      "link": "https://www.limerickpost.ie/2026/12/29/late-member-of-knights-of-st-columbanus-bestowed-for-years-of-service/",
+      "description": "A LATE member of the Knights of St Columbanus was bestowed with a medal for his many long years of distinguished service. A medal in memory of the late Michael Hartnett and his longstanding service and commitment to the order was presented to his children Thomas and Michelle, on behalf of his family, at a [&#8230;]\nThe post Late member of Knights of St Columbanus bestowed for years of service appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 18:00:28 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-29T20:43:04.887Z"
     }
   },
   "rewritten": {
@@ -9608,11 +9653,6 @@
       "imageCredit": "PICTURE: LOUGH GUR LAKESHORE PARK AND VISITOR CENTRE",
       "rewrittenAt": "2026-11-30T16:52:49.511Z"
     },
-    "9378248": {
-      "skipped": true,
-      "duplicateOf": "9374459",
-      "rewrittenAt": "2026-11-29T17:39:34.096Z"
-    },
     "9378423": {
       "headline": "Solace Café Marks First Anniversary Supporting Limerick Mental Health",
       "summary": "Limerick Mental Health Association has celebrated its first year of providing community support at the Solace Café near Sarsfield Bridge.",
@@ -9651,28 +9691,6 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjQ4OTcyOTM5LWRmMDAtNDhkMi1hNmY1LThhMzVkNDA0ODFkNjoyYzNkY2M5MS1lODc5LTQ3YzYtYTQxNS1lNzU0Y2FmNTFlNjk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Adobe Stock",
       "rewrittenAt": "2026-12-03T11:19:18.435Z"
-    },
-    "9380749": {
-      "headline": "Review of the Volvo EX60 Electric SUV and Its Features",
-      "summary": "A recent review highlights the Volvo EX60's impressive 503-mile range, quiet cabin, and settled ride, alongside a preference for physical buttons over touchscreen controls.",
-      "story": "The review praises the electric SUV's range, quiet cabin, and comfortable ride, while noting a desire to trade some touchscreen controls for proper buttons.",
-      "localAngle": "This motoring review may interest drivers in Limerick looking at new electric vehicle options on the market.",
-      "section": "Business",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Volvo EX60 review: The 503-mile electric SUV that has more going for it than range",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/lifestyle/cars/volvo-ex60-review-volvo-ex60-range-volvo-ex60-p6-volvo-ex60-p12-volvo-ex60-uk-price-car-review-9380756",
-      "publishedAt": "Sun, 29 Nov 2026 16:30:05 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/10/59/MFS07913-Edit.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
-      "imageCredit": "Volvo",
-      "rewrittenAt": "2026-11-29T17:39:39.972Z"
-    },
-    "9380994": {
-      "skipped": true,
-      "duplicateOf": "9376742",
-      "rewrittenAt": "2026-11-29T17:39:34.095Z"
     },
     "9381180": {
       "headline": "Fairview claim Munster Junior Cup win over Geraldines on penalties",
@@ -15161,6 +15179,23 @@
       "imageCredit": "Stock",
       "rewrittenAt": "2026-12-23T12:16:03.182Z"
     },
+    "9523835": {
+      "headline": "Patrickswell Active Retirement Group Publishes New Book Titled 'Wellsprings'",
+      "summary": "The Patrickswell active retirement group marked the release of their new book, 'Wellsprings', with a launch event on Thursday, December 17.",
+      "story": "The Patrickswell active retirement group celebrated the launch of their book titled 'Wellsprings' on Thursday, December 17. Further details and pictures from the event can be found in the original article on Limerick Leader.",
+      "localAngle": "This event involves the Patrickswell active retirement group in County Limerick.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Patrickswell active retirement group celebrate book launch ",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/pictures-patrickswell-active-retirement-group-celebrate-book-launch-9523835",
+      "publishedAt": "Tue, 29 Dec 2026 18:00:14 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/10/46/PICTURES-Patrickswell-active-retirement-group-celebrate-book-launch-2a96bd1b.jpeg?width=1200&auto=webp&trim=30%2C3%2C172%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "rewrittenAt": "2026-12-29T20:45:38.476Z"
+    },
     "9523863": {
       "headline": "Limerick Munster Minor and U20 Championship Fixtures Revealed",
       "summary": "Munster minor and U20 championship fixtures have been confirmed for Limerick, featuring a home opener against Clare for the minors under new manager Brian Foley.",
@@ -15579,6 +15614,11 @@
       "publishedAt": "Thu, 24 Dec 2026 13:50:48 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/13/cs-5673b70d-144c-4f34-84db-46eb3f468dae.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-24T16:21:26.370Z"
+    },
+    "9526685": {
+      "skipped": true,
+      "duplicateOf": "9529730",
+      "rewrittenAt": "2026-12-29T20:43:46.559Z"
     },
     "9526870": {
       "headline": "Vehicles seized and arrests carried out in Bruff road safety operation",
@@ -16157,6 +16197,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/11/cs-4219b8b7-c3a5-4dd8-8e0b-5603e25fe85a.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-29T13:30:58.380Z"
     },
+    "9530338": {
+      "headline": "Hit Netflix series features unexpected mention of Limerick",
+      "summary": "The final season of a popular Netflix show has featured an unexpected shout-out to Limerick.",
+      "story": "While Paris took centre stage in the hit Netflix show, Limerick also received some time in the spotlight during its final season according to a recent report. Further details regarding the context of the mention have not been provided.",
+      "localAngle": "Limerick received an unexpected shout-out and time in the spotlight in the final season of a hit Netflix show.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Surprising Limerick shout-out in final season of hit Netflix show",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/culture/celebrity/surprising-limerick-shout-out-in-final-season-of-hit-netflix-show-9530338",
+      "publishedAt": "Tue, 29 Dec 2026 19:00:53 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/12/34/Surprising-Limerick-shout-out-in-final-season-of-hit-Netflix-show.png?width=1200&auto=webp&trim=0%2C1%2C7%2C0",
+      "imageCredit": "Instagram @EmilyInParis",
+      "rewrittenAt": "2026-12-29T20:45:21.357Z"
+    },
     "9530470": {
       "headline": "Limerick Schools Prepare for Young Scientist Exhibition",
       "summary": "Eleven Limerick schools are set to showcase 32 projects across five categories at the upcoming Young Scientist & Technology Exhibition at the RDS.",
@@ -16190,6 +16247,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/13/14/Garda-checkpoint.jpeg?width=1200&auto=webp&trim=0%2C6%2C0%2C0",
       "imageCredit": "Iconic Media",
       "rewrittenAt": "2026-12-29T17:08:11.094Z"
+    },
+    "9530695": {
+      "headline": "Kilteely-Dromkeen GAA Club hosts 2026 Limerick hurling trophies",
+      "summary": "Kilteely-Dromkeen GAA Club recently hosted the five trophies won by Limerick's senior hurlers in 2026, including the Liam MacCarthy Cup.",
+      "story": "The five trophies won by Limerick's senior hurlers during the 2026 season were recently on display at Kilteely-Dromkeen GAA Club. Visitors had the opportunity to view the silverware, which included the Liam MacCarthy Cup.",
+      "localAngle": "The visit brings the county's senior hurling silverware directly to a local Limerick GAA club for supporters to see.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "PICTURES: Liam MacCarthy Cup makes visit to Kilteely-Dromkeen GAA Club",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/gaa/pictures-liam-maccarthy-cup-makes-visit-to-kilteely-dromkeen-gaa-club-9530695",
+      "publishedAt": "Tue, 29 Dec 2026 20:30:22 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/13/35/MixCollage-29-Dec-2026-01-58-PM-1914.jpeg?width=1200&auto=webp&trim=89%2C0%2C32%2C2",
+      "imageCredit": "KD GAA Club",
+      "rewrittenAt": "2026-12-29T20:45:01.996Z"
     },
     "9530710": {
       "headline": "Review of 2026 Features Storm Chandra, Seals, and Trump",
@@ -16241,21 +16315,10 @@
       "imageCredit": "TP-Link",
       "rewrittenAt": "2026-12-29T17:07:45.663Z"
     },
-    "https://www.limerickpost.ie/?p=364262": {
-      "headline": "Milly Shapiro stars in post-apocalyptic home invasion thriller Hallowarrior",
-      "summary": "Milly Shapiro stars as a Halloween-obsessed survivor facing savage raiders in the post-apocalyptic thriller Hallowarrior, which is now streaming on Shudder.",
-      "story": "Movie fans looking for a seasonal scare can now stream the post-apocalyptic thriller Hallowarrior on Shudder. Directed by Ben Sottak, the film follows Pumpkin, played by Milly Shapiro, a Halloween-obsessed teenager who believes she is the last girl on Earth following a humanity-ending plague.\n\nLiving alone with only the skeletons of her parents for company, Pumpkin uses an old CB radio to search for survivors, only to draw the attention of savage raiders. Outnumbered and outgunned, she must defend her home in a tense night of survival.\n\nDespite praise for its cinematography, strong acting performances, and atmospheric setting, the film has received a mixed three-out-of-five star review for playing it too safe with its horror elements. Critics note that Shapiro's acting talents are somewhat underutilised in a story that leans more toward a gentle seasonal romp than genuine terror.",
-      "localAngle": "The release offers film enthusiasts across Limerick a new streaming option to watch over the holiday period.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 3,
-      "originalTitle": "Film Column – Hallowarrior",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/29/film-column-hallowarrior/",
-      "publishedAt": "Sun, 29 Nov 2026 15:00:46 +0000",
-      "rewrittenAt": "2026-11-29T17:39:49.435Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/hallowwarrior-2026.webp",
-      "imageCheckedAt": "2026-11-29T17:39:49.968Z"
+    "9531203": {
+      "skipped": true,
+      "duplicateOf": "9528879",
+      "rewrittenAt": "2026-12-29T20:43:46.560Z"
     },
     "https://www.limerickpost.ie/?p=364020": {
       "skipped": true,
@@ -21489,6 +21552,54 @@
       "rewrittenAt": "2026-12-29T17:08:25.589Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/05/GNIB-cards-niall-collins.jpg",
       "imageCheckedAt": "2026-12-29T17:09:11.404Z"
+    },
+    "https://www.limerickpost.ie/?p=365914": {
+      "headline": "UHL Appeals to Public to Avoid Emergency Department After 700 Visits in Two Days",
+      "summary": "University Hospital Limerick has urged the public to seek alternative care options after nearly 700 patients presented to its emergency department over a two-day period. The surge has led to severe queues, visitor restrictions, and warnings of extended wait times.",
+      "story": "University Hospital Limerick (UHL) has asked people to stay away from its emergency department unless facing an absolute emergency, following a massive surge in patient presentations. A total of 345 patients attended the ED on Monday, December 28, following another 299 visits on Sunday, December 27, with a further 200 patients presenting by Tuesday evening. Up to eight ambulances were reported queued outside the facility to hand over patients.\n\nHSE Mid West has urged the public to consider alternative care options, including local injury units, GPs, out-of-hours services, and community pharmacies. Injury units in Ennis, Nenagh, and St John's Hospital in Limerick are open daily from 8am to 8pm for non-urgent injuries such as suspected broken bones, sprains, and minor burns, with average wait times of around two hours.\n\nIn addition to the high demand, visitor restrictions are currently in place—allowing only one visitor per patient—due to high circulating levels of influenza and Covid-19. The Irish Nurses and Midwives Organisation (INMO) highlighted that physical capacity and a lack of pre-hospital and community-based care are placing severe additional pressure on the overstretched regional hospital.\n\nUHL remains the only 24-hour emergency department servicing Limerick, Clare, and north Tipperary, alongside parts of North Cork and North Kerry. The HSE reiterated that the ED remains the correct destination for anyone experiencing a life-threatening emergency or those specifically advised to attend by a healthcare professional.",
+      "localAngle": "As the only 24-hour emergency department in the Mid West, the severe congestion at UHL directly impacts patients across Limerick and the wider region.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 2,
+      "originalTitle": "UHL urges public to consider all treatment options as emergency department sees surge of presentations",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/uhl-urges-public-to-consider-all-treatment-options-as-emergency-department-sees-surge-of-presentations/",
+      "publishedAt": "Tue, 29 Dec 2026 20:41:55 +0000",
+      "rewrittenAt": "2026-12-29T20:43:56.954Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2025/09/Uhl-university-hospital-limerick-emergency-department-ed-1068x617-1.png",
+      "imageCheckedAt": "2026-12-29T20:45:38.999Z"
+    },
+    "https://www.limerickpost.ie/?p=365911": {
+      "headline": "Limerick Celtics and Limerick Eagles Face Off in UL Arena Super League Derby",
+      "summary": "Table-toppers Limerick Celtics take on fourth-placed Limerick Eagles at the UL Arena this Saturday at 7pm in a much-anticipated Men's Super League local derby.",
+      "story": "Basketball fans across Limerick are gearing up for a major local derby this weekend as league leaders Limerick Celtics go head-to-head with Limerick Eagles at the UL Arena on Saturday, with tip-off set for 7pm.\n\nCeltics head into the clash holding a strong 9-2 record at the top of the table. The league leaders already hold the upper hand against this week's opponents, having secured an 85-76 victory over the Eagles when the sides met at UL in round four. Celtics boast four players averaging in double digits: Sebastian Cole (15.9), Peter Turay (15.6), Tiras Morton (14.5), and Philip Kearney (12.4).\n\nMeanwhile, the Eagles sit fourth in the standings following a defeat to Belfast Star in their final outing before Christmas. Despite the setback, the Eagles bring serious scoring power to the court, averaging 92.8 points per game. Aaron Rhooms and Alex Carlisle lead their scoring charts with 20.2 and 19.7 points respectively, supported by Tobias Christensen, Aleksander Kovacevic, and Ryan Leonard.\n\nIn women's local action this weekend, the Limerick Sport Huskies will entertain Tralee Warriors at the Limerick Educate Together school on Sunday afternoon, with tip-off scheduled for 4.30pm.",
+      "localAngle": "The clash brings two of Limerick's top basketball sides together for a high-stakes local derby at the UL Arena.",
+      "section": "Sport",
+      "importance": 2,
+      "positivity": 3,
+      "originalTitle": "Big local basketball derby at UL",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/big-local-basketball-derby-at-ul/",
+      "publishedAt": "Tue, 29 Dec 2026 20:00:42 +0000",
+      "rewrittenAt": "2026-12-29T20:45:11.920Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Celtics.jpg",
+      "imageCheckedAt": "2026-12-29T20:45:39.505Z"
+    },
+    "https://www.limerickpost.ie/?p=365545": {
+      "headline": "Late Limerick Knight of St Columbanus Honoured for Long Service",
+      "summary": "A commemorative medal for longstanding service has been presented to the family of the late Michael Hartnett at a special ceremony in Limerick City.",
+      "story": "The family of the late Michael Hartnett has been presented with a commemorative medal recognising his many years of distinguished service to the Knights of St Columbanus.\n\nHis children, Thomas and Michelle Hartnett, accepted the medal on behalf of the family during a service held for deceased members of the order at Our Lady of the Rosary Church on the Ennis Road in Limerick City.\n\nThe ceremony was attended by members of the order, including Brian McCarthy, Fr Joe Hayes, chaplain to the Knights, and Bro Senan Ryan, who gathered to remember and honour the contributions of departed members.",
+      "localAngle": "The service and presentation took place at Our Lady of the Rosary Church on the Ennis Road in Limerick City, honouring a local member of the order.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Late member of Knights of St Columbanus bestowed for years of service",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/29/late-member-of-knights-of-st-columbanus-bestowed-for-years-of-service/",
+      "publishedAt": "Tue, 29 Dec 2026 18:00:28 +0000",
+      "rewrittenAt": "2026-12-29T20:45:31.153Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Knights-of-Columbanus.jpg",
+      "imageCheckedAt": "2026-12-29T20:45:39.851Z"
     }
   }
 }
