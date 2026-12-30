@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-29T20:43:14.232Z",
-    "totalArticles": 40
+    "lastScrape": "2026-12-30T12:44:53.628Z",
+    "totalArticles": 42
   },
   "articles": {
     "6672886": {
@@ -48,6 +48,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/16/26/LIfe-Mags-three-by-two-(36).jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "source": "limerickleader",
       "scrapedAt": "2026-12-08T21:17:39.015Z"
+    },
+    "9270300": {
+      "id": "9270300",
+      "title": "EXPLAINER: All the social welfare and tax changes coming into effect in January",
+      "link": "https://www.limerickleader.ie/news/explainer-all-the-social-welfare-and-tax-changes-coming-into-effect-in-january-9523799",
+      "description": "Workers, pensioners, carers and families are among those set to benefit from a range of tax and social welfare changes",
+      "pubDate": "Wed, 30 Dec 2026 12:15:46 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/10/13/mathieu-stern-1zO4O3Z0UJA-unsplash-(1).jpeg?width=1200&auto=webp&trim=0%2C9%2C6%2C0",
+      "imageCredit": "Stock",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
     "9342530": {
       "id": "9342530",
@@ -152,18 +164,6 @@
       "imageCredit": "FILE PICTURE",
       "source": "limerickleader",
       "scrapedAt": "2026-12-02T11:43:52.434Z"
-    },
-    "9369298": {
-      "id": "9369298",
-      "title": "PICTURES: Former Limerick abbot launches new book",
-      "link": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-former-limerick-abbot-launches-new-book-9369298",
-      "description": "Former president of Ireland Michael D Higgins launched former abbot Mark Patrick Hederman’s 15th book, My God, my God An Alphabet of internal archery at Glenstal Abbey",
-      "pubDate": "Sun, 29 Nov 2026 18:00:12 GMT",
-      "author": "Photographer Brendan Gleeson",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/58/MixCollage-23-Nov-2026-11-22-AM-1882.jpeg?width=1200&auto=webp&trim=0%2C1%2C121%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-29T21:15:15.496Z"
     },
     "9370094": {
       "id": "9370094",
@@ -272,18 +272,6 @@
       "imageCredit": "Adobe Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.989Z"
-    },
-    "9381180": {
-      "id": "9381180",
-      "title": "Fairview advance in Munster after penalty shootout win over Geraldines",
-      "link": "https://www.limerickleader.ie/sport/soccer/junior-soccer/fairview-advance-in-munster-after-penalty-shootout-win-over-geraldines-9381180",
-      "description": "The marquee Munster Junior Cup game was settled on penalties after the sides finished 1-1 after extra time",
-      "pubDate": "Sun, 29 Nov 2026 20:30:44 GMT",
-      "author": "Pat Sheehan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/19/49/Ballynanty-Rovers-v-Janesboro-5.jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-29T21:15:15.496Z"
     },
     "9381377": {
       "id": "9381377",
@@ -2670,6 +2658,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-16T01:03:20.372Z"
     },
+    "9498903": {
+      "id": "9498903",
+      "title": "Girl power as Limerick’s Coláiste Nano Nagle secures four YTSE nominations",
+      "link": "https://www.limerickleader.ie/news/school-education/girl-power-as-limericks-colaiste-nano-nagle-secures-four-ytse-nominations-9498903",
+      "description": "Seven Coláiste Nano Nagle girls are ready to take on Ireland at the Stripe Young Scientist & Technology exhibition",
+      "pubDate": "Wed, 30 Dec 2026 11:00:25 GMT",
+      "author": "Conall Diggin",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/10/16/22/Nano-Nagle-Young-Scientist-2027.jpeg?width=1200&auto=webp&trim=230%2C0%2C106%2C4",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
     "9498907": {
       "id": "9498907",
       "title": "Meet the team: The Templegantine squad preparing for All-Ireland final",
@@ -3218,6 +3218,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-14T22:22:18.858Z"
     },
+    "9505212": {
+      "id": "9505212",
+      "title": "Notes placed on cars parked near UHL as residents ‘plead’ with owners",
+      "link": "https://www.limerickleader.ie/news/notes-placed-on-cars-parked-near-uhl-as-residents-plead-with-owners-9505212",
+      "description": "Residents living close to University Hospital Limerick, healthcare and construction staff are ‘abandoning’ their cars in housing estates",
+      "pubDate": "Wed, 30 Dec 2026 08:00:06 GMT",
+      "author": "Olivia O’Dwyer",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/14/12/Oakvale-Drive-Dooradoyle.png?width=1200&auto=webp&trim=144%2C2%2C28%2C0",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
     "9505219": {
       "id": "9505219",
       "title": "Limerick camogie team to welcome star player back for 2027 season",
@@ -3633,6 +3645,18 @@
       "imageCredit": "LL",
       "source": "limerickleader",
       "scrapedAt": "2026-12-21T18:49:36.796Z"
+    },
+    "9510689": {
+      "id": "9510689",
+      "title": "Limerick communities encouraged to come together in support of vulnerable families",
+      "link": "https://www.limerickleader.ie/community/limerick-communities-encouraged-to-come-together-in-support-of-vulnerable-families-9510689",
+      "description": "The Limerick GOAL Mile brings people of all ages and abilities together to walk, jog or run a mile in support of communities facing humanitarian crises",
+      "pubDate": "Wed, 30 Dec 2026 07:00:35 GMT",
+      "author": "Claire Noonan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/14/00/AIB-Limerick-staff.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "PICTURE:  MONA JUONI",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
     "9510905": {
       "id": "9510905",
@@ -4782,6 +4806,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-23T12:11:52.261Z"
     },
+    "9523780": {
+      "id": "9523780",
+      "title": "Simba’s festive mattress sale starts at £411.75 with up to 33% off",
+      "link": "https://www.limerickleader.ie/recommended/simba-festive-mattress-sale-deals-9523780",
+      "description": "Simba has deals across its Hybrid, Premium Hybrid and Natural Hybrid ranges, with singles starting at £411.75.",
+      "pubDate": "Wed, 30 Dec 2026 11:30:29 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/06/15/11/Pro_Gallery_01.jpg?width=1200&auto=webp&trim=49%2C0%2C50%2C0",
+      "imageCredit": "Simba",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
     "9523835": {
       "id": "9523835",
       "title": "PICTURES: Patrickswell active retirement group celebrate book launch ",
@@ -4981,6 +5017,18 @@
       "imageCredit": "Unsplash",
       "source": "limerickleader",
       "scrapedAt": "2026-12-24T16:19:35.777Z"
+    },
+    "9525069": {
+      "id": "9525069",
+      "title": "Seven luxury body moisturisers to give dry winter skin a little TLC - from as little as £10.50",
+      "link": "https://www.limerickleader.ie/recommended/best-body-moisturisers-body-lotion-for-dry-skin-best-body-creams-winter-skincare-luxury-body-care-9525069",
+      "description": "Cold weather and central heating can play havoc with dry skin. From affordable high street buys to indulgent spa-worthy creams, we round up seven body moisturisers worth exploring this winter.",
+      "pubDate": "Wed, 30 Dec 2026 10:30:47 GMT",
+      "author": "Julie Bayley",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/15/53/Luxury-Floral-Body-Care-Collection.png?width=1200&auto=webp&trim=0%2C6%2C0%2C368",
+      "imageCredit": "Various",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
     "9525102": {
       "id": "9525102",
@@ -5677,35 +5725,120 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-29T20:43:05.182Z"
     },
-    "https://www.limerickpost.ie/?p=364020": {
-      "id": "https://www.limerickpost.ie/?p=364020",
-      "title": "LIMERICK IN PHOTOS: Greyhound graduations at TUS",
-      "link": "https://www.limerickpost.ie/2026/11/29/limerick-in-photos-greyhound-graduations-at-tus/",
-      "description": "STUDENTS on TUS’ Greyhound Welfare and Husbandry programme were presented their certificates at the final of the Irish St Leger in Limerick.\nThe post LIMERICK IN PHOTOS: Greyhound graduations at TUS appeared first on Limerick Post.",
-      "pubDate": "Sun, 29 Nov 2026 21:00:48 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-29T21:15:14.920Z"
+    "9531222": {
+      "id": "9531222",
+      "title": "Eagles and Celtics Limerick derby highlights weekend’s new year action",
+      "link": "https://www.limerickleader.ie/sport/basketball/eagles-and-celtics-limerick-derby-highlights-weekends-new-year-action-9531222",
+      "description": "First placed Limerick Celtics versus their Limerick Eagles rivals highlights the weekend action in the Men’s Super League",
+      "pubDate": "Wed, 30 Dec 2026 08:30:40 GMT",
+      "author": "Limerick Live Reporter",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/29/17/58/Limerick-Celtics-v-Limerick-Eagles-1-(2).jpeg?width=1200&auto=webp&trim=70%2C3%2C132%2C0",
+      "imageCredit": "Brendan Gleeson",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
-    "https://www.limerickpost.ie/?p=364415": {
-      "id": "https://www.limerickpost.ie/?p=364415",
-      "title": "Review of AIL Action in Limerick",
-      "link": "https://www.limerickpost.ie/2026/11/29/review-of-ail-action-in-limerick/",
-      "description": "YOUNG Munster came out second best in a ten-try thriller with Clontarf on the resumption of the All-Ireland League (1A) at Tom Clifford Park. It finished 41-37 to the visitors. David Hawkshaw, Darragh Doyle, Noah Sheridan, Jackson Bevin and Daniel Hawkshaw crossed for the visitors, with Conor Kelly converting all five tries and adding two [&#8230;]\nThe post Review of AIL Action in Limerick appeared first on Limerick Post.",
-      "pubDate": "Sun, 29 Nov 2026 19:30:51 +0000",
-      "author": "Mal Keaveney",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-29T21:15:14.920Z"
+    "9531579": {
+      "id": "9531579",
+      "title": "Loughgall families wanted Irish government to help with ECHR legal costs",
+      "link": "https://www.limerickleader.ie/national/loughgall-families-wanted-irish-government-to-help-with-echr-legal-costs-9531579",
+      "description": "State papers revealed that there was a meeting between the families of the men killed and the Department of Foreign Affairs.",
+      "pubDate": "Wed, 30 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/00/cs-069f147d-86cf-4b15-913b-fcd52a936b38.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
-    "https://www.limerickpost.ie/?p=364263": {
-      "id": "https://www.limerickpost.ie/?p=364263",
-      "title": "Lawlink – Licence to will",
-      "link": "https://www.limerickpost.ie/2026/11/29/lawlink-licence-to-will/",
-      "description": "Q. My grandad passed away recently. He lived above the old family business, which was a bit of a grocers, a bit of a pub, and a bit of a general merchants. The pub was never really a major part of the business, and in the 90s it was converted into a sitting room. Grandad [&#8230;]\nThe post Lawlink &#8211; Licence to will appeared first on Limerick Post.",
-      "pubDate": "Sun, 29 Nov 2026 18:00:47 +0000",
-      "author": "Alex O'Neill",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-29T21:15:14.920Z"
+    "9531624": {
+      "id": "9531624",
+      "title": "RUC officers ‘oblivious to the depth of nationalists’ alienation’ towards the force",
+      "link": "https://www.limerickleader.ie/national/ruc-officers-oblivious-to-the-depth-of-nationalists-alienation-towards-the-force-9531624",
+      "description": "Files released to the National Archives showed the comments were made weeks before the Orange Order was allowed to march on the Garvaghy Road in 1997.",
+      "pubDate": "Wed, 30 Dec 2026 00:01:00 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/00/cs-23a1b4e4-4be9-424c-b73b-08c292316d97.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9531740": {
+      "id": "9531740",
+      "title": "Dan Morrissey and Limerick ready for road again",
+      "link": "https://www.limerickleader.ie/sport/hurling/dan-morrissey-and-limerick-ready-for-road-again-9531740",
+      "description": "Tulla is the venue for the year’s curtain-raiser for the second consecutive season as Limerick defend the first of four titles claimed in 2026",
+      "pubDate": "Wed, 30 Dec 2026 11:30:07 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/23/58/Co-Op-Superstores-Munster-SHL-Launch-1.jpeg?width=1200&auto=webp&trim=0%2C5%2C4%2C0",
+      "imageCredit": "PETER PIETRZAK ",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9531806": {
+      "id": "9531806",
+      "title": "Parkdean Resorts winter sale slashes seven-night UK breaks to £199",
+      "link": "https://www.limerickleader.ie/recommended/parkdean-resorts-sale-199-pound-holidays-uk-caravan-weeks-25-pound-deposit-holidays-parkdean-2027-sale-9531806",
+      "description": "Working out at less than £29 a night for the whole caravan, selected coastal weeks in Devon, Yorkshire, Dorset and Kent are down to £199 until 11.59pm on January 6, with summer stays lockable for £25 today",
+      "pubDate": "Wed, 30 Dec 2026 09:26:45 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/9/32/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "imageCredit": "Parkdean Resorts",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9531862": {
+      "id": "9531862",
+      "title": "Activist Philomena Lee’s ‘extraordinary courage’ hailed after death aged 93",
+      "link": "https://www.limerickleader.ie/national/activist-philomena-lees-extraordinary-courage-hailed-after-death-aged-93-9531862",
+      "description": "The Irish Mother and Baby Homes survivor was portrayed by Dame Judi Dench in the 2013 film Philomena.",
+      "pubDate": "Wed, 30 Dec 2026 09:35:58 GMT",
+      "author": "Claudia Savage and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/09/cs-a1aa643d-0855-4df6-a009-48e969e7109d.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9531929": {
+      "id": "9531929",
+      "title": "Tributes as Limerick native who was the subject of Oscar-nominated film dies",
+      "link": "https://www.limerickleader.ie/news/tributes-as-limerick-native-who-was-the-subject-of-oscar-nominated-film-dies-9531929",
+      "description": "Taoiseach Micheál Martin expressed sympathy at the passing of Ms Lee, describing her as a 'woman of enormous bravery and integrity' who was a 'courageous and tireless advocate for mother and baby home survivors'.",
+      "pubDate": "Wed, 30 Dec 2026 10:04:26 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/09/cs-a1aa643d-0855-4df6-a009-48e969e7109d.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9532055": {
+      "id": "9532055",
+      "title": "Statement released as University Hospital Limerick experiences ‘exceptionally high demand’",
+      "link": "https://www.limerickleader.ie/news/health/university-hospital-limerick-experiences-exceptionally-high-demand-9532055",
+      "description": "The Emergency Department at UHL has urged people in Limerick to consider ‘alternative care options’ as patient numbers soar",
+      "pubDate": "Wed, 30 Dec 2026 10:45:41 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/24/10/29/doctor-2.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Getty Images",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9532119": {
+      "id": "9532119",
+      "title": "‘Storms to increase in number and intensity’ with climate change – Met offices",
+      "link": "https://www.limerickleader.ie/national/storms-to-increase-in-number-and-intensity-with-climate-change-met-offices-9532119",
+      "description": "The UK Met Office said summers will see more heat waves, wildfires and potential drought while there will be more frequent and stronger winter storms.",
+      "pubDate": "Wed, 30 Dec 2026 11:00:22 GMT",
+      "author": "Mícheál Ó Scannáil and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/cs-cb7b12aa-12a0-4636-a166-204502d73c47.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
+    },
+    "9532120": {
+      "id": "9532120",
+      "title": "Muslim Sisters of Éire soup run ‘can’t be stopped’ despite Islamophobic abuse",
+      "link": "https://www.limerickleader.ie/national/muslim-sisters-of-eire-soup-run-cant-be-stopped-despite-islamophobic-abuse-9532120",
+      "description": "The service was founded in 2021 by a then small number of Irish Muslim women to provide support services for the homeless.",
+      "pubDate": "Wed, 30 Dec 2026 11:00:54 GMT",
+      "author": "Mícheál Ó Scannáil and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/cs-51bc8be6-53b5-4b09-9758-fc38e8e54c24.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
     "https://www.limerickpost.ie/?p=364289": {
       "id": "https://www.limerickpost.ie/?p=364289",
@@ -9328,6 +9461,66 @@
       "author": "Adam Leahy",
       "source": "limerickpost",
       "scrapedAt": "2026-12-29T20:43:04.887Z"
+    },
+    "https://www.limerickpost.ie/?p=365263": {
+      "id": "https://www.limerickpost.ie/?p=365263",
+      "title": "Two budding Limerick scientists lauded at STEMFest",
+      "link": "https://www.limerickpost.ie/2026/12/30/two-budding-limerick-scientists-lauded-at-stemfest/",
+      "description": "TWO budding Limerick scientists were among 80 university students from across Ireland gathered at Thomond Park for Johnson &#38; Johnson’s annual STEMFest. The annual awards celebrate student achievement and connects emerging STEM (science, technology, engineering, maths) talent across Ireland. The awarded Limerick cohort included Katelyn Philomena Danaher, of Newcastle West, and Grace Muthoni Kamau of [&#8230;]\nThe post Two budding Limerick scientists lauded at STEMFest appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 12:00:35 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T12:44:39.838Z"
+    },
+    "https://www.limerickpost.ie/?p=365920": {
+      "id": "https://www.limerickpost.ie/?p=365920",
+      "title": "Tributes paid to warrior woman Philomena on her death at 93",
+      "link": "https://www.limerickpost.ie/2026/12/30/tributes-to-warrior-woman-philomena-on-her-death-at-93/",
+      "description": "THE LIMERICK woman whose campaigning for adopted children and parents brought about major legal changes has died aged 93. The Taoiseach and Tánaiste were among those who paid tribute today to Newcastle West campaigner and mother and baby home survivor, Philomena Lee, who died in the early hours of Tuesday morning. The story of Ms [&#8230;]\nThe post Tributes paid to warrior woman Philomena on her death at 93 appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 11:55:10 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T12:44:39.839Z"
+    },
+    "https://www.limerickpost.ie/?p=365845": {
+      "id": "https://www.limerickpost.ie/?p=365845",
+      "title": "Imelda May to bring Lock In show to UCH with Limerick duo The Woodgies",
+      "link": "https://www.limerickpost.ie/2026/12/30/imelda-may-to-bring-lock-in-show-to-uch-with-limerick-duo-the-woodgies-2/",
+      "description": "Imelda May will play University Concert Hall (UCH) on Sunday February 28, 2027, as part of her new Raised On Songs &#38; Stories: The Lock In tour, with Limerick-based duo The Woodgies joining her as special guests. The show returns to the intimate format of her recent Raised On Songs &#38; Stories tour, this time [&#8230;]\nThe post Imelda May to bring Lock In show to UCH with Limerick duo The Woodgies appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 09:04:26 +0000",
+      "author": "Eric Fitzgerald",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T12:44:39.839Z"
+    },
+    "https://www.limerickpost.ie/?p=365262": {
+      "id": "https://www.limerickpost.ie/?p=365262",
+      "title": "UHL nurse Kiera honoured for exceptional nursing",
+      "link": "https://www.limerickpost.ie/2026/12/30/uhl-nurse-kiera-honoured-for-exceptional-nursing/",
+      "description": "A STAFF nurse at University Hospital Limerick (UHL) who “showed exceptional kindness, compassion, and professionalism” to a patient recovering from surgery has become the latest recipient of the DAISY Award at University Hospital Limerick. Kiera O’Dwyer is the third nurse to be so honoured in UHL and has joined colleagues Rita Spaight (clinical nurse manager, [&#8230;]\nThe post UHL nurse Kiera honoured for exceptional nursing appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 09:00:33 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T12:44:39.839Z"
+    },
+    "https://www.limerickpost.ie/?p=365748": {
+      "id": "https://www.limerickpost.ie/?p=365748",
+      "title": "Jane’s wishlist translates into gifts from no-so-secret Santas",
+      "link": "https://www.limerickpost.ie/2026/12/30/janes-wishlist-translates-into-gifts-from-no-so-secret-santas/",
+      "description": "ONE small act of kindness has grown into something truly extraordinary as an incredible community came together to support Jane Keating during her treatment at the Mid Western Cancer Centre at University Hospital Limerick. Having experienced first-hand what was needed during her own treatment, Jane, from Bruff, County Limerick, decided to put together an Amazon [&#8230;]\nThe post Jane&#8217;s wishlist translates into gifts from no-so-secret Santas appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 07:00:37 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T12:44:39.839Z"
+    },
+    "https://www.limerickpost.ie/?p=365917": {
+      "id": "https://www.limerickpost.ie/?p=365917",
+      "title": "BREAKING: Man to go before court in connection with €2million seizure of heroin and cocaine",
+      "link": "https://www.limerickpost.ie/2026/12/29/breaking-man-to-go-before-court-in-connection-with-e2million-seizure-of-heroin-and-cocaine/",
+      "description": "A MAN is to appear in court tomorrow morning (Wednesday) in connection with a Garda seizure of €2million worth of heroin and cocaine in County Clare on Monday. The 38-year-old man, with an address at Clonlara, was charged by Gardaí attached to the Limerick Divisional Drugs Unit this Tuesday night. The man was arrested on [&#8230;]\nThe post BREAKING: Man to go before court in connection with €2million seizure of heroin and cocaine appeared first on Limerick Post.",
+      "pubDate": "Tue, 29 Dec 2026 23:14:37 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T12:44:39.839Z"
     }
   },
   "rewritten": {
@@ -9384,6 +9577,23 @@
       "publishedAt": "Tue, 08 Dec 2026 18:15:15 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/08/16/26/LIfe-Mags-three-by-two-(36).jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "rewrittenAt": "2026-12-08T21:20:40.566Z"
+    },
+    "9270300": {
+      "headline": "Upcoming Social Welfare and Tax Adjustments Set for January",
+      "summary": "A range of tax and social welfare changes will come into effect in January, benefiting workers, pensioners, carers, and families.",
+      "story": "Workers, pensioners, carers, and families are among those set to benefit from a series of tax and social welfare changes arriving in January. Further details are available in the original report.",
+      "localAngle": "These nationwide tax and social welfare changes will directly impact individuals and families across Limerick.",
+      "section": "Business",
+      "importance": 4,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "EXPLAINER: All the social welfare and tax changes coming into effect in January",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/explainer-all-the-social-welfare-and-tax-changes-coming-into-effect-in-january-9523799",
+      "publishedAt": "Wed, 30 Dec 2026 12:15:46 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/10/13/mathieu-stern-1zO4O3Z0UJA-unsplash-(1).jpeg?width=1200&auto=webp&trim=0%2C9%2C6%2C0",
+      "imageCredit": "Stock",
+      "rewrittenAt": "2026-12-30T12:46:42.078Z"
     },
     "9342530": {
       "headline": "Logitech MX Keypad Review Highlights Customisable Nine-Key Device",
@@ -9534,23 +9744,6 @@
       "imageCredit": "FILE PICTURE",
       "rewrittenAt": "2026-12-02T11:46:31.538Z"
     },
-    "9369298": {
-      "headline": "Former President Higgins launches 15th book by ex-Glenstal abbot",
-      "summary": "Former president Michael D Higgins has launched Mark Patrick Hederman's latest book at Glenstal Abbey.",
-      "story": "Former president of Ireland Michael D Higgins launched former abbot Mark Patrick Hederman’s 15th book, titled My God, my God An Alphabet of internal archery, at Glenstal Abbey.",
-      "localAngle": "The book launch took place at Glenstal Abbey in County Limerick.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "PICTURES: Former Limerick abbot launches new book",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/video-and-photogallery/pictures-former-limerick-abbot-launches-new-book-9369298",
-      "publishedAt": "Sun, 29 Nov 2026 18:00:12 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/23/11/58/MixCollage-23-Nov-2026-11-22-AM-1882.jpeg?width=1200&auto=webp&trim=0%2C1%2C121%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "rewrittenAt": "2026-11-29T21:16:19.881Z"
-    },
     "9370094": {
       "headline": "Mountcollins Sisters Raise Over €8,000 for UHL Oncology with Charity Head Shave",
       "summary": "Two sisters from Mountcollins have raised €8,200 for oncology services at University Hospital Limerick through a charity head shave.",
@@ -9691,23 +9884,6 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjQ4OTcyOTM5LWRmMDAtNDhkMi1hNmY1LThhMzVkNDA0ODFkNjoyYzNkY2M5MS1lODc5LTQ3YzYtYTQxNS1lNzU0Y2FmNTFlNjk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Adobe Stock",
       "rewrittenAt": "2026-12-03T11:19:18.435Z"
-    },
-    "9381180": {
-      "headline": "Fairview claim Munster Junior Cup win over Geraldines on penalties",
-      "summary": "Fairview advanced in the Munster Junior Cup following a penalty shootout victory against Geraldines after the match finished 1-1 after extra time.",
-      "story": "The marquee Munster Junior Cup fixture was decided from the penalty spot after the teams remained level at 1-1 following extra time.",
-      "localAngle": "This match took place in a prominent local soccer competition involving Limerick sides.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Fairview advance in Munster after penalty shootout win over Geraldines",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/soccer/junior-soccer/fairview-advance-in-munster-after-penalty-shootout-win-over-geraldines-9381180",
-      "publishedAt": "Sun, 29 Nov 2026 20:30:44 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/19/49/Ballynanty-Rovers-v-Janesboro-5.jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
-      "imageCredit": "Brendan Gleeson",
-      "rewrittenAt": "2026-11-29T21:15:53.047Z"
     },
     "9381377": {
       "skipped": true,
@@ -12573,6 +12749,11 @@
       "imageCredit": "Adrian Butler",
       "rewrittenAt": "2026-12-16T01:05:49.298Z"
     },
+    "9498903": {
+      "skipped": true,
+      "duplicateOf": "9530470",
+      "rewrittenAt": "2026-12-30T12:46:34.336Z"
+    },
     "9498907": {
       "headline": "Templeglantine GAA Squad Prepares for All-Ireland Junior Club Final",
       "summary": "Templeglantine face Ballinderry in the All-Ireland Junior Club final at O'Connor Park on Saturday at 2pm.",
@@ -13242,6 +13423,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/14/cs-134bb410-6451-432b-b644-fa41cf986386.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-14T22:26:24.460Z"
     },
+    "9505212": {
+      "headline": "Residents Leave Notes on Cars Parked Near University Hospital Limerick",
+      "summary": "Residents living near University Hospital Limerick have placed notes on cars as healthcare and construction staff abandon vehicles in housing estates.",
+      "story": "Residents residing close to University Hospital Limerick have placed notes on cars after healthcare and construction staff began abandoning their vehicles in nearby housing estates.",
+      "localAngle": "This issue directly affects residential parking and traffic conditions surrounding University Hospital Limerick.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Notes placed on cars parked near UHL as residents ‘plead’ with owners",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/notes-placed-on-cars-parked-near-uhl-as-residents-plead-with-owners-9505212",
+      "publishedAt": "Wed, 30 Dec 2026 08:00:06 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/14/14/12/Oakvale-Drive-Dooradoyle.png?width=1200&auto=webp&trim=144%2C2%2C28%2C0",
+      "imageCredit": "LL",
+      "rewrittenAt": "2026-12-30T12:48:10.052Z"
+    },
     "9505219": {
       "headline": "Star player rejoins Limerick camogie squad for 2027",
       "summary": "Manager David Deady has received a boost with a star player returning to training ahead of the 2027 camogie season.",
@@ -13760,6 +13958,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/14/04/1000024629.jpg?width=1200&auto=webp&trim=312%2C15%2C129%2C0",
       "imageCredit": "LL",
       "rewrittenAt": "2026-12-21T18:54:56.323Z"
+    },
+    "9510689": {
+      "headline": "Limerick GOAL Mile invites residents to support vulnerable families",
+      "summary": "People of all ages and abilities are encouraged to participate in the Limerick GOAL Mile to support communities facing humanitarian crises.",
+      "story": "Residents are being encouraged to come together to walk, jog, or run a mile in support of vulnerable families. The event brings people together to aid communities facing humanitarian crises.",
+      "localAngle": "The event takes place in Limerick, bringing local communities together for humanitarian support.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Limerick communities encouraged to come together in support of vulnerable families",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/community/limerick-communities-encouraged-to-come-together-in-support-of-vulnerable-families-9510689",
+      "publishedAt": "Wed, 30 Dec 2026 07:00:35 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/14/00/AIB-Limerick-staff.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "imageCredit": "PICTURE:  MONA JUONI",
+      "rewrittenAt": "2026-12-30T12:48:29.430Z"
     },
     "9510905": {
       "headline": "Testing out the Emma Original Lite mattress: Does a budget buy perform?",
@@ -15179,6 +15394,23 @@
       "imageCredit": "Stock",
       "rewrittenAt": "2026-12-23T12:16:03.182Z"
     },
+    "9523780": {
+      "headline": "Simba launches festive mattress sale with up to 33 percent off",
+      "summary": "Simba has discounted its Hybrid, Premium Hybrid and Natural Hybrid mattress ranges, with single sizes starting at £411.75.",
+      "story": "The mattress brand has announced festive discounts across its Hybrid, Premium Hybrid and Natural Hybrid ranges, bringing single prices down to £411.75 as part of a sale offering up to 33 per cent off.",
+      "localAngle": "This retail sale may be of interest to Limerick shoppers looking to purchase new bedding products online.",
+      "section": "Business",
+      "importance": 1,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Simba’s festive mattress sale starts at £411.75 with up to 33% off",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/simba-festive-mattress-sale-deals-9523780",
+      "publishedAt": "Wed, 30 Dec 2026 11:30:29 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/06/15/11/Pro_Gallery_01.jpg?width=1200&auto=webp&trim=49%2C0%2C50%2C0",
+      "imageCredit": "Simba",
+      "rewrittenAt": "2026-12-30T12:47:10.680Z"
+    },
     "9523835": {
       "headline": "Patrickswell Active Retirement Group Publishes New Book Titled 'Wellsprings'",
       "summary": "The Patrickswell active retirement group marked the release of their new book, 'Wellsprings', with a launch event on Thursday, December 17.",
@@ -15429,6 +15661,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/11/08/freestocks-PxM8aeJbzvk-unsplash.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "imageCredit": "Unsplash",
       "rewrittenAt": "2026-12-24T16:20:45.964Z"
+    },
+    "9525069": {
+      "headline": "Seven Winter Body Moisturisers Featured in New Skincare Roundup",
+      "summary": "A recent guide highlights seven body moisturisers ranging from £10.50 to spa-worthy creams to combat dry winter skin caused by cold weather and central heating.",
+      "story": "The round-up explores seven different body moisturisers designed to give dry skin TLC during the winter months. Options include both affordable high street purchases and indulgent spa creams.",
+      "localAngle": "This lifestyle guide offers local readers practical options to combat the effects of cold winter weather and central heating on their skin.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Seven luxury body moisturisers to give dry winter skin a little TLC - from as little as £10.50",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/best-body-moisturisers-body-lotion-for-dry-skin-best-body-creams-winter-skincare-luxury-body-care-9525069",
+      "publishedAt": "Wed, 30 Dec 2026 10:30:47 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/23/15/53/Luxury-Floral-Body-Care-Collection.png?width=1200&auto=webp&trim=0%2C6%2C0%2C368",
+      "imageCredit": "Various",
+      "rewrittenAt": "2026-12-30T12:47:43.238Z"
     },
     "9525102": {
       "headline": "Stream Christmas movies and shows on Disney+",
@@ -16320,42 +16569,111 @@
       "duplicateOf": "9528879",
       "rewrittenAt": "2026-12-29T20:43:46.560Z"
     },
-    "https://www.limerickpost.ie/?p=364020": {
+    "9531222": {
       "skipped": true,
-      "duplicateOf": "9368121",
-      "rewrittenAt": "2026-11-29T21:15:47.417Z"
+      "duplicateOf": "https://www.limerickpost.ie/?p=365911",
+      "rewrittenAt": "2026-12-30T12:46:34.337Z"
     },
-    "https://www.limerickpost.ie/?p=364415": {
-      "headline": "Clontarf edges Young Munster in ten-try thriller as local rugby sides experience mixed AIL weekend",
-      "summary": "Young Munster fell 41-37 to Clontarf at Tom Clifford Park, while Garryowen secured a narrow 13-10 victory away to Naas in the All-Ireland League.",
-      "story": "Young Munster came out on the wrong side of a ten-try thriller against Clontarf on the resumption of the All-Ireland League Division 1A at Tom Clifford Park, losing 41-37 to the visitors. The Limerick side mounted a strong response through a double from Benjamin Whatley alongside tries from Liam McMahon, Rob Carney, and Arron Roulston, but Clontarf held on for the maximum five points despite two late tries from the hosts.\n\nIn Division 1B, Garryowen claimed a hard-fought 13-10 victory over Naas at Forenaughts. Alexander Wood kept the Limerick side in contention with two first-half penalties before Joe Finn crossed the line in the 66th minute, with Wood adding the conversion to seal an important away win.\n\nElsewhere across the divisions, UL Bohemian suffered a 31-14 home defeat to new leaders Wanderers in Division 2A, while Shannon fell 31-23 away to Ballymena. In Division 2BS, Old Crescent edged county rivals Bruff 25-23 at Takumi Park for their second successive victory, and Thomond returned to winning ways with a 29-17 bonus-point win over Monkstown at Liam Fitzgerald Park.\n\nMeanwhile, in the top flight of the Women’s League, UL Bohemian dominated Old Belvedere 53-14 at Annacotty. Nine different players crossed for tries as Bohs secured a comprehensive victory that leaves them sitting just behind Blackrock on score difference at the summit.",
-      "localAngle": "Local Limerick rugby clubs experienced a busy weekend of action across the men's and women's All-Ireland League divisions.",
+    "9531579": {
+      "headline": "Loughgall families sought Irish state aid for ECHR legal expenses",
+      "summary": "Newly revealed state papers show the families of men killed in Loughgall met with the Department of Foreign Affairs regarding legal costs.",
+      "story": "State papers released to the public show that a meeting took place between the Department of Foreign Affairs and the families of the men killed, who wanted help with European Court of Human Rights legal costs.",
+      "localAngle": "This national archival release may be of interest to readers in Limerick following historical state papers and cross-border relations.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Loughgall families wanted Irish government to help with ECHR legal costs",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/loughgall-families-wanted-irish-government-to-help-with-echr-legal-costs-9531579",
+      "publishedAt": "Wed, 30 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/00/cs-069f147d-86cf-4b15-913b-fcd52a936b38.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-30T12:48:41.699Z"
+    },
+    "9531624": {
+      "headline": "National Archives Files Reveal RUC Blindness to Nationalist Alienation",
+      "summary": "Newly released National Archives files reveal that RUC officers were oblivious to nationalist alienation weeks before a 1997 Orange Order march on the Garvaghy Road.",
+      "story": "Recently released files in the National Archives show that comments regarding RUC officers being oblivious to the depth of nationalists' alienation were made weeks prior to the Orange Order being permitted to march on the Garvaghy Road in 1997.",
+      "localAngle": "This national archival release may interest Limerick readers following historical records and archival disclosures.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "RUC officers ‘oblivious to the depth of nationalists’ alienation’ towards the force",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/ruc-officers-oblivious-to-the-depth-of-nationalists-alienation-towards-the-force-9531624",
+      "publishedAt": "Wed, 30 Dec 2026 00:01:00 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/00/cs-23a1b4e4-4be9-424c-b73b-08c292316d97.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-30T12:48:47.409Z"
+    },
+    "9531740": {
+      "headline": "Limerick and Dan Morrissey return to action in Tulla",
+      "summary": "Limerick begins the defense of one of four 2026 titles at Tulla for the second consecutive season.",
+      "story": "Dan Morrissey and the Limerick team head to Tulla for the year’s curtain-raiser as they defend the first of four titles claimed in 2026. The fixture marks the second consecutive season the venue has hosted the opening match.",
+      "localAngle": "The report covers the opening match of the Limerick team's season as they defend their previous titles.",
       "section": "Sport",
       "importance": 3,
       "positivity": 3,
-      "originalTitle": "Review of AIL Action in Limerick",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/29/review-of-ail-action-in-limerick/",
-      "publishedAt": "Sun, 29 Nov 2026 19:30:51 +0000",
-      "rewrittenAt": "2026-11-29T21:16:03.075Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2023/05/Rugby-ball.jpg",
-      "imageCheckedAt": "2026-11-29T21:16:20.325Z"
+      "brief": true,
+      "originalTitle": "Dan Morrissey and Limerick ready for road again",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/hurling/dan-morrissey-and-limerick-ready-for-road-again-9531740",
+      "publishedAt": "Wed, 30 Dec 2026 11:30:07 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/23/58/Co-Op-Superstores-Munster-SHL-Launch-1.jpeg?width=1200&auto=webp&trim=0%2C5%2C4%2C0",
+      "imageCredit": "PETER PIETRZAK ",
+      "rewrittenAt": "2026-12-30T12:47:18.287Z"
     },
-    "https://www.limerickpost.ie/?p=364263": {
-      "headline": "Limerick families must act fast to protect lapsed pub licences",
-      "summary": "Families inheriting old Limerick premises with historic pub licences must check their legal status immediately to avoid losing valuable rights.",
-      "story": "Families across Limerick who inherit older properties combining family living quarters with former rural pubs or shops are being urged to check the status of their publican's licences immediately.\n\nLegal experts note that publican's licences, which are granted by the District Court and renewed annually through the Revenue Commissioners between September 30 and September 30, will lapse if they are not renewed each year. Where a premises no longer operates commercially—such as old grocery shops and family bars converted into private sitting rooms decades ago—families may still hold valuable licensing rights if the paperwork is kept in order.\n\nIf a licence has lapsed within the last five years, executors of an estate can apply to the Circuit Court to have it renewed, provided they adhere to strict time limits. This process requires notifying local Gardaí, the fire officer, placing a newspaper advertisement, and proving tax compliance. However, if a valid licence has not been in place for five years, renewal may become impossible.\n\nBecause the licence attaches directly to the physical property rather than the individual, executors are advised not to sell the building before exploring all options with a solicitor to secure the asset.",
-      "localAngle": "This legal advice directly impacts Limerick families inheriting older mixed-use properties and former family-run businesses across the city and county.",
-      "section": "Business",
+    "9531806": {
+      "skipped": true,
+      "duplicateOf": "9529730",
+      "rewrittenAt": "2026-12-30T12:46:34.337Z"
+    },
+    "9531862": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365920",
+      "rewrittenAt": "2026-12-30T12:46:34.337Z"
+    },
+    "9531929": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365920",
+      "rewrittenAt": "2026-12-30T12:46:34.337Z"
+    },
+    "9532055": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365914",
+      "rewrittenAt": "2026-12-30T12:46:34.337Z"
+    },
+    "9532119": {
+      "headline": "Climate Change Will Bring More Severe Storms and Heat Waves, Met Offices Warn",
+      "summary": "Met offices report that climate change will cause more frequent winter storms, alongside summer heat waves, wildfires, and potential droughts.",
+      "story": "According to the UK Met Office, climate change will cause winters to feature more frequent and stronger storms, while summers will experience an increase in heat waves, wildfires, and potential droughts.",
+      "localAngle": "Weather patterns and climate forecasts impact communities across Limerick and the wider region.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "‘Storms to increase in number and intensity’ with climate change – Met offices",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/storms-to-increase-in-number-and-intensity-with-climate-change-met-offices-9532119",
+      "publishedAt": "Wed, 30 Dec 2026 11:00:22 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/cs-cb7b12aa-12a0-4636-a166-204502d73c47.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-30T12:47:35.545Z"
+    },
+    "9532120": {
+      "headline": "Muslim Sisters of Éire Homeless Soup Run Persists Through Islamophobic Abuse",
+      "summary": "The Muslim Sisters of Éire soup run continues its homeless support services despite facing Islamophobic abuse.",
+      "story": "Founded in 2021 by a small group of Irish Muslim women, the service provides ongoing support for the homeless.",
+      "localAngle": "This report highlights ongoing community support initiatives relevant to our region.",
+      "section": "News",
       "importance": 3,
       "positivity": 3,
-      "originalTitle": "Lawlink – Licence to will",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/29/lawlink-licence-to-will/",
-      "publishedAt": "Sun, 29 Nov 2026 18:00:47 +0000",
-      "rewrittenAt": "2026-11-29T21:16:11.980Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/03/melinda-gimpel-wkfZyteTMOA-unsplash-scaled.jpg",
-      "imageCheckedAt": "2026-11-29T21:16:21.064Z"
+      "brief": true,
+      "originalTitle": "Muslim Sisters of Éire soup run ‘can’t be stopped’ despite Islamophobic abuse",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/muslim-sisters-of-eire-soup-run-cant-be-stopped-despite-islamophobic-abuse-9532120",
+      "publishedAt": "Wed, 30 Dec 2026 11:00:54 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/cs-51bc8be6-53b5-4b09-9758-fc38e8e54c24.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-30T12:47:25.281Z"
     },
     "https://www.limerickpost.ie/?p=364425": {
       "skipped": true,
@@ -21600,6 +21918,91 @@
       "rewrittenAt": "2026-12-29T20:45:31.153Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Knights-of-Columbanus.jpg",
       "imageCheckedAt": "2026-12-29T20:45:39.851Z"
+    },
+    "https://www.limerickpost.ie/?p=365917": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365907",
+      "rewrittenAt": "2026-12-30T12:46:34.337Z"
+    },
+    "https://www.limerickpost.ie/?p=365263": {
+      "headline": "Two Limerick university students win scholarships at Johnson & Johnson STEMFest",
+      "summary": "Katelyn Philomena Danaher and Grace Muthoni Kamau were among 80 Irish university students honored at Thomond Park for the annual Johnson & Johnson STEMFest awards.",
+      "story": "Two budding Limerick scientists were among 80 university students from across Ireland who gathered at Thomond Park for Johnson & Johnson’s annual STEMFest event.\n\nThe annual awards ceremony celebrates student achievement and connects emerging talent in science, technology, engineering, and mathematics across the country. The recognized Limerick cohort included Katelyn Philomena Danaher, from Newcastle West, and Grace Muthoni Kamau of the University of Limerick.\n\nThe gathering brought together participants from J&J’s Winning in STEM²D university program, alongside university representatives and company colleagues, under the theme 'Illuminate the Future.'",
+      "localAngle": "Two students from County Limerick were recognized for their achievements in science and engineering at the Thomond Park event.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Two budding Limerick scientists lauded at STEMFest",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/30/two-budding-limerick-scientists-lauded-at-stemfest/",
+      "publishedAt": "Wed, 30 Dec 2026 12:00:35 +0000",
+      "rewrittenAt": "2026-12-30T12:46:49.476Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/STEM-success-Grace-Muthoni-Kamau.jpg",
+      "imageCheckedAt": "2026-12-30T12:48:47.843Z"
+    },
+    "https://www.limerickpost.ie/?p=365920": {
+      "headline": "Newcastle West campaigner and mother and baby home survivor Philomena Lee dies at 93",
+      "summary": "Philomena Lee, the Limerick woman whose tireless advocacy for adoption rights inspired an Oscar-nominated film, has passed away at the age of 93. Tributes have been led by the Taoiseach following her death in the early hours of Tuesday morning.",
+      "story": "Newcastle West native and mother and baby home survivor Philomena Lee has died at the age of 93. Ms Lee passed away in the early hours of Tuesday morning, prompting widespread tributes from national leaders including the Taoiseach and Tánaiste.\n\nMs Lee's life story gained global attention following her decades-long search for her son, Anthony, who was born in Sean Ross Abbey and later adopted by an American family at the age of three. Despite both searching for each other, they were never reunited before his death in 1995 at the age of 43. Her deeply personal journey inspired the bestselling book by BBC journalist Martin Sixsmith and the Oscar-nominated film Philomena, starring Judi Dench.\n\nAs a campaigner, Ms Lee fought for adoption rights, including access to sealed adoption files, and lived to see Philomena’s Law passed in the UK in October 2026. The legislation protects payments from Ireland’s Mother and Baby Institutions Payment Scheme so UK-based survivors can receive redress without losing means-tested benefits.\n\nIn a statement, her family paid tribute to an \"inspirational woman\" whose courage gave a voice to countless women and children affected by Ireland's mother and baby homes and forced adoptions. Taoiseach Micheál Martin described her as \"a woman of enormous bravery and integrity\" and a tireless advocate for survivors.",
+      "localAngle": "Philomena Lee was a native of Newcastle West whose powerful campaigning and personal story remained deeply rooted in her Limerick origins.",
+      "section": "News",
+      "importance": 5,
+      "positivity": 1,
+      "originalTitle": "Tributes paid to warrior woman Philomena on her death at 93",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/30/tributes-to-warrior-woman-philomena-on-her-death-at-93/",
+      "publishedAt": "Wed, 30 Dec 2026 11:55:10 +0000",
+      "rewrittenAt": "2026-12-30T12:46:59.017Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2014/01/Philomena-Lee-and-Judy-Dench.jpg",
+      "imageCheckedAt": "2026-12-30T12:48:48.476Z"
+    },
+    "https://www.limerickpost.ie/?p=365845": {
+      "headline": "Imelda May announces UCH Limerick concert with local duo The Woodgies",
+      "summary": "Irish singer Imelda May will bring her new 'Lock In' tour to the University Concert Hall on Sunday, February 28, 2027, featuring Limerick-based duo The Woodgies as special guests.",
+      "story": "Imelda May is bringing her 'Raised On Songs & Stories: The Lock In' tour to the University Concert Hall (UCH) on Sunday, February 28, 2027. Limerick-based duo The Woodgies will join the Dublin-born artist as special guests for the event.\n\nThe upcoming show adopts the intimate atmosphere of a traditional Irish lock-in, featuring stripped-back versions of tracks from May's catalogue alongside audience participation and personal storytelling. May explained that the tour returns due to public demand, noting that the lock-in format aims to capture the spirit of an authentic Irish gathering where music and stories are shared.\n\n“I want to reclaim the misconception abroad that the Irish pub is a place of drinking rather than an important part of our rich culture of sharing songs and stories, where generations both young and old gather,” May said.\n\nThe Woodgies, a duo formed by sisters who grew up in Geneva before relocating to Limerick to engage with Ireland's traditional music scene, will support the headline act. Their music centers on the vocal harmony between the two sisters.",
+      "localAngle": "Limerick-based duo The Woodgies will perform as special guests at the UCH concert.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Imelda May to bring Lock In show to UCH with Limerick duo The Woodgies",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/30/imelda-may-to-bring-lock-in-show-to-uch-with-limerick-duo-the-woodgies-2/",
+      "publishedAt": "Wed, 30 Dec 2026 09:04:26 +0000",
+      "rewrittenAt": "2026-12-30T12:47:54.459Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/IMELDA-MAY-The-Lock-In-Tour-Colour_Justin-Farrelly.jpg",
+      "imageCheckedAt": "2026-12-30T12:48:48.873Z"
+    },
+    "https://www.limerickpost.ie/?p=365262": {
+      "headline": "UHL staff nurse Kiera O’Dwyer receives international DAISY Award for patient care",
+      "summary": "A University Hospital Limerick staff nurse has been honoured with the international DAISY Award after a patient nominated her for exceptional care following surgery.",
+      "story": "Staff nurse Kiera O’Dwyer has become the third nurse at University Hospital Limerick (UHL) to receive the prestigious DAISY Award, which celebrates professional skills and dedication to patient-centred care.\n\nMs O’Dwyer was nominated by Mabel Gorman from Gort, County Galway, who praised the Limerick-based nurse for her exceptional kindness, compassion, and professionalism while recovering from keyhole surgery for endometriosis. Ms Gorman noted that despite managing multiple responsibilities and other patients, Ms O’Dwyer ensured she never felt rushed or like she was asking for too much during a difficult recovery.\n\nThe international initiative, headquartered in the United States, has seen hundreds of nominations from patients and families across the Mid West since launching in Limerick earlier this year. Ms O’Dwyer joins colleagues Rita Spaight and Brid Hayes on the hospital's outpatient corridor Wall of Fame, which was inaugurated by DAISY Foundation CEO Deb Zimmerman.\n\nReacting to the recognition, Ms O’Dwyer said she was honoured and privileged to receive the quarterly award. She thanked Ms Gorman for the nomination, adding that she was simply doing her job.",
+      "localAngle": "The award highlights exceptional patient care delivered by nursing staff at University Hospital Limerick for patients from across the Mid West.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 5,
+      "originalTitle": "UHL nurse Kiera honoured for exceptional nursing",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/30/uhl-nurse-kiera-honoured-for-exceptional-nursing/",
+      "publishedAt": "Wed, 30 Dec 2026 09:00:33 +0000",
+      "rewrittenAt": "2026-12-30T12:48:03.207Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/DAISY-Award-3.jpg",
+      "imageCheckedAt": "2026-12-30T12:48:49.103Z"
+    },
+    "https://www.limerickpost.ie/?p=365748": {
+      "headline": "Bruff patient and community deliver over 400 gifts to UHL cancer unit",
+      "summary": "Jane Keating from Bruff organized an Amazon wishlist for patients at the Mid Western Cancer Centre after experiencing treatment firsthand. Supported by family, neighbors, and local groups, the initiative resulted in 402 comfort items being wrapped and delivered to University Hospital Limerick.",
+      "story": "What began as a personal idea during cancer treatment has resulted in 402 comfort items being delivered to patients at the Mid Western Cancer Centre in University Hospital Limerick (UHL). Jane Keating, from Bruff, drew on her own experience of treatment at the facility to compile an Amazon wishlist containing items she found helpful and comforting.\n\nThrough the efforts of family, friends, neighbors, and local communities, a total of 402 gifts were purchased. Jane’s children and neighboring children assisted in wrapping all the items for the hospital.\n\nThe donations included travel neck pillows, heated blankets, heated capes, steel Stanley cups, beanies, and hats. Contributors to the initiative included residents of Brackvoan in Bruff, members of Aura in Grove Island, Limerick, the community at Amigos Holiday Park in Carrigaholt, County Clare, parents at Scoil Dean Cussen in Bruff, friends from cancer services, and staff at Flow Technology in Charleville.\n\nJane expressed gratitude to everyone who participated, stating she wanted to \"extend heartfelt thanks to everyone who purchased a gift, donated, helped wrap presents or supported the initiative in any way.\"",
+      "localAngle": "The community-driven gift initiative directly supports patients receiving cancer treatment at University Hospital Limerick's Mid Western Cancer Centre.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 5,
+      "originalTitle": "Jane’s wishlist translates into gifts from no-so-secret Santas",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/30/janes-wishlist-translates-into-gifts-from-no-so-secret-santas/",
+      "publishedAt": "Wed, 30 Dec 2026 07:00:37 +0000",
+      "rewrittenAt": "2026-12-30T12:48:23.937Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Jane-Keating-Cancer-Services-Donation_AB.png",
+      "imageCheckedAt": "2026-12-30T12:48:49.347Z"
     }
   }
 }
