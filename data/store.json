@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-30T12:44:53.628Z",
-    "totalArticles": 42
+    "lastScrape": "2026-12-30T16:56:00.487Z",
+    "totalArticles": 43
   },
   "articles": {
     "6672886": {
@@ -106,17 +106,6 @@
       "imageCredit": "Shark Beauty",
       "source": "limerickleader",
       "scrapedAt": "2026-12-23T19:31:34.582Z"
-    },
-    "9354334": {
-      "id": "9354334",
-      "title": "Brompton Electric T Line review: Lightweight luxury on two wheels ",
-      "link": "https://www.limerickleader.ie/recommended/brompton-electric-cycling-titanium-commuting-review-9382055",
-      "description": "A titanium frame, electric assistance and Brompton’s clever folding system make the Electric T Line an impressive commuting companion. But its £5,799 price demands some serious justification",
-      "pubDate": "Mon, 30 Nov 2026 11:16:07 GMT",
-      "author": "Gareth Butterfield",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/15/55/WhatsApp-Image-2026-11-16-at-15-39-12-(2).jpeg?width=1200&auto=webp&trim=47%2C6%2C129%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
     "9356327": {
       "id": "9356327",
@@ -225,18 +214,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-11T21:53:34.482Z"
     },
-    "9377809": {
-      "id": "9377809",
-      "title": "Five Limerick parks awarded at the 2026 Green Flag Awards",
-      "link": "https://www.limerickleader.ie/community/five-limerick-parks-awarded-at-the-2026-green-flag-awards-9377809",
-      "description": "Castletroy Park secures its first-ever Green Flag as five Limerick parks receive recognition in the 2026 awards",
-      "pubDate": "Mon, 30 Nov 2026 07:00:18 GMT",
-      "author": "Claire Noonan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/10/22/Lough-Gur-Lakeshore-Park-and-Visitor-Centre.jpeg?width=1200&auto=webp&trim=46%2C2%2C122%2C0",
-      "imageCredit": "PICTURE: LOUGH GUR LAKESHORE PARK AND VISITOR CENTRE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
-    },
     "9378423": {
       "id": "9378423",
       "title": "PICTURES: Limerick Mental Health marks one year at Solace Café",
@@ -249,18 +226,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T21:15:09.845Z"
     },
-    "9378801": {
-      "id": "9378801",
-      "title": "Uisce Éireann opens first-ever national laboratory in Limerick",
-      "link": "https://www.limerickleader.ie/news/eco-live/uisce-eireann-opens-first-ever-national-laboratory-in-limerick-9378801",
-      "description": "More than one million tests will be carried out every year at the state-of-the-art €60 million facility at Ballysimon",
-      "pubDate": "Mon, 30 Nov 2026 10:06:52 GMT",
-      "author": "Mark Cusack",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/29/11/16/Uisce-Eireann-national-lab-exterior.png?width=1200&auto=webp&trim=0%2C66%2C0%2C234",
-      "imageCredit": "Uisce Éireann",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
-    },
     "9379337": {
       "id": "9379337",
       "title": "Damages for Limerick tenants who had heating bills like ‘a small factory’",
@@ -272,18 +237,6 @@
       "imageCredit": "Adobe Stock",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T11:16:11.989Z"
-    },
-    "9381377": {
-      "id": "9381377",
-      "title": "Munster defeats for Limerick sides - but All-Ireland final awaits",
-      "link": "https://www.limerickleader.ie/sport/hurling/munster-defeats-for-limerick-sides-but-all-ireland-final-awaits-9381377",
-      "description": "Dromin-Athlacca were beaten 0-18 to 1-14 in a thrilling intermediate final against St Mary’s of Clonmel",
-      "pubDate": "Mon, 30 Nov 2026 08:30:32 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/8/54/Dromin-Athlacca-v-St-Marys-Clonmel-3.jpeg?width=1200&auto=webp&trim=150%2C3%2C52%2C0",
-      "imageCredit": "BRENDAN GLEESON",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
     "9381583": {
       "id": "9381583",
@@ -309,17 +262,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-11-30T22:20:04.280Z"
     },
-    "9382205": {
-      "id": "9382205",
-      "title": "Sergeant learned of Irish peacekeeper’s death after scream woke him in the night",
-      "link": "https://www.limerickleader.ie/national/sergeant-learned-of-irish-peacekeepers-death-after-scream-woke-him-in-the-night-9382205",
-      "description": "An inquest into the death of Private Sean Rooney on a transport mission has heard from the mechanic in charge of the fleet, Sergeant Brian O’Connor.",
-      "pubDate": "Mon, 30 Nov 2026 16:32:12 GMT",
-      "author": "Mícheál Ó Scannáil and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/16/cs-90a3e461-d240-454a-ae2c-bcedeb11ff54.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
-    },
     "9382379": {
       "id": "9382379",
       "title": "Eight Limerick parks and green spaces awarded prestigious Green Flags",
@@ -342,30 +284,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/19/02/ilim-david-hackett-nr1-22-10-6.png?width=1200&auto=webp&trim=0%2C0%2C297%2C0",
       "source": "limerickleader",
       "scrapedAt": "2026-12-03T15:47:49.362Z"
-    },
-    "9382834": {
-      "id": "9382834",
-      "title": "Twenty-three signs removed as Limerick council rings the changes",
-      "link": "https://www.limerickleader.ie/news/politics/twenty-three-signs-removed-as-limerick-council-rings-the-changes-9382834",
-      "description": "Among the notices removed are signs which at one stage showed the number of spaces available in city car parks",
-      "pubDate": "Mon, 30 Nov 2026 14:10:54 GMT",
-      "author": "Nick Rabbitts",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/14/20/download-(7).png?width=1200&auto=webp&trim=0%2C40%2C0%2C84",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
-    },
-    "9382949": {
-      "id": "9382949",
-      "title": "Primary schools titles for Roxborough and Ballylanders",
-      "link": "https://www.limerickleader.ie/sport/gaelic-football/primary-schools-titles-for-roxborough-and-ballylanders-9382949",
-      "description": "The girls of Scoil an Spioraid Naoimh, Roxborough and the boys of Ballylanders NS went home with the trophies",
-      "pubDate": "Mon, 30 Nov 2026 14:33:30 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/14/14/Ballylanders-7s-26-Paul-Kennedy.jpeg?width=1200&auto=webp&trim=0%2C5%2C420%2C0",
-      "imageCredit": "BROTHER DORMER",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
     "9382970": {
       "id": "9382970",
@@ -450,18 +368,6 @@
       "imageCredit": "Jim Kelly",
       "source": "limerickleader",
       "scrapedAt": "2026-12-04T05:51:54.053Z"
-    },
-    "9383553": {
-      "id": "9383553",
-      "title": "‘Reliable and consistent’ Munster back signs contract extension",
-      "link": "https://www.limerickleader.ie/sport/rugby/reliable-and-consistent-munster-back-signs-contract-extension-9383553",
-      "description": "The versatile back made a name for himself at Highfield and Presentation Brothers College before joining the Munster Rugby Academy in 2016",
-      "pubDate": "Mon, 30 Nov 2026 16:36:14 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/16/06/3603517-(2).jpeg?width=1200&auto=webp&trim=0%2C8%2C89%2C0",
-      "imageCredit": "SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-11-30T16:49:04.474Z"
     },
     "9383660": {
       "id": "9383660",
@@ -3622,6 +3528,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-22T16:37:29.246Z"
     },
+    "9510286": {
+      "id": "9510286",
+      "title": "Limerick farmer ‘influenced by Rambo’ had explosives, guns and ammunition ",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-farmer-influenced-by-rambo-had-explosives-guns-and-ammunition-9510286",
+      "description": "Limerick Circuit Court told farm at Laurencetown, Kilfinane was searched by members of An Garda Síochána’s Special Detective Unit",
+      "pubDate": "Wed, 30 Dec 2026 13:00:38 GMT",
+      "author": "Olivia O’Dwyer",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/16/13/18/Limerick-Courthouse.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
+    },
     "9510548": {
       "id": "9510548",
       "title": "Popular Christmas in Limerick attraction ‘will not operate’ for remainder of season",
@@ -3853,6 +3770,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/17/15/cs-eac6fd44-df32-45d3-b018-8eaa1db2d502.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-17T15:43:51.714Z"
+    },
+    "9513685": {
+      "id": "9513685",
+      "title": "Limerick woman says sexual abuse at the hands of her babysitter ‘followed me through my entire life’",
+      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-woman-says-sexual-abuse-at-the-hands-of-her-babysitter-followed-me-through-my-entire-life-9513685",
+      "description": "On one occasion, the young victim was brought downstairs by her babysitter, who began rubbing her back",
+      "pubDate": "Wed, 30 Dec 2026 13:52:00 GMT",
+      "author": "Ellie McCarthy",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/10/9/32/ilim-stock-Limerick-Courthouse-Mulgrave-Street-5_27653193.jpeg?width=1200&auto=webp&trim=29%2C0%2C30%2C0",
+      "imageCredit": "Iconic",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
     },
     "9513878": {
       "id": "9513878",
@@ -5090,6 +5019,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T19:56:36.752Z"
     },
+    "9525576": {
+      "id": "9525576",
+      "title": "Conviction for sexual assault which has haunted Limerick victim ‘for almost a decade’",
+      "link": "https://www.limerickleader.ie/news/crime-courts/conviction-for-sexual-assault-which-has-haunted-limerick-victim-for-almost-a-decade-9525576",
+      "description": "A man has been convicted for a sexual assault, which happened in Limerick in 2018 and the case was heard in Kilmallock District Court",
+      "pubDate": "Wed, 30 Dec 2026 14:00:54 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/24/9/01/kilmallock-court.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
+    },
     "9525668": {
       "id": "9525668",
       "title": "Cash, drugs and weapons seized in Limerick as part of a major garda operation",
@@ -5783,6 +5724,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
+    "9531844": {
+      "id": "9531844",
+      "title": "Parkdean Resorts winter sale knocks up to £200 off lodge and hot tub breaks",
+      "link": "https://www.limerickleader.ie/recommended/parkdean-lodge-holidays-hot-tub-lodges-uk-parkdean-resorts-sale-2027-cheap-lodge-breaks-200-off-parkdean-lodges-9531844",
+      "description": "Working out at under £40 a night for a full week, selected lodges and private hot tub decks across the Lake District, Dorset, Yorkshire and Wales can be locked in with a £25 deposit before the sale ends at 11.59pm on January 6",
+      "pubDate": "Wed, 30 Dec 2026 13:30:15 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/9/44/rb_lodge-edit_rb_lodge-campaign_rb_lodge-setting__dsc3989_3817_web_39712-copy_51759.png?width=1200&auto=webp&trim=0%2C2%2C417%2C0",
+      "imageCredit": "Parkdean Resorts",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
+    },
     "9531862": {
       "id": "9531862",
       "title": "Activist Philomena Lee’s ‘extraordinary courage’ hailed after death aged 93",
@@ -5840,115 +5793,52 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-30T12:44:40.374Z"
     },
-    "https://www.limerickpost.ie/?p=364289": {
-      "id": "https://www.limerickpost.ie/?p=364289",
-      "title": "Top award for Limerick teacher",
-      "link": "https://www.limerickpost.ie/2026/11/30/top-award-for-limerick-teacher/",
-      "description": "A LIMERICK educator received the prestigious Michael Darmody Awards at this year’s Physical Education Association of Ireland annual conference. The award, inaugurated in 2011 in memory of the late PE teacher Michael Darmody, was presented to St Clement’s College teacher Mike Lynch. Association president Alan Finnegan, a teacher at Gaelcholáiste Luimnigh, described Mike as “a [&#8230;]\nThe post Top award for Limerick teacher appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 16:30:07 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
+    "9532133": {
+      "id": "9532133",
+      "title": "Ugreen AirCool vs MagFlow 2-in-1 Review: 25W Qi2.2 From £24.99",
+      "link": "https://www.limerickleader.ie/recommended/ugreen-aircool-25w-review-ugreen-magflow-2-in-1-review-qi22-wireless-charger-uk-25w-magsafe-charger-deal-ugreen-magflow-pro-9532133",
+      "description": "With Amazon knocking £19 off the pocketable 2-in-1 Foldable and £30 off the actively cooled AirCool desk station, Ugreen's latest 25W Qi2.2 chargers deliver 50% charge in roughly half an hour—just bring your own 45W plug",
+      "pubDate": "Wed, 30 Dec 2026 16:00:15 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/13/Gemini_Generated_Image_4e3586bc27b5503d.jpeg?width=1200&auto=webp&trim=0%2C195%2C6%2C239",
+      "imageCredit": "Ugreen",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
     },
-    "https://www.limerickpost.ie/?p=364277": {
-      "id": "https://www.limerickpost.ie/?p=364277",
-      "title": "Gardaí warn of drug driving dangers after driver tests positive for cannabis",
-      "link": "https://www.limerickpost.ie/2026/11/30/gardai-warn-of-drug-driving-dangers-after-driver-tests-positive-for-cannabis/",
-      "description": "GARDAÍ in Limerick have warned about the dangers of drink and drug driving after a driver was arrested with a quantity of suspected cannabis on the outskirts of the city earlier this month. On November 12, according to a post on the An Garda Síochána Facebook page, a driver was arrested in Castletroy at an [&#8230;]\nThe post Gardaí warn of drug driving dangers after driver tests positive for cannabis appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 15:00:42 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
+    "9532391": {
+      "id": "9532391",
+      "title": "Limerick community group hits back at claims locals didn’t get their say in site plans",
+      "link": "https://www.limerickleader.ie/news/politics/limerick-community-group-hits-back-at-claims-locals-didnt-get-their-say-in-site-plans-9532391",
+      "description": "The proposed redevelopment of the former Bank of Ireland site in county Limerick is estimated to cost over €1,000,000",
+      "pubDate": "Wed, 30 Dec 2026 15:30:43 GMT",
+      "author": "Mark Cusack",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/10/01/14238791-library.jpeg?width=1200&auto=webp&trim=0%2C17%2C0%2C22",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
     },
-    "https://www.limerickpost.ie/?p=364288": {
-      "id": "https://www.limerickpost.ie/?p=364288",
-      "title": "Going Green award for driving Limerick deposit return scheme initiative forward",
-      "link": "https://www.limerickpost.ie/2026/11/30/going-green-award-for-driving-limerick-deposit-return-scheme-initiative-forward/",
-      "description": "BUS Éireann has recognised the Deposit Return Scheme Initiative (DRS) in Limerick with the Going Green Award in the West at the 2026 GEM Awards. The initiative makes sustainable recycling more accessible and straightforward, helping turn everyday actions into practical contributions to the company&#8217;s wider &#8220;Driving Change&#8221; sustainability strategy. Rory Leahy, Chief Safety &#38; Sustainability [&#8230;]\nThe post Going Green award for driving Limerick deposit return scheme initiative forward appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 13:30:06 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
+    "9532738": {
+      "id": "9532738",
+      "title": "Munster issue squad update ahead of URC derby with Connacht",
+      "link": "https://www.limerickleader.ie/sport/rugby/munster-issue-squad-update-ahead-of-urc-derby-with-connacht-9532738",
+      "description": "Ross Thompson is set for his first start for the province having come off the bench at Thomond Park on Sunday night",
+      "pubDate": "Wed, 30 Dec 2026 14:28:40 GMT",
+      "author": "By The Newsroom",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/14/00/3652181.jpeg?width=1200&auto=webp&trim=0%2C11%2C89%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
     },
-    "https://www.limerickpost.ie/?p=364425": {
-      "id": "https://www.limerickpost.ie/?p=364425",
-      "title": "Jury begin deliberations in Scarlett Faulkner murder trial",
-      "link": "https://www.limerickpost.ie/2026/11/30/jury-begin-deliberations-in-scarlett-faulkner-murder-trial/",
-      "description": "THE jury in the Scarlett Faulkner murder trial have officially begun deliberations at the Central Criminal Court in Dublin today (Monday). Ms Faulkner died on April 13 after an incident in Birdhill, County Tipperary on March 21. A 17-year-old girl, who cannot be identified because she is a minor, has pleaded not guilty to murdering [&#8230;]\nThe post Jury begin deliberations in Scarlett Faulkner murder trial appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 12:04:16 +0000",
-      "author": "Sarah Coleman",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://www.limerickpost.ie/?p=364276": {
-      "id": "https://www.limerickpost.ie/?p=364276",
-      "title": "Mid West businesses are keen for lean",
-      "link": "https://www.limerickpost.ie/2026/11/30/mid-west-businesses-are-keen-for-lean/",
-      "description": "BUSINESS leaders attending Shannon Chamber&#8217;s Mid West Lean Network annual conference, &#8216;Lean in Support&#8217;, left convinced that greater efficiencies across their entire organisations can only be achieved by extending lean thinking into their business support functions. The conference, which drew an impressive speakers&#8217; panel of experienced lean practitioners who have not only invested in lean [&#8230;]\nThe post Mid West businesses are keen for lean appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 12:00:40 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://www.limerickpost.ie/?p=364381": {
-      "id": "https://www.limerickpost.ie/?p=364381",
-      "title": "National award-winning apprentices inspire students at Apprenticeship Careers Showcase 2026",
-      "link": "https://www.limerickpost.ie/2026/11/30/national-award-winning-apprentices-inspire-students-at-apprenticeship-careers-showcase-2026/",
-      "description": "TWO of Ireland’s award-winning apprentices took to the Heroes Stage at the Apprenticeship Careers Showcase at the Radisson Blu Hotel &#38; Spa in Limerick this week to share their experiences and inspire the next generation to consider the opportunities available through apprenticeship. Sapna Sian from Caherdavin, Limerick, and Darragh Sweeney from Thurles, County Tipperary, spoke [&#8230;]\nThe post National award-winning apprentices inspire students at Apprenticeship Careers Showcase 2026 appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 11:20:35 +0000",
-      "author": "Staff Reporter",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://www.limerickpost.ie/?p=364420": {
-      "id": "https://www.limerickpost.ie/?p=364420",
-      "title": "Emma Langford releases Sólás ón nDólás, a song inspired by one woman’s ferocious strength in the face of society and the church",
-      "link": "https://www.limerickpost.ie/2026/11/30/emma-langford-releases-solas-on-ndolas-a-song-inspired-by-one-womans-ferocious-strength-in-the-face-of-society-and-the-church/",
-      "description": "Limerick singer/songwriter Emma Langford releases new music today with the single Sólás ón nDólás (solace from sorrow) and an accompanying music video shot in the Limerick School of Art and Design, formerly the Good Shepherd laundry. Sólás ón nDólás is a devastating and breathtaking production with beautiful musicianship featuring Graham Murphy on bouzouki, Alec Brown [&#8230;]\nThe post Emma Langford releases Sólás ón nDólás, a song inspired by one woman&#8217;s ferocious strength in the face of society and the church appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 11:09:21 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://www.limerickpost.ie/?p=364275": {
-      "id": "https://www.limerickpost.ie/?p=364275",
-      "title": "One Fab Day for Limerick floral artist",
-      "link": "https://www.limerickpost.ie/2026/11/30/one-fab-day-for-limerick-floral-artist/",
-      "description": "IT was One Fab Day for an exceptional Limerick floral artist who took home a top prize at a national awards ceremony. Nell Strich, of Flowers by Nell, took home the gold in the ‘Exceptional Wedding Service of the Year’ category at the One Fab Day wedding awards in Dublin. The inaugural awards took place [&#8230;]\nThe post One Fab Day for Limerick floral artist appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 10:30:39 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://www.limerickpost.ie/?p=364274": {
-      "id": "https://www.limerickpost.ie/?p=364274",
-      "title": "LIMERICK IN PHOTOS: A gift that lasts a lifetime for little Limerick girl  ",
-      "link": "https://www.limerickpost.ie/2026/11/30/limerick-in-photos-a-gift-that-lasts-a-lifetime-for-little-limerick-girl/",
-      "description": "WHEN Kate Lynch received a prenatal diagnosis of Down syndrome, her initial reaction was fear and uncertainty, particularly as doctors identified a heart condition that would require surgery before young Saibh Howe&#8217;s first birthday. &#8220;When we got the diagnosis, I was very worried. I didn&#8217;t know what to expect. I was frightened, just going, &#8216;Oh [&#8230;]\nThe post LIMERICK IN PHOTOS: A gift that lasts a lifetime for little Limerick girl   appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 09:00:38 +0000",
-      "author": "Bernie English",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://www.limerickpost.ie/?p=364140": {
-      "id": "https://www.limerickpost.ie/?p=364140",
-      "title": "Four artists bring painting, photography and ceramics to Istabraq Hall for Limerick Showcase 2",
-      "link": "https://www.limerickpost.ie/2026/11/30/four-artists-bring-painting-photography-and-ceramics-to-istabraq-hall-for-limerick-showcase-2/",
-      "description": "Four artists with strong Limerick connections will present new and recent work at Limerick Showcase 2, which opens in Istabraq Hall on Friday December 4. Open Monday to Friday, 9am to 5pm. Staged in association with Limerick Arts Office, the exhibition runs until Friday December 18 and features painting, photography and ceramics. An opening reception [&#8230;]\nThe post Four artists bring painting, photography and ceramics to Istabraq Hall for Limerick Showcase 2 appeared first on Limerick Post.",
-      "pubDate": "Mon, 30 Nov 2026 08:30:54 +0000",
-      "author": "Eric Fitzgerald",
-      "source": "limerickpost",
-      "scrapedAt": "2026-11-30T16:49:04.192Z"
-    },
-    "https://limerickvoice.com/?p=54153": {
-      "id": "https://limerickvoice.com/?p=54153",
-      "title": "New funding for student radio station receives €130,0000 upgrade boost",
-      "link": "https://limerickvoice.com/entertainment/new-funding-for-student-radio-station-receives-e1300000-upgrade-boost/",
-      "description": "Limerick college to begin major refurbishment of iMix online student radio station. A STUDENT radio station in Limerick is set for a €136,000 upgrade, with new studio equipment, live cameras, and an outside broadcasting kit.  The iMix online radio station based at the College of Further Education and Training (FET), Mulgrave Street campus is due to [&#8230;]\nThe post New funding for student radio station receives €130,0000 upgrade boost appeared first on .",
-      "pubDate": "Mon, 30 Nov 2026 12:00:35 +0000",
-      "author": "Eibhlin Dean",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-11-30T16:49:05.178Z"
+    "9532762": {
+      "id": "9532762",
+      "title": "Philomena Lee never gave up fight for change, says Dame Judi Dench",
+      "link": "https://www.limerickleader.ie/national/philomena-lee-never-gave-up-fight-for-change-says-dame-judi-dench-9532762",
+      "description": "She was among those paying tribute to Irish Mother and Baby Homes survivor and campaigner Philomena Lee who has died aged 93.",
+      "pubDate": "Wed, 30 Dec 2026 14:33:47 GMT",
+      "author": "Claudia Savage and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/15/cs-570f43be-af7d-4ef7-9120-c6e412bae5b2.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T16:55:45.826Z"
     },
     "https://www.limerickpost.ie/?p=364076": {
       "id": "https://www.limerickpost.ie/?p=364076",
@@ -9521,6 +9411,26 @@
       "author": "David Raleigh",
       "source": "limerickpost",
       "scrapedAt": "2026-12-30T12:44:39.839Z"
+    },
+    "https://www.limerickpost.ie/?p=365927": {
+      "id": "https://www.limerickpost.ie/?p=365927",
+      "title": "Man refused bail on charges of possessing €2million worth of heroin and cocaine",
+      "link": "https://www.limerickpost.ie/2026/12/30/man-refused-bail-on-charges-of-possessing-e2million-worth-of-heroin-and-cocaine/",
+      "description": "A MAN, charged with possessing €2million worth of drugs, has been a “key cog” for an organised crime gang supplying drugs throughout the Southern region of Ireland, a court heard today (December 30). John Moloney (38), of Kildoorus, Clonlara, County Clare, was refused bail at Limerick District Court and remanded in custody to Limerick Prison. [&#8230;]\nThe post Man refused bail on charges of possessing €2million worth of heroin and cocaine appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 16:47:09 +0000",
+      "author": "David Raleigh",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T16:55:45.325Z"
+    },
+    "https://www.limerickpost.ie/?p=365264": {
+      "id": "https://www.limerickpost.ie/?p=365264",
+      "title": "Limerick nursing students selected as NMBI student ambassadors",
+      "link": "https://www.limerickpost.ie/2026/12/30/limerick-nursing-students-selected-as-nmbi-student-ambassadors/",
+      "description": "THE Nursing and Midwifery Board of Ireland (NMBI) welcomed undergraduate nursing students from across Ireland to an event aimed at strengthening connections between the regulator and the next generation of nurses. Among these were Tomas Clifford, fourth year intellectual disability nursing student and Dylan O’Flaherty, fourth year general nursing student, from the University of Limerick. [&#8230;]\nThe post Limerick nursing students selected as NMBI student ambassadors appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 15:00:36 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T16:55:45.325Z"
     }
   },
   "rewritten": {
@@ -9660,22 +9570,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/15/31/Shark-CryoGlow-Face-and-Body-Set-2.png?width=1200&auto=webp&trim=0%2C232%2C0%2C29",
       "imageCredit": "Shark Beauty",
       "rewrittenAt": "2026-12-23T19:32:42.779Z"
-    },
-    "9354334": {
-      "headline": "Review Highlights Features and High Cost of Brompton Electric T Line",
-      "summary": "A review examines the titanium frame, electric assistance, and £5,799 price tag of the Brompton Electric T Line folding bike.",
-      "story": "The review notes that the Electric T Line combines a titanium frame, electric assistance, and a clever folding system to serve as an impressive commuting companion. However, it also points out that the bike's £5,799 price requires serious justification.",
-      "localAngle": "Commuters in Limerick may find interest in this review of a high-end electric folding bike for urban travel.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Brompton Electric T Line review: Lightweight luxury on two wheels ",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/recommended/brompton-electric-cycling-titanium-commuting-review-9382055",
-      "publishedAt": "Mon, 30 Nov 2026 11:16:07 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/16/15/55/WhatsApp-Image-2026-11-16-at-15-39-12-(2).jpeg?width=1200&auto=webp&trim=47%2C6%2C129%2C0",
-      "rewrittenAt": "2026-11-30T16:52:04.754Z"
     },
     "9356327": {
       "headline": "MABS survey shows households could be missing out on debt and mortgage support",
@@ -9829,23 +9723,6 @@
       "imageCredit": "Iconic",
       "rewrittenAt": "2026-12-12T02:23:31.333Z"
     },
-    "9377809": {
-      "headline": "Five Limerick Parks Honoured in 2026 Green Flag Awards",
-      "summary": "Five parks across Limerick have been recognised in the 2026 Green Flag Awards, with Castletroy Park winning its first-ever flag.",
-      "story": "Castletroy Park secured its first-ever Green Flag as part of a total of five Limerick parks receiving recognition in the 2026 awards.",
-      "localAngle": "Five parks located in Limerick have received recognition in the 2026 Green Flag Awards.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Five Limerick parks awarded at the 2026 Green Flag Awards",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/community/five-limerick-parks-awarded-at-the-2026-green-flag-awards-9377809",
-      "publishedAt": "Mon, 30 Nov 2026 07:00:18 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/10/22/Lough-Gur-Lakeshore-Park-and-Visitor-Centre.jpeg?width=1200&auto=webp&trim=46%2C2%2C122%2C0",
-      "imageCredit": "PICTURE: LOUGH GUR LAKESHORE PARK AND VISITOR CENTRE",
-      "rewrittenAt": "2026-11-30T16:52:49.511Z"
-    },
     "9378423": {
       "headline": "Solace Café Marks First Anniversary Supporting Limerick Mental Health",
       "summary": "Limerick Mental Health Association has celebrated its first year of providing community support at the Solace Café near Sarsfield Bridge.",
@@ -9863,11 +9740,6 @@
       "imageCredit": "Adrian Butler",
       "rewrittenAt": "2026-12-05T21:15:51.989Z"
     },
-    "9378801": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364338",
-      "rewrittenAt": "2026-11-30T16:50:37.931Z"
-    },
     "9379337": {
       "headline": "Limerick tenants awarded damages over extreme heating bills",
       "summary": "Tenants in Limerick have received damages after facing heating bills comparable to those of a small factory.",
@@ -9884,11 +9756,6 @@
       "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjQ4OTcyOTM5LWRmMDAtNDhkMi1hNmY1LThhMzVkNDA0ODFkNjoyYzNkY2M5MS1lODc5LTQ3YzYtYTQxNS1lNzU0Y2FmNTFlNjk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "imageCredit": "Adobe Stock",
       "rewrittenAt": "2026-12-03T11:19:18.435Z"
-    },
-    "9381377": {
-      "skipped": true,
-      "duplicateOf": "9376742",
-      "rewrittenAt": "2026-11-30T16:50:37.931Z"
     },
     "9381583": {
       "skipped": true,
@@ -9912,22 +9779,6 @@
       "imageCredit": "Kieran Ryan-Benson",
       "rewrittenAt": "2026-11-30T22:20:53.858Z"
     },
-    "9382205": {
-      "headline": "Inquest Hears Fleet Mechanic's Account of Private Sean Rooney's Death",
-      "summary": "An inquest heard testimony from Sergeant Brian O’Connor regarding the transport mission death of Private Sean Rooney.",
-      "story": "Sergeant Brian O’Connor, the mechanic in charge of the fleet, told an inquest that he learned of Private Sean Rooney's death after a scream woke him in the night during a transport mission.",
-      "localAngle": "The inquest details the circumstances surrounding the tragic death of an Irish peacekeeper on active service.",
-      "section": "News",
-      "importance": 5,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Sergeant learned of Irish peacekeeper’s death after scream woke him in the night",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/sergeant-learned-of-irish-peacekeepers-death-after-scream-woke-him-in-the-night-9382205",
-      "publishedAt": "Mon, 30 Nov 2026 16:32:12 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/16/cs-90a3e461-d240-454a-ae2c-bcedeb11ff54.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-11-30T16:50:52.490Z"
-    },
     "9382379": {
       "skipped": true,
       "duplicateOf": "9377809",
@@ -9948,28 +9799,6 @@
       "publishedAt": "Thu, 03 Dec 2026 14:00:05 GMT",
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/19/02/ilim-david-hackett-nr1-22-10-6.png?width=1200&auto=webp&trim=0%2C0%2C297%2C0",
       "rewrittenAt": "2026-12-03T15:49:54.864Z"
-    },
-    "9382834": {
-      "headline": "Limerick Council Takes Down 23 Signs Across the City",
-      "summary": "Twenty-three signs have been removed by Limerick council, including former car park space displays.",
-      "story": "Limerick council has removed 23 signs, including notices that previously displayed available spaces in city car parks. Further details regarding the removals were published by the Limerick Leader.",
-      "localAngle": "The removal of these 23 signs directly impacts city infrastructure and drivers navigating Limerick.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Twenty-three signs removed as Limerick council rings the changes",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/politics/twenty-three-signs-removed-as-limerick-council-rings-the-changes-9382834",
-      "publishedAt": "Mon, 30 Nov 2026 14:10:54 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/14/20/download-(7).png?width=1200&auto=webp&trim=0%2C40%2C0%2C84",
-      "imageCredit": "LL",
-      "rewrittenAt": "2026-11-30T16:51:19.677Z"
-    },
-    "9382949": {
-      "skipped": true,
-      "duplicateOf": "9367906",
-      "rewrittenAt": "2026-11-30T16:50:37.931Z"
     },
     "9382970": {
       "headline": "Springfield Castle to Host Highden Mystery School Retreat",
@@ -10077,23 +9906,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/16/51/P1230592-20538681.jpeg?width=1200&auto=webp&trim=153%2C4%2C125%2C0",
       "imageCredit": "Jim Kelly",
       "rewrittenAt": "2026-12-04T05:53:31.233Z"
-    },
-    "9383553": {
-      "headline": "Versatile Munster Back Commits to New Contract Extension",
-      "summary": "A dependable back with roots at Highfield and Presentation Brothers College has signed a contract extension with Munster Rugby after entering their academy in 2016.",
-      "story": "The reliable and consistent back, who previously played for Highfield and Presentation Brothers College, originally joined the Munster Rugby Academy in 2016.",
-      "localAngle": "This contract extension directly impacts Munster Rugby, a team with a massive following and deep sporting connections across Limerick.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "‘Reliable and consistent’ Munster back signs contract extension",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/rugby/reliable-and-consistent-munster-back-signs-contract-extension-9383553",
-      "publishedAt": "Mon, 30 Nov 2026 16:36:14 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/16/06/3603517-(2).jpeg?width=1200&auto=webp&trim=0%2C8%2C89%2C0",
-      "imageCredit": "SPORTSFILE",
-      "rewrittenAt": "2026-11-30T16:50:43.434Z"
     },
     "9383660": {
       "skipped": true,
@@ -13925,6 +13737,11 @@
       "imageCredit": "LL",
       "rewrittenAt": "2026-12-22T16:40:09.956Z"
     },
+    "9510286": {
+      "skipped": true,
+      "duplicateOf": "9519222",
+      "rewrittenAt": "2026-12-30T16:56:42.485Z"
+    },
     "9510548": {
       "headline": "Limerick Christmas attraction remains closed for rest of the season",
       "summary": "A popular festive attraction in Limerick will not reopen for the remainder of the season following its earlier closure.",
@@ -14212,6 +14029,11 @@
       "skipped": true,
       "duplicateOf": "9512445",
       "rewrittenAt": "2026-12-17T15:44:54.899Z"
+    },
+    "9513685": {
+      "skipped": true,
+      "duplicateOf": "9525576",
+      "rewrittenAt": "2026-12-30T16:56:42.485Z"
     },
     "9513878": {
       "headline": "Virgin Media announces documentary thirty years after Sophie Toscan Du Plantier's death",
@@ -15764,6 +15586,23 @@
       "imageCredit": "Iconic Media Group",
       "rewrittenAt": "2026-12-28T19:57:40.061Z"
     },
+    "9525576": {
+      "headline": "Man Convicted in Kilmallock Court Over 2018 Limerick Sexual Assault",
+      "summary": "A man has been convicted in Kilmallock District Court for a sexual assault that occurred in Limerick in 2018.",
+      "story": "A man has been convicted at Kilmallock District Court for a sexual assault that took place in Limerick in 2018, in a case that a victim stated has haunted them for almost a decade.",
+      "localAngle": "The case was heard in Kilmallock District Court following a sexual assault that occurred in Limerick in 2018.",
+      "section": "Courts",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Conviction for sexual assault which has haunted Limerick victim ‘for almost a decade’",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/conviction-for-sexual-assault-which-has-haunted-limerick-victim-for-almost-a-decade-9525576",
+      "publishedAt": "Wed, 30 Dec 2026 14:00:54 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/06/24/9/01/kilmallock-court.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-12-30T16:57:40.968Z"
+    },
     "9525668": {
       "headline": "Gardaí Seize Cash, Drugs, and Weapons in Co. Limerick Operations",
       "summary": "A major garda operation across three Limerick locations has resulted in the seizure of cash, drugs, a replica firearm, and other weapons.",
@@ -16628,6 +16467,11 @@
       "duplicateOf": "9529730",
       "rewrittenAt": "2026-12-30T12:46:34.337Z"
     },
+    "9531844": {
+      "skipped": true,
+      "duplicateOf": "9529730",
+      "rewrittenAt": "2026-12-30T16:56:42.485Z"
+    },
     "9531862": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=365920",
@@ -16675,170 +16519,61 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/cs-51bc8be6-53b5-4b09-9758-fc38e8e54c24.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2026-12-30T12:47:25.281Z"
     },
-    "https://www.limerickpost.ie/?p=364425": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364324",
-      "rewrittenAt": "2026-11-30T16:50:37.931Z"
-    },
-    "https://www.limerickpost.ie/?p=364289": {
-      "headline": "St Clement's College teacher Mike Lynch wins national PE award",
-      "summary": "St Clement's College educator Mike Lynch has been honoured with the prestigious Michael Darmody Award at the Physical Education Association of Ireland annual conference, recognizing his nearly 30 years in the region.",
-      "story": "A Limerick teacher has been recognized nationally for his decades of service to physical education. Mike Lynch, a teacher at St Clement's College, was presented with the Michael Darmody Award at this year's Physical Education Association of Ireland annual conference.\n\nThe accolade, which has been presented annually since 2011, commemorates the late PE teacher Michael Darmody. \n\nAssociation president Alan Finnegan, who teaches at Gaelcholáiste Luimnigh, praised the Limerick educator during the presentation. He described Mr Lynch as \"a pioneer for physical education in the Munster region for nearly 30 years and such a well-deserving recipient.\"\n\nMr Finnegan added that the award reflects the teacher's lifelong ties to St Clement's College. \"Mike is a dedicated physical education teacher and outstanding contributor to sport, whose lifelong association with St Clement’s College and sport reflects a deep commitment to physical education, athletic excellence, and youth development,\" he said.",
-      "localAngle": "A Limerick educator and St Clement's College teacher was honored at the national Physical Education Association of Ireland conference.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Top award for Limerick teacher",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/top-award-for-limerick-teacher/",
-      "publishedAt": "Mon, 30 Nov 2026 16:30:07 +0000",
-      "rewrittenAt": "2026-11-30T16:51:02.184Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Top-teacher.jpg",
-      "imageCheckedAt": "2026-11-30T16:52:49.884Z"
-    },
-    "https://www.limerickpost.ie/?p=364277": {
-      "headline": "Castletroy Driver Arrested After Testing Positive for Cannabis at Checkpoint",
-      "summary": "A motorist was arrested on November 12 on the outskirts of Limerick after failing a roadside drug test for cannabis. Gardaí seized suspected drugs from the vehicle and are preparing a court appearance that could result in a driving ban.",
-      "story": "Gardaí in Limerick have issued a fresh warning regarding the dangers of driving under the influence following an incident on the outskirts of the city earlier this month. \n\nOn November 12, officers operating an intoxicant testing checkpoint in Castletroy pulled over a vehicle for inspection. According to a statement shared by An Garda Síochána on social media, the driver subsequently tested positive for cannabis.\n\nDuring a subsequent search of the vehicle, Gardaí recovered a quantity of suspected cannabis. The driver now faces a court appearance and a potential court-imposed driving disqualification as a result of the arrest.\n\nFollowing the incident, local Gardaí reiterated their appeal to motorists. “Please never ever get behind the wheel while under the influence of either drink or drugs,” the force stated.",
-      "localAngle": "The incident occurred at an intoxicant checkpoint in the Castletroy area on the outskirts of Limerick city.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 2,
-      "originalTitle": "Gardaí warn of drug driving dangers after driver tests positive for cannabis",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/gardai-warn-of-drug-driving-dangers-after-driver-tests-positive-for-cannabis/",
-      "publishedAt": "Mon, 30 Nov 2026 15:00:42 +0000",
-      "rewrittenAt": "2026-11-30T16:51:11.564Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Cannabis-driver.jpg",
-      "imageCheckedAt": "2026-11-30T16:52:50.528Z"
-    },
-    "https://www.limerickpost.ie/?p=364288": {
-      "headline": "Bus Éireann Limerick wins West Going Green award for deposit return scheme",
-      "summary": "Bus Éireann's Limerick-based Deposit Return Scheme Initiative has received the Going Green Award in the West at the 2026 GEM Awards. The project makes sustainable recycling more accessible for staff as part of the company's wider environmental strategy.",
-      "story": "Bus Éireann has been recognised at the 2026 GEM Awards, picking up the Going Green Award in the West for its Deposit Return Scheme (DRS) initiative in Limerick.\n\nThe project is designed to make sustainable recycling more straightforward and accessible for workers on the ground. It forms part of the transport company's broader \"Driving Change\" sustainability strategy, turning everyday actions into practical environmental contributions.\n\nRory Leahy, Chief Safety & Sustainability Officer at Bus Éireann, praised the local initiative's role in daily operations. \"The Limerick DRS Initiative is a practical example of how sustainability can become part of everyday working life,\" he said.\n\n\"By making recycling accessible and encouraging colleagues to take part, the initiative supports our wider environmental ambitions and shows how small actions, taken collectively, can make a positive difference,\" Mr Leahy added.",
-      "localAngle": "The award recognises a Bus Éireann sustainability initiative implemented specifically within its Limerick operations.",
+    "9532133": {
+      "headline": "Ugreen Unveils 25W Qi2.2 Chargers With Amazon Discounts Starting at £24.99",
+      "summary": "Amazon has slashed prices on Ugreen's new 25W Qi2.2 chargers, which offer a 50% charge in about thirty minutes.",
+      "story": "Ugreen's AirCool desk station and 2-in-1 Foldable chargers are currently discounted on Amazon by £30 and £19 respectively, though buyers must supply their own 45W plug. The devices deliver 25W Qi2.2 charging speeds capable of reaching a 50% charge in roughly half an hour.",
+      "localAngle": "This product review is relevant to local tech consumers in Limerick looking for online discounts on charging accessories.",
       "section": "Business",
-      "importance": 2,
+      "importance": 1,
       "positivity": 4,
-      "originalTitle": "Going Green award for driving Limerick deposit return scheme initiative forward",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/going-green-award-for-driving-limerick-deposit-return-scheme-initiative-forward/",
-      "publishedAt": "Mon, 30 Nov 2026 13:30:06 +0000",
-      "rewrittenAt": "2026-11-30T16:51:29.052Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Going-Green-Award-ReTurn-@Limerick-Depot-Anita-Kurucz-Catherine-Leonard-James-Quinn65.jpg",
-      "imageCheckedAt": "2026-11-30T16:52:50.816Z"
+      "brief": true,
+      "originalTitle": "Ugreen AirCool vs MagFlow 2-in-1 Review: 25W Qi2.2 From £24.99",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/ugreen-aircool-25w-review-ugreen-magflow-2-in-1-review-qi22-wireless-charger-uk-25w-magsafe-charger-deal-ugreen-magflow-pro-9532133",
+      "publishedAt": "Wed, 30 Dec 2026 16:00:15 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/11/13/Gemini_Generated_Image_4e3586bc27b5503d.jpeg?width=1200&auto=webp&trim=0%2C195%2C6%2C239",
+      "imageCredit": "Ugreen",
+      "rewrittenAt": "2026-12-30T16:56:51.718Z"
     },
-    "https://www.limerickpost.ie/?p=364276": {
-      "headline": "Shannon Chamber Conference Urges Mid-West Businesses to Expand Lean Practices",
-      "summary": "Business leaders at Shannon Chamber's annual Mid West Lean Network conference concluded that operational efficiencies require extending lean thinking beyond manufacturing into all business support functions.",
-      "story": "Business leaders attending Shannon Chamber’s Mid West Lean Network annual conference, titled 'Lean in Support', left convinced that greater efficiencies can only be achieved by extending lean thinking into their entire organisations. The event drew an impressive speakers' panel of experienced lean practitioners who have successfully applied continuous improvement principles to support functions like finance, HR, procurement, and logistics.\n\nOpening the conference, Saoirse Colgan of Enterprise Ireland urged companies to adopt an integrated approach to lean, digitalisation, and artificial intelligence. Ann Sheahan of Entellexi warned attendees that \"technology should support improvement, not replace it,\" noting that digitalisation without lean only makes inefficiency happen faster. Meanwhile, Dr Gerard Grace of Edwards Lifesciences outlined how applying lean problem-solving to payroll processes saved three days by identifying that only 25 per cent of the process added value.\n\nA special addition to the event featured students from St Caimin’s Community School in Shannon presenting problem-solving challenges to attendees. Solutions to these challenges will be presented by Chamber member companies over the coming months.\n\nConcluding the event, Shannon Chamber CEO Helen Downes emphasised that continuous improvement must be an organisation-wide priority. “The clear message is that lean can’t be confined to manufacturing; it must be deployed by all functions within a company,” Downes said.",
-      "localAngle": "The annual conference held by Shannon Chamber brought together Mid-West business leaders to drive organisational efficiency and operational excellence across the region.",
-      "section": "Business",
+    "9532391": {
+      "headline": "County Limerick group defends public consultation over former Bank of Ireland site",
+      "summary": "A county Limerick community group has responded to claims that locals were excluded from plans for the former Bank of Ireland site, a redevelopment project estimated at over €1,000,000.",
+      "story": "A community group in county Limerick has pushed back against assertions that residents lacked a say in the proposed site redevelopment. The project involving the former Bank of Ireland site carries an estimated cost of more than €1,000,000.",
+      "localAngle": "The proposed redevelopment directly involves a site located within county Limerick.",
+      "section": "Council",
       "importance": 3,
-      "positivity": 4,
-      "originalTitle": "Mid West businesses are keen for lean",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/mid-west-businesses-are-keen-for-lean/",
-      "publishedAt": "Mon, 30 Nov 2026 12:00:40 +0000",
-      "rewrittenAt": "2026-11-30T16:51:38.345Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/11112026_Shannon_Chamber_Mid_West_Lean_Network_Conf_0244-captioned.jpg",
-      "imageCheckedAt": "2026-11-30T16:52:51.096Z"
-    },
-    "https://limerickvoice.com/?p=54153": {
-      "headline": "Mulgrave Street Campus student radio station secures €136,000 for major refurbishment",
-      "summary": "The iMix online radio station at the College of Further Education and Training in Limerick is undergoing a €136,000 upgrade this week. The funding will deliver new studio equipment, live camera feeds, and outside broadcasting kits ahead of the new semester.",
-      "story": "A student radio station in Limerick has begun a major €136,000 refurbishment to modernize its 14-year-old facilities. Work on the iMix online station, located at the College of Further Education and Training (FET) Mulgrave Street campus, starts this week and is expected to take two weeks to complete.\n\nThe investment, stemming from a funding application submitted in April 2026, will overhaul both Studio One and Studio Two. Studio One is receiving a complete remodel and new equipment, while the Studio Two podcasting space is getting a tailored mixing desk. Other significant additions include live camera feeds to generate social media clips and an outside broadcasting kit for live reporting off-campus.\n\nStation manager and tutor Declan Chen said the upgrade was urgently needed as the existing hardware reached the end of its working life. \"It’s on its way out; it’s been very well used, it’s been very well maintained, but now it’s beginning to creak,\" he said, adding that the station previously looked \"antique\" compared to other broadcasting spaces.\n\nThe improvements will directly support students on the Level 5 Journalism, Level 6 Media Production, and TV and film courses. Chen hopes the upgraded facilities will bring the station closer to modern broadcasting standards, encourage wider community involvement, and provide essential practical experience for students entering the media industry.",
-      "localAngle": "The upgrade modernizes broadcast training facilities for students at the College of Further Education and Training on Mulgrave Street in Limerick.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "New funding for student radio station receives €130,0000 upgrade boost",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/entertainment/new-funding-for-student-radio-station-receives-e1300000-upgrade-boost/",
-      "publishedAt": "Mon, 30 Nov 2026 12:00:35 +0000",
-      "rewrittenAt": "2026-11-30T16:51:47.355Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/11/Eibhlin-Dean-Image-2.png",
-      "imageCheckedAt": "2026-11-30T16:52:51.345Z"
-    },
-    "https://www.limerickpost.ie/?p=364381": {
-      "headline": "Caherdavin and Tipperary Apprentices Inspire Students at Limerick Careers Showcase",
-      "summary": "National award-winning apprentices Sapna Sian and Darragh Sweeney shared their experiences with students at the Radisson Blu Hotel & Spa in Limerick this week to promote career paths in manufacturing and electrical engineering.",
-      "story": "Two of Ireland's top award-winning apprentices addressed secondary school students, career changers, and parents at the annual Apprenticeship Careers Showcase held at the Radisson Blu Hotel & Spa in Limerick. Sapna Sian from Caherdavin and Darragh Sweeney from Thurles took to the Heroes Stage to share insights into earning while learning and building practical skills.\n\nBoth speakers were recently honored at the National Apprentice of the Year Awards 2026 at the RDS in Dublin. Sapna Sian, who completed a Level 6 Manufacturing Technology apprenticeship with Johnson & Johnson Vision Care and now works as a Process Technician, received the Overall Apprentice of the Year Award and was joint winner of the Engineering Industry Award. Darragh Sweeney, a 23-year-old electrical apprentice with H&MV Engineering in Castletroy, was named joint winner of the Electrical Industry Award.\n\nHosted by Limerick and Clare Education and Training Board, the showcase allowed attendees to explore various industries, meet employers, and discover alternative career paths. Sian, who became only the third woman to win the overall national title after being selected from 508 nominees, described her journey from travelling and teaching English to returning to STEM. Meanwhile, Sweeney spoke about the value of combining employment with study at the Limerick and Clare ETB College of FET Raheen Campus as he enters the final year of his electrical apprenticeship.",
-      "localAngle": "The event was hosted by Limerick and Clare Education and Training Board at the Radisson Blu Hotel & Spa, featuring local Limerick-based apprentices and employers.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "National award-winning apprentices inspire students at Apprenticeship Careers Showcase 2026",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/national-award-winning-apprentices-inspire-students-at-apprenticeship-careers-showcase-2026/",
-      "publishedAt": "Mon, 30 Nov 2026 11:20:35 +0000",
-      "rewrittenAt": "2026-11-30T16:51:56.623Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Screenshot-2026-11-27-at-18.20.03.png",
-      "imageCheckedAt": "2026-11-30T16:52:52.048Z"
-    },
-    "https://www.limerickpost.ie/?p=364420": {
-      "headline": "Emma Langford releases new single inspired by 1980s mother's defiance",
-      "summary": "Limerick singer-songwriter Emma Langford has released her new single, Sólás ón nDólás, accompanied by a music video filmed at the former Good Shepherd laundry.",
-      "story": "Limerick singer-songwriter Emma Langford has released her new single today, titled Sólás ón nDólás (solace from sorrow). Written in 2021 during a residency in County Cork, the track was inspired by a 1980s local story of a young woman who defied the Bessborough nuns to bring her newborn baby home.\n\nThe release features an accompanying music video directed by Limerick filmmaker Laura O’Shea and starring Meg Hennessy. It was shot on location at the Limerick School of Art and Design, which is housed in the former Good Shepherd laundry.\n\nThe musical production features Graham Murphy on bouzouki, Alec Brown on cello, Hannah Nic Gearailt on piano, and Aoife Granville on flute, with mastering by Richard Dowling at Wav Mastering.\n\nLangford noted the poignant timing of the release, coinciding with 200 years since Limerick's Magdalene laundry opened and 30 years since the final laundry closed in Ireland. “It bears remembering that this is not ancient history, that its ripples are far-reaching, and that Ireland still bears the scars of this institutional cruelty,” she said.",
-      "localAngle": "The single's music video was filmed at the Limerick School of Art and Design, the historic site of the city's former Good Shepherd laundry.",
-      "section": "Arts & Culture",
-      "importance": 2,
       "positivity": 3,
-      "originalTitle": "Emma Langford releases Sólás ón nDólás, a song inspired by one woman’s ferocious strength in the face of society and the church",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/emma-langford-releases-solas-on-ndolas-a-song-inspired-by-one-womans-ferocious-strength-in-the-face-of-society-and-the-church/",
-      "publishedAt": "Mon, 30 Nov 2026 11:09:21 +0000",
-      "rewrittenAt": "2026-11-30T16:52:14.099Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Solas-on-nDolas-artwork.png",
-      "imageCheckedAt": "2026-11-30T16:52:52.597Z"
+      "brief": true,
+      "originalTitle": "Limerick community group hits back at claims locals didn’t get their say in site plans",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/politics/limerick-community-group-hits-back-at-claims-locals-didnt-get-their-say-in-site-plans-9532391",
+      "publishedAt": "Wed, 30 Dec 2026 15:30:43 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/10/01/14238791-library.jpeg?width=1200&auto=webp&trim=0%2C17%2C0%2C22",
+      "imageCredit": "LL",
+      "rewrittenAt": "2026-12-30T16:56:58.281Z"
     },
-    "https://www.limerickpost.ie/?p=364275": {
-      "headline": "Limerick floral artist Nell Strich wins gold at national wedding awards",
-      "summary": "Flowers by Nell founder Nell Strich took home the Exceptional Wedding Service of the Year award at the inaugural One Fab Day wedding awards in Dublin.",
-      "story": "A Limerick floral artist has taken home a top prize at a national awards ceremony in Dublin. Nell Strich, who runs Flowers by Nell, won gold in the 'Exceptional Wedding Service of the Year' category at the inaugural One Fab Day wedding awards.\n\nMs Strich operates her specialist pressed flower preservation studio from Roches Street in Limerick City, specialising in bespoke bridal bouquet preservation with collections also available in Brown Thomas. Speaking after the win, she said she was \"genuinely over the moon\" and described it as a huge milestone for her business.\n\n\"It’s lovely to see how far the business has come, from those early days experimenting with flowers as a child to now having our work recognised nationally and stocked in some of Ireland’s leading department stores,\" Ms Strich said. \"But what means the most to me is still being trusted with something as special as a bride’s wedding flowers.\"\n\nThe local artist learned the art of flower pressing from her late grandmother, Nancy Lawless, at just eight years old, continuing a family connection to flowers that spans three generations.",
-      "localAngle": "Limerick-based business owner Nell Strich won a national wedding industry award for her Roches Street studio.",
-      "section": "Business",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "One Fab Day for Limerick floral artist",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/one-fab-day-for-limerick-floral-artist/",
-      "publishedAt": "Mon, 30 Nov 2026 10:30:39 +0000",
-      "rewrittenAt": "2026-11-30T16:52:23.376Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/One-Fab-Day.jpeg",
-      "imageCheckedAt": "2026-11-30T16:52:52.850Z"
+    "9532738": {
+      "headline": "Ross Thompson in line for first start as Munster prep for Connacht",
+      "summary": "Munster have provided a squad update indicating Ross Thompson is set to make his first start following a substitute appearance at Thomond Park.",
+      "story": "Ross Thompson is lined up for his first start for Munster after coming off the bench at Thomond Park on Sunday night, ahead of the URC derby against Connacht. The squad update was issued on Wednesday, December 30, 2026.",
+      "localAngle": "The update focuses on Munster Rugby, who play their home matches at Thomond Park in Limerick.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Munster issue squad update ahead of URC derby with Connacht",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/rugby/munster-issue-squad-update-ahead-of-urc-derby-with-connacht-9532738",
+      "publishedAt": "Wed, 30 Dec 2026 14:28:40 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/14/00/3652181.jpeg?width=1200&auto=webp&trim=0%2C11%2C89%2C0",
+      "imageCredit": "©SPORTSFILE",
+      "rewrittenAt": "2026-12-30T16:57:34.367Z"
     },
-    "https://www.limerickpost.ie/?p=364274": {
-      "headline": "Limerick mother praises Down Syndrome Ireland for vital therapy support",
-      "summary": "Five-year-old Saibh Howe accessed crucial speech and play therapy through Down Syndrome Ireland's Limerick branch after facing lengthy public waiting lists.",
-      "story": "When Kate Lynch received a prenatal Down syndrome diagnosis for her daughter Saibh, doctors also identified a heart condition that required surgery before the young girl's first birthday. Facing fear and uncertainty, Kate reached out to Down Syndrome Ireland’s Limerick branch, where Parent Link coordinator Louise Daly welcomed the family and connected them with a local support network.\n\nFollowing a successful heart repair, Saibh began attending the Limerick branch’s Saturday playgroups and specialist therapy sessions. Her mother noted that public children’s disability network teams (CDNTs) across the Mid West had long waiting lists, meaning Saibh would have had access to zero therapies without the local branch.\n\nNow five years old and attending Junior Infants, Saibh has made significant progress in her communication, recently beginning to form full sentences. Down Syndrome Ireland is currently encouraging the public to support its annual Christmas Jumper Day to help ensure other children receive the same vital access to services.",
-      "localAngle": "The story highlights the work of Down Syndrome Ireland's Limerick branch in supporting local families amid waiting lists in the Mid West.",
-      "section": "News",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "LIMERICK IN PHOTOS: A gift that lasts a lifetime for little Limerick girl  ",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/limerick-in-photos-a-gift-that-lasts-a-lifetime-for-little-limerick-girl/",
-      "publishedAt": "Mon, 30 Nov 2026 09:00:38 +0000",
-      "rewrittenAt": "2026-11-30T16:52:32.420Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Saibh-Howe-from-Down-Syndrome-Irelands-Limerick-branch-phots-by-Keith-Wiseman-4.jpg",
-      "imageCheckedAt": "2026-11-30T16:52:53.396Z"
-    },
-    "https://www.limerickpost.ie/?p=364140": {
-      "headline": "Four Artists Launch New Exhibition at Istabraq Hall",
-      "summary": "Limerick Showcase 2 opens at Istabraq Hall on December 4, featuring painting, photography, and ceramics by four artists with strong local ties. Staged with Limerick Arts Office, the exhibition runs until December 18.",
-      "story": "Four artists with strong local connections will display new and recent work when Limerick Showcase 2 opens in Istabraq Hall this Friday, December 4. Running until December 18, the exhibition is staged in association with Limerick Arts Office and features a mix of painting, photography, and ceramics.\n\nAn opening reception takes place from 6pm on Friday. The event marks the second showcase hosted in the council's Merchants Quay buildings this year. The featured artists—Richard Slade, Mary Conroy, Gerry O'Mahony, and Melissa O'Brien—are based across Limerick, Kilkenny, and Dublin.\n\nCurator Carl Doran said the lineup reflects the pull the city and county have held for artists over many years. \"We hope that by assembling these artists, with different approaches and investigations, we will bring a fresh and exciting world of visual art to our local and visiting audience alike,\" he said.\n\nRichard Slade's paintings draw directly on Limerick as a city of bridges, water, and shifting estuary light, noting that the area continues to have a deep influence on his work. Meanwhile, LSAD graduate Gerry O'Mahony and Limerick Printmakers co-founder Melissa O'Brien also feature alongside artist and educator Mary Conroy. The exhibition is open Monday to Friday from 9am to 5pm.",
-      "localAngle": "The exhibition features artists with strong Limerick connections and is hosted at Istabraq Hall in the Council's Merchants Quay buildings.",
-      "section": "Arts & Culture",
-      "importance": 2,
-      "positivity": 4,
-      "originalTitle": "Four artists bring painting, photography and ceramics to Istabraq Hall for Limerick Showcase 2",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/11/30/four-artists-bring-painting-photography-and-ceramics-to-istabraq-hall-for-limerick-showcase-2/",
-      "publishedAt": "Mon, 30 Nov 2026 08:30:54 +0000",
-      "rewrittenAt": "2026-11-30T16:52:41.255Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/11/Showcase-2-melissa-obrien_waterhouse-943-days-can-23_long-exposure-digital-pinhole-image_2026-sml.jpg",
-      "imageCheckedAt": "2026-11-30T16:52:53.787Z"
+    "9532762": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365920",
+      "rewrittenAt": "2026-12-30T16:56:42.485Z"
     },
     "https://www.limerickpost.ie/?p=364480": {
       "skipped": true,
@@ -22003,6 +21738,27 @@
       "rewrittenAt": "2026-12-30T12:48:23.937Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Jane-Keating-Cancer-Services-Donation_AB.png",
       "imageCheckedAt": "2026-12-30T12:48:49.347Z"
+    },
+    "https://www.limerickpost.ie/?p=365927": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365907",
+      "rewrittenAt": "2026-12-30T16:56:42.485Z"
+    },
+    "https://www.limerickpost.ie/?p=365264": {
+      "headline": "Two University of Limerick students chosen as NMBI student ambassadors",
+      "summary": "Tomas Clifford and Dylan O’Flaherty have been selected as student ambassadors for the Nursing and Midwifery Board of Ireland, representing the University of Limerick at a national forum.",
+      "story": "Two University of Limerick students have been selected as student ambassadors for the Nursing and Midwifery Board of Ireland (NMBI).\n\nTomas Clifford, a fourth-year intellectual disability nursing student, and Dylan O’Flaherty, a fourth-year general nursing student, attended the third annual Student Nurse Ambassador Forum. The event brought together undergraduate nursing students from across the country to strengthen connections with the regulatory body.\n\nDuring the forum, attendees engaged with NMBI president Áine Lynch, CEO Carolyn Donohoe, and senior management to learn how the regulator supports students from education to registration. \n\nAddressing the student ambassadors, NMBI president Áine Lynch said: \"Today’s nursing students will become the professionals who shape healthcare in Ireland for decades to come.\"\n\nStudents representing higher education institutions nationwide were encouraged to act as advocates for their peers, share information, and promote the nursing profession.",
+      "localAngle": "Two University of Limerick students represented the city at the national NMBI Student Nurse Ambassador Forum.",
+      "section": "News",
+      "importance": 2,
+      "positivity": 4,
+      "originalTitle": "Limerick nursing students selected as NMBI student ambassadors",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/30/limerick-nursing-students-selected-as-nmbi-student-ambassadors/",
+      "publishedAt": "Wed, 30 Dec 2026 15:00:36 +0000",
+      "rewrittenAt": "2026-12-30T16:57:06.965Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Tomas-Clifford-and-Dylan-OFlaherty-UL.jpg",
+      "imageCheckedAt": "2026-12-30T16:57:41.307Z"
     }
   }
 }
