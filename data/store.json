@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-30T16:56:00.487Z",
-    "totalArticles": 43
+    "lastScrape": "2026-12-30T20:10:52.795Z",
+    "totalArticles": 40
   },
   "articles": {
     "6672886": {
@@ -4268,6 +4268,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-28T14:06:50.357Z"
     },
+    "9519841": {
+      "id": "9519841",
+      "title": "The Art of Adornment: Limerick jeweller shares insight to her creative process",
+      "link": "https://www.limerickleader.ie/news/lifestyle/the-art-of-adornment-limerick-jeweller-shares-insight-to-her-creative-process-9519841",
+      "description": "From ancient Irish symbols to tiny acorns, Andrea Mears' jewellery celebrates stories, connections and new beginnings",
+      "pubDate": "Wed, 30 Dec 2026 17:00:52 GMT",
+      "author": "Azra Dervish",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/14/19/Untitled-design-(19).png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "LL",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T20:10:36.965Z"
+    },
     "9520008": {
       "id": "9520008",
       "title": "Top Christmas classics available on Disney Plus (aff)",
@@ -5805,6 +5817,18 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-30T16:55:45.826Z"
     },
+    "9532304": {
+      "id": "9532304",
+      "title": "‘Nuisance’ - Limerick man accused of making hundreds of 999 calls",
+      "link": "https://www.limerickleader.ie/news/crime-courts/nuisance-limerick-man-accused-of-making-hundreds-of-999-calls-9532304",
+      "description": "John Foley with an address in Abbeyfeale, appeared before Newcastle West District Court charged with making hundreds of “nuisance” 999 calls and he used derogatory language towards Inspector Barry Manton and Inspector Gearóid Thompson",
+      "pubDate": "Wed, 30 Dec 2026 20:00:22 GMT",
+      "author": "Sandra Quinn",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/22/05/iconic-upload-2024_06_10-ilim-stock-Inspector_Gearoid_Thompson_2-1718034196755.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Iconic Media Group",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T20:10:36.965Z"
+    },
     "9532391": {
       "id": "9532391",
       "title": "Limerick community group hits back at claims locals didn’t get their say in site plans",
@@ -5816,6 +5840,18 @@
       "imageCredit": "LL",
       "source": "limerickleader",
       "scrapedAt": "2026-12-30T16:55:45.826Z"
+    },
+    "9532657": {
+      "id": "9532657",
+      "title": "Netgear Orbi 970 review: living with the most remarkable router setup on the market",
+      "link": "https://www.limerickleader.ie/recommended/netgear-orbi-970-review-wifi-7-mesh-system-uk-orbi-rbe973sb-review-best-mesh-wifi-2026-netgear-orbi-970-black-edition-9532657",
+      "description": "Delivering up to 27Gbps across four bands and 10Gbps ports on every unit, the Black Edition Orbi 970 3-pack is a serious, future-proof upgrade for large homes tired of patchy Wi-Fi",
+      "pubDate": "Wed, 30 Dec 2026 18:30:46 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/14/34/Gemini_Generated_Image_68cd4f303aec9737.jpeg?width=1200&auto=webp&trim=52%2C4%2C1%2C0",
+      "imageCredit": "Netgear",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T20:10:36.965Z"
     },
     "9532738": {
       "id": "9532738",
@@ -5839,6 +5875,18 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/15/cs-570f43be-af7d-4ef7-9120-c6e412bae5b2.jpg?width=1200&auto=webp&crop=3%3A2",
       "source": "limerickleader",
       "scrapedAt": "2026-12-30T16:55:45.826Z"
+    },
+    "9533307": {
+      "id": "9533307",
+      "title": "BREAKING: Limerick motorway closed in both directions due to multi-vehicle collisions",
+      "link": "https://www.limerickleader.ie/traffic-updates/breaking-limerick-motorway-closed-in-both-directions-due-to-multi-vehicle-collisions-9533307",
+      "description": "Emergency services have responded to the incidents on the M7 between the Castletroy and Birdhill junctions",
+      "pubDate": "Wed, 30 Dec 2026 19:53:57 GMT",
+      "author": "Donal O'Regan",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/19/04/.jpeg?width=1200&auto=webp&trim=201%2C339%2C330%2C776",
+      "imageCredit": "FILE PICTURE",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-30T20:10:36.965Z"
     },
     "https://www.limerickpost.ie/?p=364076": {
       "id": "https://www.limerickpost.ie/?p=364076",
@@ -9431,6 +9479,16 @@
       "author": "Bernie English",
       "source": "limerickpost",
       "scrapedAt": "2026-12-30T16:55:45.325Z"
+    },
+    "https://www.limerickpost.ie/?p=365265": {
+      "id": "https://www.limerickpost.ie/?p=365265",
+      "title": "Over €300,000 paid to Limerick farmers under beef weighing scheme",
+      "link": "https://www.limerickpost.ie/2026/12/30/over-e300000-paid-to-limerick-farmers-under-beef-weighing-scheme/",
+      "description": "LIMERICK TD and Minister of State at the Agriculture Department, Niall Collins, confirmed that 619 payments totalling €312,828.60 to farmers in Limerick under the National Dairy Beef Weighing Scheme 2026 have commenced. In total, over €4m has commenced issuing to some 8,470 participating farmers and supporting 205,461 calves. Minister Collins said: &#8220;In Limerick, 619 payments [&#8230;]\nThe post Over €300,000 paid to Limerick farmers under beef weighing scheme appeared first on Limerick Post.",
+      "pubDate": "Wed, 30 Dec 2026 18:00:38 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-30T20:10:36.536Z"
     }
   },
   "rewritten": {
@@ -14642,6 +14700,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/11/10/Limerick-court-house.jpeg?width=1200&auto=webp&trim=0%2C3%2C0%2C0",
       "rewrittenAt": "2026-12-28T14:09:48.589Z"
     },
+    "9519841": {
+      "headline": "Limerick jeweller Andrea Mears discusses creative process and inspirations",
+      "summary": "Local jeweller Andrea Mears has shared insight into her creative process, which celebrates stories, connections, and new beginnings through designs inspired by ancient Irish symbols and tiny acorns.",
+      "story": "Andrea Mears' jewellery features designs inspired by tiny acorns and ancient Irish symbols. The work celebrates stories, connections, and new beginnings.",
+      "localAngle": "The feature focuses on Limerick jeweller Andrea Mears and her creative process.",
+      "section": "Arts & Culture",
+      "importance": 2,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "The Art of Adornment: Limerick jeweller shares insight to her creative process",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/lifestyle/the-art-of-adornment-limerick-jeweller-shares-insight-to-her-creative-process-9519841",
+      "publishedAt": "Wed, 30 Dec 2026 17:00:52 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/21/14/19/Untitled-design-(19).png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "imageCredit": "LL",
+      "rewrittenAt": "2026-12-30T20:11:44.966Z"
+    },
     "9520008": {
       "skipped": true,
       "duplicateOf": "6672916",
@@ -16536,6 +16611,23 @@
       "imageCredit": "Ugreen",
       "rewrittenAt": "2026-12-30T16:56:51.718Z"
     },
+    "9532304": {
+      "headline": "Abbeyfeale Man Faces Court Over Hundreds of Nuisance 999 Calls",
+      "summary": "A Limerick man has appeared in court accused of making hundreds of nuisance emergency calls and using derogatory language toward Garda inspectors.",
+      "story": "John Foley, with an address in Abbeyfeale, appeared before Newcastle West District Court charged with making hundreds of nuisance 999 calls while using derogatory language towards Inspector Barry Manton and Inspector Gearóid Thompson.",
+      "localAngle": "The court appearance took place at Newcastle West District Court regarding an Abbeyfeale resident.",
+      "section": "Courts",
+      "importance": 3,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "‘Nuisance’ - Limerick man accused of making hundreds of 999 calls",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/news/crime-courts/nuisance-limerick-man-accused-of-making-hundreds-of-999-calls-9532304",
+      "publishedAt": "Wed, 30 Dec 2026 20:00:22 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/22/05/iconic-upload-2024_06_10-ilim-stock-Inspector_Gearoid_Thompson_2-1718034196755.jpg?width=1200&auto=webp&crop=3%3A2",
+      "imageCredit": "Iconic Media Group",
+      "rewrittenAt": "2026-12-30T20:11:18.089Z"
+    },
     "9532391": {
       "headline": "County Limerick group defends public consultation over former Bank of Ireland site",
       "summary": "A county Limerick community group has responded to claims that locals were excluded from plans for the former Bank of Ireland site, a redevelopment project estimated at over €1,000,000.",
@@ -16552,6 +16644,23 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/07/10/01/14238791-library.jpeg?width=1200&auto=webp&trim=0%2C17%2C0%2C22",
       "imageCredit": "LL",
       "rewrittenAt": "2026-12-30T16:56:58.281Z"
+    },
+    "9532657": {
+      "headline": "Review of the Netgear Orbi 970 Wi-Fi router setup",
+      "summary": "A review examines the Netgear Orbi 970 3-pack, a router setup delivering up to 27Gbps across four bands with 10Gbps ports.",
+      "story": "The Black Edition Orbi 970 3-pack is presented as a future-proof upgrade for large homes experiencing patchy Wi-Fi, offering up to 27Gbps across four bands and 10Gbps ports on every unit.",
+      "localAngle": "This product review may interest Limerick readers looking to upgrade their home Wi-Fi networks.",
+      "section": "Business",
+      "importance": 2,
+      "positivity": 3,
+      "brief": true,
+      "originalTitle": "Netgear Orbi 970 review: living with the most remarkable router setup on the market",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/netgear-orbi-970-review-wifi-7-mesh-system-uk-orbi-rbe973sb-review-best-mesh-wifi-2026-netgear-orbi-970-black-edition-9532657",
+      "publishedAt": "Wed, 30 Dec 2026 18:30:46 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/14/34/Gemini_Generated_Image_68cd4f303aec9737.jpeg?width=1200&auto=webp&trim=52%2C4%2C1%2C0",
+      "imageCredit": "Netgear",
+      "rewrittenAt": "2026-12-30T20:11:35.996Z"
     },
     "9532738": {
       "headline": "Ross Thompson in line for first start as Munster prep for Connacht",
@@ -16574,6 +16683,23 @@
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=365920",
       "rewrittenAt": "2026-12-30T16:56:42.485Z"
+    },
+    "9533307": {
+      "headline": "M7 Motorway Shut in Both Directions Following Multi-Vehicle Crashes",
+      "summary": "Emergency services are at the scene of multi-vehicle collisions on the M7 between Castletroy and Birdhill.",
+      "story": "The M7 motorway has been closed in both directions following multi-vehicle collisions between the Castletroy and Birdhill junctions, with emergency services responding to the incidents. Read the full report on the Limerick Leader.",
+      "localAngle": "The closures directly impact local motorists travelling on the M7 between Castletroy and Birdhill in Limerick.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "BREAKING: Limerick motorway closed in both directions due to multi-vehicle collisions",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/traffic-updates/breaking-limerick-motorway-closed-in-both-directions-due-to-multi-vehicle-collisions-9533307",
+      "publishedAt": "Wed, 30 Dec 2026 19:53:57 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/30/19/04/.jpeg?width=1200&auto=webp&trim=201%2C339%2C330%2C776",
+      "imageCredit": "FILE PICTURE",
+      "rewrittenAt": "2026-12-30T20:11:26.976Z"
     },
     "https://www.limerickpost.ie/?p=364480": {
       "skipped": true,
@@ -21759,6 +21885,11 @@
       "rewrittenAt": "2026-12-30T16:57:06.965Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Tomas-Clifford-and-Dylan-OFlaherty-UL.jpg",
       "imageCheckedAt": "2026-12-30T16:57:41.307Z"
+    },
+    "https://www.limerickpost.ie/?p=365265": {
+      "skipped": true,
+      "duplicateOf": "https://www.limerickpost.ie/?p=365543",
+      "rewrittenAt": "2026-12-30T20:11:11.596Z"
     }
   }
 }
