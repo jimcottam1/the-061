@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:03:20.241Z",
+  "updatedAt": "2026-12-31T17:07:41.473Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -21,17 +21,6 @@
       "start": "2026-08-17T17:09:00.000Z",
       "end": "2026-12-31T23:59:00.000Z",
       "place": "The Locke Bar & Restaurant, Limerick City"
-    },
-    {
-      "checkedAt": "2026-12-29T20:45:41.469Z",
-      "id": "110779",
-      "title": "Specimens of Change: An Exhibition of Limerick Museum’s Natural History Collections",
-      "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/specimens-of-change-an-exhibition-of-limerick-museums-natural",
-      "start": "2026-08-20T16:30:00.000Z",
-      "end": "2026-12-31T17:00:00.000Z",
-      "place": "Limerick Museum, Limerick City",
-      "price": "FREE",
-      "free": true
     },
     {
       "checkedAt": "2026-12-28T19:58:32.440Z",
@@ -160,7 +149,7 @@
       "end": "2026-12-31T23:59:00.000Z",
       "place": "Dolans Upstairs, Limerick City",
       "price": "€15",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "id": "111713",
@@ -170,7 +159,7 @@
       "end": "2026-12-31T23:59:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€36",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "id": "111534",
@@ -179,7 +168,7 @@
       "start": "2027-01-01T11:00:00.000Z",
       "end": "2027-01-03T15:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "id": "112049",
@@ -188,7 +177,7 @@
       "start": "2027-01-02T10:30:00.000Z",
       "end": "2027-01-03T12:30:00.000Z",
       "place": "Weekend Popup Gallery, Limerick City",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "id": "112328",
@@ -199,7 +188,7 @@
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "checkedAt": "2026-12-29T13:33:02.613Z",
@@ -239,6 +228,17 @@
       "start": "2027-01-07T16:00:00.000Z",
       "end": "2027-01-10T18:00:00.000Z",
       "place": "Wickham Way, Limerick City"
+    },
+    {
+      "id": "113017",
+      "title": "Plein Air Painting Limerick Through Artists' Eyes",
+      "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/plein-air-painting-limerick-through-artists-eyes",
+      "start": "2027-01-07T17:30:00.000Z",
+      "end": "2027-01-31T17:00:00.000Z",
+      "place": "Limerick Museum, Limerick City",
+      "price": "FREE",
+      "free": true,
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "checkedAt": "2026-12-30T12:48:51.292Z",
@@ -340,14 +340,14 @@
       "price": "€28"
     },
     {
+      "checkedAt": "2026-12-31T13:03:20.241Z",
       "id": "113015",
       "title": "Creative Impressions: Mono Screenprinting with Limerick Printmakers",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/creative-impressions-mono-screenprinting-with-limerick",
       "start": "2027-01-10T13:00:00.000Z",
       "end": "2027-01-10T15:30:00.000Z",
       "place": "The Hunt Museum, Limerick City",
-      "price": "Standard €80",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "price": "Standard €80"
     },
     {
       "checkedAt": "2026-12-29T13:33:02.613Z",
@@ -550,14 +550,14 @@
       "price": "Ticket prices range from €35 - €50"
     },
     {
+      "checkedAt": "2026-12-31T13:03:20.241Z",
       "id": "113016",
       "title": "Lunchtime Lecture: Reconstructing Titian’s Venus Blindfolding Cupid: Workshop Practice, Replication, and Fragmentation",
       "url": "https://www.limerick.ie/discover/whats-on/reading-lectures/lunchtime-lecture-reconstructing-titians-venus-blindfolding",
       "start": "2027-01-21T13:00:00.000Z",
       "end": "2027-01-21T14:00:00.000Z",
       "place": "The Hunt Museum, Limerick City",
-      "price": "Standard €5",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "price": "Standard €5"
     },
     {
       "checkedAt": "2026-12-30T16:57:43.372Z",
@@ -601,23 +601,23 @@
       "free": true
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "111541",
       "title": "Limerick Milk Market",
       "url": "https://www.limerick.ie/discover/whats-on/food-drink/limerick-milk-market-7",
       "start": "2027-01-22T11:00:00.000Z",
       "end": "2027-01-24T15:00:00.000Z",
-      "place": "Limerick Milk Market, Limerick City"
+      "place": "Limerick Milk Market, Limerick City",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "110642",
       "title": "David McSavage (Comedy)",
       "url": "https://www.limerick.ie/discover/whats-on/comedy/david-mcsavage-comedy-0",
       "start": "2027-01-22T19:30:00.000Z",
       "end": "2027-01-22T22:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€27"
+      "price": "€27",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "checkedAt": "2026-12-29T13:33:02.613Z",
@@ -630,14 +630,14 @@
       "price": "€16"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "111497",
       "title": "Bone Machine",
       "url": "https://www.limerick.ie/discover/whats-on/music/bone-machine-1",
       "start": "2027-01-22T20:00:00.000Z",
       "end": "2027-01-22T23:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
-      "price": "€27"
+      "price": "€27",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "checkedAt": "2026-12-30T12:48:51.292Z",
@@ -679,53 +679,53 @@
       "place": "Limerick Greyhound Stadium, Limerick City"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "109014",
       "title": "Chris Kent",
       "url": "https://www.limerick.ie/discover/whats-on/comedy/chris-kent-0",
       "start": "2027-01-23T19:30:00.000Z",
       "end": "2027-01-23T22:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
-      "price": "€32.50"
+      "price": "€32.50",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "110112",
       "title": "Munster Rugby V Connaught Rugby",
       "url": "https://www.limerick.ie/discover/whats-on/sport/munster-rugby-v-connaught-rugby",
       "start": "2027-01-23T19:45:00.000Z",
       "end": "2027-01-23T21:45:00.000Z",
-      "place": "Thomond Park Stadium, Limerick City"
+      "place": "Thomond Park Stadium, Limerick City",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "110469",
       "title": "Roll With It: The Ultimate Oasis Experience",
       "url": "https://www.limerick.ie/discover/whats-on/music/roll-with-it-the-ultimate-oasis-experience-4",
       "start": "2027-01-23T20:00:00.000Z",
       "end": "2027-01-23T21:00:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€20"
+      "price": "€20",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "110695",
       "title": "Radio GaGa",
       "url": "https://www.limerick.ie/discover/whats-on/music/radio-gaga",
       "start": "2027-01-24T19:30:00.000Z",
       "end": "2027-01-24T21:30:00.000Z",
       "place": "University Concert Hall, Limerick City",
-      "price": "Front Stalls €38"
+      "price": "Front Stalls €38",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
-      "checkedAt": "2026-12-28T14:13:28.013Z",
       "id": "112299",
       "title": "Brian Finnegan",
       "url": "https://www.limerick.ie/discover/whats-on/music/brian-finnegan",
       "start": "2027-01-24T20:00:00.000Z",
       "end": "2027-01-24T23:30:00.000Z",
       "place": "Kasbah Social Club, Limerick City",
-      "price": "€24"
+      "price": "€24",
+      "checkedAt": "2026-12-31T17:07:41.473Z"
     },
     {
       "checkedAt": "2026-12-29T13:33:02.613Z",
@@ -788,6 +788,7 @@
       "price": "Conference & Awards €95"
     },
     {
+      "checkedAt": "2026-12-31T13:03:20.241Z",
       "id": "112731",
       "title": "Parent & Toddler Morning",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/parent-toddler-morning-16",
@@ -795,19 +796,15 @@
       "end": "2027-01-29T12:00:00.000Z",
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
-      "free": true,
-      "checkedAt": "2026-12-31T13:03:20.241Z"
-    },
-    {
-      "id": "111542",
-      "title": "Limerick Milk Market",
-      "url": "https://www.limerick.ie/discover/whats-on/food-drink/limerick-milk-market-8",
-      "start": "2027-01-29T11:00:00.000Z",
-      "end": "2027-07-31T14:00:00.000Z",
-      "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2026-12-31T13:03:20.241Z"
+      "free": true
     }
   ],
-  "past": [],
+  "past": [
+    {
+      "id": "110779",
+      "title": "Specimens of Change: An Exhibition of Limerick Museum’s Natural History Collections",
+      "checkedAt": "2026-12-29T20:45:41.469Z"
+    }
+  ],
   "failed": []
 }
