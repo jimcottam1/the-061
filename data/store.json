@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2026-12-31T17:05:25.127Z",
-    "totalArticles": 37
+    "lastScrape": "2026-12-31T20:29:22.298Z",
+    "totalArticles": 35
   },
   "articles": {
     "6672886": {
@@ -6076,6 +6076,17 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-31T12:59:25.521Z"
     },
+    "9534551": {
+      "id": "9534551",
+      "title": "Draw made as former champions return to Munster Junior B Football Competition",
+      "link": "https://www.limerickleader.ie/sport/gaelic-football/draw-made-as-former-champions-return-to-munster-junior-b-football-competition-9534551",
+      "description": "Every year Knockaderry host the competition with the six winners of the county championships at the grade across the province",
+      "pubDate": "Thu, 31 Dec 2026 17:30:38 GMT",
+      "author": "Joel Slattery",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjA4NDFmZGZiLWY1MDctNDNmYi04YjZhLTI1NjVkMjRkZGQ0NDo0MGEyZTljMi1lZWFjLTQwZmItOGY0NC1lYWZiYjJhNWRjNjY=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2026-12-31T20:29:09.394Z"
+    },
     "9534768": {
       "id": "9534768",
       "title": "Limerick gardai issue missing person appeal for Safia, aged 20",
@@ -9748,6 +9759,26 @@
       "author": "Adam Leahy",
       "source": "limerickpost",
       "scrapedAt": "2026-12-31T17:05:12.286Z"
+    },
+    "https://www.limerickpost.ie/?p=365825": {
+      "id": "https://www.limerickpost.ie/?p=365825",
+      "title": "SPORT ROUND-UP: Completion of 2026 GAA programme, hometown derby in Men’s Super League, Oscar Traynor Final upcoming, and more",
+      "link": "https://www.limerickpost.ie/2026/12/31/sport-round-up-completion-of-2026-gaa-programme-hometown-derby-in-mens-super-league-oscar-traynor-final-upcoming-and-more/",
+      "description": "GAELIC GAMES: THE closing quartet of County Under-21 Football Finals for 2026 have all been decided. In the delayed Premier Final (due to an initial floodlight failure at Mick Neville Park, Rathkeale), Mungret St Paul’s easily had the measure of Cappagh/Rathkeale, 2-14 to 0-8, in demanding weather conditions at the Gaelic Grounds. Triumphant captain Diarmuid [&#8230;]\nThe post SPORT ROUND-UP: Completion of 2026 GAA programme, hometown derby in Men&#8217;s Super League, Oscar Traynor Final upcoming, and more appeared first on Limerick Post.",
+      "pubDate": "Thu, 31 Dec 2026 20:00:13 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-31T20:29:09.128Z"
+    },
+    "https://www.limerickpost.ie/?p=365241": {
+      "id": "https://www.limerickpost.ie/?p=365241",
+      "title": "Trailblazing graduates awarded at TUS",
+      "link": "https://www.limerickpost.ie/2026/12/31/trailblazing-graduates-awarded-at-tus/",
+      "description": "TWENTY pioneering Technological University of the Shannon (TUS) students with intellectual disabilities became the first cohort to graduate from the Level 6 Certificate in Applied Learning and Skills Development.  The newly-fledged graduates celebrated their achievements alongside family, friends, and members of the TUS academic community, marking a significant milestone in advancing access to higher education [&#8230;]\nThe post Trailblazing graduates awarded at TUS appeared first on Limerick Post.",
+      "pubDate": "Thu, 31 Dec 2026 18:00:42 +0000",
+      "author": "Adam Leahy",
+      "source": "limerickpost",
+      "scrapedAt": "2026-12-31T20:29:09.128Z"
     }
   },
   "rewritten": {
@@ -17146,6 +17177,22 @@
       "imageCredit": "PICTURE: Siobhan English Photography",
       "rewrittenAt": "2026-12-31T13:01:18.410Z"
     },
+    "9534551": {
+      "headline": "Munster Junior B Football Competition Draw Takes Place",
+      "summary": "The draw has been made for the Munster Junior B Football Competition, featuring six county championship winners from across the province.",
+      "story": "Former champions are returning to the Munster Junior B Football Competition, which is hosted annually by Knockaderry with the six provincial county championship winners.",
+      "localAngle": "The tournament is hosted every year in County Limerick by the Knockaderry club.",
+      "section": "Sport",
+      "importance": 3,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Draw made as former champions return to Munster Junior B Football Competition",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/sport/gaelic-football/draw-made-as-former-champions-return-to-munster-junior-b-football-competition-9534551",
+      "publishedAt": "Thu, 31 Dec 2026 17:30:38 GMT",
+      "imageUrl": "https://www.limerickleader.ie/webimg/b25lY21zOjA4NDFmZGZiLWY1MDctNDNmYi04YjZhLTI1NjVkMjRkZGQ0NDo0MGEyZTljMi1lZWFjLTQwZmItOGY0NC1lYWZiYjJhNWRjNjY=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2026-12-31T20:29:59.458Z"
+    },
     "9534768": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=365935",
@@ -22436,6 +22483,38 @@
       "rewrittenAt": "2026-12-31T17:07:20.851Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Ascential-104-A.jpg",
       "imageCheckedAt": "2026-12-31T17:07:39.812Z"
+    },
+    "https://www.limerickpost.ie/?p=365825": {
+      "headline": "Mungret St Paul's claim Premier Under-21 Football title as 2026 GAA season concludes",
+      "summary": "Mungret St Paul's defeated Cappagh/Rathkeale 2-14 to 0-8 at the Gaelic Grounds to claim the delayed Premier Under-21 Football title, wrapping up the county's 2026 Gaelic games programme alongside victories for Ahane, Askeaton/Ballysteen/Kilcornan, and Killacolla Gales.",
+      "story": "The 2026 Limerick GAA club season drew to a close with the resolution of the county's remaining Under-21 Football Finals. In the delayed Premier decider at the Gaelic Grounds—pushed back following an initial floodlight failure at Mick Neville Park—Mungret St Paul’s proved too strong for Cappagh/Rathkeale, running out 2-14 to 0-8 winners in demanding weather conditions. Triumphant captain Diarmuid Hynes accepted the JJ Keane Cup from Football Committee Chairman Wayne Fitzgerald, while centre-forward Jack Dervan earned Man of the Match honours for Shane Barry’s side.\n\nIn the A Final, centenary-celebrating Ahane eased past Athea/Shannon Gaels 3-13 to 1-6, with star performer Conor Ryan leading the charge under joint captains Jack Butler and Liam Óg Glynn. The Ahane squad featured a notable family presence with six sets of brothers alongside the Murphy brothers serving as selectors. Meanwhile, the B Final saw Askeaton/Ballysteen/Kilcornan defeat Pallasgreen 3-11 to 3-8, captained by Evan Costello and driven by impact substitute Mike O’Sullivan, who netted 2-0, alongside player of the contest Padraic Murphy's seven points. The C Final concluded with Colin Bresnihan-captained Killacolla Gales overcoming Caherconlish, with Cian McDonagh named man of the match.\n\nIn local soccer, the Limerick District League booked their place in the Oscar Traynor Trophy Final after sweeping past North Tipperary 5-1 at Carrig Park in Fermoy. John Lysaght's side extended their unbeaten run in the competition thanks to a hat-trick from Aisling Annacotty's Joel Coustrain, with further goals from Leon Kirrane and Cian Fitzgerald. Limerick will now meet the West Cork League in the national final on Sunday, January 10.",
+      "localAngle": "Local GAA and soccer clubs across Limerick capped off their seasons with county finals and regional tournament progression.",
+      "section": "Sport",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "SPORT ROUND-UP: Completion of 2026 GAA programme, hometown derby in Men’s Super League, Oscar Traynor Final upcoming, and more",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/31/sport-round-up-completion-of-2026-gaa-programme-hometown-derby-in-mens-super-league-oscar-traynor-final-upcoming-and-more/",
+      "publishedAt": "Thu, 31 Dec 2026 20:00:13 +0000",
+      "rewrittenAt": "2026-12-31T20:29:43.422Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Post-Four-2.jpeg",
+      "imageCheckedAt": "2026-12-31T20:29:59.915Z"
+    },
+    "https://www.limerickpost.ie/?p=365241": {
+      "headline": "Twenty students become first to graduate from TUS inclusion programme",
+      "summary": "Twenty students with intellectual disabilities have become the first cohort to complete the Level 6 Certificate in Applied Learning and Skills Development at the Technological University of the Shannon.",
+      "story": "Twenty students with intellectual disabilities have made history at the Technological University of the Shannon (TUS) by becoming the first cohort to successfully graduate from the Level 6 Certificate in Applied Learning and Skills Development.\n\nFamily, friends, and members of the TUS academic community gathered to celebrate the milestone achievement, which marks a significant step forward in advancing access to higher education for people with intellectual disabilities. \n\nThe programme, which is supported by PATH 4 funding, is designed to provide targeted opportunities for adult learners to build their skills, confidence, and independence within a university setting. Its core focus centers on inclusivity, personal, academic, and social development, alongside preparation for professional life.",
+      "localAngle": "The graduation marks a major milestone for access to higher education for students with intellectual disabilities at TUS.",
+      "section": "News",
+      "importance": 3,
+      "positivity": 5,
+      "originalTitle": "Trailblazing graduates awarded at TUS",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2026/12/31/trailblazing-graduates-awarded-at-tus/",
+      "publishedAt": "Thu, 31 Dec 2026 18:00:42 +0000",
+      "rewrittenAt": "2026-12-31T20:29:54.274Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Trailblazing-graduates.jpg",
+      "imageCheckedAt": "2026-12-31T20:30:00.528Z"
     }
   }
 }
