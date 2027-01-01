@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2027-01-01T17:16:21.922Z",
-    "totalArticles": 35
+    "lastScrape": "2027-01-01T20:48:13.085Z",
+    "totalArticles": 31
   },
   "articles": {
     "6672886": {
@@ -5914,6 +5914,18 @@
       "source": "limerickleader",
       "scrapedAt": "2027-01-01T13:33:27.621Z"
     },
+    "9534489": {
+      "id": "9534489",
+      "title": "Lofree Flow Lite 2 84 review: A cracking compact mechanical deck",
+      "link": "https://www.limerickleader.ie/recommended/lofree-flow-lite-2-84-review-a-worthy-low-profile-upgrade-9534489",
+      "description": "With a 50 per cent bigger battery, a refined flatter design, softer gasket-mounted typing and full VIA support, the Lofree Flow Lite 2 84 is a cracking compact keyboard",
+      "pubDate": "Fri, 01 Jan 2027 19:00:16 GMT",
+      "author": "Gareth Butterfield",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/31/15/55/Gemini_Generated_Image_8afccd63ce8e27a9-(5).jpeg?width=1200&auto=webp&trim=0%2C243%2C6%2C191",
+      "imageCredit": "Lofree",
+      "source": "limerickleader",
+      "scrapedAt": "2027-01-01T20:47:57.287Z"
+    },
     "9534535": {
       "id": "9534535",
       "title": "PICTURES: Story of the LDL Premier League season so far",
@@ -9614,6 +9626,26 @@
       "author": "Sharon Slater",
       "source": "limerickpost",
       "scrapedAt": "2027-01-01T17:16:08.883Z"
+    },
+    "https://www.limerickpost.ie/?p=365808": {
+      "id": "https://www.limerickpost.ie/?p=365808",
+      "title": "Early GAA action in 2027",
+      "link": "https://www.limerickpost.ie/2027/01/01/early-gaa-action-in-2027/",
+      "description": "LIMERICK GAA supporters have plenty of action to look forward to in the early part of the New Year, through the Co-Op Superstores Munster Hurling League and the McGrath Football Cup Tournament. In hurling, Limerick are grouped with Clare and Kerry, while the other side involves Cork, Tipperary, and Waterford. John Kiely’s side begin their [&#8230;]\nThe post Early GAA action in 2027 appeared first on Limerick Post.",
+      "pubDate": "Fri, 01 Jan 2027 20:00:32 +0000",
+      "author": "Mal Keaveney",
+      "source": "limerickpost",
+      "scrapedAt": "2027-01-01T20:47:57.053Z"
+    },
+    "https://www.limerickpost.ie/?p=365222": {
+      "id": "https://www.limerickpost.ie/?p=365222",
+      "title": "Council quizzed on Ryder Cup and EuroPride plans",
+      "link": "https://www.limerickpost.ie/2027/01/01/council-quizzed-on-ryder-cup-and-europride-plans/",
+      "description": "LIMERICK Council has been quizzed on plans to mark both the Ryder Cup 2027 and EuroPride 2028 through artistic and cultural programmes. In response to Social Democrats councillor Shane Hickey-O&#8217;Mara, the local authority explained that it is in discussions with the Department of Culture, Communications, and Sport regarding potential cultural programmes around the Ryder Cup. [&#8230;]\nThe post Council quizzed on Ryder Cup and EuroPride plans appeared first on Limerick Post.",
+      "pubDate": "Fri, 01 Jan 2027 18:00:27 +0000",
+      "author": "Alan Jacques",
+      "source": "limerickpost",
+      "scrapedAt": "2027-01-01T20:47:57.053Z"
     }
   },
   "rewritten": {
@@ -16849,6 +16881,23 @@
       "imageCredit": "Boox",
       "rewrittenAt": "2027-01-01T13:36:39.331Z"
     },
+    "9534489": {
+      "headline": "Review of the Lofree Flow Lite 2 84 Mechanical Keyboard",
+      "summary": "A recent review highlights the features of the Lofree Flow Lite 2 84 compact mechanical keyboard.",
+      "story": "The review notes that the keyboard features a 50 per cent bigger battery, a refined flatter design, softer gasket-mounted typing, and full VIA support.",
+      "localAngle": "This tech review was reported by the Limerick Leader for local readers interested in gadgets.",
+      "section": "Business",
+      "importance": 1,
+      "positivity": 4,
+      "brief": true,
+      "originalTitle": "Lofree Flow Lite 2 84 review: A cracking compact mechanical deck",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/recommended/lofree-flow-lite-2-84-review-a-worthy-low-profile-upgrade-9534489",
+      "publishedAt": "Fri, 01 Jan 2027 19:00:16 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/31/15/55/Gemini_Generated_Image_8afccd63ce8e27a9-(5).jpeg?width=1200&auto=webp&trim=0%2C243%2C6%2C191",
+      "imageCredit": "Lofree",
+      "rewrittenAt": "2027-01-01T20:48:30.454Z"
+    },
     "9534535": {
       "headline": "Fairview Rangers Top LDL Premier League at Festive Break",
       "summary": "Fairview Rangers hold the lead in the Premier League as teams pause for the festive break.",
@@ -22182,6 +22231,27 @@
       "rewrittenAt": "2027-01-01T17:17:27.672Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/George_Hare_-_Victory_of_Faith.jpg",
       "imageCheckedAt": "2027-01-01T17:17:46.928Z"
+    },
+    "https://www.limerickpost.ie/?p=365808": {
+      "skipped": true,
+      "duplicateOf": "9531740",
+      "rewrittenAt": "2027-01-01T20:48:24.667Z"
+    },
+    "https://www.limerickpost.ie/?p=365222": {
+      "headline": "Limerick Council questioned over cultural plans for Ryder Cup and EuroPride",
+      "summary": "Limerick City and County Council has revealed it is in talks regarding Ryder Cup cultural funding, while confirming mayoral support has already been given to EuroPride 2028 preparations.",
+      "story": "Limerick City and County Council has been pressed on its preparations to mark two major upcoming international events through local artistic and cultural programmes.\n\nSocial Democrats Councillor Shane Hickey-O'Mara raised the issue with the local authority regarding plans for both the 2027 Ryder Cup and EuroPride 2028.\n\nIn response, the local authority stated it is currently in discussions with the Department of Culture, Communications, and Sport concerning potential cultural programmes tied to the Ryder Cup. The Council confirmed to Cllr Hickey-O'Mara that the delivery of any such programme would be contingent on securing Government funding.\n\nRegarding the upcoming EuroPride 2028 event, the Council noted that financial support for initial preparations has already been provided through the mayoral fund.",
+      "localAngle": "The local authority was questioned directly by a Limerick councillor regarding how the city and county will culturally engage with two major international events coming to Ireland.",
+      "section": "Council",
+      "importance": 3,
+      "positivity": 3,
+      "originalTitle": "Council quizzed on Ryder Cup and EuroPride plans",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2027/01/01/council-quizzed-on-ryder-cup-and-europride-plans/",
+      "publishedAt": "Fri, 01 Jan 2027 18:00:27 +0000",
+      "rewrittenAt": "2027-01-01T20:48:42.634Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2024/06/shane-hickey-omeara73_6599722935734517130_n.jpg",
+      "imageCheckedAt": "2027-01-01T20:48:43.016Z"
     }
   }
 }
