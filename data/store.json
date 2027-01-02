@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastScrape": "2027-01-02T12:06:21.849Z",
-    "totalArticles": 28
+    "lastScrape": "2027-01-02T16:07:11.511Z",
+    "totalArticles": 22
   },
   "articles": {
     "6672886": {
@@ -118,18 +118,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T21:15:09.845Z"
     },
-    "9375220": {
-      "id": "9375220",
-      "title": "‘I wanted money for drugs’: Limerick father jailed for robbing local off-licence ",
-      "link": "https://www.limerickleader.ie/news/crime-courts/limerick-father-jailed-for-second-time-for-robbing-local-off-licence-9375220",
-      "description": "Limerick Circuit Court told screwdriver was held to the neck of the young worker at premises in Thomondgate",
-      "pubDate": "Thu, 03 Dec 2026 15:00:16 GMT",
-      "author": "Mark Cusack",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/30/16/iconic-upload-GN4_DAT_10142836.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
-    },
     "9376795": {
       "id": "9376795",
       "title": "CUKTECH CP13 Magnetic Power Bank - The handy travel essential",
@@ -153,17 +141,6 @@
       "imageCredit": "Adrian Butler",
       "source": "limerickleader",
       "scrapedAt": "2026-12-05T21:15:09.845Z"
-    },
-    "9382744": {
-      "id": "9382744",
-      "title": "Young Limerick entrepreneur brings community together for football tournament",
-      "link": "https://www.limerickleader.ie/whats-on/young-limerick-entrepreneur-brings-community-together-for-football-tournament-9382744",
-      "description": "A team of 18 young people are organising the Swap 'N' Serve Cup, featuring 32 teams, live music and local food",
-      "pubDate": "Thu, 03 Dec 2026 14:00:05 GMT",
-      "author": "Claire Noonan",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/19/02/ilim-david-hackett-nr1-22-10-6.png?width=1200&auto=webp&trim=0%2C0%2C297%2C0",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
     },
     "9383116": {
       "id": "9383116",
@@ -273,18 +250,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-04T17:51:43.791Z"
     },
-    "9434576": {
-      "id": "9434576",
-      "title": "Limerick involvement confirmed for Munster JFC club final",
-      "link": "https://www.limerickleader.ie/sport/gaelic-football/limerick-involvement-confirmed-for-munster-jfc-club-final-9434576",
-      "description": "The meeting of Keel of Kerry and Cork side Canovee has a 1pm throw-in at Rathkeale’s Mick Neville Park",
-      "pubDate": "Thu, 03 Dec 2026 14:30:54 GMT",
-      "author": "Joel Slattery",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/10/48/3141072.jpeg?width=1200&auto=webp&trim=0%2C16%2C2271%2C0",
-      "imageCredit": "©SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
-    },
     "9434583": {
       "id": "9434583",
       "title": "PICTURES: Festive cheer as University of Limerick lights up",
@@ -321,30 +286,6 @@
       "source": "limerickleader",
       "scrapedAt": "2026-12-07T16:52:40.886Z"
     },
-    "9434946": {
-      "id": "9434946",
-      "title": "Christmas in Limerick sees cancellation of popular family attraction",
-      "link": "https://www.limerickleader.ie/whats-on/arts-and-entertainment/christmas-in-limerick-sees-cancellation-of-popular-family-attraction-9434946",
-      "description": "The train was set to connect King John’s Castle, Arthur’s Quay Park, O’Connell Street and Barrington Street on selected dates between 27 November and 23 December",
-      "pubDate": "Thu, 03 Dec 2026 12:47:54 GMT",
-      "author": "Azra Dervish",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/12/05/IMG_8117.jpg?width=1200&auto=webp&trim=219%2C2%2C151%2C0",
-      "imageCredit": "LL",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
-    },
-    "9435066": {
-      "id": "9435066",
-      "title": "Young boy spent Christmas day alone while parents partied as Childline launches appeal",
-      "link": "https://www.limerickleader.ie/national/young-boy-spent-christmas-day-alone-while-parents-partied-as-childline-launches-appeal-9435066",
-      "description": "Childline has revealed heartbreaking stories of abuse saying “Christmas is a time of terror” for some kids",
-      "pubDate": "Thu, 03 Dec 2026 14:15:14 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/12/54/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-03T123943-679.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Stock",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
-    },
     "9435079": {
       "id": "9435079",
       "title": "Government ‘passing the buck’ on Limerick’s ‘essential’ CCTV monitoring service",
@@ -356,29 +297,6 @@
       "imageCredit": "PICTURE: ADRIAN BUTLER",
       "source": "limerickleader",
       "scrapedAt": "2026-12-04T05:51:54.052Z"
-    },
-    "9435186": {
-      "id": "9435186",
-      "title": "Hospital chief says she felt ‘threatened’ in conversation with health minister",
-      "link": "https://www.limerickleader.ie/national/hospital-chief-says-she-felt-threatened-in-conversation-with-health-minister-9435186",
-      "description": "Cork University Hospital chief executive Jennifer Kearney made the claim as she gave evidence to the Oireachtas Public Accounts committee.",
-      "pubDate": "Thu, 03 Dec 2026 15:44:53 GMT",
-      "author": "David Young and  Press Association",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/15/cs-bfaefbdf-5b4b-4674-b737-747b915cdb37.jpg?width=1200&auto=webp&crop=3%3A2",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
-    },
-    "9435488": {
-      "id": "9435488",
-      "title": "Munster name team as URC returns with clash against Zebre",
-      "link": "https://www.limerickleader.ie/sport/rugby/munster-name-team-as-urc-returns-with-clash-against-zebre-9435488",
-      "description": "The game between Munster Rugby and Zebre will be broadcast live on TG4 and Premier Sports on Saturday night",
-      "pubDate": "Thu, 03 Dec 2026 15:00:22 GMT",
-      "author": "By The Newsroom",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/14/02/3639043.jpeg?width=1200&auto=webp&trim=0%2C35%2C0%2C101",
-      "imageCredit": "©SPORTSFILE",
-      "source": "limerickleader",
-      "scrapedAt": "2026-12-03T15:47:49.362Z"
     },
     "9435596": {
       "id": "9435596",
@@ -5875,45 +5793,27 @@
       "source": "limerickleader",
       "scrapedAt": "2027-01-01T17:16:09.377Z"
     },
-    "https://www.limerickpost.ie/?p=364518": {
-      "id": "https://www.limerickpost.ie/?p=364518",
-      "title": "Limerick student declared world champion at youth entrepreneurship challenge",
-      "link": "https://www.limerickpost.ie/2026/12/03/limerick-student-declared-world-champion-at-youth-entrepreneurship-challenge/",
-      "description": "NEWCASTLE West student Sophie Keane was declared world champion at the World Youth Entrepreneurship Challenge in New York. The 17 year old won the title for her Bed Bug Bait Box project, designed to trap bed bugs by mimicking human characteristics. The gifted Limerick student bested young entrepreneurs from 14 countries to the top spot. [&#8230;]\nThe post Limerick student declared world champion at youth entrepreneurship challenge appeared first on Limerick Post.",
-      "pubDate": "Thu, 03 Dec 2026 15:00:02 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-12-03T15:47:48.946Z"
+    "9536031": {
+      "id": "9536031",
+      "title": "US-Israeli strikes on Iran is ‘breach of international law’ – McEntee",
+      "link": "https://www.limerickleader.ie/national/us-israeli-strikes-on-iran-is-breach-of-international-law-mcentee-9536031",
+      "description": "On Friday, US President Donald Trump confirmed that US military had launched a ‘missile, aerial, and drone attack’ against Iran.",
+      "pubDate": "Sat, 02 Jan 2027 12:56:15 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2027/01/02/13/cs-75c0a6a3-4b26-4a3d-bd37-d38e2c3f7afa.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2027-01-02T16:06:58.996Z"
     },
-    "https://www.limerickpost.ie/?p=364517": {
-      "id": "https://www.limerickpost.ie/?p=364517",
-      "title": "Villiers Christmas Market returns",
-      "link": "https://www.limerickpost.ie/2026/12/03/villiers-christmas-market-returns/",
-      "description": "FESTIVITIES will be held for two good causes at the Villiers Christmas Market, which returns on Friday December 4. The market will run from 12pm to 4pm with festive gifts, music, prizes, baked goodies, and plenty of Christmas cheer on offer. Profits from this year’s market, returning for a fifth year, will go to Limerick [&#8230;]\nThe post Villiers Christmas Market returns appeared first on Limerick Post.",
-      "pubDate": "Thu, 03 Dec 2026 13:30:00 +0000",
-      "author": "Adam Leahy",
-      "source": "limerickpost",
-      "scrapedAt": "2026-12-03T15:47:48.947Z"
-    },
-    "https://www.limerickpost.ie/?p=364499": {
-      "id": "https://www.limerickpost.ie/?p=364499",
-      "title": "Double award success for Limerick Council at Chambers Ireland Excellence Awards",
-      "link": "https://www.limerickpost.ie/2026/12/03/double-award-success-for-limerick-council-at-chambers-ireland-excellence-awards/",
-      "description": "LIMERICK Council is celebrating two national wins at the 2026 Chambers Ireland Excellence in Local Government Awards. &#8216;Dance Connections&#8217; won the Sustaining the Arts Award, while &#8216;Rightsizing – Age Friendly Accommodation in Limerick&#8217; secured the Age Friendly Initiative Award. Dance Connections brought together artists with and without disabilities to develop their creative practice. Supported by [&#8230;]\nThe post Double award success for Limerick Council at Chambers Ireland Excellence Awards appeared first on Limerick Post.",
-      "pubDate": "Thu, 03 Dec 2026 12:00:57 +0000",
-      "author": "Alan Jacques",
-      "source": "limerickpost",
-      "scrapedAt": "2026-12-03T15:47:48.947Z"
-    },
-    "https://limerickvoice.com/?p=54205": {
-      "id": "https://limerickvoice.com/?p=54205",
-      "title": "‘Panto for All’ campaign brings Christmas magic to the Midwest",
-      "link": "https://limerickvoice.com/arts-and-culture/panto-for-all-campaign-brings-christmas-magic-to-the-midwest/",
-      "description": "UCH calls for public support on its annual &#8216;Panto For All&#8217; campaign. UNIVERSITY Concert Hall’s (UCH) &#8216;Panto for All&#8217; campaign is approaching nearly 1,500 tickets offered since its launch in 2024. Over 530 tickets have been offered to charities and organisations working with families and children across Limerick, Clare, and Tipperary to attend this year’s [&#8230;]\nThe post &#8216;Panto for All&#8217; campaign brings Christmas magic to the Midwest appeared first on .",
-      "pubDate": "Thu, 03 Dec 2026 13:00:19 +0000",
-      "author": "Khushi Verma",
-      "source": "limerickvoice",
-      "scrapedAt": "2026-12-03T15:47:49.956Z"
+    "9536142": {
+      "id": "9536142",
+      "title": "Prisoner escapes while being taken to hospital",
+      "link": "https://www.limerickleader.ie/national/prisoner-escapes-while-being-taken-to-hospital-9536142",
+      "description": "The incident happened in the early hours of Saturday while the Mountjoy Prison inmate was being escorted to the Mater Hospital.",
+      "pubDate": "Sat, 02 Jan 2027 15:30:07 GMT",
+      "author": "Cate McCurry and  Press Association",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2027/01/02/15/cs-d6f0df03-d80b-4297-bcb2-e1b0d703ef37.jpg?width=1200&auto=webp&crop=3%3A2",
+      "source": "limerickleader",
+      "scrapedAt": "2027-01-02T16:06:58.996Z"
     },
     "https://www.limerickpost.ie/?p=364412": {
       "id": "https://www.limerickpost.ie/?p=364412",
@@ -9276,6 +9176,16 @@
       "author": "Alan Jacques",
       "source": "limerickpost",
       "scrapedAt": "2027-01-02T12:06:09.062Z"
+    },
+    "https://www.limerickpost.ie/?p=365204": {
+      "id": "https://www.limerickpost.ie/?p=365204",
+      "title": "Limerick singled out for European recognition",
+      "link": "https://www.limerickpost.ie/2027/01/02/limerick-singled-out-for-european-recognition/",
+      "description": "LIMERICK was singled out by the European Commissioner for Startups, Research, and Innovation as an example of European innovation in action with hundreds of delegates gathering at Technological University of the Shannon (TUS) for the EU&#8217;s flagship policy conference on regional development. The two-day Week of Innovative Regions in Europe (WIRE) 2026 conference, held at [&#8230;]\nThe post Limerick singled out for European recognition appeared first on Limerick Post.",
+      "pubDate": "Sat, 02 Jan 2027 15:00:19 +0000",
+      "author": "Bernie English",
+      "source": "limerickpost",
+      "scrapedAt": "2027-01-02T16:06:58.552Z"
     }
   },
   "rewritten": {
@@ -9432,23 +9342,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/30/12/59/Crypt-under-St-Michaels.jpeg?width=1200&auto=webp&trim=79%2C2%2C42%2C0",
       "rewrittenAt": "2026-12-05T21:16:00.998Z"
     },
-    "9375220": {
-      "headline": "Limerick Father Jailed After Armed Off-Licence Robbery",
-      "summary": "A Limerick father who told the court he wanted money for drugs has been jailed for robbing an off-licence in Thomondgate.",
-      "story": "Limerick Circuit Court was told that a screwdriver was held to the neck of a young worker during the robbery at the premises in Thomondgate.",
-      "localAngle": "The incident and subsequent court case took place at a premises in the Thomondgate area of Limerick city.",
-      "section": "Courts",
-      "importance": 4,
-      "positivity": 2,
-      "brief": true,
-      "originalTitle": "‘I wanted money for drugs’: Limerick father jailed for robbing local off-licence ",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/news/crime-courts/limerick-father-jailed-for-second-time-for-robbing-local-off-licence-9375220",
-      "publishedAt": "Thu, 03 Dec 2026 15:00:16 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/04/30/16/iconic-upload-GN4_DAT_10142836.jpg?width=1200&auto=webp&crop=3%3A2",
-      "imageCredit": "LL",
-      "rewrittenAt": "2026-12-03T15:49:08.977Z"
-    },
     "9376795": {
       "headline": "Review of the CUKTECH CP13 Magnetic Power Bank",
       "summary": "The CUKTECH CP13 is a pocket-sized portable charger featuring wireless charging and ultra-fast two-way wired power.",
@@ -9482,22 +9375,6 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/11/27/12/55/ilim-Limerick-mental-Health-Assoc-one-year-anniversary-at-Solace-Cafe-26-11-26-2-8623d890.jpeg?width=1200&auto=webp&trim=0%2C1%2C197%2C0",
       "imageCredit": "Adrian Butler",
       "rewrittenAt": "2026-12-05T21:15:51.989Z"
-    },
-    "9382744": {
-      "headline": "Limerick Youth Organise 32-Team Swap 'N' Serve Cup Football Tournament",
-      "summary": "A group of 18 young people is organising a 32-team football tournament featuring live music and local food.",
-      "story": "A team of 18 young people is bringing the community together by organising the Swap 'N' Serve Cup. The event features 32 teams alongside live music and local food.",
-      "localAngle": "The community football tournament is being organised by a team of young people in Limerick.",
-      "section": "Sport",
-      "importance": 2,
-      "positivity": 4,
-      "brief": true,
-      "originalTitle": "Young Limerick entrepreneur brings community together for football tournament",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/whats-on/young-limerick-entrepreneur-brings-community-together-for-football-tournament-9382744",
-      "publishedAt": "Thu, 03 Dec 2026 14:00:05 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/10/28/19/02/ilim-david-hackett-nr1-22-10-6.png?width=1200&auto=webp&trim=0%2C0%2C297%2C0",
-      "rewrittenAt": "2026-12-03T15:49:54.864Z"
     },
     "9383116": {
       "headline": "Algernon House in Newcastle West listed for sale at €369,000",
@@ -9628,23 +9505,6 @@
       "duplicateOf": "https://www.limerickpost.ie/?p=364488",
       "rewrittenAt": "2026-12-04T17:53:47.614Z"
     },
-    "9434576": {
-      "headline": "Rathkeale to host Munster Junior Football Club final clash",
-      "summary": "Keel of Kerry and Cork side Canovee are set to meet in the Munster JFC club final with a 1pm throw-in at Mick Neville Park.",
-      "story": "Mick Neville Park in Rathkeale has been confirmed as the venue for the upcoming Munster JFC club final meeting between Keel of Kerry and Cork's Canovee, which gets underway at 1pm.",
-      "localAngle": "The match takes place locally at Rathkeale's Mick Neville Park in County Limerick.",
-      "section": "Sport",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Limerick involvement confirmed for Munster JFC club final",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/sport/gaelic-football/limerick-involvement-confirmed-for-munster-jfc-club-final-9434576",
-      "publishedAt": "Thu, 03 Dec 2026 14:30:54 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/10/48/3141072.jpeg?width=1200&auto=webp&trim=0%2C16%2C2271%2C0",
-      "imageCredit": "©SPORTSFILE",
-      "rewrittenAt": "2026-12-03T15:49:33.016Z"
-    },
     "9434583": {
       "headline": "Santa and UL President Light Up Plassey House for Christmas",
       "summary": "Santa Claus joined University of Limerick President Professor Shane Kilcommins to switch on the campus festive lights.",
@@ -9696,53 +9556,10 @@
       "imageCredit": "Andres Poveda Photography Ltd",
       "rewrittenAt": "2026-12-07T17:00:51.282Z"
     },
-    "9434946": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364590",
-      "rewrittenAt": "2026-12-03T15:48:47.033Z"
-    },
-    "9435066": {
-      "headline": "Childline Reveals Harrowing Accounts as Christmas Appeal Begins",
-      "summary": "Childline has launched an appeal after sharing heartbreaking stories of children facing abuse and spending Christmas day alone while their parents partied.",
-      "story": "Childline has revealed distressing stories of abuse, stating that Christmas is a time of terror for some children, including a young boy who spent Christmas day alone while his parents partied.",
-      "localAngle": "This national Childline appeal highlights issues of child abuse and neglect that impact families locally in Limerick.",
-      "section": "News",
-      "importance": 4,
-      "positivity": 1,
-      "brief": true,
-      "originalTitle": "Young boy spent Christmas day alone while parents partied as Childline launches appeal",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/young-boy-spent-christmas-day-alone-while-parents-partied-as-childline-launches-appeal-9435066",
-      "publishedAt": "Thu, 03 Dec 2026 14:15:14 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/12/54/NATIONAL-NEWS-BANNER-TEMPLATE-2026-12-03T123943-679.png?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
-      "imageCredit": "Stock",
-      "rewrittenAt": "2026-12-03T15:49:49.343Z"
-    },
     "9435079": {
       "skipped": true,
       "duplicateOf": "https://www.limerickpost.ie/?p=364496",
       "rewrittenAt": "2026-12-04T05:52:48.304Z"
-    },
-    "9435186": {
-      "headline": "Hospital CEO claims she felt threatened speaking with health minister",
-      "summary": "Cork University Hospital chief executive Jennifer Kearney stated she felt threatened during a conversation with the health minister while giving evidence to the Oireachtas Public Accounts Committee.",
-      "story": "Cork University Hospital chief executive Jennifer Kearney made the claim about feeling threatened in a conversation with the health minister while giving evidence to the Oireachtas Public Accounts committee.",
-      "localAngle": "This national health committee testimony involves a hospital chief executive reporting a tense exchange with a government minister.",
-      "section": "News",
-      "importance": 3,
-      "positivity": 3,
-      "brief": true,
-      "originalTitle": "Hospital chief says she felt ‘threatened’ in conversation with health minister",
-      "originalSource": "limerickleader",
-      "originalLink": "https://www.limerickleader.ie/national/hospital-chief-says-she-felt-threatened-in-conversation-with-health-minister-9435186",
-      "publishedAt": "Thu, 03 Dec 2026 15:44:53 GMT",
-      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2026/12/03/15/cs-bfaefbdf-5b4b-4674-b737-747b915cdb37.jpg?width=1200&auto=webp&crop=3%3A2",
-      "rewrittenAt": "2026-12-03T15:48:54.199Z"
-    },
-    "9435488": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364489",
-      "rewrittenAt": "2026-12-03T15:48:47.033Z"
     },
     "9435596": {
       "headline": "Limerick Resident Falls Victim to Hotel Reservation Scam",
@@ -16470,58 +16287,37 @@
       "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2027/01/01/15/cs-02fb22b4-2ee5-4e2c-bd47-72ccebc68229.jpg?width=1200&auto=webp&crop=3%3A2",
       "rewrittenAt": "2027-01-01T17:17:19.495Z"
     },
-    "https://www.limerickpost.ie/?p=364517": {
-      "skipped": true,
-      "duplicateOf": "https://www.limerickpost.ie/?p=364590",
-      "rewrittenAt": "2026-12-03T15:48:47.033Z"
-    },
-    "https://www.limerickpost.ie/?p=364518": {
-      "headline": "Newcastle West student Sophie Keane crowned world champion at New York entrepreneurship challenge",
-      "summary": "Seventeen-year-old Sophie Keane won first place at the World Youth Entrepreneurship Challenge in New York. She triumphed over competitors from 14 countries with her Bed Bug Bait Box project.",
-      "story": "A West Limerick student has taken the top prize at an international entrepreneurship event in New York. Sophie Keane, a 17-year-old student at Desmond College in Newcastle West, was named world champion at the World Youth Entrepreneurship Challenge after beating young entrepreneurs from 14 different countries.\n\nSophie secured the global title for her project, the Bed Bug Bait Box, which is designed to trap bed bugs by mimicking human characteristics. Prior to her success in New York, the young Limerick inventor earned the Best Social Enterprise Award at the 2026 Foróige NFTE Finals held at Croke Park.\n\nReflecting on her international win, Sophie Keane said she struggled to believe the outcome. \n\n\"To go from developing my business idea in school to representing Ireland in New York and winning the overall competition is an amazing feeling. I’m so proud of how far Bed Bug Bait Box has come,\" she said.",
-      "localAngle": "Newcastle West student Sophie Keane triumphed over international competitors to claim the global title for her Limerick-developed innovation.",
+    "9536031": {
+      "headline": "McEntee Condemns US-Israeli Strikes on Iran as International Law Violation",
+      "summary": "US President Donald Trump confirmed missile, aerial, and drone attacks launched by the US military against Iran on Friday.",
+      "story": "On Friday, US President Donald Trump confirmed that the US military launched a missile, aerial, and drone attack against Iran, prompting a response regarding international law. Further details on the ongoing situation can be found in the original report.",
+      "localAngle": "This international development has drawn commentary from Irish political figures, as reported by regional media.",
       "section": "News",
       "importance": 3,
-      "positivity": 5,
-      "originalTitle": "Limerick student declared world champion at youth entrepreneurship challenge",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/12/03/limerick-student-declared-world-champion-at-youth-entrepreneurship-challenge/",
-      "publishedAt": "Thu, 03 Dec 2026 15:00:02 +0000",
-      "rewrittenAt": "2026-12-03T15:49:17.082Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/IMG_3642.jpeg",
-      "imageCheckedAt": "2026-12-03T15:50:40.204Z"
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "US-Israeli strikes on Iran is ‘breach of international law’ – McEntee",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/us-israeli-strikes-on-iran-is-breach-of-international-law-mcentee-9536031",
+      "publishedAt": "Sat, 02 Jan 2027 12:56:15 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2027/01/02/13/cs-75c0a6a3-4b26-4a3d-bd37-d38e2c3f7afa.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2027-01-02T16:07:45.517Z"
     },
-    "https://limerickvoice.com/?p=54205": {
-      "headline": "University Concert Hall seeks public support for annual Panto for All campaign",
-      "summary": "The University Concert Hall has provided over 530 tickets to Midwest charities and organisations for this year's production of Jack & the Beanstalk, bringing the campaign total to nearly 1,500 tickets since 2024.",
-      "story": "The University Concert Hall (UCH) is calling on the public to support its annual 'Panto for All' campaign, which aims to ensure financial circumstances do not prevent children from attending live theatre. Launched in 2024 in collaboration with producer Robert C. Kelly and sponsor Specsavers Limerick, the initiative provides complimentary pantomime tickets to charities and community groups across Limerick, Clare, and Tipperary.\n\nHaving welcomed more than 930 children and families during its first two years, the campaign has already offered over 530 tickets for this year's production of Jack & the Beanstalk. Beneficiaries include DEIS schools, children's charities, residential homes, and organisations supporting families experiencing homelessness, financial hardship, grief, and domestic abuse, alongside groups with additional and sensory needs. This year, UCH has also introduced transport grants to help schools cover the cost of travel.\n\n“We understand that celebrations can be hard at times, especially during the holiday season with the additional financial pressure, and we want to spread the joy and magic of Panto as much as possible,” said UCH Programming & Business Development Manager Jennifer Flewett. The initiative recently won the Creative Access Award at the Business to Arts Awards 2026.\n\nEvery public donation made to the campaign is matched by UCH and Specsavers Limerick. UCH also offers relaxed performances to accommodate children who may find the theatrical environment overwhelming, ensuring the arts remain accessible to all families in the region.",
-      "localAngle": "The campaign directly benefits families, children, and charitable organisations across Limerick and the wider Midwest region.",
-      "section": "Arts & Culture",
+    "9536142": {
+      "headline": "Inmate flees custody during Mater Hospital transfer",
+      "summary": "A Mountjoy Prison inmate escaped in the early hours of Saturday morning while being escorted to the Mater Hospital.",
+      "story": "The incident occurred during the early hours of Saturday as the prisoner was being taken to the hospital. Authorities have not yet released further details regarding the escape.",
+      "localAngle": "While the incident occurred in Dublin involving a Mountjoy prisoner, it highlights national prison security concerns relevant to readers across the country, including Limerick.",
+      "section": "News",
       "importance": 3,
-      "positivity": 4,
-      "originalTitle": "‘Panto for All’ campaign brings Christmas magic to the Midwest",
-      "originalSource": "limerickvoice",
-      "originalLink": "https://limerickvoice.com/arts-and-culture/panto-for-all-campaign-brings-christmas-magic-to-the-midwest/",
-      "publishedAt": "Thu, 03 Dec 2026 13:00:19 +0000",
-      "rewrittenAt": "2026-12-03T15:50:30.871Z",
-      "imageUrl": "https://limerickvoice.com/wp-content/uploads/2026/12/Panto-For-All-Image-scaled.jpg",
-      "imageCheckedAt": "2026-12-03T15:50:40.897Z"
-    },
-    "https://www.limerickpost.ie/?p=364499": {
-      "headline": "Limerick Council Wins Two National Accolades at Chambers Ireland Awards",
-      "summary": "Limerick Council has picked up two national accolades at the 2026 Chambers Ireland Excellence in Local Government Awards, taking home prizes for an inclusive arts initiative and an older persons' housing scheme.",
-      "story": "Limerick Council is celebrating a double win after securing two national accolades at the 2026 Chambers Ireland Excellence in Local Government Awards.\n\nThe local authority won the Sustaining the Arts Award for 'Dance Connections', a programme delivered in partnership with Dance Limerick and supported by the Limerick Arts Office that brought together artists with and without disabilities to develop their creative practice. Meanwhile, the 'Rightsizing – Age Friendly Accommodation in Limerick' initiative secured the Age Friendly Initiative Award. The housing scheme gives eligible homeowners aged 55 and over the option to move into an age-friendly home with a lifelong tenancy, supporting independent living while freeing up larger properties for families. Since 2021, the scheme has facilitated more than 35 successful moves across multiple developments in Limerick.\n\nMayor John Moran said the awards reflect the council's ambition to make Limerick a place where residents of all ages and abilities can participate fully and live well. Council Director General Dr Pat Daly also praised the work of staff and partners, noting that Limerick had eight shortlisted initiatives across the board.\n\n\"We are supporting artists to overcome barriers and older people to live independently in appropriate, sustainable homes,\" Dr Daly said, acknowledging the dedication of staff and partners involved in delivering inclusive public services for the people of Limerick.",
-      "localAngle": "The double award win highlights successful local government initiatives specifically benefiting Limerick artists and older homeowners.",
-      "section": "Council",
-      "importance": 3,
-      "positivity": 4,
-      "originalTitle": "Double award success for Limerick Council at Chambers Ireland Excellence Awards",
-      "originalSource": "limerickpost",
-      "originalLink": "https://www.limerickpost.ie/2026/12/03/double-award-success-for-limerick-council-at-chambers-ireland-excellence-awards/",
-      "publishedAt": "Thu, 03 Dec 2026 12:00:57 +0000",
-      "rewrittenAt": "2026-12-03T15:50:39.772Z",
-      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Chambers-Ireland-Award-Wins.jpeg",
-      "imageCheckedAt": "2026-12-03T15:50:41.646Z"
+      "positivity": 2,
+      "brief": true,
+      "originalTitle": "Prisoner escapes while being taken to hospital",
+      "originalSource": "limerickleader",
+      "originalLink": "https://www.limerickleader.ie/national/prisoner-escapes-while-being-taken-to-hospital-9536142",
+      "publishedAt": "Sat, 02 Jan 2027 15:30:07 GMT",
+      "imageUrl": "https://www.limerickleader.ie/jpim-static/image/2027/01/02/15/cs-d6f0df03-d80b-4297-bcb2-e1b0d703ef37.jpg?width=1200&auto=webp&crop=3%3A2",
+      "rewrittenAt": "2027-01-02T16:07:27.390Z"
     },
     "https://www.limerickpost.ie/?p=364670": {
       "skipped": true,
@@ -21393,6 +21189,22 @@
       "rewrittenAt": "2027-01-02T12:07:23.695Z",
       "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2023/09/Womens-Caucus-LK-08-Catherine-Slattery-Pic-Don-Moloney-810x456-web.jpg",
       "imageCheckedAt": "2027-01-02T12:07:42.236Z"
+    },
+    "https://www.limerickpost.ie/?p=365204": {
+      "headline": "TUS Moylish Campus Hosts European Commissioner for WIRE 2026 Conference",
+      "summary": "Limerick was highlighted as a model for European innovation by the European Commissioner for Startups, Research, and Innovation during the WIRE 2026 conference at TUS.",
+      "story": "Limerick was singled out by the European Commissioner for Startups, Research, and Innovation as an example of European innovation in action. Hundreds of delegates gathered at Technological University of the Shannon (TUS) for the event.\n\nThe two-day Week of Innovative Regions in Europe (WIRE) 2026 conference took place at the Millennium Theatre on the Moylish Campus. The high-profile gathering served as the EU’s flagship policy conference on regional development.\n\nThe event was held as part of Ireland’s Presidency of the Council of the European Union, bringing national and international attention to the region's role in research and development.",
+      "localAngle": "The major European policy conference took place at TUS on the Moylish Campus in Limerick.",
+      "section": "News",
+      "importance": 4,
+      "positivity": 4,
+      "originalTitle": "Limerick singled out for European recognition",
+      "originalSource": "limerickpost",
+      "originalLink": "https://www.limerickpost.ie/2027/01/02/limerick-singled-out-for-european-recognition/",
+      "publishedAt": "Sat, 02 Jan 2027 15:00:19 +0000",
+      "rewrittenAt": "2027-01-02T16:07:37.010Z",
+      "imageUrl": "https://www.limerickpost.ie/site/wp-content/uploads/2026/12/Limerick-innovation.jpg",
+      "imageCheckedAt": "2027-01-02T16:07:45.835Z"
     }
   }
 }
