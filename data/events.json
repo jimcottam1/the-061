@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:17:49.296Z",
+  "updatedAt": "2027-01-02T12:07:44.079Z",
   "source": {
     "name": "Limerick.ie",
     "url": "https://www.limerick.ie/discover/whats-on"
@@ -45,17 +45,6 @@
     },
     {
       "checkedAt": "2026-12-31T20:30:02.323Z",
-      "id": "112810",
-      "title": "‘Winter Sun’ - A Christmas in Limerick Light Show",
-      "url": "https://www.limerick.ie/discover/whats-on/free/winter-sun-a-christmas-in-limerick-light-show",
-      "start": "2026-12-01T17:00:00.000Z",
-      "end": "2027-01-01T23:59:00.000Z",
-      "place": "Belltable, Limerick City",
-      "price": "FREE",
-      "free": true
-    },
-    {
-      "checkedAt": "2026-12-31T20:30:02.323Z",
       "id": "111472",
       "title": "Bradley's Animated Christmas Window",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/bradleys-animated-christmas-window-0",
@@ -74,14 +63,14 @@
       "free": true
     },
     {
-      "checkedAt": "2026-12-29T20:45:41.469Z",
       "id": "107752",
       "title": "Robin Hood Panto",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/robin-hood-panto",
       "start": "2026-12-05T18:00:00.000Z",
       "end": "2027-01-03T21:00:00.000Z",
       "place": "Lime Tree Theatre, Limerick City",
-      "price": "Family €120"
+      "price": "Family €120",
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "checkedAt": "2027-01-01T13:39:20.002Z",
@@ -110,7 +99,7 @@
       "start": "2027-01-01T11:00:00.000Z",
       "end": "2027-01-03T15:00:00.000Z",
       "place": "Limerick Milk Market, Limerick City",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "id": "112049",
@@ -119,7 +108,7 @@
       "start": "2027-01-02T10:30:00.000Z",
       "end": "2027-01-03T12:30:00.000Z",
       "place": "Weekend Popup Gallery, Limerick City",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "id": "112328",
@@ -130,7 +119,7 @@
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
       "free": true,
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "id": "111875",
@@ -139,7 +128,7 @@
       "start": "2027-01-02T18:30:00.000Z",
       "end": "2027-01-02T20:30:00.000Z",
       "place": "Limerick Greyhound Stadium, Limerick City",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "id": "111616",
@@ -149,10 +138,9 @@
       "end": "2027-01-02T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
       "price": "€19.50",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
-      "checkedAt": "2026-12-29T20:45:41.469Z",
       "id": "112430",
       "title": "Storytime for young Children",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/storytime-for-young-children-10",
@@ -160,16 +148,17 @@
       "end": "2027-01-07T16:30:00.000Z",
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
-      "free": true
+      "free": true,
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
-      "checkedAt": "2026-12-29T20:45:41.469Z",
       "id": "111680",
       "title": "Wickham Way",
       "url": "https://www.limerick.ie/discover/whats-on/food-drink/wickham-way-5",
       "start": "2027-01-07T16:00:00.000Z",
       "end": "2027-01-10T18:00:00.000Z",
-      "place": "Wickham Way, Limerick City"
+      "place": "Wickham Way, Limerick City",
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "checkedAt": "2026-12-31T17:07:41.473Z",
@@ -193,14 +182,14 @@
       "price": "€31"
     },
     {
-      "checkedAt": "2026-12-29T20:45:41.469Z",
       "id": "111463",
       "title": "Psychic Night With Fiona Stewart-Williams",
       "url": "https://www.limerick.ie/discover/whats-on/reading-lectures/psychic-night-with-fiona-stewart-williams",
       "start": "2027-01-07T19:30:00.000Z",
       "end": "2027-01-07T21:30:00.000Z",
       "place": "Castletroy Park Hotel",
-      "price": "€20"
+      "price": "€20",
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "checkedAt": "2026-12-30T12:48:51.292Z",
@@ -302,16 +291,17 @@
       "price": "€8"
     },
     {
+      "checkedAt": "2027-01-01T17:17:49.296Z",
       "id": "112854",
       "title": "Vision Boarding",
       "url": "https://www.limerick.ie/discover/whats-on/art-exhibitions/vision-boarding",
       "start": "2027-01-12T19:00:00.000Z",
       "end": "2027-01-12T21:00:00.000Z",
       "place": "Hook and Ladder (Castletroy), Limerick City",
-      "price": "€37",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "price": "€37"
     },
     {
+      "checkedAt": "2027-01-01T17:17:49.296Z",
       "id": "112933",
       "title": "Limerick Women's Collective January 2027 Open Day",
       "url": "https://www.limerick.ie/discover/whats-on/reading-lectures/limerick-womens-collective-january-2027-open-day",
@@ -319,20 +309,20 @@
       "end": "2027-01-13T15:30:00.000Z",
       "place": "Limerick City",
       "price": "FREE",
-      "free": true,
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "free": true
     },
     {
+      "checkedAt": "2027-01-01T17:17:49.296Z",
       "id": "112551",
       "title": "National Theatre Live: Golden Boy",
       "url": "https://www.limerick.ie/discover/whats-on/theatre-film-dance/national-theatre-live-golden-boy",
       "start": "2027-01-13T19:30:00.000Z",
       "end": "2027-01-13T22:00:00.000Z",
       "place": "Belltable, Limerick City",
-      "price": "€12",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "price": "€12"
     },
     {
+      "checkedAt": "2027-01-01T17:17:49.296Z",
       "id": "112433",
       "title": "Storytime for young Children",
       "url": "https://www.limerick.ie/discover/whats-on/kids-family-fun/storytime-for-young-children-11",
@@ -340,17 +330,16 @@
       "end": "2027-01-14T16:30:00.000Z",
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
-      "free": true,
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "free": true
     },
     {
-      "checkedAt": "2026-12-29T20:45:41.469Z",
       "id": "111681",
       "title": "Wickham Way",
       "url": "https://www.limerick.ie/discover/whats-on/food-drink/wickham-way-6",
       "start": "2027-01-14T19:00:00.000Z",
       "end": "2027-01-17T18:00:00.000Z",
-      "place": "Wickham Way, Limerick City"
+      "place": "Wickham Way, Limerick City",
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     },
     {
       "checkedAt": "2026-12-30T20:11:46.811Z",
@@ -451,24 +440,24 @@
       "price": "Full €30"
     },
     {
+      "checkedAt": "2027-01-01T17:17:49.296Z",
       "id": "111493",
       "title": "Karma Police: A tribute to Radiohead",
       "url": "https://www.limerick.ie/discover/whats-on/music/karma-police-a-tribute-to-radiohead",
       "start": "2027-01-16T20:00:00.000Z",
       "end": "2027-01-16T23:30:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€27",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "price": "€27"
     },
     {
+      "checkedAt": "2027-01-01T17:17:49.296Z",
       "id": "108191",
       "title": "The Hans Zimmer Experience",
       "url": "https://www.limerick.ie/discover/whats-on/music/the-hans-zimmer-experience",
       "start": "2027-01-17T20:00:00.000Z",
       "end": "2027-01-17T23:55:00.000Z",
       "place": "Dolan's Warehouse, Limerick City",
-      "price": "€30",
-      "checkedAt": "2027-01-01T17:17:49.296Z"
+      "price": "€30"
     },
     {
       "checkedAt": "2026-12-30T16:57:43.372Z",
@@ -795,13 +784,23 @@
       "place": "Watch House Cross Community Library, Limerick City",
       "price": "FREE",
       "free": true
+    },
+    {
+      "id": "108201",
+      "title": "VNV Nation",
+      "url": "https://www.limerick.ie/discover/whats-on/music/vnv-nation-0",
+      "start": "2027-01-30T20:00:00.000Z",
+      "end": "2027-01-30T23:55:00.000Z",
+      "place": "Dolan's Warehouse, Limerick City",
+      "price": "€28",
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     }
   ],
   "past": [
     {
       "id": "110154",
       "title": "Ireland’s EU Presidency 2026: Limerick Programme of Events",
-      "checkedAt": "2026-12-29T20:45:41.469Z"
+      "checkedAt": "2027-01-02T12:07:44.079Z"
     }
   ],
   "failed": []
